@@ -1,0 +1,26 @@
+# Local experiments, draft exports, and personal notes
+/scratch/
+/notes.tex
+/notes.pdf
+
+# macOS and editor files
+.DS_Store
+._*
+*.swp
+*~
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

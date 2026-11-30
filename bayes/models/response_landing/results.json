@@ -1,0 +1,4073 @@
+{
+ "model": "response_landing",
+ "dataset": "random-walk-env",
+ "heldout_log_loss_mean": 3.251097029743456,
+ "heldout_log_loss_sem": 0.10232460651850915,
+ "n_subjects": 30,
+ "n_responses": 44550,
+ "fitted_parameters": 13,
+ "search": "continuous",
+ "settings_evaluated": 3154,
+ "seconds": 43.074646949768066,
+ "tasks_run": 3154,
+ "core_seconds": 43.032004916000005,
+ "ms_per_task": 105.33347590424857,
+ "threads_busy": 0.9640873649801001,
+ "parent": "response_by_position",
+ "coarse_seed": false,
+ "folds_on_bounds": {
+  "noise_sd": [
+   0,
+   15
+  ]
+ },
+ "folds_held_at_seed": {
+  "noise_sd": 0
+ },
+ "folds_with_a_held_parameter": 0,
+ "folds_with_weight_at_bound": {
+  "floor": 7,
+  "slope": 13,
+  "moved_last_time": 9,
+  "after_miss": 29
+ },
+ "folds_with_a_held_weight": 0,
+ "landing": {
+  "scatter": "two_widths_by_distance",
+  "aim_bounds": {
+   "mix_beam": [
+    -1.0,
+    2.0
+   ],
+   "mix_old": [
+    -1.0,
+    1.5
+   ],
+   "mix_beam_error": [
+    -2.0,
+    2.0
+   ],
+   "mix_old_error": [
+    -2.0,
+    2.0
+   ]
+  },
+  "aim_starts": [
+   {
+    "mix_beam": 0.4,
+    "mix_old": 0.4
+   },
+   {
+    "mix_beam": 1.2,
+    "mix_old": 0.5,
+    "mix_beam_error": -1.5,
+    "mix_old_error": -0.5
+   }
+  ],
+  "starts_per_fold": 9
+ },
+ "folds_with_landing_number_at_bound": {
+  "mix_beam": [
+   15,
+   0
+  ],
+  "mix_old": [
+   0,
+   0
+  ],
+  "mix_beam_error": [
+   11,
+   1
+  ],
+  "mix_old_error": [
+   0,
+   0
+  ],
+  "move_sd_deg": [
+   1,
+   0
+  ],
+  "wide_share": [
+   0,
+   0
+  ],
+  "wide_sd_deg": [
+   0,
+   0
+  ],
+  "distance_power": [
+   0,
+   0
+  ]
+ },
+ "folds_with_one_width": 0,
+ "axes": {
+  "noise_sd": {
+   "lo": 2.0,
+   "hi": 60.0,
+   "log_step": 0.010122611254946892
+  }
+ },
+ "subjects": [
+  {
+   "subject": "570157c6917228000d8d4b6a",
+   "heldout_log_loss": 3.326182462802289,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 23.404813714729,
+     "params": {
+      "floor": -1.289331584136551,
+      "slope": 5.295514800566247,
+      "moved_last_time": 1.5835065652571398,
+      "after_miss": 5.468617269376855,
+      "mix_beam": 0.6476786239867381,
+      "mix_old": 0.488681939457509,
+      "mix_beam_error": -0.12682940786213412,
+      "mix_old_error": -0.18760817015204903,
+      "move_sd_deg": 3.76611322080029,
+      "wide_share": 0.23714496983711603,
+      "wide_sd_deg": 6.92901309526199,
+      "distance_power": 0.7651290073384373
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.179425275939793,
+     "train_log_likelihood": -3954.3076222207073
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 4.103550520853,
+     "params": {
+      "floor": -1.0394607808562726,
+      "slope": 3.304158103869237,
+      "moved_last_time": 1.7788802810155606,
+      "after_miss": 3.8818939545922224,
+      "mix_beam": -0.3412809726530752,
+      "mix_old": 0.3990301680374295,
+      "mix_beam_error": -1.755703475129452,
+      "mix_old_error": -0.17229432720549787,
+      "move_sd_deg": 3.7488827242129736,
+      "wide_share": 0.22738583004624105,
+      "wide_sd_deg": 7.172635216044072,
+      "distance_power": 0.7460321003616964
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2600438446550455,
+     "train_log_likelihood": -3918.7422275812773
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 4.874107306153,
+     "params": {
+      "floor": -1.426149247677247,
+      "slope": 4.234164687640377,
+      "moved_last_time": 1.8111174622600745,
+      "after_miss": 3.7593057564777106,
+      "mix_beam": 0.02882563981599278,
+      "mix_old": 0.399233919930117,
+      "mix_beam_error": -1.4989245934255095,
+      "mix_old_error": -0.17165393064282197,
+      "move_sd_deg": 3.4781702421352123,
+      "wide_share": 0.2082546426715834,
+      "wide_sd_deg": 6.110581972441339,
+      "distance_power": 0.8753404609634253
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5536161457008357,
+     "train_log_likelihood": -3834.601734009411
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 22.24970297839,
+     "params": {
+      "floor": -1.1654425997145519,
+      "slope": 3.5961464783286696,
+      "moved_last_time": 1.6036577288177993,
+      "after_miss": 3.7028711931313913,
+      "mix_beam": 0.6320560330179922,
+      "mix_old": 0.4950282213684921,
+      "mix_beam_error": -0.2006885451563096,
+      "mix_old_error": -0.20471940433387278,
+      "move_sd_deg": 3.3684047970395983,
+      "wide_share": 0.28430676216713685,
+      "wide_sd_deg": 6.397574986314565,
+      "distance_power": 0.864795176755743
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.333612350328682,
+     "train_log_likelihood": -3898.7654461009374
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 24.371932444458,
+     "params": {
+      "floor": -1.3471340899849804,
+      "slope": 3.860982072683684,
+      "moved_last_time": 1.9242204980316626,
+      "after_miss": 3.6553769570930266,
+      "mix_beam": 0.6022800568748916,
+      "mix_old": 0.4950934840016611,
+      "mix_beam_error": -0.12119917982468052,
+      "mix_old_error": -0.2070336035642445,
+      "move_sd_deg": 3.848661590893319,
+      "wide_share": 0.21396949364230144,
+      "wide_sd_deg": 6.575838232155547,
+      "distance_power": 0.7904443387066518
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3042146973870903,
+     "train_log_likelihood": -3905.0846699409326
+    }
+   ]
+  },
+  {
+   "subject": "5bd2a0799afb5b00015be460",
+   "heldout_log_loss": 3.0805046693078655,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 9.222641378027,
+     "params": {
+      "floor": -3.781676945367359,
+      "slope": 2.005489979418396,
+      "moved_last_time": 2.034088625594217,
+      "after_miss": 4.31115648311107,
+      "mix_beam": 0.8268161149514607,
+      "mix_old": 0.5016683466057216,
+      "mix_beam_error": -0.7624339448508447,
+      "mix_old_error": -0.15268182411491238,
+      "move_sd_deg": 1.6114537753634968,
+      "wide_share": 0.7811076360321879,
+      "wide_sd_deg": 10.903388777385912,
+      "distance_power": 0.8773265738916513
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.528143631754741,
+     "train_log_likelihood": -3493.5193144383916
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 22.025613980984,
+     "params": {
+      "floor": -3.8107812886244714,
+      "slope": 1.9412274237652536,
+      "moved_last_time": 2.4571899994997533,
+      "after_miss": 4.277361868846401,
+      "mix_beam": 0.7822565264816478,
+      "mix_old": 0.6313628137169506,
+      "mix_beam_error": -0.2045923371395803,
+      "mix_old_error": -0.14586372438249437,
+      "move_sd_deg": 2.7274137341473135,
+      "wide_share": 0.7032131642116809,
+      "wide_sd_deg": 12.622004398217022,
+      "distance_power": 0.830145009851547
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.077588633109813,
+     "train_log_likelihood": -3616.3988633460503
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 57.038786763052,
+     "params": {
+      "floor": -3.714548849402879,
+      "slope": 1.7958963865746227,
+      "moved_last_time": 2.251790818125304,
+      "after_miss": 5.110531637024629,
+      "mix_beam": 0.582255916712359,
+      "mix_old": 0.612959394838824,
+      "mix_beam_error": -0.06855847719932633,
+      "mix_old_error": -0.14212992721821524,
+      "move_sd_deg": 1.5713339365384045,
+      "wide_share": 0.817373336826096,
+      "wide_sd_deg": 12.266125513709657,
+      "distance_power": 0.8565663949649513
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.7180665562589583,
+     "train_log_likelihood": -3721.4044032951824
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 22.476071861333,
+     "params": {
+      "floor": -3.891363592792234,
+      "slope": 1.8225981658123367,
+      "moved_last_time": 2.2763149705828836,
+      "after_miss": 3.9737534582529994,
+      "mix_beam": 0.8036641985746111,
+      "mix_old": 0.623988554850422,
+      "mix_beam_error": -0.23519345894215646,
+      "mix_old_error": -0.10637199327317347,
+      "move_sd_deg": 1.980702610631661,
+      "wide_share": 0.7618299299880086,
+      "wide_sd_deg": 12.608840827204181,
+      "distance_power": 0.8547698202761626
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.18780838549291,
+     "train_log_likelihood": -3582.838874066984
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 37.663989206127,
+     "params": {
+      "floor": -3.4506306676761747,
+      "slope": 1.4342695659628757,
+      "moved_last_time": 2.2735342468064528,
+      "after_miss": 4.428301941940544,
+      "mix_beam": 0.5122699414322035,
+      "mix_old": 0.4073091770005761,
+      "mix_beam_error": 0.045985188671720106,
+      "mix_old_error": 0.10983018064979326,
+      "move_sd_deg": 2.0367268158862624,
+      "wide_share": 0.7518567998630155,
+      "wide_sd_deg": 11.848029309734956,
+      "distance_power": 0.9561654699063245
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.890916139922905,
+     "train_log_likelihood": -3670.406257522839
+    }
+   ]
+  },
+  {
+   "subject": "5c437f6a4fe4f800016e3d52",
+   "heldout_log_loss": 4.053401295665154,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 14.992451188005,
+     "params": {
+      "floor": -0.5024500404536248,
+      "slope": 1.9932118347649546,
+      "moved_last_time": 2.3306377976290626,
+      "after_miss": 3.407878280450643,
+      "mix_beam": 1.1153281857159771,
+      "mix_old": 0.2949483994165874,
+      "mix_beam_error": -0.4982854037505406,
+      "mix_old_error": -0.1267460278461728,
+      "move_sd_deg": 5.456476319586495,
+      "wide_share": 0.11780629095995586,
+      "wide_sd_deg": 12.339329425362282,
+      "distance_power": 0.9397285614245893
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.019451493727188,
+     "train_log_likelihood": -4806.301410007813
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 17.450808659941,
+     "params": {
+      "floor": -0.2828683886690278,
+      "slope": 1.45929058037233,
+      "moved_last_time": 2.5603134377803314,
+      "after_miss": 3.782265833336478,
+      "mix_beam": 1.117801741177382,
+      "mix_old": 0.29948882570371704,
+      "mix_beam_error": -0.36250499352102705,
+      "mix_old_error": -0.08741692411626356,
+      "move_sd_deg": 5.444791534124183,
+      "wide_share": 0.08660813052798501,
+      "wide_sd_deg": 12.700860515982212,
+      "distance_power": 0.9276448959705512
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.170656082898795,
+     "train_log_likelihood": -4761.083888643471
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 16.758331609038,
+     "params": {
+      "floor": -0.09216991916767892,
+      "slope": 1.5797727561630526,
+      "moved_last_time": 2.432502435104557,
+      "after_miss": 3.685149772234381,
+      "mix_beam": 1.1005545118764124,
+      "mix_old": 0.29479631835270365,
+      "mix_beam_error": -0.4292538194909352,
+      "mix_old_error": -0.10731526423703412,
+      "move_sd_deg": 5.230871731491508,
+      "wide_share": 0.11408613165487728,
+      "wide_sd_deg": 12.464185452740292,
+      "distance_power": 0.9585166872843124
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.006120664241202,
+     "train_log_likelihood": -4809.263400086916
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 14.691977518716,
+     "params": {
+      "floor": -0.005768470104465972,
+      "slope": 1.142837855048167,
+      "moved_last_time": 2.1685740724315554,
+      "after_miss": 3.668328643044612,
+      "mix_beam": 1.1574464982138397,
+      "mix_old": 0.3015031864009019,
+      "mix_beam_error": -0.50277267809486,
+      "mix_old_error": -0.11310957244713989,
+      "move_sd_deg": 5.1263702981954715,
+      "wide_share": 0.1910104907574543,
+      "wide_sd_deg": 10.7561327612711,
+      "distance_power": 0.9391690803970097
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.0661680499195105,
+     "train_log_likelihood": -4792.524037890419
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 19.905178727411,
+     "params": {
+      "floor": -0.44797464815365595,
+      "slope": 3.119223301162224,
+      "moved_last_time": 2.392293052532284,
+      "after_miss": 3.522662130947919,
+      "mix_beam": 1.0583285328225909,
+      "mix_old": 0.28977218333104776,
+      "mix_beam_error": -0.2807755506539832,
+      "mix_old_error": -0.101451984320204,
+      "move_sd_deg": 5.7709967152120125,
+      "wide_share": 0.17265147476656456,
+      "wide_sd_deg": 11.1703695446399,
+      "distance_power": 0.8551293007180178
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.004610187539072,
+     "train_log_likelihood": -4813.656887582641
+    }
+   ]
+  },
+  {
+   "subject": "5c702ac4bc6ab00001d7a47c",
+   "heldout_log_loss": 2.240216128718968,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 11.758826501167,
+     "params": {
+      "floor": -5.780498311046246,
+      "slope": 6.055040536961839,
+      "moved_last_time": 1.7374258718889057,
+      "after_miss": 1.8084261714241514,
+      "mix_beam": 0.0005491223420271989,
+      "mix_old": 0.2629881138646836,
+      "mix_beam_error": 0.42261644360112566,
+      "mix_old_error": -0.09737139242606581,
+      "move_sd_deg": 5.069280024291418,
+      "wide_share": 0.018907466209984704,
+      "wide_sd_deg": 17.918643971337058,
+      "distance_power": 0.942616121824195
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.3419939739061064,
+     "train_log_likelihood": -2609.4588389533283
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 19.50624582344,
+     "params": {
+      "floor": -5.2016786749190524,
+      "slope": 5.344577454773111,
+      "moved_last_time": 1.7260679771862972,
+      "after_miss": 1.545237825911623,
+      "mix_beam": 0.39657359753154037,
+      "mix_old": 0.287274777994374,
+      "mix_beam_error": 0.17379264123160734,
+      "mix_old_error": -0.08450546244200602,
+      "move_sd_deg": 5.158394225882173,
+      "wide_share": 0.01906109222007366,
+      "wide_sd_deg": 16.88708756637375,
+      "distance_power": 0.9756803360082829
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.080485480568607,
+     "train_log_likelihood": -2682.7986684715493
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 22.476071861333,
+     "params": {
+      "floor": -5.421352997143473,
+      "slope": 5.794680626065578,
+      "moved_last_time": 1.4847181833101952,
+      "after_miss": 1.4899854566248107,
+      "mix_beam": 0.42729631496737214,
+      "mix_old": 0.3282218520503547,
+      "mix_beam_error": 0.15804820352409668,
+      "mix_old_error": -0.1348724246082637,
+      "move_sd_deg": 6.340317085661073,
+      "wide_share": 0.025197315223771465,
+      "wide_sd_deg": 12.418845186625308,
+      "distance_power": 0.8359310755572837
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.2703829301052236,
+     "train_log_likelihood": -2628.386131440302
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 12.121393920139,
+     "params": {
+      "floor": -5.487663567233963,
+      "slope": 5.752637598037429,
+      "moved_last_time": 1.7472903139167246,
+      "after_miss": 1.4028871645702303,
+      "mix_beam": 0.30603991176069323,
+      "mix_old": 0.3186644389316283,
+      "mix_beam_error": -0.03594437549011281,
+      "mix_old_error": -0.12926649601209683,
+      "move_sd_deg": 5.749477445217347,
+      "wide_share": 0.010610909132134111,
+      "wide_sd_deg": 25.328404185966413,
+      "distance_power": 0.9152904132977826
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.3077246857445615,
+     "train_log_likelihood": -2617.1712965654738
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 8.591756536291,
+     "params": {
+      "floor": -5.27513795853666,
+      "slope": 5.6057744861795955,
+      "moved_last_time": 1.5989809644527344,
+      "after_miss": 1.5052443588449027,
+      "mix_beam": -0.36407476148730794,
+      "mix_old": 0.2693351259170537,
+      "mix_beam_error": 0.6940197417366951,
+      "mix_old_error": -0.06091469292985956,
+      "move_sd_deg": 4.172064584811453,
+      "wide_share": 0.026097415504854008,
+      "wide_sd_deg": 13.979917551344114,
+      "distance_power": 1.138112407728163
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.2004935732703435,
+     "train_log_likelihood": -2649.901325491614
+    }
+   ]
+  },
+  {
+   "subject": "5d0c90dc3382180015624ad9",
+   "heldout_log_loss": 2.8826251443221147,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 6.089916792182,
+     "params": {
+      "floor": -2.981122393562943,
+      "slope": 3.51085168251018,
+      "moved_last_time": 1.301872152833162,
+      "after_miss": 1.3233556923453624,
+      "mix_beam": 0.47327330850499433,
+      "mix_old": 0.5791853305036148,
+      "mix_beam_error": -1.1561705979910764,
+      "mix_old_error": -0.17568138489096383,
+      "move_sd_deg": 2.6183412013292444,
+      "wide_share": 0.20652499593229218,
+      "wide_sd_deg": 6.866239542895183,
+      "distance_power": 1.4750238237496047
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.048542832892435,
+     "train_log_likelihood": -3351.389877529832
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 3.561336949913,
+     "params": {
+      "floor": -2.71252278869329,
+      "slope": 3.0352718164595194,
+      "moved_last_time": 1.4026891459059148,
+      "after_miss": 1.2934670891075177,
+      "mix_beam": 0.7181583170732813,
+      "mix_old": 0.5877500477822085,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.16177677089720577,
+      "move_sd_deg": 2.623951815011191,
+      "wide_share": 0.16788818345722822,
+      "wide_sd_deg": 6.206347472112477,
+      "distance_power": 1.499509905570515
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.0638149763352205,
+     "train_log_likelihood": -3347.6068813051616
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 6.406079586665,
+     "params": {
+      "floor": -2.714183688188269,
+      "slope": 3.3348901008280474,
+      "moved_last_time": 1.3026937724669407,
+      "after_miss": 1.414718266568986,
+      "mix_beam": 0.5095174619471571,
+      "mix_old": 0.597246255511352,
+      "mix_beam_error": -1.0658552112761464,
+      "mix_old_error": -0.19847506384665667,
+      "move_sd_deg": 2.6258982148586725,
+      "wide_share": 0.1745841285076342,
+      "wide_sd_deg": 7.427903161410775,
+      "distance_power": 1.4456040746648362
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.8947115141315125,
+     "train_log_likelihood": -3396.774129488814
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 6.089916792182,
+     "params": {
+      "floor": -2.909572462376798,
+      "slope": 3.617281753485176,
+      "moved_last_time": 1.3898257482265706,
+      "after_miss": 1.5820500942783888,
+      "mix_beam": 0.6334817822465502,
+      "mix_old": 0.5915927460011629,
+      "mix_beam_error": -0.931344150869137,
+      "mix_old_error": -0.19686555107080567,
+      "move_sd_deg": 2.83160902777354,
+      "wide_share": 0.19191817345286358,
+      "wide_sd_deg": 7.046720321088019,
+      "distance_power": 1.3828134600867963
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.8187838395071143,
+     "train_log_likelihood": -3419.7778848455855
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 6.089916792182,
+     "params": {
+      "floor": -2.623063271580959,
+      "slope": 3.365205359742234,
+      "moved_last_time": 1.1015350537067101,
+      "after_miss": 1.4038176006296679,
+      "mix_beam": 0.4821318484799071,
+      "mix_old": 0.5617886047152988,
+      "mix_beam_error": -1.0544944018851312,
+      "mix_old_error": -0.19502367076874208,
+      "move_sd_deg": 3.020274888410449,
+      "wide_share": 0.21527734351319833,
+      "wide_sd_deg": 6.849815678899755,
+      "distance_power": 1.313711981434378
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.587272558744291,
+     "train_log_likelihood": -3488.470562158139
+    }
+   ]
+  },
+  {
+   "subject": "5d12ce9596919a0019367dd4",
+   "heldout_log_loss": 3.3741289310691456,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 10.413810054284,
+     "params": {
+      "floor": -0.9375854235497386,
+      "slope": 4.210264742659309,
+      "moved_last_time": 0.5859322966160697,
+      "after_miss": 3.1769607234915256,
+      "mix_beam": 0.19947049401485373,
+      "mix_old": 0.5739075297951741,
+      "mix_beam_error": -0.6402128618980193,
+      "mix_old_error": -0.16057490369890892,
+      "move_sd_deg": 3.411883887210626,
+      "wide_share": 0.18693765284638283,
+      "wide_sd_deg": 10.401040343946315,
+      "distance_power": 1.2171226001108335
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3431009334427473,
+     "train_log_likelihood": -3983.0128700849828
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 10.308926844988,
+     "params": {
+      "floor": -1.1894493352795714,
+      "slope": 3.760918555677819,
+      "moved_last_time": 0.9636795760690599,
+      "after_miss": 2.8247459203558365,
+      "mix_beam": 0.16466444296045846,
+      "mix_old": 0.5673833935005207,
+      "mix_beam_error": -0.5931285335221109,
+      "mix_old_error": -0.1531425405763344,
+      "move_sd_deg": 3.967400487081857,
+      "wide_share": 0.10058773291890345,
+      "wide_sd_deg": 12.111807806712589,
+      "distance_power": 1.1369195874111266
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.541366641760355,
+     "train_log_likelihood": -3922.072747444872
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 13.143835612242,
+     "params": {
+      "floor": -1.1806912837881414,
+      "slope": 3.5234555880019736,
+      "moved_last_time": 1.023158741456425,
+      "after_miss": 2.6781024696229494,
+      "mix_beam": 0.22651937930083293,
+      "mix_old": 0.548245939801377,
+      "mix_beam_error": -0.3930243089384654,
+      "mix_old_error": -0.13107606508296613,
+      "move_sd_deg": 3.5112712411639087,
+      "wide_share": 0.2491017898431878,
+      "wide_sd_deg": 8.699062725591249,
+      "distance_power": 1.2060431430477119
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2396836470457853,
+     "train_log_likelihood": -4009.135819714178
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 14.841453965317,
+     "params": {
+      "floor": -1.2930541093305037,
+      "slope": 3.655671971323402,
+      "moved_last_time": 1.0415774190493066,
+      "after_miss": 2.6794274211416895,
+      "mix_beam": 0.2305401811106651,
+      "mix_old": 0.5177386804410332,
+      "mix_beam_error": -0.3275256587063026,
+      "mix_old_error": -0.1288256503799706,
+      "move_sd_deg": 4.031615446552389,
+      "wide_share": 0.13967264464321985,
+      "wide_sd_deg": 11.043516764626212,
+      "distance_power": 1.146679753730663
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3713197859167687,
+     "train_log_likelihood": -3970.4998292668724
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 16.257067061594,
+     "params": {
+      "floor": -1.0460323839598789,
+      "slope": 3.3908974744654254,
+      "moved_last_time": 1.0294191733670415,
+      "after_miss": 2.832930526823069,
+      "mix_beam": 0.23263288318660227,
+      "mix_old": 0.4930269530105925,
+      "mix_beam_error": -0.29113966196923385,
+      "mix_old_error": -0.12380668586552969,
+      "move_sd_deg": 3.5537374797881776,
+      "wide_share": 0.23718709276613956,
+      "wide_sd_deg": 8.91061044440839,
+      "distance_power": 1.107808898760504
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3751736471800733,
+     "train_log_likelihood": -3972.394645714224
+    }
+   ]
+  },
+  {
+   "subject": "5d8a29c082fec30001d9c24a",
+   "heldout_log_loss": 2.248613132856114,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 19.70470272337,
+     "params": {
+      "floor": -3.809104798712846,
+      "slope": 4.827537599693446,
+      "moved_last_time": 1.2301685062807268,
+      "after_miss": 4.935720000893458,
+      "mix_beam": 0.07522716004136284,
+      "mix_old": 0.5728448054388182,
+      "mix_beam_error": 0.010178518213286705,
+      "mix_old_error": -0.3975679629281903,
+      "move_sd_deg": 5.9693991066122685,
+      "wide_share": 0.18474646035654543,
+      "wide_sd_deg": 10.858593969487263,
+      "distance_power": 0.1561103850604772
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.2568518856955153,
+     "train_log_likelihood": -2654.5970171066565
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 17.62835350477,
+     "params": {
+      "floor": -4.057049904832921,
+      "slope": 5.426697092218988,
+      "moved_last_time": 1.2609913189164113,
+      "after_miss": 3.646083988360554,
+      "mix_beam": 0.05888428217989978,
+      "mix_old": 0.5600614312130682,
+      "mix_beam_error": -0.041191580304129095,
+      "mix_old_error": -0.3845823083974181,
+      "move_sd_deg": 5.595586232590476,
+      "wide_share": 0.17125709329628105,
+      "wide_sd_deg": 10.122871795364073,
+      "distance_power": 0.2628708600874938
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.302738173863366,
+     "train_log_likelihood": -2638.703636508897
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 16.589549233286,
+     "params": {
+      "floor": -3.7154863896446315,
+      "slope": 4.898153255269269,
+      "moved_last_time": 1.0449264610513969,
+      "after_miss": 3.6824935896742166,
+      "mix_beam": 0.041827409575026654,
+      "mix_old": 0.5637279375983782,
+      "mix_beam_error": 0.012961262094953028,
+      "mix_old_error": -0.33873695466605885,
+      "move_sd_deg": 5.3840801733148504,
+      "wide_share": 0.07490706197577379,
+      "wide_sd_deg": 11.234465258431783,
+      "distance_power": 0.3819824351622396
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.204690195003836,
+     "train_log_likelihood": -2669.483042773465
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 16.758331609038,
+     "params": {
+      "floor": -3.749763647246739,
+      "slope": 4.9467304461054,
+      "moved_last_time": 1.1806949115609877,
+      "after_miss": 3.955793564268473,
+      "mix_beam": 0.019582452833722473,
+      "mix_old": 0.535082353194085,
+      "mix_beam_error": -0.049239794996452826,
+      "mix_old_error": -0.3695469767741468,
+      "move_sd_deg": 5.765049366917404,
+      "wide_share": 0.21111585625550897,
+      "wide_sd_deg": 9.840650805828263,
+      "distance_power": 0.24026975234957035
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.203888618465827,
+     "train_log_likelihood": -2668.029978230307
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 16.093333196826,
+     "params": {
+      "floor": -3.7438834784231587,
+      "slope": 5.017030845192666,
+      "moved_last_time": 1.0994705923805448,
+      "after_miss": 3.9335553055835026,
+      "mix_beam": 0.030003029017675858,
+      "mix_old": 0.5393227529037012,
+      "mix_beam_error": -0.06206679323711746,
+      "mix_old_error": -0.36699688337443215,
+      "move_sd_deg": 5.827973457886331,
+      "wide_share": 0.12153526239475537,
+      "wide_sd_deg": 11.080379673292454,
+      "distance_power": 0.23936391205393218
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.274896791252024,
+     "train_log_likelihood": -2647.455075028171
+    }
+   ]
+  },
+  {
+   "subject": "5dd3fd76b48da33ea5a00fb4",
+   "heldout_log_loss": 3.2689790595670356,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 3.671145930077,
+     "params": {
+      "floor": -1.959475184535966,
+      "slope": 4.430718538800324,
+      "moved_last_time": 2.457753370979798,
+      "after_miss": 6.346764421310407,
+      "mix_beam": -0.21597087962768205,
+      "mix_old": 0.41104647777465697,
+      "mix_beam_error": -1.7765071552562886,
+      "mix_old_error": -0.25401899571628905,
+      "move_sd_deg": 6.12600946703446,
+      "wide_share": 0.04180345385913476,
+      "wide_sd_deg": 17.466036838568304,
+      "distance_power": 0.3309055993818114
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.205518196861618,
+     "train_log_likelihood": -3879.4783666013445
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 3.822842672116,
+     "params": {
+      "floor": -1.9382527161804446,
+      "slope": 4.468791959549727,
+      "moved_last_time": 2.4147995635424717,
+      "after_miss": 3.912181258279555,
+      "mix_beam": -0.3633385854770187,
+      "mix_old": 0.42354505946908094,
+      "mix_beam_error": -1.1546874492415102,
+      "mix_old_error": -0.2479627861292668,
+      "move_sd_deg": 6.066462913365481,
+      "wide_share": 0.04277319123788636,
+      "wide_sd_deg": 17.250074613555622,
+      "distance_power": 0.36395323108114414
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.311556474891952,
+     "train_log_likelihood": -3847.3829163747378
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 6.151875716433,
+     "params": {
+      "floor": -2.121959624687877,
+      "slope": 4.622412251686131,
+      "moved_last_time": 2.585657655571541,
+      "after_miss": 3.918380592886315,
+      "mix_beam": 0.20980121558813106,
+      "mix_old": 0.4242589679923308,
+      "mix_beam_error": -0.5666540827242746,
+      "mix_old_error": -0.27690010184431824,
+      "move_sd_deg": 6.354006488627422,
+      "wide_share": 0.03507853965274535,
+      "wide_sd_deg": 19.16378239103499,
+      "distance_power": 0.33904051415641423
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2383287428956886,
+     "train_log_likelihood": -3867.5564303830906
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 5.448202265944,
+     "params": {
+      "floor": -1.9956027719791818,
+      "slope": 4.242230381988802,
+      "moved_last_time": 2.411770484788678,
+      "after_miss": 4.211233326131152,
+      "mix_beam": 0.14872799063262332,
+      "mix_old": 0.40169463300571207,
+      "mix_beam_error": -0.9411288795975036,
+      "mix_old_error": -0.24893373460716922,
+      "move_sd_deg": 6.067467048929964,
+      "wide_share": 0.05367180432730836,
+      "wide_sd_deg": 17.836071664351422,
+      "distance_power": 0.37712520824506734
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.228485240355516,
+     "train_log_likelihood": -3870.1213172671974
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 32.358129111499,
+     "params": {
+      "floor": -1.9723417687947935,
+      "slope": 3.984944302120597,
+      "moved_last_time": 2.378163283811329,
+      "after_miss": 3.9222706585059353,
+      "mix_beam": 0.562948303850206,
+      "mix_old": 0.427809926933052,
+      "mix_beam_error": 0.0185156554853248,
+      "mix_old_error": -0.2597505111452179,
+      "move_sd_deg": 5.585453286939856,
+      "wide_share": 0.06258291449709334,
+      "wide_sd_deg": 15.3578236983329,
+      "distance_power": 0.4480699328669309
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3610066428304015,
+     "train_log_likelihood": -3834.764312252933
+    }
+   ]
+  },
+  {
+   "subject": "5ef877bb6b0ed15b3f6ae106",
+   "heldout_log_loss": 3.2922278351901477,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -3.807233644495648,
+      "slope": 7.521179400301317,
+      "moved_last_time": 2.2242695106806782,
+      "after_miss": 3.605273067267591,
+      "mix_beam": 0.606683483296642,
+      "mix_old": 0.3182320108165674,
+      "mix_beam_error": 0.169400397289599,
+      "mix_old_error": -0.15945720254780615,
+      "move_sd_deg": 7.017648979522958,
+      "wide_share": 0.0864689093479051,
+      "wide_sd_deg": 22.440945366067275,
+      "distance_power": 0.6465296624444964
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.6052712305982726,
+     "train_log_likelihood": -3792.1685618613324
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 22.93574230221,
+     "params": {
+      "floor": -3.592923755308022,
+      "slope": 6.774869605994035,
+      "moved_last_time": 2.233994534662071,
+      "after_miss": 3.831251982579054,
+      "mix_beam": 0.6188124570918048,
+      "mix_old": 0.2893422845057222,
+      "mix_beam_error": 0.14338727247237357,
+      "mix_old_error": -0.16002165183793943,
+      "move_sd_deg": 6.486200941684421,
+      "wide_share": 0.04349659953959337,
+      "wide_sd_deg": 43.82131294683455,
+      "distance_power": 0.7594230388707754
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.225405086151128,
+     "train_log_likelihood": -3897.582246854001
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 2.399725085655,
+     "params": {
+      "floor": -3.694493068485402,
+      "slope": 7.432288371575667,
+      "moved_last_time": 2.0873908696647265,
+      "after_miss": 3.522769805390375,
+      "mix_beam": 0.8073035347119298,
+      "mix_old": 0.2786338166294771,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.18751752657382345,
+      "move_sd_deg": 6.750817043575916,
+      "wide_share": 0.04609897902366183,
+      "wide_sd_deg": 38.38332339106567,
+      "distance_power": 0.7286453685480099
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1996606305653916,
+     "train_log_likelihood": -3909.4579100228875
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -3.645143255425854,
+      "slope": 7.047556402911602,
+      "moved_last_time": 2.1850584112699294,
+      "after_miss": 3.748075654520167,
+      "mix_beam": 0.6520453129212986,
+      "mix_old": 0.28326611363447135,
+      "mix_beam_error": 0.1459099258715115,
+      "mix_old_error": -0.1651339455767227,
+      "move_sd_deg": 6.571429148902791,
+      "wide_share": 0.03683093661960336,
+      "wide_sd_deg": 45.903390182258725,
+      "distance_power": 0.7801093718409702
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.039396161964445,
+     "train_log_likelihood": -3951.9565044244473
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 2.37555613432,
+     "params": {
+      "floor": -3.5806688064734447,
+      "slope": 7.037170432792891,
+      "moved_last_time": 2.159342721667469,
+      "after_miss": 3.293003033734296,
+      "mix_beam": -1.0,
+      "mix_old": 0.30585257341258726,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.22935533469549427,
+      "move_sd_deg": 6.231365643573664,
+      "wide_share": 0.047155419556682454,
+      "wide_sd_deg": 31.267087665279146,
+      "distance_power": 0.8001720496745138
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.391406066671501,
+     "train_log_likelihood": -3850.03213364645
+    }
+   ]
+  },
+  {
+   "subject": "5f06eefaf3fc742667b4e79d",
+   "heldout_log_loss": 2.7499949941902617,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 4.494956906786,
+     "params": {
+      "floor": -1.8450552950005872,
+      "slope": 2.514594424527222,
+      "moved_last_time": 0.657991278917502,
+      "after_miss": 2.812628526933292,
+      "mix_beam": -0.8809818991927935,
+      "mix_old": 0.2675819466815095,
+      "mix_beam_error": -0.34036904974051496,
+      "mix_old_error": 0.06178490172687734,
+      "move_sd_deg": 2.4308532064298243,
+      "wide_share": 0.008570522198935754,
+      "wide_sd_deg": 15.531780016658352,
+      "distance_power": 1.4722124913392458
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.8054792965941098,
+     "train_log_likelihood": -3207.517725099845
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 5.393330424076,
+     "params": {
+      "floor": -2.1087033094935204,
+      "slope": 2.8194787021997088,
+      "moved_last_time": 0.8238571123998435,
+      "after_miss": 2.8208787001314204,
+      "mix_beam": -0.5118882663970158,
+      "mix_old": 0.3085734242283115,
+      "mix_beam_error": -0.1951886557657031,
+      "mix_old_error": 0.04149971615768884,
+      "move_sd_deg": 2.7864163827243895,
+      "wide_share": 0.025527919121442456,
+      "wide_sd_deg": 4.929110740413723,
+      "distance_power": 1.4104435107120692
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.882826254732816,
+     "train_log_likelihood": -3199.836934067862
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 7.160617345421,
+     "params": {
+      "floor": -1.97989518808279,
+      "slope": 2.774965131411411,
+      "moved_last_time": 0.7751586982095836,
+      "after_miss": 2.9553313217532127,
+      "mix_beam": -0.10116362374101426,
+      "mix_old": 0.2979970407152963,
+      "mix_beam_error": -0.14773388973300466,
+      "mix_old_error": 0.07318502861770287,
+      "move_sd_deg": 2.8108608558313866,
+      "wide_share": 0.012034844397941764,
+      "wide_sd_deg": 14.99916734313245,
+      "distance_power": 1.3956975700713243
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.664878333519484,
+     "train_log_likelihood": -3248.7733393461535
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 5.393330424076,
+     "params": {
+      "floor": -2.0837365433893744,
+      "slope": 2.926481339516536,
+      "moved_last_time": 0.7816718055488197,
+      "after_miss": 2.721407867675286,
+      "mix_beam": -0.3638807472205461,
+      "mix_old": 0.31810663657973615,
+      "mix_beam_error": -0.06368601763661778,
+      "mix_old_error": 0.0640396241021774,
+      "move_sd_deg": 2.714098283555469,
+      "wide_share": 0.007466298954390397,
+      "wide_sd_deg": 16.8066887029887,
+      "distance_power": 1.4731193727079712
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.6907901282484463,
+     "train_log_likelihood": -3239.3667323439004
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 3.186067183252,
+     "params": {
+      "floor": -1.8830276568599014,
+      "slope": 2.3785803329782205,
+      "moved_last_time": 0.8440703109462396,
+      "after_miss": 2.962701245562952,
+      "mix_beam": -0.715572908449866,
+      "mix_old": 0.3163952383258493,
+      "mix_beam_error": -0.375156718017885,
+      "mix_old_error": 0.08993027170321381,
+      "move_sd_deg": 1.9709944681537288,
+      "wide_share": 0.024929299142376488,
+      "wide_sd_deg": 7.961353817526372,
+      "distance_power": 1.7103712241058457
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.706000957856453,
+     "train_log_likelihood": -3238.820748355409
+    }
+   ]
+  },
+  {
+   "subject": "5f4538b6ffe9f50c3cbe3ae1",
+   "heldout_log_loss": 3.336830715505067,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 7.088498829354,
+     "params": {
+      "floor": -2.5486948651942902,
+      "slope": 7.520347635831436,
+      "moved_last_time": 1.4821115392325506,
+      "after_miss": 4.120843900852239,
+      "mix_beam": 0.7648728511552463,
+      "mix_old": 0.30881406299987574,
+      "mix_beam_error": -0.5711479779018303,
+      "mix_old_error": 0.032637123936010516,
+      "move_sd_deg": 3.122720188469077,
+      "wide_share": 0.04417667388755921,
+      "wide_sd_deg": 7.627658262984229,
+      "distance_power": 1.2555503230710483
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.55894267506201,
+     "train_log_likelihood": -3871.861331962392
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 5.789357755233,
+     "params": {
+      "floor": -2.676416306109161,
+      "slope": 8.559440731043216,
+      "moved_last_time": 1.6145566303409964,
+      "after_miss": 3.5159897474078132,
+      "mix_beam": 1.0245847813922058,
+      "mix_old": 0.32367579715327083,
+      "mix_beam_error": -1.2637504877032728,
+      "mix_old_error": -0.03565374940953535,
+      "move_sd_deg": 3.6852537578492255,
+      "wide_share": 0.019411870441296882,
+      "wide_sd_deg": 21.16989130637371,
+      "distance_power": 1.1260744894602894
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1820953828253145,
+     "train_log_likelihood": -3960.225383275829
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 5.075512048098,
+     "params": {
+      "floor": -2.5736525027592903,
+      "slope": 7.460508544759548,
+      "moved_last_time": 1.645808707090298,
+      "after_miss": 3.790457336118979,
+      "mix_beam": 0.7211564560840107,
+      "mix_old": 0.303670167820268,
+      "mix_beam_error": -1.9808879540295505,
+      "mix_old_error": -0.060702013628311194,
+      "move_sd_deg": 3.3839767589030063,
+      "wide_share": 0.023939850381711397,
+      "wide_sd_deg": 18.696424938122114,
+      "distance_power": 1.2059855711663914
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3508522948960224,
+     "train_log_likelihood": -3908.719791952979
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 4.728316111062,
+     "params": {
+      "floor": -2.3130488621926455,
+      "slope": 7.049430628274009,
+      "moved_last_time": 1.5070495556175096,
+      "after_miss": 3.5490597379274247,
+      "mix_beam": 0.580584181157775,
+      "mix_old": 0.2598073782169886,
+      "mix_beam_error": -1.7786390563395527,
+      "mix_old_error": 0.001773634304730604,
+      "move_sd_deg": 3.1593510052478604,
+      "wide_share": 0.026201514551007134,
+      "wide_sd_deg": 17.497307953629548,
+      "distance_power": 1.2376432249677936
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2007575515589117,
+     "train_log_likelihood": -3954.100743380478
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 5.075512048098,
+     "params": {
+      "floor": -2.62279503249465,
+      "slope": 7.813934161331921,
+      "moved_last_time": 1.7193719301059778,
+      "after_miss": 4.500035027165872,
+      "mix_beam": 0.6828422437007591,
+      "mix_old": 0.27718635478970827,
+      "mix_beam_error": -1.7975487206979859,
+      "mix_old_error": -0.06177872879664938,
+      "move_sd_deg": 3.5383189782076854,
+      "wide_share": 0.026774261507201903,
+      "wide_sd_deg": 18.85551631500791,
+      "distance_power": 1.1058456868232585
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3915056731830786,
+     "train_log_likelihood": -3897.660150907456
+    }
+   ]
+  },
+  {
+   "subject": "60f43127b2b2e32120869426",
+   "heldout_log_loss": 2.881801518574765,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.767471249223,
+     "params": {
+      "floor": -2.153444966872209,
+      "slope": 4.901556753872305,
+      "moved_last_time": 1.0352693669767121,
+      "after_miss": 3.0319659427571413,
+      "mix_beam": 0.47031588915120714,
+      "mix_old": 0.47842644329696216,
+      "mix_beam_error": -0.5677714592769723,
+      "mix_old_error": -0.19455883725733913,
+      "move_sd_deg": 3.2206856599571134,
+      "wide_share": 0.07929455148309972,
+      "wide_sd_deg": 6.243270876236284,
+      "distance_power": 0.8913788195584913
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.795842119982132,
+     "train_log_likelihood": -3425.5787430593628
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 11.758826501167,
+     "params": {
+      "floor": -2.2005091870887292,
+      "slope": 4.479859343706273,
+      "moved_last_time": 1.1545399073177813,
+      "after_miss": 2.801344871936847,
+      "mix_beam": 0.5007134393163778,
+      "mix_old": 0.48893300135138745,
+      "mix_beam_error": -0.34307754517344025,
+      "mix_old_error": -0.19237232959265346,
+      "move_sd_deg": 2.8989622314455596,
+      "wide_share": 0.07901965496287655,
+      "wide_sd_deg": 5.654551223156346,
+      "distance_power": 0.9910876266666531
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.0040611231026855,
+     "train_log_likelihood": -3365.1893819094175
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.946779599871,
+     "params": {
+      "floor": -2.4165983373871183,
+      "slope": 5.0232333855122455,
+      "moved_last_time": 1.3506467857251174,
+      "after_miss": 2.983468583533493,
+      "mix_beam": 0.43553335399608584,
+      "mix_old": 0.48591579508712673,
+      "mix_beam_error": -0.6086537068857725,
+      "mix_old_error": -0.23239414786205434,
+      "move_sd_deg": 3.443358969959526,
+      "wide_share": 0.0584690965758618,
+      "wide_sd_deg": 5.994934211031995,
+      "distance_power": 0.8334553793963138
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.819188202540788,
+     "train_log_likelihood": -3419.5339278283477
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 9.800144667787,
+     "params": {
+      "floor": -2.011897320998629,
+      "slope": 4.491030963301441,
+      "moved_last_time": 1.0584775225752785,
+      "after_miss": 2.8586838428181482,
+      "mix_beam": 0.4529978024450412,
+      "mix_old": 0.456833760623586,
+      "mix_beam_error": -0.4440140222549965,
+      "mix_old_error": -0.17346497122661725,
+      "move_sd_deg": 3.035968986562865,
+      "wide_share": 0.06928823363390905,
+      "wide_sd_deg": 5.97441528189307,
+      "distance_power": 0.9467681401485065
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.7882214414654074,
+     "train_log_likelihood": -3429.4779510208455
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 9.603733461176,
+     "params": {
+      "floor": -2.4197878329658367,
+      "slope": 5.045721343596135,
+      "moved_last_time": 1.1502634784605463,
+      "after_miss": 3.754699341847337,
+      "mix_beam": 0.4402977592548083,
+      "mix_old": 0.48274486615384365,
+      "mix_beam_error": -0.5899734825301464,
+      "mix_old_error": -0.24658383237812903,
+      "move_sd_deg": 3.316150645699459,
+      "wide_share": 0.06340024214829958,
+      "wide_sd_deg": 6.407059978672714,
+      "distance_power": 0.8426920621803028
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.0016947057828136,
+     "train_log_likelihood": -3368.3756393221224
+    }
+   ]
+  },
+  {
+   "subject": "6575c7da000442e5a54f5e24",
+   "heldout_log_loss": 3.1065947171297887,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 4.776422085209,
+     "params": {
+      "floor": -1.222313529121757,
+      "slope": 5.308914294057278,
+      "moved_last_time": 0.8937855878267528,
+      "after_miss": 3.7038941652897512,
+      "mix_beam": -0.6391164443155761,
+      "mix_old": 0.377261863576831,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.2146362180477897,
+      "move_sd_deg": 3.13934525040961,
+      "wide_share": 0.019903555407714376,
+      "wide_sd_deg": 9.108979794147455,
+      "distance_power": 1.0802992032702525
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1835354742309185,
+     "train_log_likelihood": -3645.793416295114
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 4.874107306153,
+     "params": {
+      "floor": -1.2238592359873106,
+      "slope": 5.246233473730307,
+      "moved_last_time": 0.8772836879739668,
+      "after_miss": 4.034472001388265,
+      "mix_beam": -0.47789167186485126,
+      "mix_old": 0.3877787029527766,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.23222291368697398,
+      "move_sd_deg": 3.288243242098886,
+      "wide_share": 0.008517441967266021,
+      "wide_sd_deg": 10.60504213563509,
+      "distance_power": 1.0832041808909136
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.0990856358256944,
+     "train_log_likelihood": -3668.501837694578
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 4.874107306153,
+     "params": {
+      "floor": -1.5365830405436613,
+      "slope": 5.710382873098395,
+      "moved_last_time": 1.126757726374091,
+      "after_miss": 3.342416714567703,
+      "mix_beam": -0.4906769983337779,
+      "mix_old": 0.39254905088311354,
+      "mix_beam_error": -1.9981184721212795,
+      "mix_old_error": -0.2423272145525224,
+      "move_sd_deg": 3.627494141361756,
+      "wide_share": 0.01170285066009082,
+      "wide_sd_deg": 10.562347702048639,
+      "distance_power": 1.0014566637007392
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.9821724137497143,
+     "train_log_likelihood": -3704.8783452725174
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 4.776422085209,
+     "params": {
+      "floor": -1.3089015026910218,
+      "slope": 5.1887200518550864,
+      "moved_last_time": 0.9551176865810878,
+      "after_miss": 3.6828012864025617,
+      "mix_beam": -0.3618451382441905,
+      "mix_old": 0.39763848912880034,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.23208968803641017,
+      "move_sd_deg": 3.337728470255019,
+      "wide_share": 0.00967350132227606,
+      "wide_sd_deg": 9.658959540602966,
+      "distance_power": 1.0878309851626773
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.0422347276806385,
+     "train_log_likelihood": -3686.1902509227543
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 4.062221406351,
+     "params": {
+      "floor": -1.2953793861060205,
+      "slope": 5.393379136157791,
+      "moved_last_time": 0.9438214951621725,
+      "after_miss": 3.3026186729957923,
+      "mix_beam": -0.9470616209283464,
+      "mix_old": 0.3774824035210222,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.19763279193380096,
+      "move_sd_deg": 3.369219687638165,
+      "wide_share": 0.051837302150625,
+      "wide_sd_deg": 5.46377483097755,
+      "distance_power": 0.9863679029858801
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2259453341619775,
+     "train_log_likelihood": -3636.3852241999825
+    }
+   ]
+  },
+  {
+   "subject": "65f9ad9041f0b16004a4e76d",
+   "heldout_log_loss": 3.9184782693622306,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": 0.16810618798320975,
+      "slope": 12.0,
+      "moved_last_time": 2.006728108272165,
+      "after_miss": 12.0,
+      "mix_beam": 0.6010293298608007,
+      "mix_old": 0.3269419363815177,
+      "mix_beam_error": 0.033422336794080396,
+      "mix_old_error": -0.11802585558816639,
+      "move_sd_deg": 5.627263580250807,
+      "wide_share": 0.13129505307233888,
+      "wide_sd_deg": 13.618361902672236,
+      "distance_power": 0.740887014713153
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.083328944251156,
+     "train_log_likelihood": -4580.201197864305
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": 12.0,
+      "slope": 12.0,
+      "moved_last_time": -9.92739607728035,
+      "after_miss": 12.0,
+      "mix_beam": 0.5975737838384484,
+      "mix_old": 0.29860397229687763,
+      "mix_beam_error": 0.040014538170905306,
+      "mix_old_error": -0.18282136627380643,
+      "move_sd_deg": 5.691318563696987,
+      "wide_share": 0.21967157763050052,
+      "wide_sd_deg": 12.5425489815441,
+      "distance_power": 0.6722046595151648
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.8309735154674356,
+     "train_log_likelihood": -4650.12564618462
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -0.3650349623616606,
+      "slope": 12.0,
+      "moved_last_time": 2.6165762375288892,
+      "after_miss": 12.0,
+      "mix_beam": 0.6130738982992631,
+      "mix_old": 0.2747826838424409,
+      "mix_beam_error": 0.04349768242129733,
+      "mix_old_error": -0.15035094188951692,
+      "move_sd_deg": 4.994801163555632,
+      "wide_share": 0.3846128230601833,
+      "wide_sd_deg": 10.655959990477328,
+      "distance_power": 0.6503770899666322
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.9121904672664876,
+     "train_log_likelihood": -4628.6131856095
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -0.0630336726602,
+      "slope": 12.0,
+      "moved_last_time": 2.197771044165327,
+      "after_miss": 12.0,
+      "mix_beam": 0.6542354666016731,
+      "mix_old": 0.26186008159180346,
+      "mix_beam_error": 0.02703333939296422,
+      "mix_old_error": -0.1262474699912834,
+      "move_sd_deg": 6.6085510373536644,
+      "wide_share": 0.09370450731674812,
+      "wide_sd_deg": 15.801436069575622,
+      "distance_power": 0.602215358751156
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.932238943152163,
+     "train_log_likelihood": -4624.225114151986
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -0.20451056659978056,
+      "slope": 12.0,
+      "moved_last_time": 2.1145863835274614,
+      "after_miss": 12.0,
+      "mix_beam": 0.5948003677406081,
+      "mix_old": 0.3015511095547537,
+      "mix_beam_error": 0.04165776024851878,
+      "mix_old_error": -0.17192859878894862,
+      "move_sd_deg": 5.960017964966229,
+      "wide_share": 0.2409860029748973,
+      "wide_sd_deg": 12.871883897645521,
+      "distance_power": 0.6069551910247634
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.833659476673912,
+     "train_log_likelihood": -4648.919214933537
+    }
+   ]
+  },
+  {
+   "subject": "6614435124bf16e7a24f9662",
+   "heldout_log_loss": 3.458613466161548,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 32.687341305846,
+     "params": {
+      "floor": -0.3102874841666906,
+      "slope": 2.9951672547958443,
+      "moved_last_time": 1.0019945577651728,
+      "after_miss": 12.0,
+      "mix_beam": 0.6252720953295944,
+      "mix_old": 0.44352417127177385,
+      "mix_beam_error": 0.021696183802071004,
+      "mix_old_error": -0.12172394304833803,
+      "move_sd_deg": 4.185227286896833,
+      "wide_share": 0.36774546052160617,
+      "wide_sd_deg": 6.694749866248043,
+      "distance_power": 0.754807058951433
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.491819720926743,
+     "train_log_likelihood": -4077.1859458394692
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 3.317719811837,
+     "params": {
+      "floor": -0.32221142471479397,
+      "slope": 3.187562266148748,
+      "moved_last_time": 0.9713712603381025,
+      "after_miss": 12.0,
+      "mix_beam": -1.0,
+      "mix_old": 0.34949734326406756,
+      "mix_beam_error": -1.9612194994056233,
+      "mix_old_error": -0.16704675159761143,
+      "move_sd_deg": 4.958374318212842,
+      "wide_share": 0.10216728187190677,
+      "wide_sd_deg": 8.617490864530346,
+      "distance_power": 0.730974738415377
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3378387087568777,
+     "train_log_likelihood": -4121.0727970940225
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 23.404813714729,
+     "params": {
+      "floor": -0.17423707906610328,
+      "slope": 3.069004739124934,
+      "moved_last_time": 0.7867010755167507,
+      "after_miss": 12.0,
+      "mix_beam": 0.6476284150944994,
+      "mix_old": 0.4345354327742212,
+      "mix_beam_error": -0.038617895957821884,
+      "mix_old_error": -0.15578890587684638,
+      "move_sd_deg": 4.005817442942643,
+      "wide_share": 0.3016460450802733,
+      "wide_sd_deg": 6.485387807789699,
+      "distance_power": 0.8529883925718454
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5121564450580993,
+     "train_log_likelihood": -4067.7138379493813
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 3.940714825483,
+     "params": {
+      "floor": -0.34036729002956106,
+      "slope": 3.3472216303563984,
+      "moved_last_time": 0.7668395220041332,
+      "after_miss": 12.0,
+      "mix_beam": -0.5757811099289052,
+      "mix_old": 0.3403294297210149,
+      "mix_beam_error": -1.189905902940619,
+      "mix_old_error": -0.1572960689601705,
+      "move_sd_deg": 4.624635865413336,
+      "wide_share": 0.16053789533352383,
+      "wide_sd_deg": 7.943509584671719,
+      "distance_power": 0.7962510460353934
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3914737664530357,
+     "train_log_likelihood": -4105.565329097623
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 19.11530819869,
+     "params": {
+      "floor": -0.31478485054406863,
+      "slope": 3.175488450190547,
+      "moved_last_time": 0.779687986686685,
+      "after_miss": 12.0,
+      "mix_beam": 0.6604052713390196,
+      "mix_old": 0.3963660761246213,
+      "mix_beam_error": -0.15727980378489148,
+      "mix_old_error": -0.17445748849503678,
+      "move_sd_deg": 3.6294081651624803,
+      "wide_share": 0.291319703315389,
+      "wide_sd_deg": 6.279388033242075,
+      "distance_power": 0.9187179312525747
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5597786896129833,
+     "train_log_likelihood": -4057.500036067384
+    }
+   ]
+  },
+  {
+   "subject": "665af670c32544bf63236164",
+   "heldout_log_loss": 3.1635674423798217,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -2.6433284079685992,
+      "slope": 6.6092256953958,
+      "moved_last_time": 0.20943779663926318,
+      "after_miss": 2.4422593357460607,
+      "mix_beam": 0.49761144743550767,
+      "mix_old": 0.5860119837055107,
+      "mix_beam_error": 0.1654555207930182,
+      "mix_old_error": -0.1291132405589748,
+      "move_sd_deg": 2.7641932553010418,
+      "wide_share": 0.0996716590652412,
+      "wide_sd_deg": 10.03514863331993,
+      "distance_power": 1.63748037349448
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1458524090151294,
+     "train_log_likelihood": -3733.0894449799594
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -2.5333545277685086,
+      "slope": 6.409682497915409,
+      "moved_last_time": 0.20313194344835583,
+      "after_miss": 2.5492291421533566,
+      "mix_beam": 0.4966494217763382,
+      "mix_old": 0.5923020599865493,
+      "mix_beam_error": 0.19196319054351194,
+      "mix_old_error": -0.1385317433244272,
+      "move_sd_deg": 2.788949810568651,
+      "wide_share": 0.09543264798402136,
+      "wide_sd_deg": 10.324439531069121,
+      "distance_power": 1.6182193893536285
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.0155806928876823,
+     "train_log_likelihood": -3771.664575258359
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 4.728316111062,
+     "params": {
+      "floor": -2.6711210461463777,
+      "slope": 6.849221842606128,
+      "moved_last_time": 0.19487095809278848,
+      "after_miss": 2.879648794895256,
+      "mix_beam": -1.0,
+      "mix_old": 0.4531844304427647,
+      "mix_beam_error": -0.7674571078777295,
+      "mix_old_error": -0.2172703869771144,
+      "move_sd_deg": 3.0288117585274095,
+      "wide_share": 0.12538411261477792,
+      "wide_sd_deg": 10.09562281133813,
+      "distance_power": 1.5239699536919658
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.124610156735515,
+     "train_log_likelihood": -3743.5310418109625
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 4.680694638641,
+     "params": {
+      "floor": -2.646365929486146,
+      "slope": 6.657143338287621,
+      "moved_last_time": 0.00873149372791663,
+      "after_miss": 2.8299041901807502,
+      "mix_beam": -1.0,
+      "mix_old": 0.4673236234736686,
+      "mix_beam_error": -0.7965138050517347,
+      "mix_old_error": -0.2340055869275728,
+      "move_sd_deg": 2.7833658136205974,
+      "wide_share": 0.15072082083461896,
+      "wide_sd_deg": 8.677087989539826,
+      "distance_power": 1.5671362927495145
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.279635517487813,
+     "train_log_likelihood": -3700.1715634247594
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -2.5569518108439615,
+      "slope": 6.407245017532378,
+      "moved_last_time": 0.25516592880506467,
+      "after_miss": 2.3856935708734763,
+      "mix_beam": 0.4760934501199326,
+      "mix_old": 0.6124086708816857,
+      "mix_beam_error": 0.12284808593408926,
+      "mix_old_error": -0.12462912467669164,
+      "move_sd_deg": 2.5152407524664393,
+      "wide_share": 0.10469278998530092,
+      "wide_sd_deg": 8.723133314485743,
+      "distance_power": 1.7552922210767472
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.252158435772968,
+     "train_log_likelihood": -3703.8134428228354
+    }
+   ]
+  },
+  {
+   "subject": "6672ee650699d871b742ca6b",
+   "heldout_log_loss": 3.555226325392751,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 13.01145681387,
+     "params": {
+      "floor": 0.834755554199436,
+      "slope": 0.2912195436044772,
+      "moved_last_time": 1.7422528811326574,
+      "after_miss": 5.305091847622713,
+      "mix_beam": 0.3426769644922037,
+      "mix_old": 0.2830996981227431,
+      "mix_beam_error": -0.19106002947700146,
+      "mix_old_error": -0.0696059229281821,
+      "move_sd_deg": 5.453112785538519,
+      "wide_share": 0.05336863331859974,
+      "wide_sd_deg": 11.558387572421909,
+      "distance_power": 0.584851011712773
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.4829380073522813,
+     "train_log_likelihood": -4224.786262139559
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 10.413810054284,
+     "params": {
+      "floor": 0.752171783290746,
+      "slope": 0.3615333621943577,
+      "moved_last_time": 1.5828791021047313,
+      "after_miss": 5.231249714159918,
+      "mix_beam": 0.2277153947753532,
+      "mix_old": 0.30311435420462723,
+      "mix_beam_error": -0.06614248888462738,
+      "mix_old_error": -0.055856516310583124,
+      "move_sd_deg": 5.627344966270756,
+      "wide_share": 0.0387728327398635,
+      "wide_sd_deg": 13.632478265148476,
+      "distance_power": 0.5137195867032897
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.561473805548373,
+     "train_log_likelihood": -4198.830640564555
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 11.065901935424,
+     "params": {
+      "floor": 0.9916175019168743,
+      "slope": -0.24558355505377313,
+      "moved_last_time": 1.8220779312774629,
+      "after_miss": 5.17061185523677,
+      "mix_beam": 0.21424110688362796,
+      "mix_old": 0.29231295418025244,
+      "mix_beam_error": -0.07588912853927725,
+      "mix_old_error": -0.0766989546947039,
+      "move_sd_deg": 5.57185464174599,
+      "wide_share": 0.05179583541263237,
+      "wide_sd_deg": 12.994443737515402,
+      "distance_power": 0.517167395213138
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5608824592283432,
+     "train_log_likelihood": -4200.015823717328
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 9.316472699216,
+     "params": {
+      "floor": 0.9610673808271119,
+      "slope": 0.46897037566200067,
+      "moved_last_time": 1.454294096906875,
+      "after_miss": 5.721595694082252,
+      "mix_beam": 0.16749116883785575,
+      "mix_old": 0.32382827541735093,
+      "mix_beam_error": -0.051896840243213886,
+      "mix_old_error": -0.06608166780334529,
+      "move_sd_deg": 5.808467855399159,
+      "wide_share": 0.04438273962674684,
+      "wide_sd_deg": 13.209544612554696,
+      "distance_power": 0.4537975226951631
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5831854697122445,
+     "train_log_likelihood": -4193.948094853695
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 10.413810054284,
+     "params": {
+      "floor": 1.0713190505115948,
+      "slope": 1.0353851098400368,
+      "moved_last_time": 1.2571089374977722,
+      "after_miss": 7.658720546052835,
+      "mix_beam": 0.24021065557963592,
+      "mix_old": 0.30224459108770146,
+      "mix_beam_error": -0.143594229587348,
+      "mix_old_error": -0.06582511483939929,
+      "move_sd_deg": 5.591323560114962,
+      "wide_share": 0.03629003814742101,
+      "wide_sd_deg": 12.532173626632401,
+      "distance_power": 0.537149432735734
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.587651885122509,
+     "train_log_likelihood": -4195.055626633981
+    }
+   ]
+  },
+  {
+   "subject": "66b0d065329001a04e5ae671",
+   "heldout_log_loss": 3.392258819744634,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 4.316589556401,
+     "params": {
+      "floor": 0.10535779521198782,
+      "slope": 5.936391625591888,
+      "moved_last_time": -0.41260671493736484,
+      "after_miss": 3.808614189117214,
+      "mix_beam": 0.07883922877991091,
+      "mix_old": 0.5128716049140123,
+      "mix_beam_error": -1.7064888667471432,
+      "mix_old_error": -0.18213395628030551,
+      "move_sd_deg": 5.183862223396655,
+      "wide_share": 0.10352353730334332,
+      "wide_sd_deg": 11.70205143048771,
+      "distance_power": 0.38800951443501014
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.7532597581128346,
+     "train_log_likelihood": -3897.619955212197
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 4.449685723274,
+     "params": {
+      "floor": -0.1923124496365524,
+      "slope": 5.985035832132038,
+      "moved_last_time": -0.11306827198275049,
+      "after_miss": 4.250623978205696,
+      "mix_beam": 0.07375438501297932,
+      "mix_old": 0.5067376306185466,
+      "mix_beam_error": -1.9568047692310948,
+      "mix_old_error": -0.16804294331524824,
+      "move_sd_deg": 5.018638268454276,
+      "wide_share": 0.1808257977551453,
+      "wide_sd_deg": 12.434003566871958,
+      "distance_power": 0.40732329675408285
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.4160957483680807,
+     "train_log_likelihood": -3990.164402305269
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 3.489961831362,
+     "params": {
+      "floor": -0.05354664718496339,
+      "slope": 6.07107466358895,
+      "moved_last_time": -0.17786230674881953,
+      "after_miss": 3.6465748695523073,
+      "mix_beam": -0.28491519345782584,
+      "mix_old": 0.4997707315031421,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.15191224572616832,
+      "move_sd_deg": 5.672758185675773,
+      "wide_share": 0.17250276272743634,
+      "wide_sd_deg": 13.204131433045863,
+      "distance_power": 0.3257385315558936
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2019868889908656,
+     "train_log_likelihood": -4052.2271868076436
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 3.784340720765,
+     "params": {
+      "floor": -0.12428467245983606,
+      "slope": 5.750809421100387,
+      "moved_last_time": -0.08506001325048292,
+      "after_miss": 4.001473701161756,
+      "mix_beam": 0.032009411308308096,
+      "mix_old": 0.5008786461896666,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.15209571565455748,
+      "move_sd_deg": 5.733323965265436,
+      "wide_share": 0.15761045017157135,
+      "wide_sd_deg": 14.163630846959407,
+      "distance_power": 0.28599148938346086
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2788088263687074,
+     "train_log_likelihood": -4028.6478212954803
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 3.597570056841,
+     "params": {
+      "floor": -0.12186203046732853,
+      "slope": 5.85156644554301,
+      "moved_last_time": -0.119217778595576,
+      "after_miss": 4.091959685315233,
+      "mix_beam": -0.23482347474692555,
+      "mix_old": 0.4851099117320317,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.1367254797625693,
+      "move_sd_deg": 5.552299700107708,
+      "wide_share": 0.1779208978510344,
+      "wide_sd_deg": 13.52626026150795,
+      "distance_power": 0.27762599486571565
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.311142876882682,
+     "train_log_likelihood": -4019.5170714039514
+    }
+   ]
+  },
+  {
+   "subject": "66b78226fb506441beb1f81c",
+   "heldout_log_loss": 2.824561954541523,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -2.6692774310940783,
+      "slope": 4.326175050734916,
+      "moved_last_time": 1.3952468100176911,
+      "after_miss": 2.3124744682777627,
+      "mix_beam": 0.540210663335495,
+      "mix_old": 0.4800576480018235,
+      "mix_beam_error": 0.04301993815828102,
+      "mix_old_error": 0.001463085413639987,
+      "move_sd_deg": 3.0707473890080257,
+      "wide_share": 0.043830504238905464,
+      "wide_sd_deg": 9.217475181057688,
+      "distance_power": 0.939220780066288
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1101446803360497,
+     "train_log_likelihood": -3225.2830380279256
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 8.085461187322,
+     "params": {
+      "floor": -2.5372940463145324,
+      "slope": 4.190594453721943,
+      "moved_last_time": 1.368378047475842,
+      "after_miss": 1.980767681964708,
+      "mix_beam": 0.2800166877445773,
+      "mix_old": 0.44828460043277973,
+      "mix_beam_error": -0.19823612475033184,
+      "mix_old_error": -0.09335477683561251,
+      "move_sd_deg": 3.519646489838208,
+      "wide_share": 0.012134460385925475,
+      "wide_sd_deg": 70.7994604103117,
+      "distance_power": 0.8797880514961883
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.914572258187906,
+     "train_log_likelihood": -3216.2241357346306
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 9.316472699216,
+     "params": {
+      "floor": -3.028983077921432,
+      "slope": 4.9376100185287735,
+      "moved_last_time": 1.572974860280052,
+      "after_miss": 2.244644488994537,
+      "mix_beam": 0.2608876028583374,
+      "mix_old": 0.4467609565880468,
+      "mix_beam_error": 0.09188895896666803,
+      "mix_old_error": -0.09381878026959134,
+      "move_sd_deg": 4.37357998712188,
+      "wide_share": 0.008481685517066618,
+      "wide_sd_deg": 107.15857472988768,
+      "distance_power": 0.5592958312319002
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.960831111254857,
+     "train_log_likelihood": -3204.0694430760736
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 10.519760347259,
+     "params": {
+      "floor": -2.6273043977273276,
+      "slope": 4.390474229114947,
+      "moved_last_time": 1.4735120871755747,
+      "after_miss": 2.578452217988683,
+      "mix_beam": 0.4245441706482948,
+      "mix_old": 0.43881679525572603,
+      "mix_beam_error": -0.10127627896197668,
+      "mix_old_error": -0.10334874806149229,
+      "move_sd_deg": 3.7795893498045334,
+      "wide_share": 0.013369627508712484,
+      "wide_sd_deg": 58.469581347314126,
+      "distance_power": 0.7292196178534381
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.68831387963825,
+     "train_log_likelihood": -3282.714869855022
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 2.37555613432,
+     "params": {
+      "floor": -2.3868713655181892,
+      "slope": 4.043263865983074,
+      "moved_last_time": 1.437441604111585,
+      "after_miss": 2.1509076364111928,
+      "mix_beam": -1.0,
+      "mix_old": 0.4529720537513401,
+      "mix_beam_error": -1.1314544360093877,
+      "mix_old_error": -0.07616172046820917,
+      "move_sd_deg": 4.272646315794921,
+      "wide_share": 0.011578322842593124,
+      "wide_sd_deg": 75.749754054381,
+      "distance_power": 0.6552046284089116
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.448947843290552,
+     "train_log_likelihood": -3352.8971544594574
+    }
+   ]
+  },
+  {
+   "subject": "66ed3470848a6d95128ef46e",
+   "heldout_log_loss": 2.069855536354152,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 30.761140440702,
+     "params": {
+      "floor": -6.214539784026413,
+      "slope": 5.718493950011696,
+      "moved_last_time": 0.6275252906634219,
+      "after_miss": 3.9267698784876206,
+      "mix_beam": 0.5033989999763606,
+      "mix_old": 0.714214076536508,
+      "mix_beam_error": 0.15098305620910965,
+      "mix_old_error": -0.43937579382378494,
+      "move_sd_deg": 3.762566160405016,
+      "wide_share": 0.17409729377132702,
+      "wide_sd_deg": 7.423180518633526,
+      "distance_power": 0.3304385114061623
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.1935731313005538,
+     "train_log_likelihood": -2396.7102546303845
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 39.2203164575,
+     "params": {
+      "floor": -5.730025045051414,
+      "slope": 5.239570064391467,
+      "moved_last_time": 1.0290394621486896,
+      "after_miss": 4.680266401515697,
+      "mix_beam": 0.49520417427019514,
+      "mix_old": 0.6990020855928897,
+      "mix_beam_error": 0.157074085002059,
+      "mix_old_error": -0.41687772397612427,
+      "move_sd_deg": 2.7964372309674888,
+      "wide_share": 0.19678613815811793,
+      "wide_sd_deg": 6.522637579781129,
+      "distance_power": 0.5927365515375255
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.038179891033884,
+     "train_log_likelihood": -2438.8136701320027
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 36.16941960314,
+     "params": {
+      "floor": -6.493353319554178,
+      "slope": 6.025764066274778,
+      "moved_last_time": 0.9060935116582244,
+      "after_miss": 3.8909769668779774,
+      "mix_beam": 0.47856649527412676,
+      "mix_old": 0.7101547236244916,
+      "mix_beam_error": 0.1740950343808101,
+      "mix_old_error": -0.4140925195376947,
+      "move_sd_deg": 2.543383111573071,
+      "wide_share": 0.16322877302658248,
+      "wide_sd_deg": 6.133209753893858,
+      "distance_power": 0.6880045959107076
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.1713345026672983,
+     "train_log_likelihood": -2400.8399066502056
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 45.191609861888,
+     "params": {
+      "floor": -5.618006764789401,
+      "slope": 4.996928413303416,
+      "moved_last_time": 0.9373897698824811,
+      "after_miss": 4.123061331545385,
+      "mix_beam": 0.4915026477477492,
+      "mix_old": 0.6840689894234504,
+      "mix_beam_error": 0.17898382279313135,
+      "mix_old_error": -0.3815802690895077,
+      "move_sd_deg": 2.905587635723793,
+      "wide_share": 0.242243365209484,
+      "wide_sd_deg": 5.763006061214838,
+      "distance_power": 0.553521481591107
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.0828026192220244,
+     "train_log_likelihood": -2424.75702964012
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 42.100228503027,
+     "params": {
+      "floor": -5.497768039518601,
+      "slope": 5.111252035379562,
+      "moved_last_time": 0.7052493787755512,
+      "after_miss": 3.772374920653635,
+      "mix_beam": 0.48373108814516613,
+      "mix_old": 0.6634974466401877,
+      "mix_beam_error": 0.18017055729066037,
+      "mix_old_error": -0.3879644115730504,
+      "move_sd_deg": 3.545732414975359,
+      "wide_share": 0.16421483398731196,
+      "wide_sd_deg": 7.334059474953674,
+      "distance_power": 0.4816721477272775
+     },
+     "held_weights": [],
+     "heldout_log_loss": 1.8633875375470002,
+     "train_log_likelihood": -2491.9503182419794
+    }
+   ]
+  },
+  {
+   "subject": "672f246d1d67d71960402ef8",
+   "heldout_log_loss": 3.426256404996992,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -2.652877503049364,
+      "slope": 7.28247401450762,
+      "moved_last_time": 0.28270972009896606,
+      "after_miss": 2.925636213444178,
+      "mix_beam": 1.0164793908986978,
+      "mix_old": 0.08977569924714467,
+      "mix_beam_error": -0.023064718145075786,
+      "mix_old_error": -0.013847937467527343,
+      "move_sd_deg": 3.8787867382810757,
+      "wide_share": 0.3472735422095257,
+      "wide_sd_deg": 8.118980368691636,
+      "distance_power": 0.90100627232777
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5047051505222533,
+     "train_log_likelihood": -4020.2944163626626
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 23.642934715321,
+     "params": {
+      "floor": -2.724080062027305,
+      "slope": 7.084018196989044,
+      "moved_last_time": 0.45823313295977797,
+      "after_miss": 3.1332756654705047,
+      "mix_beam": 1.0481077551979452,
+      "mix_old": 0.1145278445569542,
+      "mix_beam_error": -0.14499636675434738,
+      "mix_old_error": -0.08572926041143308,
+      "move_sd_deg": 4.931922793236043,
+      "wide_share": 0.101705297769342,
+      "wide_sd_deg": 13.574095521381498,
+      "distance_power": 0.8823305562758708
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2436935768463697,
+     "train_log_likelihood": -4083.542330983718
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 25.123407826876,
+     "params": {
+      "floor": -2.7060910686269875,
+      "slope": 6.763058614987156,
+      "moved_last_time": 0.5764387007039472,
+      "after_miss": 3.1012321330097214,
+      "mix_beam": 1.0439683915008338,
+      "mix_old": 0.12235661674245966,
+      "mix_beam_error": -0.16865401595948334,
+      "mix_old_error": -0.09948660432053857,
+      "move_sd_deg": 4.969080261719305,
+      "wide_share": 0.18634811362422038,
+      "wide_sd_deg": 12.26854620435208,
+      "distance_power": 0.8163682516593697
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.3824431055559416,
+     "train_log_likelihood": -4041.2520937896084
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 33.355848004074,
+     "params": {
+      "floor": -2.876080416856249,
+      "slope": 6.821790220153229,
+      "moved_last_time": 0.6479458648571921,
+      "after_miss": 3.2665753345891706,
+      "mix_beam": 1.0160618658025455,
+      "mix_old": 0.1512864641336472,
+      "mix_beam_error": -0.04492211136650239,
+      "mix_old_error": -0.0999490672545921,
+      "move_sd_deg": 5.118499050079647,
+      "wide_share": 0.17787013121532377,
+      "wide_sd_deg": 12.613872212768191,
+      "distance_power": 0.8248881312677061
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.443585757903318,
+     "train_log_likelihood": -4024.856702817884
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 37.663989206127,
+     "params": {
+      "floor": -2.7289677001545285,
+      "slope": 6.831022784005873,
+      "moved_last_time": 0.5812839437482554,
+      "after_miss": 2.8623299865314733,
+      "mix_beam": 0.9703605689115823,
+      "mix_old": 0.1617289432356229,
+      "mix_beam_error": -0.042439734945322265,
+      "mix_old_error": -0.09704956868743292,
+      "move_sd_deg": 4.997830645651056,
+      "wide_share": 0.1963884001580743,
+      "wide_sd_deg": 12.830825206331886,
+      "distance_power": 0.7573496736637726
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.556854434157076,
+     "train_log_likelihood": -3992.465381042556
+    }
+   ]
+  },
+  {
+   "subject": "6773d45db883cc03734799cc",
+   "heldout_log_loss": 2.741764333745127,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 3.454812506064,
+     "params": {
+      "floor": -3.029930901682779,
+      "slope": 5.134382802993381,
+      "moved_last_time": 1.1716484038370951,
+      "after_miss": 5.6099585285505755,
+      "mix_beam": -1.0,
+      "mix_old": 0.30164525032138323,
+      "mix_beam_error": -0.6068257279143731,
+      "mix_old_error": -0.2109102743175812,
+      "move_sd_deg": 1.0130951578662384,
+      "wide_share": 0.930502759134157,
+      "wide_sd_deg": 4.486618508094785,
+      "distance_power": 0.7814299244254993
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.7763241267455787,
+     "train_log_likelihood": -3223.5630231650966
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 4.103550520853,
+     "params": {
+      "floor": -3.1464758615478847,
+      "slope": 5.5724918093294145,
+      "moved_last_time": 1.147367521373476,
+      "after_miss": 4.419970889143091,
+      "mix_beam": -1.0,
+      "mix_old": 0.26723823406111474,
+      "mix_beam_error": -0.9145899705076215,
+      "mix_old_error": -0.24246919912075074,
+      "move_sd_deg": 1.1365401854118142,
+      "wide_share": 0.9258665533185444,
+      "wide_sd_deg": 4.2092583422350565,
+      "distance_power": 0.8336367826216811
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.6209414949470196,
+     "train_log_likelihood": -3269.8721104342735
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 3.708496235567,
+     "params": {
+      "floor": -3.116778718318785,
+      "slope": 5.222314901612267,
+      "moved_last_time": 1.1083777585005716,
+      "after_miss": 4.436178801033454,
+      "mix_beam": -1.0,
+      "mix_old": 0.2884243369264032,
+      "mix_beam_error": -1.150667316801591,
+      "mix_old_error": -0.21843644798015788,
+      "move_sd_deg": 1.2152790193442113,
+      "wide_share": 0.9111285121299338,
+      "wide_sd_deg": 4.430105358396846,
+      "distance_power": 0.8303332129028766
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.7263382345867178,
+     "train_log_likelihood": -3236.464378363175
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 4.316589556401,
+     "params": {
+      "floor": -2.898894833140858,
+      "slope": 4.8297263703447575,
+      "moved_last_time": 1.0874397529696969,
+      "after_miss": 4.180396581313006,
+      "mix_beam": -1.0,
+      "mix_old": 0.2580455584783594,
+      "mix_beam_error": -1.390361595308456,
+      "mix_old_error": -0.22322020590735744,
+      "move_sd_deg": 1.3139330900114303,
+      "wide_share": 0.9124603513164496,
+      "wide_sd_deg": 4.131511009386823,
+      "distance_power": 0.9057903228660953
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.7995027952653437,
+     "train_log_likelihood": -3218.0624922356583
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 4.021308540095,
+     "params": {
+      "floor": -3.1219300321778976,
+      "slope": 5.026375276032161,
+      "moved_last_time": 1.2357353543603884,
+      "after_miss": 4.165401153839713,
+      "mix_beam": -1.0,
+      "mix_old": 0.2984357413345601,
+      "mix_beam_error": -0.05515288983132058,
+      "mix_old_error": -0.19672703971349037,
+      "move_sd_deg": 1.0000466727115813,
+      "wide_share": 0.8957120736410576,
+      "wide_sd_deg": 4.379816246063966,
+      "distance_power": 0.8562334862131493
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.785715017180975,
+     "train_log_likelihood": -3221.7545483080144
+    }
+   ]
+  },
+  {
+   "subject": "67856abfd996dd759b990859",
+   "heldout_log_loss": 4.097748708907306,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 42.961243306521,
+     "params": {
+      "floor": -0.27287912267128395,
+      "slope": 5.606937290654495,
+      "moved_last_time": 1.6313739485649612,
+      "after_miss": 4.2107554935335365,
+      "mix_beam": 0.45533520933524657,
+      "mix_old": 0.510848285160538,
+      "mix_beam_error": -0.18288330088608612,
+      "mix_old_error": -0.321212973801735,
+      "move_sd_deg": 10.115728152660973,
+      "wide_share": 0.12576542682081635,
+      "wide_sd_deg": 24.748490307921628,
+      "distance_power": 0.33769951945896465
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.098767655912521,
+     "train_log_likelihood": -4845.108166698576
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -1.1290191258307716,
+      "slope": 5.762027313159684,
+      "moved_last_time": 2.4017478603055915,
+      "after_miss": 4.3367521250711105,
+      "mix_beam": 0.4381147481615892,
+      "mix_old": 0.4828349844593169,
+      "mix_beam_error": -0.10325031855510279,
+      "mix_old_error": -0.33783233457615763,
+      "move_sd_deg": 9.18089882772869,
+      "wide_share": 0.21196268999786377,
+      "wide_sd_deg": 20.451033588230885,
+      "distance_power": 0.3725967426433248
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.256981592075699,
+     "train_log_likelihood": -4797.100320558951
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 37.284654453313,
+     "params": {
+      "floor": -0.9921793675197571,
+      "slope": 6.80742279181431,
+      "moved_last_time": 2.399530435464192,
+      "after_miss": 12.0,
+      "mix_beam": 0.41475408567233973,
+      "mix_old": 0.4896858793670157,
+      "mix_beam_error": -0.19991111249855137,
+      "mix_old_error": -0.3418144820876253,
+      "move_sd_deg": 9.921530455194087,
+      "wide_share": 0.16151843860288723,
+      "wide_sd_deg": 23.060652133321117,
+      "distance_power": 0.35986875337251856
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.062126382672834,
+     "train_log_likelihood": -4856.654724887185
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -0.6259799312458397,
+      "slope": 4.2669738913589335,
+      "moved_last_time": 2.250169218937995,
+      "after_miss": 4.544503972603148,
+      "mix_beam": 0.44568808899410045,
+      "mix_old": 0.5137064689965655,
+      "mix_beam_error": -0.08718776327627245,
+      "mix_old_error": -0.34291526976724196,
+      "move_sd_deg": 10.059082476614396,
+      "wide_share": 0.17977430868392072,
+      "wide_sd_deg": 25.241741406950187,
+      "distance_power": 0.27431372472102644
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.018087749922917,
+     "train_log_likelihood": -4867.837363182372
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 54.775393036467,
+     "params": {
+      "floor": -0.8232817655089288,
+      "slope": 5.386183963584132,
+      "moved_last_time": 2.084872949304932,
+      "after_miss": 4.796918691031346,
+      "mix_beam": 0.4440856618318126,
+      "mix_old": 0.4817989851492904,
+      "mix_beam_error": -0.11949432085048636,
+      "mix_old_error": -0.37092350017267056,
+      "move_sd_deg": 10.789757963444735,
+      "wide_share": 0.14076703301991003,
+      "wide_sd_deg": 26.242041078630212,
+      "distance_power": 0.2659960752390923
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.052780163952557,
+     "train_log_likelihood": -4857.366110415832
+    }
+   ]
+  },
+  {
+   "subject": "67c87f2536b2f02f785e029e",
+   "heldout_log_loss": 2.6223306359767293,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 59.395706996295,
+     "params": {
+      "floor": -4.384644058099723,
+      "slope": 5.472064241076965,
+      "moved_last_time": 0.8013099445618383,
+      "after_miss": 3.031273767419951,
+      "mix_beam": 0.7332786303731358,
+      "mix_old": 0.25327343129139385,
+      "mix_beam_error": 0.05834395877668026,
+      "mix_old_error": -0.2552121443075024,
+      "move_sd_deg": 4.8569062085190895,
+      "wide_share": 0.08911956292840412,
+      "wide_sd_deg": 8.907932446175007,
+      "distance_power": 0.9298221332901778
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.9757921708038557,
+     "train_log_likelihood": -2984.505821706454
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 32.358129111499,
+     "params": {
+      "floor": -4.709544902347643,
+      "slope": 5.771162676026802,
+      "moved_last_time": 1.0891449959624022,
+      "after_miss": 2.987375438122437,
+      "mix_beam": 0.6893967118672957,
+      "mix_old": 0.18996049083812291,
+      "mix_beam_error": -0.06698503181852374,
+      "mix_old_error": -0.33961385993868926,
+      "move_sd_deg": 5.520004523751899,
+      "wide_share": 0.014508712261022867,
+      "wide_sd_deg": 32.168485851871736,
+      "distance_power": 0.8976263884217552
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.78520587550513,
+     "train_log_likelihood": -3032.5675612213986
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 43.839867194768,
+     "params": {
+      "floor": -4.280071751355059,
+      "slope": 5.155700351982165,
+      "moved_last_time": 1.1725875072130383,
+      "after_miss": 2.661507635644878,
+      "mix_beam": 0.7091962058600141,
+      "mix_old": 0.20171953425746325,
+      "mix_beam_error": -0.0020744610451439156,
+      "mix_old_error": -0.30589163555577104,
+      "move_sd_deg": 4.951992793432264,
+      "wide_share": 0.021217129708536082,
+      "wide_sd_deg": 23.33922404683836,
+      "distance_power": 0.970196220265794
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.4473054830584577,
+     "train_log_likelihood": -3130.0585747759505
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 35.087542947895,
+     "params": {
+      "floor": -3.868308579972002,
+      "slope": 4.64106445495152,
+      "moved_last_time": 1.1446364170816625,
+      "after_miss": 2.667436443193101,
+      "mix_beam": 0.7014184793003619,
+      "mix_old": 0.20672260226098219,
+      "mix_beam_error": -0.0595290751380551,
+      "mix_old_error": -0.3322480405702591,
+      "move_sd_deg": 4.979619853127576,
+      "wide_share": 0.04407656844440146,
+      "wide_sd_deg": 17.52914674638217,
+      "distance_power": 0.9014814678484284
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.432576613237004,
+     "train_log_likelihood": -3136.6546314678953
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 42.528556993845,
+     "params": {
+      "floor": -4.0927596315157455,
+      "slope": 5.0216750314802265,
+      "moved_last_time": 1.2484632657207964,
+      "after_miss": 2.5445768362443024,
+      "mix_beam": 0.7373560878807104,
+      "mix_old": 0.19409760603749585,
+      "mix_beam_error": -0.014438509566843255,
+      "mix_old_error": -0.27860813792114403,
+      "move_sd_deg": 4.7690523156833455,
+      "wide_share": 0.041833972650743914,
+      "wide_sd_deg": 16.893961436683863,
+      "distance_power": 0.9575019848886843
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.4707730372792014,
+     "train_log_likelihood": -3124.9968279284094
+    }
+   ]
+  },
+  {
+   "subject": "67cdc3c7ea7918dcd6f2ab2d",
+   "heldout_log_loss": 4.0149279679561225,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 37.284654453313,
+     "params": {
+      "floor": 12.0,
+      "slope": 12.0,
+      "moved_last_time": -10.310565499712197,
+      "after_miss": 12.0,
+      "mix_beam": 0.33772284436573624,
+      "mix_old": 0.6593744366015911,
+      "mix_beam_error": -0.008720110701647287,
+      "mix_old_error": -0.28840026199026403,
+      "move_sd_deg": 6.027795534484801,
+      "wide_share": 0.1569383102915206,
+      "wide_sd_deg": 20.257007369250424,
+      "distance_power": 0.7945531498742123
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.238554579087838,
+     "train_log_likelihood": -4676.167254735833
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 54.775393036467,
+     "params": {
+      "floor": 12.0,
+      "slope": 9.883744766852839,
+      "moved_last_time": -9.834633759885646,
+      "after_miss": 12.0,
+      "mix_beam": 0.3302799002305317,
+      "mix_old": 0.6233177592751924,
+      "mix_beam_error": -0.04096395917651769,
+      "mix_old_error": -0.3045435316443566,
+      "move_sd_deg": 6.387203633440973,
+      "wide_share": 0.15768854283128078,
+      "wide_sd_deg": 23.10961381271132,
+      "distance_power": 0.7236966449806397
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.990280315905603,
+     "train_log_likelihood": -4750.518840518792
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 37.284654453313,
+     "params": {
+      "floor": 12.0,
+      "slope": 8.660675031535874,
+      "moved_last_time": -9.913586994390684,
+      "after_miss": 12.0,
+      "mix_beam": 0.33343667637402774,
+      "mix_old": 0.6228507620847142,
+      "mix_beam_error": -0.03327491907660892,
+      "mix_old_error": -0.3214886954755275,
+      "move_sd_deg": 5.939911745365752,
+      "wide_share": 0.18057094445916655,
+      "wide_sd_deg": 19.183867091474966,
+      "distance_power": 0.8388044087522247
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.991748683049404,
+     "train_log_likelihood": -4749.397493032579
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 37.284654453313,
+     "params": {
+      "floor": 12.0,
+      "slope": 12.0,
+      "moved_last_time": -8.77274324019198,
+      "after_miss": 12.0,
+      "mix_beam": 0.3353978926032625,
+      "mix_old": 0.6382262159740614,
+      "mix_beam_error": -0.08590145599197388,
+      "mix_old_error": -0.33676497762131696,
+      "move_sd_deg": 6.16832501727817,
+      "wide_share": 0.17288288440962993,
+      "wide_sd_deg": 22.986401537026804,
+      "distance_power": 0.7440118236794507
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.8206011475015225,
+     "train_log_likelihood": -4800.575402197204
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 37.284654453313,
+     "params": {
+      "floor": 12.0,
+      "slope": 12.0,
+      "moved_last_time": -10.24961188345719,
+      "after_miss": 12.0,
+      "mix_beam": 0.31617524645628287,
+      "mix_old": 0.6552623623083835,
+      "mix_beam_error": -0.005732990559023837,
+      "mix_old_error": -0.3177006272422751,
+      "move_sd_deg": 6.012458828387231,
+      "wide_share": 0.15260061736873276,
+      "wide_sd_deg": 22.65206976584382,
+      "distance_power": 0.8187993419143068
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.033455114236245,
+     "train_log_likelihood": -4736.077329025016
+    }
+   ]
+  },
+  {
+   "subject": "67d01f812bf82a710cd2193f",
+   "heldout_log_loss": 4.049748148214136,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 60.0,
+     "params": {
+      "floor": -2.0744428754954303,
+      "slope": 12.0,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": 0.7452007434710437,
+      "mix_old": 0.3368779322814711,
+      "mix_beam_error": 0.047230321747295946,
+      "mix_old_error": -0.1349864176385832,
+      "move_sd_deg": 6.9496310210301955,
+      "wide_share": 0.19072582105639233,
+      "wide_sd_deg": 19.594226939591238,
+      "distance_power": 0.3254561492633869
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.369317653670069,
+     "train_log_likelihood": -4688.668282569152
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 40.42962156187,
+     "params": {
+      "floor": -2.0969491395398525,
+      "slope": 12.0,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": 0.7737974308503023,
+      "mix_old": 0.3142378968842749,
+      "mix_beam_error": 0.02260883696675756,
+      "mix_old_error": -0.16068129313468396,
+      "move_sd_deg": 8.115887483960309,
+      "wide_share": 0.16933040633264487,
+      "wide_sd_deg": 27.21669668471518,
+      "distance_power": 0.21920486991349844
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.937122312761441,
+     "train_log_likelihood": -4808.594793310274
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 58.797500159829,
+     "params": {
+      "floor": 12.0,
+      "slope": 12.0,
+      "moved_last_time": 10.636422519996131,
+      "after_miss": 12.0,
+      "mix_beam": 0.7779846665849469,
+      "mix_old": 0.3116136661979439,
+      "mix_beam_error": 0.04389184802578994,
+      "mix_old_error": -0.13584124934208938,
+      "move_sd_deg": 8.477034579069432,
+      "wide_share": 0.138131677211321,
+      "wide_sd_deg": 28.35464110183936,
+      "distance_power": 0.23908020489576093
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.8962883335466856,
+     "train_log_likelihood": -4821.246008854715
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 3.251227186113,
+     "params": {
+      "floor": -2.1044403637639064,
+      "slope": 12.0,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": -1.0,
+      "mix_old": 0.19780300386375807,
+      "mix_beam_error": -0.06436650843965516,
+      "mix_old_error": -0.08022782385578046,
+      "move_sd_deg": 8.4939433274095,
+      "wide_share": 0.19737816234512356,
+      "wide_sd_deg": 25.648658551732716,
+      "distance_power": 0.12260909560549899
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.054851145391007,
+     "train_log_likelihood": -4778.628210337603
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 52.60181452953,
+     "params": {
+      "floor": -2.536332852477345,
+      "slope": 12.0,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": 0.7485749915714177,
+      "mix_old": 0.3260559891841536,
+      "mix_beam_error": 0.04264233494719714,
+      "mix_old_error": -0.13757365320403955,
+      "move_sd_deg": 7.62886525659742,
+      "wide_share": 0.14869844508700264,
+      "wide_sd_deg": 26.321616173851705,
+      "distance_power": 0.30810125830152024
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.991161295701482,
+     "train_log_likelihood": -4792.223626975942
+    }
+   ]
+  },
+  {
+   "subject": "67d18c20050ecfd766de3af3",
+   "heldout_log_loss": 3.3999567079990234,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 25.637220383774,
+     "params": {
+      "floor": -3.835925324525411,
+      "slope": 2.39842855760257,
+      "moved_last_time": 2.381821695650351,
+      "after_miss": 1.9904170566652384,
+      "mix_beam": 0.5289601953744968,
+      "mix_old": 0.5189715383969741,
+      "mix_beam_error": 0.025403989163869264,
+      "mix_old_error": -0.4315417915614354,
+      "move_sd_deg": 11.354911044776342,
+      "wide_share": 0.21528380298227964,
+      "wide_sd_deg": 43.839125119237906,
+      "distance_power": 0.3909787304073127
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.106296278933718,
+     "train_log_likelihood": -3804.6304387997084
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 32.032232594248,
+     "params": {
+      "floor": -3.736418621800764,
+      "slope": 2.532727128249652,
+      "moved_last_time": 2.409506388342501,
+      "after_miss": 2.3196596539319376,
+      "mix_beam": 0.46549895408049763,
+      "mix_old": 0.4723047109963719,
+      "mix_beam_error": 0.04138697261275076,
+      "mix_old_error": -0.4072948269832115,
+      "move_sd_deg": 10.468453910619534,
+      "wide_share": 0.3092385500149195,
+      "wide_sd_deg": 33.38914199161897,
+      "distance_power": 0.3876754326482764
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.6212369638728705,
+     "train_log_likelihood": -3944.314262054183
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 46.115848196651,
+     "params": {
+      "floor": -3.3279027086020263,
+      "slope": 1.7523527880220116,
+      "moved_last_time": 2.6295286316097495,
+      "after_miss": 2.263378205647811,
+      "mix_beam": 0.37672496490337404,
+      "mix_old": 0.5141814701395798,
+      "mix_beam_error": 0.18349680834085214,
+      "mix_old_error": -0.4232845824311914,
+      "move_sd_deg": 9.611283989684877,
+      "wide_share": 0.32486949724085523,
+      "wide_sd_deg": 35.92143612542209,
+      "distance_power": 0.4143919392348133
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.95031750419452,
+     "train_log_likelihood": -4145.552842492075
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 30.761140440702,
+     "params": {
+      "floor": -3.5724173668318135,
+      "slope": 2.315892323037945,
+      "moved_last_time": 2.5073199521840515,
+      "after_miss": 2.2669472448540966,
+      "mix_beam": 0.4681486037464664,
+      "mix_old": 0.5175836904583628,
+      "mix_beam_error": 0.018163974069740674,
+      "mix_old_error": -0.46792386933294106,
+      "move_sd_deg": 12.269263847609308,
+      "wide_share": 0.23443241586145355,
+      "wide_sd_deg": 41.86744988432411,
+      "distance_power": 0.3452750557303455
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1583497629635366,
+     "train_log_likelihood": -4080.9650160432875
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 30.451328074797,
+     "params": {
+      "floor": -3.811431169989888,
+      "slope": 2.3670957875821115,
+      "moved_last_time": 2.8211700658465597,
+      "after_miss": 2.1876752205773675,
+      "mix_beam": 0.45866064497704645,
+      "mix_old": 0.4706442876778278,
+      "mix_beam_error": 0.11615758804503803,
+      "mix_old_error": -0.38963540692140064,
+      "move_sd_deg": 11.174462001414035,
+      "wide_share": 0.25461525911791566,
+      "wide_sd_deg": 37.86659188272042,
+      "distance_power": 0.4013861485189622
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1635830300304693,
+     "train_log_likelihood": -4079.6734866681386
+    }
+   ]
+  },
+  {
+   "subject": "67d3f4de57bfcf3e3f5c45d0",
+   "heldout_log_loss": 3.652050536277165,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 5.616190171319,
+     "params": {
+      "floor": -2.8102662415717883,
+      "slope": 5.053715374888641,
+      "moved_last_time": 0.9795004763477158,
+      "after_miss": 12.0,
+      "mix_beam": 0.2328638421464652,
+      "mix_old": 0.5962315678186851,
+      "mix_beam_error": -1.7520650099437016,
+      "mix_old_error": -0.597987254735148,
+      "move_sd_deg": 5.810823184333328,
+      "wide_share": 0.1061133828857103,
+      "wide_sd_deg": 25.471643610073237,
+      "distance_power": 0.8801460555261484
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.9983031663001682,
+     "train_log_likelihood": -4204.089356299936
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 5.616190171319,
+     "params": {
+      "floor": -2.540874181186684,
+      "slope": 4.805068775287026,
+      "moved_last_time": 0.7549276232682375,
+      "after_miss": 12.0,
+      "mix_beam": 0.5055182971916332,
+      "mix_old": 0.6095845765613056,
+      "mix_beam_error": -1.6279856164293733,
+      "mix_old_error": -0.5505324897311863,
+      "move_sd_deg": 5.916483517356746,
+      "wide_share": 0.1219748591147597,
+      "wide_sd_deg": 29.506306783145558,
+      "distance_power": 0.8641064227415305
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.7283666811241356,
+     "train_log_likelihood": -4281.5597633093785
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 5.616190171319,
+     "params": {
+      "floor": -2.530632694440164,
+      "slope": 4.826761897722781,
+      "moved_last_time": 0.8966291853310168,
+      "after_miss": 6.871489882241147,
+      "mix_beam": 0.7117595309709164,
+      "mix_old": 0.5915267123082049,
+      "mix_beam_error": -1.2083171042020484,
+      "mix_old_error": -0.5212127653072384,
+      "move_sd_deg": 6.539753805123405,
+      "wide_share": 0.1328620434877843,
+      "wide_sd_deg": 28.55004014696775,
+      "distance_power": 0.7510712776256068
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.58125538170451,
+     "train_log_likelihood": -4323.312006666501
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 5.075512048098,
+     "params": {
+      "floor": -2.6752153197590247,
+      "slope": 4.620061494852254,
+      "moved_last_time": 1.1348020881235341,
+      "after_miss": 12.0,
+      "mix_beam": 0.7016547101835846,
+      "mix_old": 0.5822672929276155,
+      "mix_beam_error": -2.0,
+      "mix_old_error": -0.5580179701678493,
+      "move_sd_deg": 6.349029526005269,
+      "wide_share": 0.1459674919672191,
+      "wide_sd_deg": 25.660518721976054,
+      "distance_power": 0.7765152961276534
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.382278693881984,
+     "train_log_likelihood": -4382.498247575971
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 3.940714825483,
+     "params": {
+      "floor": -3.2174425744699637,
+      "slope": 5.3172572651601335,
+      "moved_last_time": 1.4558717119983833,
+      "after_miss": 7.108007803358215,
+      "mix_beam": 0.44696659634708186,
+      "mix_old": 0.5889169563319658,
+      "mix_beam_error": -1.964945022778316,
+      "mix_old_error": -0.5308828851946704,
+      "move_sd_deg": 7.023927242085026,
+      "wide_share": 0.149958551666452,
+      "wide_sd_deg": 30.09278030725632,
+      "distance_power": 0.6795945924583203
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.5700487583750276,
+     "train_log_likelihood": -4330.335621707408
+    }
+   ]
+  },
+  {
+   "subject": "67d95e6c11829c52f8c6dbf9",
+   "heldout_log_loss": 3.140866741951162,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 7.088498829354,
+     "params": {
+      "floor": -2.9415304253740127,
+      "slope": 7.019162903957886,
+      "moved_last_time": 1.3844536465920179,
+      "after_miss": 1.3963811693408708,
+      "mix_beam": -0.20478226327108506,
+      "mix_old": 0.2140719094850041,
+      "mix_beam_error": 0.2419078127506069,
+      "mix_old_error": 0.005427556854937734,
+      "move_sd_deg": 4.183685502838072,
+      "wide_share": 0.4336537866370532,
+      "wide_sd_deg": 8.576962407186144,
+      "distance_power": 0.6361419915970475
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1667532876649687,
+     "train_log_likelihood": -3703.21732916287
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 7.088498829354,
+     "params": {
+      "floor": -2.923649575051906,
+      "slope": 6.436480617278715,
+      "moved_last_time": 1.432237469646782,
+      "after_miss": 1.41493221781708,
+      "mix_beam": -0.004016936833519851,
+      "mix_old": 0.24623308213339506,
+      "mix_beam_error": 0.10932440627950599,
+      "mix_old_error": 0.00950694565779288,
+      "move_sd_deg": 3.93764125537602,
+      "wide_share": 0.32409041213040185,
+      "wide_sd_deg": 8.71578542288974,
+      "distance_power": 0.7638514993390568
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1180988211538616,
+     "train_log_likelihood": -3715.549843839923
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.16772281656,
+     "params": {
+      "floor": -2.915313230312798,
+      "slope": 6.3379762750977,
+      "moved_last_time": 1.4520633355337738,
+      "after_miss": 1.4463120495032775,
+      "mix_beam": 0.18283675346380168,
+      "mix_old": 0.24476485645475654,
+      "mix_beam_error": -0.15688843008611286,
+      "mix_old_error": -0.04213547826570454,
+      "move_sd_deg": 3.98708201065984,
+      "wide_share": 0.31134087464737586,
+      "wide_sd_deg": 8.270149143644867,
+      "distance_power": 0.7479407989202761
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.2719274857214495,
+     "train_log_likelihood": -3671.0121969487836
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 4.449685723274,
+     "params": {
+      "floor": -2.7715872121208562,
+      "slope": 6.4054085589174585,
+      "moved_last_time": 1.4976193922529515,
+      "after_miss": 1.6429127919295168,
+      "mix_beam": -0.5791141913188826,
+      "mix_old": 0.25035295727938417,
+      "mix_beam_error": 0.37489147548187024,
+      "mix_old_error": 0.011770784022643359,
+      "move_sd_deg": 3.717273159096183,
+      "wide_share": 0.3352922092558688,
+      "wide_sd_deg": 8.011097473731214,
+      "distance_power": 0.7926307774427558
+     },
+     "held_weights": [],
+     "heldout_log_loss": 2.989203483896257,
+     "train_log_likelihood": -3756.846811303146
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 7.088498829354,
+     "params": {
+      "floor": -2.819819780287982,
+      "slope": 6.417959085288954,
+      "moved_last_time": 1.4580943861237161,
+      "after_miss": 1.4618875254331745,
+      "mix_beam": 0.09606919164775776,
+      "mix_old": 0.24797455348401073,
+      "mix_beam_error": 0.6258907385870377,
+      "mix_old_error": 0.07973992195822345,
+      "move_sd_deg": 4.143669822878183,
+      "wide_share": 0.316928545882991,
+      "wide_sd_deg": 8.625213298802906,
+      "distance_power": 0.7459469025338687
+     },
+     "held_weights": [],
+     "heldout_log_loss": 3.1583506313192724,
+     "train_log_likelihood": -3704.458145631383
+    }
+   ]
+  },
+  {
+   "subject": "67e2a624e55987ea03570bc1",
+   "heldout_log_loss": 4.162598287444548,
+   "n_responses": 1485,
+   "folds": [
+    {
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 5.731049948776,
+     "params": {
+      "floor": 1.770810669677894,
+      "slope": 3.446376517991547,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": -1.0,
+      "mix_old": 0.5120452915652346,
+      "mix_beam_error": 0.8614486571653824,
+      "mix_old_error": -0.16509500153658754,
+      "move_sd_deg": 14.963836694522307,
+      "wide_share": 0.009389864232321708,
+      "wide_sd_deg": 70.71071175605603,
+      "distance_power": -0.04064696459390827
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.163253731779431,
+     "train_log_likelihood": -4918.074467432818
+    },
+    {
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 5.67332939231,
+     "params": {
+      "floor": 2.8260043246562696,
+      "slope": -0.6637365336519844,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": -1.0,
+      "mix_old": 0.5067725206657903,
+      "mix_beam_error": 0.6208401840153323,
+      "mix_old_error": -0.17497819655598673,
+      "move_sd_deg": 14.918380923344902,
+      "wide_share": 0.011686599515445003,
+      "wide_sd_deg": 71.63111433578894,
+      "distance_power": -0.02695096411871604
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.109335011654779,
+     "train_log_likelihood": -4933.710308319877
+    },
+    {
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 5.559626430852,
+     "params": {
+      "floor": 0.7152217693169182,
+      "slope": 2.36016668461811,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": -1.0,
+      "mix_old": 0.5201330291616006,
+      "mix_beam_error": 0.48986712820925776,
+      "mix_old_error": -0.21651358111608127,
+      "move_sd_deg": 16.18484133312538,
+      "wide_share": 0.01143091783725388,
+      "wide_sd_deg": 95.22082140461391,
+      "distance_power": -0.15138011400988477
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.041981193681473,
+     "train_log_likelihood": -4953.469895819162
+    },
+    {
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 5.075512048098,
+     "params": {
+      "floor": 1.6773272975315718,
+      "slope": 0.12006149031710067,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": -1.0,
+      "mix_old": 0.5311506201187289,
+      "mix_beam_error": 0.6664649713433384,
+      "mix_old_error": -0.2088894666341745,
+      "move_sd_deg": 15.467401868029079,
+      "wide_share": 0.015142260641339006,
+      "wide_sd_deg": 79.61722731445253,
+      "distance_power": -0.16312609936763758
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.207955286805112,
+     "train_log_likelihood": -4903.981314216034
+    },
+    {
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 4.874107306153,
+     "params": {
+      "floor": 1.1039311580567075,
+      "slope": 1.6855499999812293,
+      "moved_last_time": 12.0,
+      "after_miss": 12.0,
+      "mix_beam": -0.8748538905324723,
+      "mix_old": 0.5380474110163406,
+      "mix_beam_error": 2.0,
+      "mix_old_error": -0.05637821926310286,
+      "move_sd_deg": 16.26710353057716,
+      "wide_share": 0.015348512552650283,
+      "wide_sd_deg": 111.00818733996526,
+      "distance_power": -0.3051131445042255
+     },
+     "held_weights": [],
+     "heldout_log_loss": 4.29046621330195,
+     "train_log_likelihood": -4883.425133626263
+    }
+   ]
+  }
+ ]
+}

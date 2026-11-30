@@ -1,0 +1,74 @@
+\documentclass[11pt, letterpaper]{article}
+\usepackage{preamble}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+\newcommand{\placeholder}[1]{\textcolor{gray}{[\textit{#1}]}}
+
+\begin{document}
+\begin{center}
+    {\large\bfseries Reward or Surprise?}
+\end{center}
+\vspace{-0.4em}
+
+\textbf{Students:} Minghao Zou [UG]; Owen Zhang [UG]; Kallie Wang [UG]\\
+\textbf{Type:} Own proposal\\
+\textbf{Staff/advisor consulted:} Guangyuan Jiang\\
+\textbf{Overlap with another class/UROP:} None
+
+\textbf{Topic and motivation.}
+Good decisions can have bad outcomes when unlucky. For example, accepting an even-odds bet that a dice will show a number 1-4 is a positive EV decision, yet it still loses $\frac 13$ of the time. After such a loss, a person can either conclude that the decision was good and the outcome simply unlucky, or that the decision should not be repeated due to the negative outcome. Bayesian learning describes the former: the ideal learner should revise their belief according to the evidence, agnostic of the reward. On the other hand, reinforcement learning says that behavior updates according to the reward received.
+
+\textbf{Research question.}
+When people learn from an outcome, is the size of their belief update
+determined by how surprising the outcome was, in a Bayesian fashion,
+or is the reward they recieved also influential? If so, how influential?
+
+\textbf{Background.}
+Foucault et al.~\cite{foucault2026} asked participants to predict where a
+noisy beam would land on a circle. To do this, participants positioned a paddle and chose
+its width; a catch earned points (more for the narrower paddle), and a miss
+lost points. The beam's direction followed a hidden process that changed over time,
+which participants had to infer from previous evidence.
+
+As a motivating example, consider a beam that lands just inside the paddle's
+edge and one that lands just outside. These are almost the same evidence, so
+an ideal Bayesian learner should update by about the same amount in both cases.
+However, the reward is completely different: one is a catch and the other is a
+miss. How different would the participant's belief update be in these cases?
+
+\textbf{Proposed work.}
+The dataset is public
+(\href{https://github.com/cedricfoucault/infer-pred}{\nolinkurl{github.com/cedricfoucault/infer-pred}}), so we will collect no new
+data.
+
+We will build several Bayesian models of the task, each with a unique update process that supports a different hypothesis of the influence of reward vs surprise in a participant's belief update in this task. We will then fit each model's parameters to participants' decisions, and compare the
+models by how well they predict those decisions. Because a participant's
+true belief cannot be observed directly, this comparison is our best proxy for
+it: a fitted model that predicts behavior much better than the others is
+evidence that people update similarly.
+
+The baseline is an ideal Bayesian learner, which weights every observation by
+its likelihood alone. Our first alternative is a Bayesian learner that weights
+evidence unequally. Participants caught the beam on about 80\% of trials, so from a RL perspective, a
+miss produces a much larger temporal-difference error than a catch, and in
+many RL algorithms the size of an update is proportional
+to this error~\cite{sutton2018}. We will test whether a learner whose weight
+on each observation grows with its temporal-difference error describes
+behavior better than the ideal learner.
+
+We will develop further plausible hypothesis and Bayesian models as we explore the data.
+
+{\renewcommand{\section}[2]{\textbf{References.}\vspace{-0.2em}}\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{foucault2026}
+C.~Foucault, L.~A. Weber, and L.~Hunt.
+Environmental dynamics shape human learning: change points versus random walks.
+\emph{eLife} reviewed preprint, 2026. doi:10.7554/eLife.110137.
+\bibitem{sutton2018}
+R.~S. Sutton and A.~G. Barto.
+\emph{Reinforcement Learning: An Introduction}. MIT Press, 2018.
+\end{thebibliography}}
+
+\end{document}

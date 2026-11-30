@@ -1,0 +1,295 @@
+\ProvidesPackage{preamble}[2026/03/06 Custom LaTeX Preamble]
+
+% ==========================================
+% PACKAGES
+% ==========================================
+
+% --- Page Setup and Formatting ---
+\RequirePackage[margin=1in]{geometry}
+\RequirePackage{framed}
+\RequirePackage{enumerate}
+\RequirePackage{verbatim}
+\RequirePackage[dvipsnames]{xcolor}
+\RequirePackage{tabularx}
+\RequirePackage{graphicx}
+\RequirePackage[export]{adjustbox}
+\RequirePackage{longtable}
+\renewcommand{\arraystretch}{1.8}
+
+% --- Math and Symbol Packages ---
+\RequirePackage{amsmath,amsfonts,amssymb,amsthm}
+\RequirePackage{mathtools}
+\RequirePackage{mathrsfs}
+\RequirePackage{upgreek}
+\RequirePackage{bm}
+\RequirePackage{bbm}
+
+% --- Graphics and Floats ---
+\RequirePackage{graphicx}
+\RequirePackage{float}
+\RequirePackage{tikz}
+
+% --- Algorithms ---
+\RequirePackage[ruled,linesnumbered]{algorithm2e}
+\SetKwComment{Comment}{/* }{ */}
+
+% --- Hyperlinks and Cross-Referencing ---
+\RequirePackage{hyperref}
+\RequirePackage[capitalize,nameinlink]{cleveref}
+\RequirePackage{xurl}
+\hypersetup{
+	colorlinks=true,
+	pdfpagemode=UseNone,
+    citecolor=OliveGreen,
+    linkcolor=NavyBlue,
+    urlcolor=Magenta,
+	pdfstartview=FitW
+}
+
+% --- Appendices ---
+\RequirePackage{appendix}
+\crefname{appsec}{Appendix}{Appendices}
+
+% --- Todos and Editing ---
+\newcommand{\nitya}[1]{\todo[color=blue!30]{NM: #1}}
+\newcommand{\edit}[1]{{\color{red}\ttfamily\upshape\small[#1]\color{black}}}
+\let\editv\edit
+
+
+% ==========================================
+% THEOREM ENVIRONMENTS
+% ==========================================
+
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{coro}[thm]{Corollary}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{conj}[thm]{Conjecture}
+\newtheorem{cond}[thm]{Condition}
+\newtheorem{alg}[thm]{Algorithm}
+\newtheorem{prob}[thm]{Problem}
+\newtheorem{qn}[thm]{Question}
+\newtheorem{clm}[thm]{Claim}
+\newtheorem{claim}[thm]{Claim}
+\newtheorem{fact}[thm]{Fact}
+
+\theoremstyle{definition}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{definition}[thm]{Definition}
+\newtheorem{eg}[thm]{Example}
+\newtheorem{obs}[thm]{Observation}
+\newtheorem{ass}[thm]{Assumption}
+\newtheorem*{ass*}{Assumption}
+\newtheorem*{notn}{Notation}
+
+\theoremstyle{remark}
+\newtheorem{rmk}[thm]{Remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{ex}[thm]{Example}
+
+\crefname{lem}{Lemma}{Lemmas}
+\crefname{thm}{Theorem}{Theorems}
+\crefname{defn}{Definition}{Definitions}
+\crefname{fact}{Fact}{Facts}
+\crefname{clm}{Claim}{Claims}
+\crefname{prop}{Proposition}{Propositions}
+\crefname{algocf}{Algorithm}{Algorithms}
+
+
+% ==========================================
+% CUSTOM COMMANDS & MACROS
+% ==========================================
+
+% --- Math Operators ---
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator{\arctanh}{arctanh}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\Bin}{Bin}
+\DeclareMathOperator{\TV}{\mathsf{TV}}
+\DeclareMathOperator{\vbl}{vbl}
+\DeclareMathOperator{\Lin}{Lin}
+\DeclareMathOperator{\good}{good}
+\DeclareMathOperator{\bad}{bad}
+\DeclareMathOperator{\set}{set}
+\DeclareMathOperator{\failed}{failed}
+\DeclareMathOperator{\agree}{agree}
+\DeclareMathOperator{\low}{low}
+\DeclareMathOperator{\proj}{Proj}
+\DeclareMathOperator{\high}{high}
+
+% --- General Math Commands ---
+\newcommand{\dif}{\,\mathrm{d}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Ent}{\mathrm{Ent}}
+\newcommand{\one}{\mathbbm{1}}
+\newcommand{\allone}{\mathbf{1}}
+\newcommand{\tr}{\mathrm{tr}}
+\newcommand{\wt}{\mathrm{weight}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand*{\abs}[1]{\left|{#1}\right|}
+\newcommand{\hx}{\hat{x}}
+\newcommand{\ceil}[1]{\left\lceil #1 \right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1 \right\rfloor}
+\newcommand{\ip}[1]{\left\langle #1 \right\rangle}
+\newcommand{\inner}[1]{\left\langle #1 \right\rangle}
+\newcommand{\grad}{\nabla}
+\newcommand{\hessian}{\nabla^2}
+\newcommand{\trans}{\intercal}
+\newcommand{\diag}{\mathrm{diag}}
+\newcommand{\poly}{\mathrm{poly}}
+\newcommand{\dist}{\mathrm{dist}}
+\newcommand{\lcm}{\text{lcm}}
+\newcommand{\sgn}{\mathrm{sgn}}
+\newcommand{\cov}{\text{Cov}}
+\newcommand{\var}{\text{var}}
+\newcommand{\rand}{\overset{\text{R}}\leftarrow}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\defeq}{\coloneqq}
+
+% --- Vectors and Variables ---
+\newcommand{\p}{\bm{p}}
+\newcommand{\y}{\bm{y}}
+\newcommand{\x}{\bm{x}}
+\newcommand{\w}{\bm{w}}
+
+% --- Black-board Bold ---
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\DD}{\mathbb{D}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\GG}{\mathbb{G}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\CC}{\mathbb{CC}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\G}{\mathbb{G}}
+
+% --- Calligraphic Math ---
+\newcommand{\mcA}{\mathcal{A}}
+\newcommand{\mcB}{\mathcal{B}}
+\newcommand{\mcC}{\mathcal{C}}
+\newcommand{\mcD}{\mathcal{D}}
+\newcommand{\mcE}{\mathcal{E}}
+\newcommand{\mcF}{\mathcal{F}}
+\newcommand{\mcG}{\mathcal{G}}
+\newcommand{\mcH}{\mathcal{H}}
+\newcommand{\mcI}{\mathcal{I}}
+\newcommand{\mcK}{\mathcal{K}}
+\newcommand{\mcL}{\mathcal{L}}
+\newcommand{\mcM}{\mathcal{M}}
+\newcommand{\mcN}{\mathcal{N}}
+\newcommand{\mcP}{\mathcal{P}}
+\newcommand{\mcS}{\mathcal{S}}
+\newcommand{\mcU}{\mathcal{U}}
+\newcommand{\mcV}{\mathcal{V}}
+\newcommand{\mcZ}{\mathcal{Z}}
+\newcommand{\MQ}{\mathcal{Q}}
+\newcommand{\MW}{\mathcal{W}}
+\newcommand{\ME}{\mathcal{E}}
+\newcommand{\MT}{\mathcal{T}}
+\newcommand{\MY}{\mathcal{Y}}
+\newcommand{\MU}{\mathcal{U}}
+\newcommand{\MO}{\mathcal{O}}
+\newcommand{\MP}{\mathcal{P}}
+\newcommand{\MA}{\mathcal{A}}
+\newcommand{\MS}{\mathcal{S}}
+\newcommand{\MD}{\mathcal{D}}
+\newcommand{\MF}{\mathcal{F}}
+\newcommand{\MG}{\mathcal{G}}
+\newcommand{\MH}{\mathcal{H}}
+\newcommand{\MJ}{\mathcal{J}}
+\newcommand{\MK}{\mathcal{K}}
+\newcommand{\ML}{\mathcal{L}}
+\newcommand{\MZ}{\mathcal{Z}}
+\newcommand{\MX}{\mathcal{X}}
+\newcommand{\MC}{\mathcal{C}}
+\newcommand{\MV}{\mathcal{V}}
+\newcommand{\MB}{\mathcal{B}}
+\newcommand{\MN}{\mathcal{N}}
+\newcommand{\MM}{\mathcal{M}}
+
+% --- Fraktur & Script ---
+\newcommand{\mfa}{\mathfrak{a}}
+\newcommand{\mfb}{\mathfrak{b}}
+\newcommand{\mfc}{\mathfrak{c}}
+\newcommand{\msD}{\mathscr{D}}
+\newcommand{\lb}{\mathscr{L}}
+\newcommand{\ub}{\mathscr{B}}
+
+% --- Complexity & Probability Sets ---
+\newcommand{\fpras}{\mathsf{FPRAS}}
+\newcommand{\fpaus}{\mathsf{FPAUS}}
+\newcommand{\fptas}{\mathsf{FPTAS}}
+\newcommand{\SM}{\mathsf{SM}} 
+\newcommand{\INFL}{\mathsf{INFL}}
+\newcommand{\SI}{\mathsf{SI}}
+\newcommand{\BC}{\textsf{BC}}
+\newcommand{\HD}{\textsf{HD}}
+
+% --- Graphs and Miscellany ---
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\bC}{\mathbf{C}}
+\newcommand{\simplex}[1]{\triangle_{#1}}
+\newcommand{\infl}{\Psi}
+\newcommand{\II}{\mathcal{I}}
+\renewcommand{\Pr}{\mathbb{P}}
+\renewcommand{\P}{\mathbb{P}}
+\newcommand*{\wrapp}[1]{\left({#1}\right)}
+\newcommand*{\wrapb}[1]{\left[{#1}\right]}
+\newcommand*{\wrapc}[1]{\left\{{#1}\right\}}
+\newcommand{\GL}{\text{GL}}
+\newcommand{\dH}{d_{\mathrm{H}}}
+\newcommand{\zcQ}{\mathcal{L}}
+\newcommand{\zcS}{S}
+\newcommand{\zcT}{\mathcal{T}}
+\newcommand{\girth}{\mathsf{g}}
+\newcommand{\zcDeg}{\mathrm{deg}}
+\newcommand{\eip}[1]{\mathbb{E}[\left \langle{#1}\right\rangle]}
+\newcommand{\V}{\mathbb{V}}
+\newcommand{\al}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\pd}[1]{\frac{\partial}{\partial {#1} }}
+\newcommand{\wh}{\widehat}
+\newcommand*\ktf{{K^{(3)}_4}}
+\newcommand{\bs}{\backslash}
+\newcommand{\mun}{\mu^-}
+\newcommand{\mup}{\mu^+}
+\newcommand{\ec}{\text{VEC}}
+\renewcommand{\vec}{\text{VEC}}
+\newcommand{\vvec}{\text{V'EC}}
+\newcommand{\gq}[1]{#1_{*}}
+\newcommand{\gqf}[1]{#1_{4}}
+\newcommand{\kv}{\mathcal{Q}}
+\newcommand{\codeg}{\text{codeg}}
+\newcommand{\pmf}{p.m.f.\ }
+\newcommand{\pmfs}{p.m.f.s\ }
+\renewcommand{\c}{\Delta_2}
+\newcommand{\SL}{\text{SL}}
+\newcommand{\fa}[0]{\ \forall}
+\newcommand{\tset}[1]{\{\text{#1}\}}
+\newcommand{\iv}[0]{^{-1}}
+\newcommand{\im}[0]{\text{im}}
+\newcommand{\multg}[0]{^\times}
+\newcommand{\ord}[0]{\text{ord}}
+\newcommand{\h}[0]{homomorphism}
+\newcommand{\gen}[1]{\left\langle #1 \right\rangle}
+\newcommand{\ov}[1]{\overline{#1}}
+\renewcommand{\Re}[0]{\text{Re}}
+\renewcommand{\Im}[0]{\text{Im}}
+\newcommand{\stab}{\text{stab}}
+\newcommand{\SO}{\text{SO}}
+\newcommand{\pp}[1]{\subsubsection*{#1}}
+
+\allowdisplaybreaks
+\pagestyle{plain}

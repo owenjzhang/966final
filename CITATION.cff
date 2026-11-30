@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use the data, code, or results in this repository, please cite the paper."
+title: "Infer-Pred: data, code, and results for the paper 'Environmental dynamics shape human learning: change points versus random walks'"
+type: software
+version: "1.0"
+date-released: 2026-10-09
+repository-code: "https://github.com/cedricfoucault/infer-pred"
+authors:
+  - family-names: Foucault
+    given-names: Cédric
+    orcid: "https://orcid.org/0000-0002-7247-6927"
+    affiliation: University of Oxford
+  - family-names: Weber
+    given-names: Lilian A.
+    orcid: "https://orcid.org/0000-0001-9727-9623"
+    affiliation: University of Oxford
+  - family-names: Hunt
+    given-names: Laurence
+    orcid: "https://orcid.org/0000-0002-8393-8533"
+    affiliation: University of Oxford
+license: MIT
+keywords:
+  - learning
+  - change points
+  - random walks
+  - Bayesian inference
+  - predictive inference
+preferred-citation:
+  type: article
+  title: "Environmental dynamics shape human learning: change points versus random walks"
+  authors:
+    - family-names: Foucault
+      given-names: Cédric
+      orcid: "https://orcid.org/0000-0002-7247-6927"
+    - family-names: Weber
+      given-names: Lilian A.
+      orcid: "https://orcid.org/0000-0001-9727-9623"
+    - family-names: Hunt
+      given-names: Laurence
+      orcid: "https://orcid.org/0000-0002-8393-8533"
+  journal: eLife
+  year: 2026
+  doi: 10.7554/eLife.110137
