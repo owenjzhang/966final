@@ -1,0 +1,1 @@
+{"A": 1.0, "B": 1.0288267078935756, "C": 1.0, "objective_free": -112760.89040990254, "objective_shared": -112761.39786337753, "objective_neutral": -112761.39786337753, "n_exact_objective_evals": 160, "fold": 4, "test_blocks": [4, 9, 14], "max_archive_error": 2.220446049250313e-14}

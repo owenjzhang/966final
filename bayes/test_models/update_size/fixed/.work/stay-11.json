@@ -1,0 +1,985 @@
+{
+ "subject": "60f43127b2b2e32120869426",
+ "folds": [
+  {
+   "fold": 0,
+   "test_blocks": [
+    0,
+    5,
+    10
+   ],
+   "models": {
+    "rival": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751,
+     "heldout_nll": 3.075015263604435
+    },
+    "candidate": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751,
+     "heldout_nll": 3.075015263604435
+    },
+    "reverse": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751,
+     "heldout_nll": 3.075015263604435
+    },
+    "free": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751,
+     "heldout_nll": 3.075015263604435
+    },
+    "straddle": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751,
+     "heldout_nll": 3.075015263604435
+    },
+    "neutral": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3661.8961699541724
+    },
+    "literal": {
+     "q": [
+      0,
+      0,
+      4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "exponents": [
+      1.0,
+      2.0,
+      0.5
+     ],
+     "objective": -3719.45386671257
+    },
+    "literal_reverse": {
+     "q": [
+      0,
+      0,
+      -4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "exponents": [
+      1.0,
+      0.5,
+      2.0
+     ],
+     "objective": -3712.130315189397
+    },
+    "immediate": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751,
+     "heldout_nll": 3.075015263604435
+    },
+    "immediate_at_candidate": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3660.542271866751
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "test_blocks": [
+    1,
+    6,
+    11
+   ],
+   "models": {
+    "rival": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981,
+     "heldout_nll": 3.1205446684011897
+    },
+    "candidate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981,
+     "heldout_nll": 3.1205446684011897
+    },
+    "reverse": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981,
+     "heldout_nll": 3.1205446684011897
+    },
+    "free": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981,
+     "heldout_nll": 3.1205446684011897
+    },
+    "straddle": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981,
+     "heldout_nll": 3.1205446684011897
+    },
+    "neutral": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981
+    },
+    "literal": {
+     "q": [
+      0,
+      0,
+      4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "exponents": [
+      1.0,
+      2.0,
+      0.5
+     ],
+     "objective": -3696.0834123182085
+    },
+    "literal_reverse": {
+     "q": [
+      0,
+      0,
+      -4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "exponents": [
+      1.0,
+      0.5,
+      2.0
+     ],
+     "objective": -3694.317562391725
+    },
+    "immediate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981,
+     "heldout_nll": 3.1205446684011897
+    },
+    "immediate_at_candidate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3647.728735848981
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "test_blocks": [
+    2,
+    7,
+    12
+   ],
+   "models": {
+    "rival": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317,
+     "heldout_nll": 3.0085514862121725
+    },
+    "candidate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317,
+     "heldout_nll": 3.0085514862121725
+    },
+    "reverse": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317,
+     "heldout_nll": 3.0085514862121725
+    },
+    "free": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317,
+     "heldout_nll": 3.0085514862121725
+    },
+    "straddle": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317,
+     "heldout_nll": 3.0085514862121725
+    },
+    "neutral": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317
+    },
+    "literal": {
+     "q": [
+      0,
+      0,
+      4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "exponents": [
+      1.0,
+      2.0,
+      0.5
+     ],
+     "objective": -3728.574921021051
+    },
+    "literal_reverse": {
+     "q": [
+      0,
+      0,
+      -4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "exponents": [
+      1.0,
+      0.5,
+      2.0
+     ],
+     "objective": -3732.949651343977
+    },
+    "immediate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317,
+     "heldout_nll": 3.0085514862121725
+    },
+    "immediate_at_candidate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3680.593627224317
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "test_blocks": [
+    3,
+    8,
+    13
+   ],
+   "models": {
+    "rival": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102,
+     "heldout_nll": 3.063067926821694
+    },
+    "candidate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102,
+     "heldout_nll": 3.063067926821694
+    },
+    "reverse": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102,
+     "heldout_nll": 3.063067926821694
+    },
+    "free": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102,
+     "heldout_nll": 3.063067926821694
+    },
+    "straddle": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102,
+     "heldout_nll": 3.063067926821694
+    },
+    "neutral": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102
+    },
+    "literal": {
+     "q": [
+      0,
+      0,
+      4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "exponents": [
+      1.0,
+      2.0,
+      0.5
+     ],
+     "objective": -3731.483756608854
+    },
+    "literal_reverse": {
+     "q": [
+      0,
+      0,
+      -4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "exponents": [
+      1.0,
+      0.5,
+      2.0
+     ],
+     "objective": -3707.4583891030616
+    },
+    "immediate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102,
+     "heldout_nll": 3.063067926821694
+    },
+    "immediate_at_candidate": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3665.500815872102
+    }
+   }
+  },
+  {
+   "fold": 4,
+   "test_blocks": [
+    4,
+    9,
+    14
+   ],
+   "models": {
+    "rival": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927,
+     "heldout_nll": 3.1763786064724338
+    },
+    "candidate": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927,
+     "heldout_nll": 3.1763786064724338
+    },
+    "reverse": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927,
+     "heldout_nll": 3.1763786064724338
+    },
+    "free": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927,
+     "heldout_nll": 3.1763786064724338
+    },
+    "straddle": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927,
+     "heldout_nll": 3.1763786064724338
+    },
+    "neutral": {
+     "q": [
+      0,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "objective": -3633.435240522518
+    },
+    "literal": {
+     "q": [
+      0,
+      0,
+      4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "exponents": [
+      1.0,
+      2.0,
+      0.5
+     ],
+     "objective": -3700.195297383578
+    },
+    "literal_reverse": {
+     "q": [
+      0,
+      0,
+      -4
+     ],
+     "log2_coefficients": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "exponents": [
+      1.0,
+      0.5,
+      2.0
+     ],
+     "objective": -3670.7012821976928
+    },
+    "immediate": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927,
+     "heldout_nll": 3.1763786064724338
+    },
+    "immediate_at_candidate": {
+     "q": [
+      -1,
+      0,
+      0
+     ],
+     "log2_coefficients": [
+      -0.25,
+      0.0,
+      0.0
+     ],
+     "exponents": [
+      0.8408964152537145,
+      1.0,
+      1.0
+     ],
+     "objective": -3632.505514897927
+    }
+   }
+  }
+ ]
+}

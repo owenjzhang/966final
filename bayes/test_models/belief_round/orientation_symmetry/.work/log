@@ -1,0 +1,77 @@
+finished 1/30
+finished 2/30
+finished 3/30
+finished 4/30
+finished 5/30
+finished 6/30
+finished 7/30
+finished 8/30
+finished 9/30
+finished 10/30
+finished 11/30
+finished 12/30
+finished 13/30
+finished 14/30
+finished 15/30
+finished 16/30
+finished 17/30
+finished 18/30
+finished 19/30
+finished 20/30
+finished 21/30
+finished 22/30
+finished 23/30
+finished 24/30
+finished 25/30
+finished 26/30
+finished 27/30
+finished 28/30
+finished 29/30
+finished 30/30
+{
+ "means": {
+  "archive": 3.1879467983469145,
+  "neutral": 3.1879467983469145,
+  "motor": 3.1912526145912454,
+  "immediate": 3.1915081795831433,
+  "durable": 3.191457326122334,
+  "matched_discard": 3.1914038131221956,
+  "rotated_immediate": 3.1917045506577746,
+  "rotated_durable": 3.191783412206306
+ },
+ "archive_replay": 3.108624468950438e-14,
+ "orientation_octants": {
+  "beam": [
+   5665,
+   5774,
+   5292,
+   5623,
+   5443,
+   5661,
+   5594,
+   5498
+  ],
+  "paddle": [
+   5965,
+   5683,
+   5397,
+   5499,
+   5387,
+   5459,
+   5652,
+   5508
+  ],
+  "first_paddle": [
+   262,
+   57,
+   17,
+   10,
+   9,
+   8,
+   29,
+   58
+  ]
+ },
+ "first_paddle_zero": 129,
+ "keys": 15
+}

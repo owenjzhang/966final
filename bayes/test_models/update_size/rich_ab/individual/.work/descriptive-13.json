@@ -1,0 +1,1 @@
+{"A": 4096.0, "B": 32.21596754811795, "C": 50.41838618933601, "logA_used": 12.0, "logB_used": 5.009704019024638, "logC": 5.65587803549748, "n_over": 28, "n_under": 115, "evals": 537, "train_free": -5740.923786509975, "train_shared": -5740.958976936288, "train_neutral": -5742.21249479299, "at_numerical_boundary": true}

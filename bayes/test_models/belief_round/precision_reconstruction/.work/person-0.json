@@ -1,0 +1,266 @@
+{
+ "subject": "570157c6917228000d8d4b6a",
+ "max_archive_error": 2.531308496145357e-14,
+ "folds": [
+  {
+   "fold": 0,
+   "test_blocks": [
+    0,
+    5,
+    10
+   ],
+   "models": {
+    "exact": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3858.039136548986,
+     "heldout_loss": 3.0319142028451913
+    },
+    "strong_action": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3858.039136548986,
+     "heldout_loss": 3.0319142028451913
+    },
+    "precise_current": {
+     "sd": 3.0,
+     "beta": 2.0,
+     "m": 0.0,
+     "train_ll": -3857.8437256509524,
+     "heldout_loss": 3.0314087995396655
+    },
+    "precise_durable": {
+     "sd": 3.0,
+     "beta": 2.0,
+     "m": 0.0,
+     "train_ll": -3857.763778316321,
+     "heldout_loss": 3.031472402814496
+    },
+    "flat_durable": {
+     "sd": 3.0,
+     "beta": 0.5,
+     "m": 0.0,
+     "train_ll": -3857.8895223890836,
+     "heldout_loss": 3.031531354254216
+    },
+    "reverse_durable": {
+     "sd": 3.0,
+     "beta": 1.0,
+     "m": 0.0,
+     "train_ll": -3857.7043624263797,
+     "heldout_loss": 3.031176082344603
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "test_blocks": [
+    1,
+    6,
+    11
+   ],
+   "models": {
+    "exact": {
+     "sd": 5.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3803.719437475639,
+     "heldout_loss": 3.24097758823723
+    },
+    "strong_action": {
+     "sd": 5.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3803.719437475639,
+     "heldout_loss": 3.24097758823723
+    },
+    "precise_current": {
+     "sd": 5.0,
+     "beta": 0.5,
+     "m": 0.0,
+     "train_ll": -3802.9149604080644,
+     "heldout_loss": 3.2396007578362496
+    },
+    "precise_durable": {
+     "sd": 5.0,
+     "beta": 0.5,
+     "m": 0.0,
+     "train_ll": -3802.8049970960947,
+     "heldout_loss": 3.2392055270290165
+    },
+    "flat_durable": {
+     "sd": 5.0,
+     "beta": 0.5,
+     "m": 0.0,
+     "train_ll": -3802.240268323011,
+     "heldout_loss": 3.238707824704951
+    },
+    "reverse_durable": {
+     "sd": 5.0,
+     "beta": 1.0,
+     "m": 0.0,
+     "train_ll": -3802.669800992966,
+     "heldout_loss": 3.2393642990723954
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "test_blocks": [
+    2,
+    7,
+    12
+   ],
+   "models": {
+    "exact": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3723.379214073153,
+     "heldout_loss": 3.5040577964514403
+    },
+    "strong_action": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.25,
+     "train_ll": -3723.213538980711,
+     "heldout_loss": 3.4996267774132668
+    },
+    "precise_current": {
+     "sd": 3.0,
+     "beta": 2.0,
+     "m": 0.25,
+     "train_ll": -3723.1376484155826,
+     "heldout_loss": 3.500092122288561
+    },
+    "precise_durable": {
+     "sd": 3.0,
+     "beta": 1.0,
+     "m": 0.25,
+     "train_ll": -3723.1115326836316,
+     "heldout_loss": 3.5001323519160166
+    },
+    "flat_durable": {
+     "sd": 3.0,
+     "beta": 0.5,
+     "m": 0.0,
+     "train_ll": -3722.867133661014,
+     "heldout_loss": 3.5040740487813946
+    },
+    "reverse_durable": {
+     "sd": 3.0,
+     "beta": 2.0,
+     "m": 0.0,
+     "train_ll": -3722.6798960000415,
+     "heldout_loss": 3.5037913109285213
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "test_blocks": [
+    3,
+    8,
+    13
+   ],
+   "models": {
+    "exact": {
+     "sd": 5.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3818.4162402751144,
+     "heldout_loss": 3.1915893553863626
+    },
+    "strong_action": {
+     "sd": 5.0,
+     "beta": 0.0,
+     "m": 0.25,
+     "train_ll": -3815.0683951029177,
+     "heldout_loss": 3.1906956991381246
+    },
+    "precise_current": {
+     "sd": 5.0,
+     "beta": 1.0,
+     "m": 0.25,
+     "train_ll": -3814.98852855868,
+     "heldout_loss": 3.187188021725216
+    },
+    "precise_durable": {
+     "sd": 5.0,
+     "beta": 1.0,
+     "m": 0.25,
+     "train_ll": -3814.8227192257264,
+     "heldout_loss": 3.1872307800009168
+    },
+    "flat_durable": {
+     "sd": 5.0,
+     "beta": 0.0,
+     "m": 0.25,
+     "train_ll": -3815.0683951029177,
+     "heldout_loss": 3.1906956991381246
+    },
+    "reverse_durable": {
+     "sd": 5.0,
+     "beta": 0.5,
+     "m": 0.25,
+     "train_ll": -3815.0456067862137,
+     "heldout_loss": 3.187917560522677
+    }
+   }
+  },
+  {
+   "fold": 4,
+   "test_blocks": [
+    4,
+    9,
+    14
+   ],
+   "models": {
+    "exact": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3793.4062568473805,
+     "heldout_loss": 3.2535211167226588
+    },
+    "strong_action": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3793.4062568473805,
+     "heldout_loss": 3.2535211167226588
+    },
+    "precise_current": {
+     "sd": 3.0,
+     "beta": 0.0,
+     "m": 0.0,
+     "train_ll": -3793.4062568473805,
+     "heldout_loss": 3.2535211167226588
+    },
+    "precise_durable": {
+     "sd": 3.0,
+     "beta": 1.0,
+     "m": 0.0,
+     "train_ll": -3793.0868534612105,
+     "heldout_loss": 3.252688838967756
+    },
+    "flat_durable": {
+     "sd": 3.0,
+     "beta": 0.5,
+     "m": 0.0,
+     "train_ll": -3793.294996964143,
+     "heldout_loss": 3.2528236354585682
+    },
+    "reverse_durable": {
+     "sd": 3.0,
+     "beta": 2.0,
+     "m": 0.0,
+     "train_ll": -3793.1995139450814,
+     "heldout_loss": 3.252260516585951
+    }
+   }
+  }
+ ]
+}
