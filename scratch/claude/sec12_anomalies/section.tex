@@ -1,0 +1,156 @@
+\section{Anomalies, lapses, and outliers}\label{sec:s12}
+
+The paper excluded no participants and no trials, so every odd trial is in the 45{,}000 rows. This section is a forensic pass for anything that is not ``a participant sensibly tracking a drifting mean'': how common such trials are, who produces them, and how much they distort a fit. This matters because a Gaussian likelihood on paddle positions is dominated by its largest residuals, so a handful of $150\deg$ errors weighs far more than its count suggests.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item Half of the extreme tracking errors are at the start of a block. On trial 0 nobody has seen a beam (mean $|$tracking error$|$ $87.7\deg$, against $90\deg$ for a uniform guess), and in 130/450 blocks the paddle is still exactly at $0\deg$. 221 of the 511 trials with $|$tracking error$|>90\deg$ are trial 0.
+  \item After the start of the block, tracking errors above $90\deg$ occur on 247 trials (0.55\%). A Kalman filter that knows the regime never produces one from trial 3 on. These errors fall into four episode classes. Only the ``jump'' class (127 episodes, 93\% by mouse users) looks like an input slip rather than learning.
+  \item Gross errors are concentrated in a few people. Six participants produce 61\% of the trials in gross episodes, and \sub{14} alone produces 16\%. \sub{21} (a keyboard user) moves the paddle away from the beam on 19\% of its moves after errors above $20\deg$ (22\% of all its moves, Section~\ref{sec:s09}), at a rate that depends on where the paddle is on the ring.
+  \item Long runs without moving are a strategy, not disengagement: during runs of $\ge 10$ zero updates, 91\% of beams are caught.
+  \item A bad block mostly means a hard sequence. The other participants' results on the same sequence predict a block's within-participant z-score with $r^2 = 0.35$ (a different quantity from the 35\% share of total score variance in Sections~\ref{sec:s05} and~\ref{sec:s11}).
+  \item Nobody is near chance: participants average 282--541 points per block, against an expected $-557$ for a random small paddle. I recommend keeping all 30 participants, starting the likelihood at trial 1, and adding a uniform lapse component.
+\end{itemize}
+\end{keybox}
+
+\subsection{Definitions and the error tail}
+
+To separate odd behaviour from ordinary noise I need a yardstick. I use a Kalman filter that knows the current regime ($q = 15^2$, $r = $ generative SD$^2$, started on the first beam) and run it on the same sequences. From trial 3 on it is never more than $82.7\deg$ from the generative mean. Three definitions follow from it:
+
+\begin{keybox}[Definitions used in this section]
+\begin{itemize}
+  \item \textbf{Gross error}: $|$tracking error$|>90\deg$, which the Kalman filter never produces after trial 2.
+  \item \textbf{Acquisition}: the first trial in a block with $|$tracking error$|\le 30\deg$. Earlier trials are ``pre-acquisition''. Acquisition is at trial $\le 2$ in 79\% of blocks and never later than trial 9.
+  \item \textbf{Episode}: a maximal run of trials after acquisition with $|$tracking error$|>60\deg$. An episode is \emph{gross} if any of its trials exceeds $90\deg$.
+\end{itemize}
+\end{keybox}
+
+Figure~\ref{fig:s12-fig1_error_tail}a shows that humans stay within the filter's range out to about $60\deg$. From trial 3 on, 1{,}513 human trials exceed $60\deg$ (1{,}492 of them after acquisition) against 202 for the filter, so errors of $60$--$90\deg$ are mostly noisy but normal. Beyond $90\deg$ the human tail continues while the filter's stops.
+
+Much of that tail sits at the start of the block (panel b). On trial 0 the paddle is exactly at $0\deg$ in 130/450 blocks (129 stored exact zeros plus one stored as $-4\times10^{-16}$), because the coordinate resets to 0 each block (Sections~\ref{sec:s01} and~\ref{sec:s10}). Mean $|$tracking error$|$ falls from $87.7\deg$ on trial 0 to $35.2\deg$ on trial 1, $25.9\deg$ on trial 2, and $21.1\deg$ on trials 10--99.
+
+After acquisition, 247 trials have errors above $90\deg$ and 51 above $135\deg$. These are 77\% in the high-variance regime and 77\% by mouse users (15 participants use each device).
+
+\fig{sec12_anomalies/figs/fig1_error_tail.pdf}{fig:s12-fig1_error_tail}{\textbf{Tail of tracking error.} (a) Survival function $P(|\text{tracking error}|>x)$, log scale, pooled over trials 0--2 (n = 1{,}350), trials 3--99 (n = 43{,}650), and a regime-aware Kalman filter on the same sequences (trials 3--99). (b) Percentage of trials with $|$tracking error$|$ above $60/90/135\deg$ by trial position (single trials 0--9, then 10-trial bins; zeros not drawn). (c) Trials in gross mid-block episodes per participant, stacked by episode class.}
+
+\subsection{Four kinds of mid-block episode}
+
+There are 1{,}223 episodes (1{,}510 trials). 216 of them are gross, covering 335 trials (0.74\% of all trials). I classified each episode by what the paddle did on the trial that opened it (Table~\ref{tab:s12-classes}). Figure~\ref{fig:s12-fig2_anomaly_gallery} shows one raw trace per class.
+\begin{itemize}
+  \item \textbf{Followed an outlying beam} is the most common class and is harmless. The paddle went to where the last beam landed, and that beam was far from the mean. This is simply a learning rate near 1 (panel b).
+  \item \textbf{Jump} is the class that does not look like learning. The paddle moves by a median of $114\deg$ and lands a median of $85\deg$ from the beam just seen. In 51 jumps the paddle goes out and straight back on the next trial (panel e). In 35 it lands on the opposite side of the ring (panel f). When a jump goes in the right direction (59\%), it almost always overshoots the beam. 93\% of jumps are by mouse users, which points to a cursor overshoot or a click before the cursor settled.
+  \item \textbf{Lagged / moved away} includes \sub{21}'s episodes, where the paddle walks away from the beams for several trials (panel c; full block in Section~\ref{sec:s13}).
+  \item \textbf{Parked} episodes are those where the paddle stays still while the mean drifts away (panel d). They are rarely gross.
+\end{itemize}
+Episodes are short: 82\% last a single trial and none lasts more than 6.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Mid-block episodes by class.} Episodes are runs of $|$tracking error$|>60\deg$ after acquisition, classified by the trial that opens them. Pooled over all 450 blocks. Full list in \code{sec12\_anomalies/tables/flagged\_episodes.csv}.}\label{tab:s12-classes}
+\begin{tabular}{llrrr}\toprule
+class & rule on the entry trial & episodes & gross ($>90\deg$) & mouse share \\\midrule
+followed outlying beam & paddle $\le 30\deg$ from the previous beam & 757 & 84 & 0.62 \\
+lagged / moved away & none of the other rules & 251 & 46 & 0.61 \\
+parked & no move into the episode & 88 & 6 & 0.50 \\
+jump & move $>45\deg$ landing $>45\deg$ from the beam & 127 & 80 & 0.93 \\\midrule
+total & & 1{,}223 & 216 & \\\bottomrule
+\end{tabular}\end{table}
+
+\fig{sec12_anomalies/figs/fig2_anomaly_gallery.pdf}{fig:s12-fig2_anomaly_gallery}{\textbf{One example per anomaly class.} Raw traces: grey dots = beams, red crosses = misses, violet = generative mean, orange line and band = paddle centre and extent. Angles are unwrapped around the generative mean, so values outside 0--360 are expected. Shading marks the flagged trials. (a) Start of block, paddle at the $0\deg$ default; (b) followed an outlying beam; (c) lost track, moving away from the beams; (d) parked; (e) one-trial slip; (f) opposite-side jump.}
+
+\subsection{Who produces the anomalies}
+
+Gross errors are concentrated: six participants (\sub{14}, \sub{21}, \sub{20}, \sub{15}, \sub{17}, \sub{13}) produce 61\% of the trials in gross episodes, and three participants have none (Figure~\ref{fig:s12-fig1_error_tail}c). \sub{14}, a mouse user, alone accounts for 53 such trials, 31 of the 127 jumps, and 44 of the 175 large wrong-way updates. The 175 wrong-way updates are moves of more than $30\deg$ against the sign of a PE larger than $10\deg$.
+
+\sub{21}, a keyboard user, stands out in a different way: 19\% of their moves after $|\pe|>20\deg$ go \emph{away} from the beam, against about 3\% when all participants are pooled. To check whether these are random errors, I tested whether the wrong-way rate depends on paddle position. For \sub{21} the rate depends on where the paddle is on the ring: 24--28\% near $270$--$45\deg$ against 5--7\% near $135$--$225\deg$ (likelihood-ratio test of a logistic regression on the sine and cosine of paddle position against an intercept-only model, moves $>5\deg$ after $|\pe|>20\deg$, trial 0 excluded: $\chi^2(2) = 22.4$, $p = 1.3\times10^{-5}$; including trial 0 gives $\chi^2(2) = 20.2$, $p = 4\times10^{-5}$). This looks like left/right-arrow confusion on part of the ring. That is an interpretation: the data do not record where $0\deg$ was on the screen. \sub{21}'s blocks 0 and 1 are the worst in the dataset (scores $-70$ and 10), and the participant improves from block 2.
+
+\fig{sec12_anomalies/figs/fig3_block_heatmaps.pdf}{fig:s12-fig3_block_heatmaps}{\textbf{Block-level anomalies.} (a) Block score z-scored within participant (30 participants $\times$ 15 blocks). Circles mark blocks whose sequence also scored below $-1$ z on average among the other participants who saw it. (b) Number of trials per block with $|$tracking error$|>90\deg$ after acquisition.}
+
+\subsection{Blocks, runs, and disengagement}
+
+\textbf{Bad blocks are mostly hard sequences.} I z-scored each block's score within its participant and compared it with the leave-one-out mean z of the same sequence among the other participants. The two correlate (Spearman $\rho = 0.58$, $r^2 = 0.35$, 447 blocks), and block z also falls with the sequence's share of high-variance trials ($\rho = -0.46$). Only two blocks have $z<-2.5$ (\sub{10} block 1 and \sub{24} block 0), and both are sequence 81, the hardest sequence (mean z $-2.0$ over its four viewers; 65\% high-variance). In Figure~\ref{fig:s12-fig3_block_heatmaps}, poor blocks are scattered while gross errors concentrate in a few rows. Sequence difficulty is treated in Section~\ref{sec:s11}.
+
+Two related checks:
+\begin{itemize}
+  \item Three participants' last three blocks score more than 100 points below their first three. For two of them this disappears after adjusting for sequence difficulty; \sub{19} is the exception ($-161$ points after adjustment).
+  \item No block was rushed: the shortest took 112\,s (1.1\,s per trial). \sub{14} has the longest blocks (blocks 3, 4 and 13; Section~\ref{sec:s02}).
+\end{itemize}
+
+\textbf{No-move runs are a strategy.} Long runs without moving look like disengagement, but they are not (Figure~\ref{fig:s12-fig4_runs}a--b). The longest runs (26--28 consecutive zero updates: \sub{4}, \sub{8}, \sub{13}, \sub{17}) come from participants who rarely move in general (40--70\% of updates are zero; Section~\ref{sec:s06}). Across the 124 runs of $\ge 10$ zero updates:
+\begin{itemize}
+  \item 91\% of beams are caught;
+  \item the mean $|$tracking error$|$ is $16.9\deg$;
+  \item only 15 runs ever drift more than $60\deg$ from the mean;
+  \item the paddle width changes during 24\% of runs.
+\end{itemize}
+Runs of consecutive misses reach 13 trials (\sub{14}, \sub{21}). For six participants the longest miss run is longer than expected when hits are shuffled within each block (panel c). That evidence is weak, because the shuffle also destroys the clustering of misses in the high-variance regime.
+
+\fig{sec12_anomalies/figs/fig4_runs.pdf}{fig:s12-fig4_runs}{\textbf{No-move and miss runs.} (a) Longest run of consecutive zero updates against the participant's percentage of zero updates (n = 30; colour = input device). (b) Each run of $\ge 10$ zero updates (n = 124): percentage of beams caught against the maximum $|$tracking error$|$ during the run (marker size $\propto$ run length; dashed line at $60\deg$). (c) Longest miss run per participant (filled) against the median over 300 within-block shuffles of hit/miss (open). Labelled participants have $p<0.05$.}
+
+\subsection{Should anyone be excluded?}
+
+To decide, I compared each participant with simple strategies simulated on the same 450 sequences (Figure~\ref{fig:s12-fig5_participants}a):
+\begin{itemize}
+  \item Chance-like strategies score far below everyone. A random paddle has an expected score of $-557$ (small) or $-390$ (large) points per block. A paddle left at the $0\deg$ interface default for the whole block scores $-548$ (small) or $-388$ (large); this equals the random-paddle score up to sampling noise, as it should. Participants' mean block scores range from 282 to 541.
+  \item Placing the paddle on the last beam scores 444 (small) or 459 (large) on the 450 participant blocks (451 / 459 on the 100 distinct sequences, Section~\ref{sec:s04}), essentially the human mean of $447 \pm 11$.
+\end{itemize}
+
+The four lowest scorers (\sub{21} 282, \sub{14} 292, \sub{15} 366, \sub{3} 369) share a profile:
+\begin{itemize}
+  \item they almost always use the small paddle (large paddle on 0.4--14\% of trials) and do not change width with variance (Section~\ref{sec:s07});
+  \item their hit rates are 0.59--0.66.
+\end{itemize}
+To measure lapses, I fitted each participant's tracking errors (trials $\ge 3$) with a mixture of a Gaussian and a uniform distribution on the circle. The uniform (lapse) weight has a median of 0.4\% and a range of 0--5.3\%. It exceeds 2\% for six participants, and the largest weights belong to \sub{14} (5.3\%) and \sub{21} (4.1\%) (panel b).
+
+These participants are doing the task, with a poor width strategy plus occasional input lapses. \textbf{I recommend keeping all 30 participants.} Dropping \sub{14} and \sub{21} would remove 7\% of the data and the two weakest learners, which biases group estimates toward good performers. Handle their lapses at the trial level instead. Section~\ref{sec:s09} covers the individual differences.
+
+\fig{sec12_anomalies/figs/fig5_participants.pdf}{fig:s12-fig5_participants}{\textbf{Participants against simple strategies.} (a) Mean block score per participant (n = 30, sorted) with strategies simulated on the same 450 sequences: random paddle (expected value), paddle left at $0\deg$, paddle on the last beam, Kalman filter with the large paddle, and the true mean with the small paddle. (b) Lapse weight (uniform share in a Gaussian + uniform fit to tracking error, trials $\ge 3$) against score; colour = input device.}
+
+\subsection{How much do the anomalies matter?}
+
+The anomalous trials are few but carry much of the squared error (Figure~\ref{fig:s12-fig6_impact}a; pooled):
+\begin{itemize}
+  \item the worst 1\% of trials carry 20\% of the total squared tracking error;
+  \item trials 0--2 (3\% of trials) carry 16\%;
+  \item gross episodes (0.74\% of trials) carry 10\%;
+  \item the worst participant (\sub{14}) carries 5\%.
+\end{itemize}
+
+Table~\ref{tab:s12-impact} shows how headline statistics change under four exclusion rules. Masking trials 0--2 plus the gross episodes removes 3.7\% of trials. It lowers RMS tracking error by $3.4\deg$ and nearly halves its spread across participants. This is the same story as Section~\ref{sec:s05}: once the start of the block is set aside, tracking errors have only moderately heavy tails, and the very heavy all-trials tail is mostly trial 0 plus a few lapse-prone participants. Hit rate and the learning-rate slope barely change. So the flagged trials distort fits based on paddle position (likelihood fits) much more than summaries based on updates.
+
+Large prediction errors are also not discounted: after $|\pe|\ge 90\deg$, 89\% of updates go toward the beam.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Headline statistics under exclusion rules} (mean $\pm$ s.e.m. over 30 participants; s.e.m. of hit rate $\approx 0.014$ and of slopes $\approx 0.025$ in every row). Slope = per-participant regression of update on PE (OLS, and Huber-robust).}\label{tab:s12-impact}
+\begin{tabular}{lrrrrr}\toprule
+rule & dropped & hit rate & RMS tracking error & OLS slope & Huber slope \\\midrule
+none & 0\% & 0.771 & $29.6 \pm 0.60\deg$ & 0.554 & 0.537 \\
+drop trials 0--2 & 3.0\% & 0.777 & $27.6 \pm 0.61\deg$ & 0.543 & 0.525 \\
+drop pre-acquisition & 1.6\% & 0.779 & $27.4 \pm 0.60\deg$ & 0.544 & 0.526 \\
+drop gross episodes & 0.74\% & 0.776 & $28.3 \pm 0.38\deg$ & 0.558 & 0.531 \\
+drop trials 0--2 + gross episodes & 3.7\% & 0.782 & $26.2 \pm 0.36\deg$ & 0.545 & 0.518 \\\bottomrule
+\end{tabular}\end{table}
+
+\fig{sec12_anomalies/figs/fig6_impact.pdf}{fig:s12-fig6_impact}{\textbf{Impact of the anomalies.} (a) Share of the total squared tracking error (pooled over 45{,}000 trials) from the worst 1\% of trials, trials 0--2, gross episodes, and the worst participant. (b) RMS tracking error and (c) per-participant OLS slope of update on PE under four exclusion rules. Grey lines = participants; black = mean $\pm$ s.e.m. (n = 30).}
+
+\textbf{Recommended rule.} (i) Condition on the first beam and start the likelihood at trial 1, ideally with a broad initial prior, so that trials 1--2 are allowed to be noisy. This affects 450 trials, or 1{,}350 if trials 1--2 are dropped instead. (ii) Add a uniform-on-the-circle lapse component to the position or update likelihood, either free per participant (expect 0--5\%) or shared across participants. I prefer this to hard-dropping the 335 gross-episode trials, because it does not need the hidden generative mean to decide what to drop.
+
+\begin{modelbox}
+\begin{itemize}
+  \item Do not score trial 0 as a prediction: it is a blind guess, and in 29\% of blocks it is the untouched $0\deg$ default.
+  \item Add a lapse component. Without one, a Gaussian fit inflates the noise SD (mean per-participant RMS $29.6\deg$ against a median mixture core SD of $26\deg$) and gets pulled by \sub{14} and \sub{21}.
+  \item Jumps are input slips, not beliefs. The next update usually undoes the jump, so that update is contaminated too: 60 of the 175 large wrong-way updates are returns from an excursion.
+  \item Model zero updates with a move/no-move component (Section~\ref{sec:s06}), not as disengagement.
+  \item Treat the sequence as a random effect, or compare participants on shared sequences. Other participants' results on the same sequence predict about a third of the within-participant variation in block z-score ($r^2 = 0.35$).
+  \item Keep all participants. For robustness, refit without \sub{14} and \sub{21} and report both fits. Section~\ref{sec:syn} collects these rules with those of the other sections.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+\begin{itemize}
+  \item \textbf{Checks.} Block scores recomputed from the trials match the stored scores exactly. Simulated chance scores match the analytic values ($-556.7$ expected against $-563.2$ simulated for a random small paddle; $-390$ against $-385.0$ for a random large paddle; one simulation per block, so a few points of sampling noise). I checked the episode classes by eye on 12 random gross examples per class: ``followed beam'' and ``jump'' are clean, while ``lagged'' mixes slow under-updating with walking the wrong way.
+  \item \textbf{Assumptions.} The class thresholds ($30\deg$ and $45\deg$) are rules of thumb; counting a jump as a slip when the paddle returns within $20\deg$ rather than $30\deg$ changes the slip count from 51 to 34. The Kalman-filter yardstick assumes the regime is known, but the gap at $90\deg$ (0 against 247 trials) is too large for that to matter. Acquisition uses the hidden generative mean, so it is only for description; for modelling, dropping trials 0--2 gives nearly the same numbers.
+  \item \textbf{Weak evidence.} The miss-run shuffle test ignores regime clustering, so its $p$-values are anti-conservative.
+  \item \textbf{Nulls.} No duplicated or copied paddle trajectories, within or across participants. No participant sees a sequence twice. No impossible values. No participant both uses one width throughout and never moves.
+  \item \textbf{Raw-coordinate quirks.} The 236 trials where \code{upd} and \code{upd\_c} differ by $\pm 360\deg$ are coordinate folds or long-way paths (Section~\ref{sec:s10}); always use \code{upd\_c}.
+  \item \textbf{Practical tip.} Wrapping with \code{\% 360} can return exactly 360.0 for tiny negative floats (75 rows of the tidy table I used), so compare angles with circular differences.
+\end{itemize}

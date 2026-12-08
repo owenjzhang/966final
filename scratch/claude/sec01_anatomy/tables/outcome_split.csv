@@ -1,0 +1,4 @@
+outcome,pooled %,per-participant mean %,s.e.m.,min %,max %
+large hit (+5),41.0,41.0,4.2,0.2,86.9
+miss (-10),22.9,22.9,1.4,11.1,40.9
+small hit (+10),36.1,36.1,2.9,2.0,64.4

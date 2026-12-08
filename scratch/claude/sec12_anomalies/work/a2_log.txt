@@ -1,0 +1,244 @@
+
+========== 1. tail of tracking error |err_mean| and |pe|
+|err|>60: 1920 (4.27%) | trial0: 295 trial1-2: 112 | pre-acquisition: 410 | mid-block (after acq): 1510 | mid & trial>=3: 1492 | KF benchmark trial>=1: 230 trial>=3: 202 | |pe|>60: 4503
+|err|>90: 511 (1.14%) | trial0: 221 trial1-2: 34 | pre-acquisition: 264 | mid-block (after acq): 247 | mid & trial>=3: 243 | KF benchmark trial>=1: 0 trial>=3: 0 | |pe|>90: 1205
+|err|>135: 179 (0.40%) | trial0: 107 trial1-2: 13 | pre-acquisition: 128 | mid-block (after acq): 51 | mid & trial>=3: 49 | KF benchmark trial>=1: 0 trial>=3: 0 | |pe|>135: 228
+trial-0 |err| mean 87.7 (uniform guess expects 90)
+mean |err| by trial 0..6: {0: 87.7, 1: 35.2, 2: 25.9, 3: 24.5, 4: 22.8, 5: 22.9, 6: 24.2}  trials 10-99: 21.1
+acquisition trial (first |err|<=30):  {0: 87, 1: 176, 2: 93, 3: 54, 4: 23, 5: 8, 6: 2, 7: 1, 8: 3, 9: 3}
+KF max |err| at trial>=3: 82.7  human 99.9th pct (trial>=3): 144.5
+mid-block |err|>90 trials per participant: median 3.5 range 0 40  top5: {17: 18, 20: 24, 15: 24, 21: 31, 14: 40}
+share of mid-block |err|>90 trials from top-3 participants: 0.385
+mid-block |err|>90 by input: kb 56 mouse 191 ; participants kb 15
+mid-block |err|>90 in hi regime frac: 0.769 overall hi frac 0.49
+
+========== 2. mid-block episodes (runs of |err|>60 after acquisition)
+episodes 1223 trials in episodes 1510 ; gross (max>90): 216 trials 335
+len distribution {1: 1008, 2: 165, 3: 33, 4: 13, 5: 3, 6: 1}
+gross      0    1   All
+cls                    
+chase    673   84   757
+jump      47   80   127
+lag      205   46   251
+parked    82    6    88
+All     1007  216  1223
+len by class (mean, max): {'mean': {'chase': 1.21, 'jump': 1.23, 'lag': 1.31, 'parked': 1.26}, 'max': {'chase': 6, 'jump': 4, 'lag': 5, 'parked': 4}}
+gross by class & len>=2: {'chase': 29, 'jump': 19, 'lag': 23, 'parked': 4}
+jump episodes: slips (len1, back within 30 deg of pre-jump position): 51 of 127
+jump |upd_in| median 113.6 ; dist to last beam median 84.7
+jump per sub: {14: 31, 15: 20, 10: 13, 20: 11, 13: 8, 12: 8, 3: 6, 2: 6}  mouse share 0.929
+opposite side (max>135): 44 {'jump': 35, 'lag': 5, 'chase': 4}
+episodes by class & input (mouse share): {'chase': 0.62, 'jump': 0.93, 'lag': 0.61, 'parked': 0.5} ; mouse participants 15
+miss share within episodes: 0.825
+lost-track (lag/parked, gross) lengths: {'count': 52.0, 'mean': 1.94, 'std': 1.13, 'min': 1.0, '25%': 1.0, '50%': 2.0, '75%': 3.0, 'max': 5.0}
+
+========== 3. huge / strange updates
+updates |upd_c|>90: 815 of 44550 (1.83%) ; toward beam: 737 ; landing within 30 of beam: 559
+  of these at trial 0-2: 198 ; by input mouse share 0.76
+wrong-way updates (|pe|>10, |upd_c|>30, opposite sign to pe): 175 (0.39%); landing within 30 of hmean: 20
+  wrong-way per sub top: {14: 44, 21: 27, 15: 19, 2: 12, 10: 10, 20: 10}
+  wrong-way where paddle was >60 from mean before (return from excursion): 60
+updates >60 landing >60 from the beam just seen: 147; of which landing >60 from hmean: 128
+raw-coordinate 360 differences: total 236  fmod wrap artefacts 73  long-way-round moves 163
+  long-way: mouse share 0.9  per sub top {14: 31, 20: 31, 13: 16, 15: 14, 22: 11}  |upd| raw median 268.7  |upd|>360: 26
+
+========== 4. no-move runs and miss runs
+longest no-move run (number of consecutive zero updates) per sub: median 11.5 range 1 28
+{17: 28, 13: 28, 4: 27, 8: 26, 14: 19, 21: 18, 29: 17, 19: 15}
+no-move runs >=10 updates: 124  >=20: 8  in subs [np.int64(4), np.int64(8), np.int64(13), np.int64(17)]
+  long runs: hit rate 0.911 mean|err| 16.9 max|err| median 37.9 hmean range median 50.0 width changes>0 frac 0.24 large frac 0.52
+  long runs with max|err|>60 (drifted away while parked): 15 of 124
+  long runs with hit rate <0.5: 1
+longest miss run per sub: median 5.5 range 3 13 {21: 13, 14: 13, 15: 12, 27: 11, 13: 10, 10: 9}
+miss runs >=5: 125  >=7: 25
+       sub  block  start  len  mean_abserr  large    hi  nomove_frac
+639      2      0      0    6        51.27   0.17  1.00         0.00
+914      3      4     26    6        19.62   0.00  1.00         0.00
+934      3      5     31    6        20.09   0.00  0.33         0.00
+977      3      7      3    7        27.06   0.00  1.00         0.00
+1043     3      9     93    6        47.21   0.00  1.00         0.00
+1052     3     10     44    6        39.48   0.00  1.00         0.00
+1058     3     10     72    6        32.39   0.00  1.00         0.00
+1081     3     11     51    6        48.74   0.00  1.00         0.00
+1087     3     11     77    6        22.89   0.00  1.00         0.00
+3125     8      5      0    6        64.33   0.17  0.00         0.20
+3292     8     10      0    6       166.33   0.00  0.17         1.00
+3647     9      5     82    6        17.42   0.00  1.00         0.00
+3682     9      6     76    6        30.08   0.00  1.00         0.00
+3933    10      0     35    6        48.23   0.00  0.00         0.00
+3944    10      1      1    6        66.03   0.00  1.00         0.00
+3952    10      1     47    9        53.80   0.00  0.44         0.00
+5068    13      5     55   10        29.93   0.00  1.00         0.00
+5282    14      0      5    6        55.42   0.00  1.00         0.00
+5310    14      1      7    6        49.54   0.00  0.00         0.00
+5365    14      2     93    7        46.63   0.00  1.00         0.17
+5389    14      3     57    6        58.53   0.00  0.50         0.20
+5510    14      7     16    8        54.22   0.00  0.00         0.86
+5542    14      8     15   13        33.62   0.00  1.00         0.08
+5584    14      9     75    6        46.36   0.00  1.00         0.00
+5586    14      9     89    6        30.23   0.00  0.50         0.00
+5761    14     14     13    6        55.04   0.00  1.00         0.00
+5836    15      2      0   12        32.39   0.00  1.00         0.00
+5847    15      2     54    9        44.30   0.00  0.67         0.00
+5912    15      4     41    8        72.13   0.00  1.00         0.00
+5981    15      6     28    9        49.58   0.00  0.56         0.00
+6081    15      9     52    7        32.19   0.00  0.86         0.00
+6115    15     10     28    6        43.72   0.00  1.00         0.00
+6156    15     11     86    7        51.80   0.00  0.86         0.00
+6185    15     12     43    6        41.34   0.00  1.00         0.00
+7504    18      9     16    6        35.00   0.33  1.00         0.00
+8076    19      8     44    6        21.08   0.00  1.00         0.00
+8080    19      8     72    6        24.67   0.00  1.00         0.00
+8195    19     11     59    9        30.72   0.00  1.00         0.00
+8824    20     14      0    6        69.04   0.17  1.00         0.00
+8845    21      0      8    7        94.36   0.00  0.57         0.00
+8851    21      0     33    6        58.67   0.00  0.00         0.00
+8855    21      0     55    8        48.06   0.00  0.62         0.00
+8858    21      0     73   13        69.73   0.00  0.62         0.17
+8859    21      0     92    8        75.06   0.00  1.00         0.14
+8875    21      1      0    9       121.61   0.00  0.00         0.00
+8879    21      1     39   12        55.54   0.00  0.92         0.00
+8883    21      1     65    7        71.93   0.00  0.14         0.17
+8907    21      2     35    8        74.50   0.00  1.00         0.00
+8933    21      3     15    6        52.92   0.00  1.00         0.00
+8982    21      4     30    6        49.67   0.00  0.00         0.20
+9031    21      5     57    8        33.19   0.00  1.00         0.00
+9076    21      6     83    8        37.75   0.00  0.62         0.00
+9206    21      9     72    6        26.75   0.00  1.00         0.00
+9323    21     12     12    6        27.67   0.00  1.00         0.00
+10115   24      1     59    6        40.27   0.00  0.83         0.20
+11184   26      5     24    6        40.76   0.33  1.00         0.00
+11185   26      5     38    6        68.41   0.17  1.00         0.20
+11865   27      8     41    8        28.67   0.00  1.00         0.29
+12051   27     13     17   11        25.69   0.00  1.00         0.10
+nomove frac per sub (updates): {'count': 30.0, 'mean': 0.3, 'std': 0.2, 'min': 0.0, '25%': 0.18, '50%': 0.3, '75%': 0.44, 'max': 0.7}
+
+========== 5. block-level outliers
+r^2 of within-sub block z-score on leave-one-out seq mean z (blocks with seq_n>=2): 0.346  spearman 0.578
+blocks per seq:  {1: 3, 2: 24, 3: 57, 4: 84, 5: 80, 6: 72, 7: 63, 8: 48, 9: 9, 10: 10}
+block duration s: median 142.1 min 112.3 max 890.6
+  blocks shorter than 75 s (<0.75 s/trial): 0  longer than 600 s: 1
+     sub  block   dur_s  score   hit  nomove
+86     5     11  112.30    675  0.81    0.03
+134    8     14  112.65    550  0.72    0.55
+176   11     11  112.67    535  0.77    0.14
+175   11     10  112.97    600  0.79    0.11
+172   11      7  113.25    630  0.80    0.09
+     sub  block   dur_s  score   hit  nomove
+270   18      0  338.30    580  0.81    0.11
+214   14      4  394.34    410  0.65    0.38
+30     2      0  407.69    350  0.74    0.14
+213   14      3  475.25    250  0.57    0.27
+223   14     13  890.59    590  0.74    0.66
+corr(z_dur, z_score) over blocks: SignificanceResult(statistic=np.float64(-0.14972374439260153), pvalue=np.float64(0.0014462449656830391))
+seq effect on within-sub z_score (Kruskal, seqs seen>=3x): KruskalResult(statistic=np.float64(239.474584440961), pvalue=np.float64(7.261425492129569e-17))
+z_score ~ seq hi-fraction spearman: SignificanceResult(statistic=np.float64(-0.4635895327137191), pvalue=np.float64(2.332237387382502e-25))
+z_score ~ seq mean |step| spearman: SignificanceResult(statistic=np.float64(-0.20698797606250152), pvalue=np.float64(9.568774024393808e-06))
+flagged blocks: 29
+    sub  block  seq  score   hit  nomove  large  dur_s  z_score  seq_loo_z  seq_n                                                                           reasons
+0     2      0   28    350  0.74   0.141   0.56  407.7    -1.78      -0.92      6                                                   large-paddle frac 0.56 (z=-3.6)
+1     3      6   46    190  0.54   0.000   0.00  148.6    -1.69      -1.41      3                                                                     score 190<200
+2     4      5   54    375  0.79   0.808   0.72  167.9    -0.78       0.27      7                                                                      no-move 0.81
+3     9      0    8    290  0.68   0.535   0.44  156.1    -1.58      -0.88      5                                                  8 trials in gross-error episodes
+4    10      1   81    110  0.50   0.020   0.00  148.6    -2.95      -1.68      4  score z=-2.9 within participant; score 110<200; 6 trials in gross-error episodes
+5    12      3   46    260  0.67   0.051   0.51  156.9    -1.44      -1.53      3                                                  7 trials in gross-error episodes
+6    12      6   15    310  0.70   0.071   0.50  131.6    -0.96      -0.44      5                                                  5 trials in gross-error episodes
+7    13      0   43    310  0.62   0.121   0.13  206.7    -1.49       0.14      8                                                  6 trials in gross-error episodes
+8    13     10    1    400  0.86   0.535   1.00  213.5    -0.34      -0.53      7                                                  6 trials in gross-error episodes
+9    14      0   12    150  0.52   0.081   0.00  201.7    -0.95      -0.05      7                                   score 150<200; 6 trials in gross-error episodes
+10   14      1    7    375  0.64   0.051   0.06  223.6     0.56       0.97      9                  5 trials in gross-error episodes; large-paddle frac 0.06 (z=3.6)
+11   14      8   14     90  0.49   0.495   0.00  126.9    -1.35      -0.10      6                                   score 90<200; 12 trials in gross-error episodes
+12   14      9    1    170  0.53   0.525   0.00  162.1    -0.81      -0.45      7                                   score 170<200; 6 trials in gross-error episodes
+13   14     10   60    150  0.52   0.414   0.00  148.3    -0.95      -0.69      6                                                                     score 150<200
+14   14     11   93    170  0.53   0.485   0.00  196.8    -0.81      -0.19      2                                                                     score 170<200
+15   15      2   29     30  0.46   0.101   0.00  168.4    -2.49      -1.30      5                                                                      score 30<200
+16   15      6   17    530  0.71   0.394   0.00  154.2     1.21       1.18      5                                                  6 trials in gross-error episodes
+17   15      7   30    170  0.53   0.263   0.00  165.5    -1.45      -1.04     10                                                                     score 170<200
+18   19      0    0    390  0.73   0.576   0.42  147.0    -0.20      -0.60      7                                                    large-paddle frac 0.42 (z=3.3)
+19   19      8   48    155  0.55   0.576   0.12  134.9    -2.06      -0.81      7                                                                     score 155<200
+20   20      2   39    295  0.67   0.283   0.47  257.0    -1.15      -0.92      6                                                  6 trials in gross-error episodes
+21   20      9   89    195  0.65   0.192   0.63  178.0    -1.95      -0.81      2                                                                     score 195<200
+22   20     14    0    370  0.73   0.384   0.50  164.1    -0.54      -0.54      7                                                 10 trials in gross-error episodes
+23   21      0    1    -70  0.41   0.121   0.00  314.2    -2.15      -0.23      7                                  score -70<200; 18 trials in gross-error episodes
+24   21      1   31     10  0.45   0.455   0.00  214.0    -1.66       0.45      5                                    score 10<200; 9 trials in gross-error episodes
+25   21      2   90    290  0.68   0.667   0.45  172.3     0.05       0.60      3                  7 trials in gross-error episodes; large-paddle frac 0.45 (z=3.1)
+26   21      6   43    150  0.52   0.485   0.00  204.8    -0.81       0.04      8                                                                     score 150<200
+27   24      0   81    230  0.68   0.465   0.58  284.6    -2.75      -1.75      4                                                   score z=-2.8 within participant
+28   27      5   42    425  0.75   0.333   0.40  138.7    -0.13       0.30      4                                                    large-paddle frac 0.40 (z=3.6)
+lowest 8 block scores overall:
+     sub  block  seq  score   hit  large  nomove  z_score  seq_loo_z
+315   21      0    1    -70  0.41    0.0    0.12    -2.15      -0.23
+316   21      1   31     10  0.45    0.0    0.45    -1.66       0.45
+227   15      2   29     30  0.46    0.0    0.10    -2.49      -1.30
+218   14      8   14     90  0.49    0.0    0.49    -1.35      -0.10
+151   10      1   81    110  0.50    0.0    0.02    -2.95      -1.68
+210   14      0   12    150  0.52    0.0    0.08    -0.95      -0.05
+220   14     10   60    150  0.52    0.0    0.41    -0.95      -0.69
+321   21      6   43    150  0.52    0.0    0.48    -0.81       0.04
+blocks with negative score change (<110): 4
+blocks with a single width throughout: 129 {1: 9, 2: 11, 3: 13, 8: 2, 9: 1, 10: 13, 13: 13, 14: 14, 15: 13, 19: 11, 21: 13, 27: 14, 29: 2}
+
+========== 6. participant-level + no-brain strategies
+strategy mean block score (pooled over the 450 actual sequences):
+fixed_60          -548.4
+random_60         -563.2
+lastbeam_60        444.0
+oracle_mean_60     797.6
+fixed_120         -387.5
+random_120        -385.0
+lastbeam_120       458.7
+oracle_mean_120    576.1
+kf_120             510.4
+analytic: random paddle small: 110+100*(1/6*10-5/6*10)= -556.6666666666667  large: -390.0
+participant block score: mean 446.8 sem 11.2 min 282.3 max 541.0
+participant hit: min 0.591  lowest 4 by score:
+    sub    hit  large  nomove  abserr  kb  n_gross    score  wchg_per_block  large_hi_minus_lo  lr_slope
+21   21  0.596  0.047   0.495  27.466   1       42  282.333           0.267              0.025     0.403
+14   14  0.591  0.004   0.418  26.479   0       53  291.667           0.133             -0.007     0.561
+15   15  0.660  0.139   0.209  24.494   0       31  366.333           0.200              0.030     0.692
+3     3  0.635  0.025   0.003  23.019   0       18  369.333           0.400              0.008     0.784
+participants with constant width (large frac <0.02 or >0.98): [14]
+large-paddle frac range 0.004 0.966 ; hi-lo difference range -0.03 0.316
+lr slope range 0.3 0.84
+nomove frac range 0.0 0.7
+late-minus-early score per sub: mean 39.7 min -213.3 subs dropping >100: {18: -115.0, 19: -152.0, 26: -213.0}
+lapse mixture on err_mean (trial>=3): lapse weight median 0.0039 range 0.0 0.0529  core sd median 25.9
+  expected lapse trials (sum eps*n): 459
+lapse mixture on pe (trial>=3): lapse weight median 0.0112 range 0.0 0.0587
+
+========== 7. impact analysis
+share of total squared tracking error from worst 1% trials: 0.195 | from trials 0-2: 0.157 | pre-acq: 0.158 | gross episodes: 0.098
+  worst participant 14 share 0.054 (1/30 =0.033)
+share of total squared prediction error from worst 1%: 0.143 | trials 0-2: 0.106 | worst sub: 0.046
+                        rule  n_trials  pct_dropped  hit_mean  track_rms_mean  track_mad_mean  lr_mean  lr_rlm_mean  hit_sem  track_rms_sem  track_mad_sem  lr_sem  lr_rlm_sem
+0                 all trials     45000         0.00     0.771          29.604          17.404    0.554        0.537    0.014          0.596          0.296   0.022       0.026
+1            drop trials 0-2     43650         3.00     0.777          27.570          17.156    0.543        0.525    0.014          0.609          0.290   0.023       0.027
+2       drop pre-acquisition     44274         1.61     0.779          27.358          17.075    0.544        0.526    0.014          0.598          0.286   0.023       0.027
+3        drop gross episodes     44665         0.74     0.776          28.335          17.239    0.558        0.531    0.014          0.375          0.277   0.022       0.025
+4  drop 0-2 + gross episodes     43320         3.73     0.782          26.188          16.968    0.545        0.518    0.014          0.361          0.269   0.024       0.026
+OLS slope upd_c~pe by |pe| band (pooled, trial>=3):
+  |pe| 0-30: n=27925 slope=0.430 mean upd/pe=0.032
+  |pe| 30-60: n=11258 slope=0.511 mean upd/pe=0.486
+  |pe| 60-90: n=3098 slope=0.604 mean upd/pe=0.584
+  |pe| 90-180: n=919 slope=0.604 mean upd/pe=0.690
+  |pe|>=90 updates: toward beam frac 0.891  nomove frac 0.039  |pe|>=90 trials in gross episodes frac 0.248
+
+========== 8. artefacts
+trial-0 paddle exactly at raw 0.0: 129 of 450; subs with >=10 such blocks: {7: 14, 8: 10, 9: 10, 19: 12, 23: 11, 29: 14}
+trial-0 paddle within +-45 of 0: 322 ; hit rate trial 0: 0.284 trial 0 at 0.0 hit rate 0.341
+trial-0 width large frac 0.533 ; at-0.0 large frac 0.388
+trial-0 paddle == previous block last paddle: None
+    1 of 420
+any other raw value repeated as trial-0 position >=5 times: {0.0: 130, 16.5: 7, 18.0: 7, 19.5: 6, 27.0: 6, 9.0: 6}
+betloc == 360.0 after %360 (float -1e-14 raw): 75  raw values 2.1071174764695794e-14
+widths present: [np.int64(60), np.int64(120)]  hsd: [np.int64(10), np.int64(30)]  obs range 0.087 359.934  hmean integer: True  raw |betloc|<360: True
+NaNs: 0
+same-seq block pairs: 973  max fraction of identical paddle positions in a pair: 0.13  pairs >50% identical: 0
+within-participant block pairs >50% identical positions: 0
+seq seen twice by same participant: 0
+max distinct obs/hmean/hsd values per (seq, trial): {'obs': 1, 'hmean': 1, 'hsd': 1}
+seq id vs block: seq of block 0 for each sub: [0, 15, 28, 40, 51, 37, 19, 4, 58, 8, 0, 28, 86, 43, 12, 18, 84, 39, 26, 0, 34, 1, 93, 17, 81, 10, 21, 94, 79, 48]
+keyboard users off-grid positions: 92  in subs {8: 92}
+mouse users on-grid positions frac: 0.003
+exact duplicate rows (sub, block, trial): 0
+flagged trials rows: 1154

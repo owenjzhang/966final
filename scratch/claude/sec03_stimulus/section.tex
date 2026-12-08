@@ -1,0 +1,138 @@
+\section{The stimulus as realised: statistics of the 100 sequences}\label{sec:s03}
+
+Participants never saw the generative process, only realisations of it. There are just 100 distinct sequences: each participant saw 15 of them, and each sequence was seen by 1 to 10 participants (Section~\ref{sec:s01}). This section takes one copy of each sequence (10{,}000 trials; 9{,}900 within-sequence steps) and compares what the paper specifies with what was actually realised. It then asks how much an observer can, in principle, learn about the variance regime from the beams. No behaviour is analysed here. The numbers set the ground truth and the information limits that later sections are measured against.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item The variance switches are \emph{not} memoryless. The realised rule is ``4 + geometric(1/16), capped at 40''. No run ends before age 5. The hazard is flat at 0.062 (95\% CI 0.056--0.067) for ages 5--39. All 44 runs that reached age 40 switched, so 8.6\% of complete runs have length exactly 40 (8.2\% expected under the rule when complete runs are extracted from 100-trial blocks the same way).
+  \item Runs at the block edges are special. First runs follow the rule (mean 18.5 trials; model 18.4). Last runs are censored by the block end, and 32 of 100 are shorter than 5 trials. The constraint also makes switches regular: $5.1 \pm 1.5$ per block, against $6.2 \pm 2.4$ for the textbook chain.
+  \item The random walk of the mean is exactly as specified. Steps have SD $15.04\deg$, are Gaussian, untruncated (max $58\deg$) and independent, and do not depend on the regime. The mean-squared displacement follows $15^2\cdot$lag. Unlike Experiment~1, there is no constraint on mean changes. Even so, the mean moves more than $90\deg$ within 5 trials about 0.6 times per block, purely by chance.
+  \item Within each regime, beam noise is Gaussian with SD $10.1\deg$ (low) and $30.3\deg$ (high). It is centred on \code{hmean[t]}, and it changes on exactly the trial whose \code{hsd} label changes.
+  \item There is an information limit on regime inference. From one beam-to-beam change, low and high variance are separable only with AUC 0.73. With 5 changes AUC reaches 0.93, and with 10 it reaches 0.986. For the call that matters for a width choice on trial $t$, the window must end at the beam before the choice, \code{obs[t-1]}. The best such predictive window ($k = 5$) is right 72.5\% of the time. It is below chance on trials 0--3 after a switch and reaches 85\% only 6 trials after.
+  \item Sequences differ strongly in difficulty, driven almost entirely by their fraction of high-variance trials (0.17--0.74). For a known-regime Kalman oracle, expected block scores range from 527 to 757 points. Averaged over each participant's 15 sequences, the range is still 591--650.
+\end{itemize}
+\end{keybox}
+
+\subsection{The mean random walk}
+
+The generative mean \code{hmean} is stored in integer degrees; the beams \code{obs} are continuous. If the walk is clean, a modeller can use $q = 15^2$ and an independent-step prior without further thought, so I checked it in several ways (Figure~\ref{fig:s03-mean-walk}).
+
+\textbf{Steps.} The 9{,}900 steps have SD $15.04\deg$, mean $0.05\deg$, skew 0.00 and excess kurtosis 0.00. They fit a rounded $N(0, 15^2)$ ($\chi^2$ $p = 0.27$).
+
+\textbf{No truncation.} The largest step is $58\deg$ (simulated 95\% range 53--74). There are 21 steps beyond $45\deg$, against 26.7 expected.
+
+\textbf{Independence.} Autocorrelations of the steps and of their magnitudes are all within $\pm 0.023$ at lags 1--10 (s.e.\ 0.010). There is no volatility clustering.
+
+\textbf{No link to the regime.} Step SD is $15.05\deg$ in the low-variance regime and $15.02\deg$ in the high-variance regime (Levene $p = 0.68$). The initial mean is uniform on the circle (Rayleigh $p = 0.83$).
+
+\textbf{How far the mean travels.} The mean-squared displacement stays inside the simulated 95\% band at every lag. Within a block the mean covers a median range of $212\deg$ (IQR 174--270). Six sequences cover the full circle.
+
+\textbf{Wrap-around.} In 64 sequences the stored \code{hmean} crosses the $0/360\deg$ boundary (327 crossings in total), and raw \code{obs} jumps by more than $180\deg$ 726 times. Every difference must go through \code{cdiff}.
+
+\fig{sec03_stimulus/figs/fig03_1_sequence_gallery.pdf}{fig:s03-gallery}{\textbf{Six example sequences.} Generative mean (violet), beams (grey dots) and high-variance regimes (orange shading; unshaded = low variance) for the sequences with the fewest and most high-variance trials, the most switches, the largest and smallest range of the mean, and a typical one. The y-axis is the unwrapped angle, with ticks labelled by the true angle mod 360. Dotted lines mark the $0/360\deg$ boundary, so a label can repeat when the mean travelled more than $360\deg$.}
+
+The walk is unconstrained, so it sometimes produces episodes that look like change points. From a given trial, the mean moves more than $45\deg$ within at most 5 trials 23\% of the time, and more than $90\deg$ 1.1\% of the time. Counted as non-overlapping episodes, that is 0.60 ``jumps'' of more than $90\deg$ per block (43\% of blocks have at least one; simulation gives 0.45). Figure~\ref{fig:s03-gallery} shows six sequences.
+
+\fig{sec03_stimulus/figs/fig03_2_mean_walk.pdf}{fig:s03-mean-walk}{\textbf{The mean random walk.} (a) The 9{,}900 integer steps with the $N(0,15^2)$ density. (b) Within-sequence autocorrelation of the steps and of their magnitudes; grey band = $\pm 2$ s.e.\ under independence. (c) Mean-squared displacement of the unwrapped mean against lag, with $15^2\cdot$lag (dashed) and the 95\% band of 400 simulated sets of 100 sequences. (d) Range covered by the mean per sequence ($n = 100$) against a simulated walk.}
+
+\subsection{The variance-regime process}
+
+The paper states a switch probability of 1/16 per trial, with run lengths ``constrained to 5--40''. How that constraint was implemented changes the hazard an ideal observer should assume, so I estimated it directly. For each run age I computed the empirical hazard, treating the last run of each block as censored (Figure~\ref{fig:s03-variance}b).
+
+The result is unambiguous. No run ended at ages 1--4. Between ages 5 and 39 the hazard is flat at 0.0618 (95\% CI 0.056--0.067; homogeneity $\chi^2(35) = 32.4$, $p = 0.59$; no age trend, $p = 0.55$). All 44 runs that reached age 40 switched there. In other words, run length is 4 + geometric(1/16), capped at 40. That produces the spike at 40 in panel a: 8.6\% of complete runs. The rule predicts 8.2\% when complete runs are extracted from 100-trial blocks as in the data (simulation of 50{,}000 sequences); the unconditional $(15/16)^{35} = 10.4\%$ is higher because long runs are more often censored at the block end. A truncated, renormalised geometric would put almost nothing there, and it fits far worse (censored log-likelihood $-1828$ vs $-1748$). Section~\ref{sec:s04} found that this structure buys an ideal observer nothing: told the 5--40 rule, it scores no better than one assuming a flat 1/16 hazard (572 vs 573 points per block). It is a fact about the stimulus, not a lever on performance.
+
+\textbf{Censoring.} The first run of a block is a clean sample (mean 18.5; KS against simulation $p = 0.98$). The last run is cut off by the block end and can be as short as 1 trial (32 of 100 are shorter than 5). Interior complete runs are therefore biased short (mean 17.3). Never average raw run lengths.
+
+\textbf{Regularity and exposure.} Because the constraint removes very short and very long runs, the regime process is more regular than the textbook chain. Every sequence has 2--9 switches, mean $5.11 \pm 1.48$, against $5.06 \pm 1.47$ under the rule and $6.18 \pm 2.38$ under geometric(1/16). The initial state was high in 54 of 100 sequences, and 48.7\% of all trials are high-variance. Per sequence that fraction ranges from 0.17 to 0.74. Averaged over a participant's 15 blocks it ranges only from 0.43 to 0.58, i.e.\ 649--867 high-variance trials out of 1{,}500. That is about the spread random allocation would give (SD 0.029 vs 0.031).
+
+\textbf{By trial index.} With only 100 sequences, $P(\text{high})$ by trial index is uneven: it ranges from 0.35 (trial 36) to 0.62 (trial 96) across the 100 sequences, and from 0.34 to 0.64 across the 450 blocks. That spread is within what a random set of 100 constrained sequences produces (simulated 95\% range of max $-$ min: 0.14--0.30). Trial-index effects on width or score are therefore partly confounded with regime composition (Section~\ref{sec:s05}).
+
+\fig{sec03_stimulus/figs/fig03_3_variance_process.pdf}{fig:s03-variance}{\textbf{The variance-regime process.} (a) Lengths of the 511 complete (non-final) runs, against the constrained rule (black; no switch before age 5, hazard 1/16, forced switch at 40) and the textbook geometric(1/16) (violet dashed), both simulated with the same within-block extraction. (b) Empirical hazard by run age, with last runs censored; bars are binomial 95\% CIs; symlog axis. (c) Switches per block ($n = 100$) against both models. (d) Fraction of high-variance trials per sequence ($n = 100$) and per participant, averaged over their 15 blocks ($n = 30$).}
+
+\subsection{Observation noise and what the observer sees}
+
+Beam noise (\code{obs} $-$ \code{hmean}, circular) is Gaussian within each regime (Figure~\ref{fig:s03-noise}a):
+\begin{itemize}
+  \item low-variance regime: SD $10.11\deg$ (95\% CI 9.92--10.31), mean $0.17 \pm 0.14\deg$;
+  \item high-variance regime: SD $30.34\deg$ (95\% CI 29.74--30.95), mean $0.56 \pm 0.43\deg$.
+\end{itemize}
+Two checks confirm the timing convention. First, \code{obs[t]} is centred on \code{hmean[t]}: its SD around \code{hmean[t$\pm$1]} is $18\deg$ (low) and $33.5\deg$ (high), much wider. Second, the noise RMS jumps exactly on the first trial that carries the new \code{hsd} label (low$\to$high: 10.1 to 29.8; high$\to$low: 30.2 to 11.0).
+
+The observer never sees \code{hmean}. The only usable cue to the regime is the spread of beam-to-beam changes, $\mathrm{cdiff}(\mathrm{obs}_t, \mathrm{obs}_{t-1})$:
+\begin{itemize}
+  \item \textbf{Spread.} Within a regime the SD of these changes should be $\sqrt{15^2 + 2\sigma^2}$, i.e.\ $20.6\deg$ (low) and $45.0\deg$ (high). The realised SDs are $20.7\deg$ and $45.7\deg$.
+  \item \textbf{Anticorrelation.} Each noise sample enters two consecutive changes, so the lag-1 autocorrelation should be $-\sigma^2/(15^2 + 2\sigma^2)$, i.e.\ $-0.24$ (low) and $-0.44$ (high). The realised values are $-0.23$ and $-0.46$; lag 2 is about 0 (Figure~\ref{fig:s03-noise}b, c).
+\end{itemize}
+
+\fig{sec03_stimulus/figs/fig03_4_noise_increments.pdf}{fig:s03-noise}{\textbf{Noise and beam-to-beam changes.} (a) Beam noise by regime (outlines; dashed = $N(0,10^2)$ and $N(0,30^2)$) and the pooled mixture (grey), log scale; $n = 5{,}127$ low, $4{,}873$ high. (b) Beam-to-beam change for consecutive trials within one regime; dashed = $N(0, 15^2 + 2\sigma^2)$. (c) Lag-1 and lag-2 autocorrelation of these changes within pure-regime stretches; black bars = theory.}
+
+\subsection{How well can the regime be read from the beams?}
+
+This sets an upper bound on how well paddle width can track the regime. I scored windows of $k$ consecutive beam-to-beam changes with the exact Gaussian log-likelihood ratio (LLR) of high against low. The LLR uses the MA(1) covariance of the changes under random walk plus noise, so it is the optimal statistic for that window.
+
+\textbf{Inside one regime.} For windows that lie entirely inside one regime (Figure~\ref{fig:s03-discrim}a), a single change gives AUC 0.73 (balanced accuracy 0.68). With 3 changes: 0.87 (0.80); 5: 0.93 (0.86); 10: 0.986 (0.95); 20: 0.9997 (0.99). The realised sequences match theory within 0.01.
+
+\textbf{Across a switch.} Real observers do not know where the regime boundaries are. A width choice on trial $t$ is made before \code{obs[t]} appears, so the relevant classifier uses the last $k$ changes \emph{ending at the beam before the choice}, \code{obs[t-1]}, and is scored against the regime of trial $t$ (Figure~\ref{fig:s03-discrim}b). Long windows are precise but slow. On the first trial of a new regime, accuracy is about 0.15 for $k = 3$ to 10, well below chance. For $k = 5$ it stays below chance through trial 3 after the switch (0.47) and reaches 0.85 at trial 6. The best overall compromise is $k \approx 5$: 72.5\% correct on trials $\ge 21$ ($k = 3$: 71.0\%; $k = 10$: 68.5\%). A retrospective window that also includes the current change \code{obs[t]} $-$ \code{obs[t-1]} does better, with 76\% overall and 86\% five trials after a switch, but that information is not available when the paddle is set.
+
+\textbf{What this implies.} Complete runs last a median of 15 trials, so the few trials after each switch are a large share of the data. Even an ideal observer's width choices should lag switches by several trials. Section~\ref{sec:s07} measures how human width adaptation compares with this limit.
+
+\fig{sec03_stimulus/figs/fig03_5_discriminability.pdf}{fig:s03-discrim}{\textbf{Regime discriminability.} (a) AUC and balanced accuracy (threshold LLR $= 0$) of the exact Gaussian LLR for $k$ consecutive beam-to-beam changes within one regime. Dots: realised windows from the 100 sequences ($n$ = 9{,}389 windows at $k = 1$ down to 596 at $k = 30$). Lines: theory from 20{,}000 simulated windows per regime. (b) Accuracy of a predictive trailing-window classifier on the real sequences: LLR $> 0$ on the $k$ changes ending at \code{obs[t-1]}, i.e.\ the information available before the paddle is set on trial $t$, scored against the regime of trial $t$. The x-axis is trials since the last switch (0 = first trial of the new regime).}
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Nominal vs realised generative process} (100 distinct sequences). Theory is from the paper or derived from it; ``capped rule'' = no switch before age 5, hazard 1/16, forced switch at 40.}\label{tab:s03-nominal}
+\begin{tabular}{lll}\toprule
+Quantity & Nominal / theory & Realised \\ \midrule
+Step SD of the mean & $15\deg$ & $15.04\deg$ (per sequence 12.0--18.4) \\
+Largest $|$step$|$ & none (sim.\ 53--74) & $58\deg$ \\
+Step autocorrelation, lags 1--10 & 0 & $|r| \le 0.009$ (s.e.\ 0.010) \\
+Initial mean & uniform & uniform (Rayleigh $p = 0.83$) \\
+Noise SD, low / high & $10\deg$ / $30\deg$ & $10.11\deg$ / $30.34\deg$ \\
+Run length & 5--40 & complete 5--40; last (cens.) 1--37 \\
+Hazard, ages 1--4 / 5--39 / 40 & -- / 1/16 / -- & 0 / 0.062 / 1 (44 of 44) \\
+Complete runs of exactly 40 & 8.2\% (capped rule, sim.) & 8.6\% (44 of 511) \\
+Switches per block & 5.06 (capped) / 6.18 (geometric) & 5.11 (range 2--9) \\
+Initial state high & 50\% & 54\% \\
+Fraction of high-variance trials & 50\% & 48.7\% (per sequence 17--74\%) \\
+Beam-change SD, low / high & $20.6\deg$ / $45.0\deg$ & $20.7\deg$ / $45.7\deg$ \\
+Beam-change lag-1 autocorr., low / high & $-0.235$ / $-0.444$ & $-0.234$ / $-0.459$ \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Easy and hard sequences}
+
+Because sequences are reused and each participant gets only 15, sequence difficulty can masquerade as participant skill or block-to-block learning. As a difficulty index I used a known-regime Kalman oracle. It knows $q$ and the current regime, centres the paddle on its prediction, and picks the width with the higher expected points: 7.33 points per trial in low variance (small paddle; predictive SD $20.0\deg$) and 3.22 in high variance (large paddle; predictive SD $38.4\deg$).
+
+Its expected block score is therefore almost linear in the fraction of high-variance trials: 757 points for the easiest sequence (17\% high) down to 527 for the hardest (74\% high). These are not simply $110 + 100\,[7.33(1-f) + 3.22 f]$, which would give 539--773: they include an uninformed guess on trial 0 and the filter's start-up transient, and the oracle knows \code{hsd[t]} for the beam it is predicting. The number of switches is unrelated to it ($r = 0.01$). The oracle's realised score (445--855) adds path-specific luck: it correlates $r = -0.38$ with total path length.
+
+Averaged over each participant's 15 sequences, the expected oracle score spans 591--650 points (Figure~\ref{fig:s03-hetero}b). The fixed participant-to-sequence assignment thus hands some participants roughly $\pm 30$ points per block of a-priori advantage. As a cross-check on behaviour, within participants a block's score correlates $r = 0.45$ with its sequence's expected oracle score (450 blocks). Section~\ref{sec:s11} analyses how much score variance the shared sequences explain.
+
+\fig{sec03_stimulus/figs/fig03_6_heterogeneity.pdf}{fig:s03-hetero}{\textbf{Which sequences are hard.} (a) Per sequence: fraction of high-variance trials against the realised (dots) and expected (line) block score of a known-regime Kalman oracle (110 starting points + points earned). (b) Mean expected oracle score of the 15 sequences each participant saw ($n = 30$, sorted); grey band = 95\% range for 15 sequences drawn at random. (c) Number of participants who saw each sequence.}
+
+\begin{modelbox}
+\begin{itemize}
+  \item The true regime hazard is 0 at ages 1--4, 1/16 at ages 5--39 and 1 at age 40. Participants were not told this. A flat 1/16 hazard is a fine modelling assumption: it costs an ideal observer nothing (Section~\ref{sec:s04}). Expected run length is about 18 trials, not 16.
+  \item Estimate run lengths or hazards with censoring, or from first runs only. The last run of every block is cut off.
+  \item The mean dynamics need no special treatment: $q = 15^2$, independent steps, no regime dependence. Seemingly abrupt shifts of more than $90\deg$ within 5 trials happen about 0.6 times per block anyway.
+  \item Always use \code{cdiff}. The mean crosses $0/360\deg$ in 64\% of sequences.
+  \item Judge width behaviour against the information limit. With a predictive window ending at \code{obs[t-1]}, regime calls stay below chance through trial 3 after a switch and reach 85\% only around trial 6 (72.5\% overall at best). These are properties of the stimulus, not human deficits. Section~\ref{sec:syn} puts these limits together with the behaviour.
+  \item Simulate models on the same 100 sequences, and treat sequence as a factor (covariate or random effect) in block-level analyses. Sequence and participant are only partially crossed: each sequence was seen by 1--10 participants.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+\textbf{Data integrity.} All 450 blocks are identical to their sequence's copy, and all 100 regime vectors and mean paths are distinct. Sequence IDs are the shared loader's order of first appearance (\sub{0} has sequences 0--14), not the experimenters' IDs.
+
+\textbf{Hazard rule.} Confirmed three ways: the censored hazard table, the censored likelihood, and simulated switch counts and first-run lengths (KS $p = 1.0$ and $0.98$). The age-30 hazard is high (15 of 98; $p = 0.001$ uncorrected, one of 35 ages tested), which is plausibly chance.
+
+\textbf{Mild anomalies, probably chance.}
+\begin{itemize}
+  \item Per-sequence step SDs are slightly overdispersed ($p = 0.002$), but a split-half test shows no persistent per-sequence volatility ($r = 0.10$, $p = 0.33$).
+  \item High-variance noise has 25 values beyond 3 SD against 13.2 expected, yet none beyond 3.5 SD, and the Anderson--Darling and Shapiro tests pass.
+  \item Net displacement SD is 161 vs 149 expected, and the ``$90\deg$ jump'' count is 0.60 vs 0.45 per block. Both are within 1--2 s.e.\ for one set of 100 sequences.
+\end{itemize}
+
+\textbf{Rounding.} Whether \code{obs} was drawn around the rounded or the unrounded mean is undetectable, since rounding adds only $1/12$ deg$^2$ of variance.
+
+\textbf{Method limits.} The discriminability analysis ignores wrapping (4.9\% of high-variance changes exceed $90\deg$) and uses equal priors. It is a benchmark, not the Bayes-optimal online observer of Section~\ref{sec:s04}.
+
+\textbf{Nulls.} Run lengths do not differ between regimes (18.1 vs 16.8 trials, $p = 0.10$). The fraction of high-variance trials is unrelated to block position ($\rho = -0.04$, $p = 0.40$) and to the number of switches ($\rho = -0.06$).

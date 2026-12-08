@@ -1,0 +1,5 @@
+rms_cons: -0.228 per block (se 0.052, p=1.68e-05)
+rms_hm: -0.164 per block (se 0.045, p=0.000331)
+wagree: 0.005 per block (se 0.002, p=0.00779)
+score: 2.807 per block (se 0.867, p=0.00133)
+rms to consensus, seq-adjusted, early(0-6) vs late(7-14) per sub: 0.51 vs -0.43 deg; paired t TtestResult(statistic=np.float64(1.946249859711198), pvalue=np.float64(0.06137174421377994), df=np.int64(29))

@@ -1,0 +1,34 @@
+\section*{What this document is}\addcontentsline{toc}{section}{What this document is}
+
+This is a data overview of the \textbf{random-walk experiment} (Experiment~2) of Foucault, Weber \& Hunt (2026, \emph{eLife}), ``Environmental dynamics shape human learning: change points versus random walks'', written to make the data as familiar as possible before modelling it. It has two layers. The first is orientation: what is on disk, what a block looks like, the base rates. The second is the less obvious structure: regularities, quirks, and traps that would otherwise surface halfway through a model fit. Every number was computed from the public data files for this document; nothing is taken from the paper except the description of the task and, where stated, its summary statistics for comparison.
+
+\subsection*{The task in one paragraph}
+
+On each trial the participant places a \emph{paddle} on a ring ($0$--$360\deg$) and chooses its width, small ($60\deg$) or large ($120\deg$), to catch the next \emph{beam}. A catch pays $+10$ points with the small paddle and $+5$ with the large one; a miss costs $10$. Each block of 100 trials starts with 110 points. The beam's angle is drawn from a wrapped Normal around a hidden \emph{generative mean}, which performs a Gaussian random walk on the circle (step SD $15\deg$ per trial). The beam's SD is also hidden and switches between a \emph{low-variance regime} ($10\deg$) and a \emph{high-variance regime} ($30\deg$) a few times per block. The paddle's location is therefore a trial-by-trial readout of the participant's estimate of the mean, and its width a readout of their estimate of the variance. Thirty participants each completed 15 blocks: 45{,}000 trials in total, self-paced at about 1.5~s per trial, by keyboard or mouse.
+
+\subsection*{Conventions used throughout}
+
+\begin{table}[H]\centering\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+term / symbol & meaning \\ \midrule
+indices & 0-based, exactly as in the data: participants \sub{0}--\sub{29} (order of \code{subjects.csv}), blocks 0--14, trials 0--99, sequences 0--99 \\
+trial timing & on trial $t$ the paddle (\code{betloc}, \code{betwid}) is set \emph{before} beam $t$ (\code{obs}) appears; beam $t$ is drawn around \code{hmean}$[t]$ with SD \code{hsd}$[t]$ \\
+prediction error, $\pe_t$ & beam minus paddle centre, signed circular difference in $[-180\deg, 180\deg)$ \\
+tracking error & paddle centre minus generative mean (circular); invisible to the participant \\
+noise & beam minus generative mean (circular) \\
+update & paddle centre on trial $t+1$ minus paddle centre on trial $t$ (shortest circular path), i.e.\ the move made after seeing beam $t$ \\
+learning rate & update divided by $\pe_t$; sections say which estimator they use (slope, ratio, median) \\
+hit & $|\pe_t| \le$ half the paddle width ($30\deg$ or $60\deg$); reproduces every block score exactly \\
+score & points per block \emph{including} the 110-point starting bank, as in the paper, unless stated \\
+sequence & one of the 100 distinct stimulus sequences (beams, means, SDs); the 450 blocks reuse them \\
+statistics & mean $\pm$ s.e.m.\ across the 30 participants unless stated; ``pooled'' means over trials \\ \bottomrule
+\end{tabularx}
+\end{table}
+
+Colours are fixed across figures: \textcolor{lo}{\textbf{blue}} = low-variance regime, \textcolor{hi}{\textbf{orange}} = high-variance regime, \textcolor[HTML]{008300}{\textbf{green}} = small paddle, \textcolor[HTML]{d55181}{\textbf{magenta}} = large paddle, black = participants, \textcolor[HTML]{199e70}{\textbf{aqua}} = ideal observer or other normative reference, \textcolor[HTML]{6250d6}{\textbf{violet}} = keyboard users, \textcolor[HTML]{c98500}{\textbf{yellow}} = mouse users. In raw block traces, grey dots are beams, the violet line is the generative mean, and the orange band is the paddle.
+
+\textbf{Abbreviations.} PE: prediction error. LR: learning rate. AUC: area under the ROC curve (0.5 = chance). MWU: Mann--Whitney U test. REML: restricted maximum likelihood. ICC: intraclass correlation. s.e.m.: standard error of the mean. ``Ideal observer'': the Bayesian reference agent of Section~\ref{sec:s04}.
+
+\textbf{Files.} Paths such as \code{sec06\_location/tables/...} are relative to the folder \code{scratch/claude/}, which holds the scripts, tables and figures behind every section; Appendix~\ref{sec:app} lists them and documents the tidy trial table used throughout.
+
+Blue boxes summarise each section's key findings; orange boxes collect what they imply for someone fitting models to this data. Each section ends with a short note on how its numbers were checked.

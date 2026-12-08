@@ -17,14 +17,17 @@ Inside `core/`:
 | `continuous.py` | Fits the learner parameters as real numbers within bounds, per participant and fold. This is what the models use. |
 | `params.py` | The kinds of parameter the continuous search can fit, with their bounds. |
 | `search.py` | Chooses the learner setting from a grid instead: the full grid, or a much cheaper hill-climbing search that matched the full grid in 344 of the 345 participant-folds where both were run. |
-| `reference.py` | The learner and the response likelihoods (the paper's formula with groups, the column model, and the landing model) written plainly in Python. Slow; it is the definition the C++ must match. |
-| `check.py` | Correctness checks: C++ against `reference.py`, against `baseline_paper`, and against the authors' own fits. |
+| `reference.py` | The learner and the response likelihoods (the paper's formula with groups, the column model, and the landing model) written plainly in Python. Slow; it is the definition the C++ must match. It also holds the plain definition of a rule model's density, which `rule.py` must match. |
+| `check.py` | Correctness checks: C++ against `reference.py`, against `baseline_paper`, and against the authors' own fits; and `rule.py` against `reference.py`. Seventeen in all. |
+| `rule.py` | Rule models: models with no Bayesian learner, where the paddle is shifted by a rule computed from the trial. Plain vectorised Python, no C++. `models/tolerance_zone/` is the one model that uses it. |
 | `bench.py` | Speed benchmark. |
 | `core.cpp`, `learner.hpp`, `response.hpp`, `columns.hpp`, `landing.hpp`, `fft360.hpp` | The C++: learner, response fits (`response.hpp` for the paper's formula, `columns.hpp` for the column model, `landing.hpp` for the landing model), and the threaded cross-validation. |
 
 `models/baseline_paper/` is different from the others: it is a self-contained Python reimplementation of the authors' main model, kept simple on purpose, and the checks compare the engine against it.
 
 `models/response_by_position/` also holds `OBSERVATIONS.md`, a note on what the data show about when people move the paddle, which is the reasoning behind that model and `response_by_position_width`. `models/response_landing/` holds the matching note on where the paddle lands when it moves, with two figures.
+
+`models/tolerance_zone/` is the current best row and the one model with no Bayesian learner. It runs on `core/rule.py`, not on the engine. Its `OBSERVATIONS.md` states its claim about learning (the paddle is the belief, and its width is a tolerance zone), the evidence for each part, and what goes against it, with two figures. Its `variants.py` runs the controls that test the claim.
 
 ## Running things
 
@@ -33,6 +36,18 @@ python3 models/evidence_mult/evaluate.py
 ```
 
 Runs one model and writes its `results.json`. Add `--subjects 3` for a quick partial run that only prints.
+
+```bash
+python3 models/tolerance_zone/evaluate.py
+```
+
+Runs the rule model (under 10 seconds) and writes its `results.json`.
+
+```bash
+python3 models/tolerance_zone/variants.py
+```
+
+Runs its twelve controls (about 2 minutes) and writes `variants.json` next to it. The hidden-belief controls (A, A2) call the engine for the Bayesian learner's ideal locations.
 
 ```bash
 python3 core/check.py
@@ -111,10 +126,21 @@ To search a grid instead, give grids of values in place of kinds: `run_model` th
 
 Then add a row to `results.md`.
 
+## Rule models (no learner)
+
+A rule model does not use the engine. It has no Bayesian learner and so no search over learner settings: every number is fitted at once, per participant and fold, with the same folds and scored responses as the engine's models, and `results.json` has the same layout. `models/tolerance_zone/evaluate.py` is the example; copy it to start another.
+
+- **What a model supplies.** A `build(data)` function that returns a `rule.Rule`, made from two sets of columns computed from the data: one whose weighted sum is the log odds of moving, and one whose weighted sum is the intended shift of the paddle in degrees, toward the beam when positive. `rule.Trials(data)` has ready-made columns: whether the beam was caught, the error in half paddle widths, whether the previous response was a move, the error split at any edge (`split_at`), the recent share of stays (`stay_rate`) and the person's recent update fraction (`recent_fraction`).
+- **What is fixed.** A stay is a spike at the old location. A move scatters around the aim with two widths that grow with the length of the move, as in `response_landing`. `execution="minimum"` adds one number, `min_move_deg`, that makes very small moves rare.
+- **Fitting.** Penalised maximum likelihood with exact gradients, from several starts, best kept. The penalty (0.1 × half the sum of squared move-decision and aim weights) is fixed and the same for everyone; the engine's models have none.
+- **Design choices.** `rule.py` can score an option by cross-validation inside each fold's training blocks, so that choices between forms of a model need not be made on held-out blocks. `tolerance_zone`'s were made that way.
+- **Checks and speed.** Check 17 in `core/check.py` compares the fast density and its gradients with the plain definition in `reference.py`. `core/bench.py` does not cover rule models.
+- **Widths are on a slightly different scale** from the engine's landing model: a width here has 1° added in quadrature, where the landing model stops a width at 1°.
+
 ## Conventions
 
 - Every model uses the same protocol (5 folds over blocks, location only), so rows are comparable. It is described at the top of `core/engine.py`.
-- Runs use 8 cores by default (`N_THREADS` in `core/engine.py`).
+- Runs use 8 cores by default (`N_THREADS` in `core/engine.py`); rule models take `--threads` too.
 - Compiled files and other intermediates go to `codex/966-final-bayes/` at the top of the workspace, not here.
 - The parsed data is cached in that build folder (`data_cache.npz`) and reused only while every block file's name, size and modification time are unchanged.
 - Each `results.json` also records where the run's time went: `tasks_run` (participant-setting pairs actually computed; settings that give the identical learner are computed once), `core_seconds`, `ms_per_task`, and `threads_busy` (the share of the search during which the worker threads were working).

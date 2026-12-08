@@ -48,6 +48,10 @@ Run: python3 check.py            (about a minute; --threads N to use fewer cores
    as that model; with one width and no aim terms it fits exactly as well; and an
    aim weight whose term is zero on all of a fold's training responses stays
    exactly at its start.
+17. Rule models (rule.py): the fast log density equals reference.py's for
+   every execution term, with and without a flat component; its gradient
+   equals finite differences; the density integrates to 1 over the circle;
+   and a fit reproduces its own training log likelihood in reference.py.
 """
 
 import argparse
@@ -61,7 +65,7 @@ from scipy.optimize import minimize
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from core import continuous, engine, reference, search  # noqa: E402
+from core import continuous, engine, reference, rule, search  # noqa: E402
 from core.reference import base  # noqa: E402
 
 PAIRS = [(1, 1), (1, 2), (2, 1), (0.5, 3), (0.125, 8), (8, 0.125), (4, 4), (0.25, 0.25)]
@@ -498,6 +502,51 @@ def main():
           f"an aim weight with no trials to act on {'stays at its start' if stays else 'MOVED'} (it moved in "
           f"{elsewhere} of the 4 folds that have such trials)")
     ok &= nested > -1e-6 and same < 1e-6 and stays and elsewhere == 4
+
+    # 17: rule models. Gate: response_by_position's four columns and the run of stays.
+    # Aim: the error inside the paddle, the error beyond its edge, and the inside part
+    # times the recent update fraction.
+    trials = rule.Trials(data)
+    inside, outside = trials.split_at(trials.half)
+    gate = np.stack([trials.caught, trials.caught * trials.relative, trials.caught * trials.moved_last,
+                     1 - trials.caught, np.log1p(trials.stay_run)], axis=-1)
+    aim = np.stack([inside, outside, (trials.recent_fraction(3) - rule.NEUTRAL_FRACTION) * inside], axis=-1)
+    worst_density = worst_gradient = worst_integral = worst_fit = 0.0
+    for execution in rule.EXECUTIONS:
+        for lapse in (False, True):
+            model = rule.Rule(gate, ("floor", "slope", "moved_last_time", "after_miss", "stay_run"), aim,
+                              ("share_inside", "share_outside", "recent_gain"),
+                              ({"share_inside": 0.5, "share_outside": 0.9},), execution=execution, lapse=lapse)
+            values = [-1.0, 3.0, 1.0, 4.0, -0.5, 0.5, 0.85, 0.2] + ([6.0] if execution else []) \
+                + [3.0, 9.0, 0.2, 0.6] + ([0.02] if lapse else [])
+            theta = rule.inner(model, values) + rng.normal(0, 0.05, len(values))
+            for s, block in ((0, 3), (7, 11), (22, 5)):
+                rows = model.rows(s, np.array([block]), trials)
+                fast, gradient = rule.log_density(model, theta, rows, want_grad=True)
+                slow = reference.rule_log_density(*rows, rule.report(model, theta), execution, lapse)
+                worst_density = max(worst_density, float(np.abs(fast - slow).max()))
+                for i in range(len(theta)):
+                    step = np.zeros(len(theta))
+                    step[i] = 1e-6
+                    numeric = (rule.log_density(model, theta + step, rows) - rule.log_density(model, theta - step, rows)) / 2e-6
+                    scale = 1 + np.abs(gradient[:, i]).max()
+                    worst_gradient = max(worst_gradient, float(np.abs(numeric - gradient[:, i]).max() / scale))
+                # The density of one response over the whole circle, on a 0.01 degree grid.
+                grid = np.arange(-180.0, 180.0, 0.01)
+                one = tuple(np.repeat(x[40:41], len(grid), axis=0) for x in rows[1:])
+                worst_integral = max(worst_integral,
+                                     abs(float(np.exp(rule.log_density(model, theta, (grid, *one))).sum() * 0.01) - 1))
+            if execution == "minimum" and not lapse:
+                for s, fold in ((0, 0), (17, 3)):
+                    rows = model.rows(s, np.arange(n_blocks)[np.arange(n_blocks) % engine.N_FOLDS != fold], trials)
+                    fitted, train = rule.fit(model, rows)
+                    own = reference.rule_log_density(*rows, rule.report(model, fitted), execution, lapse).sum()
+                    worst_fit = max(worst_fit, abs(float(own) - train))
+    print(f"17. rule models: fast log densities differ from the reference by at most {worst_density:.1e}; "
+          f"gradients from finite differences by {worst_gradient:.1e} (relative); the density's integral over the "
+          f"circle from 1 by {worst_integral:.1e}; a fit's training log likelihood recomputed in the reference "
+          f"is off by {worst_fit:.1e}")
+    ok &= worst_density < 1e-8 and worst_gradient < 1e-5 and worst_integral < 1e-6 and worst_fit < 1e-6
 
     print("PASS" if ok else "FAIL")
     sys.exit(0 if ok else 1)

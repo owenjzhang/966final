@@ -1,0 +1,15 @@
+n seqs with >=3 viewers 85
+io_score              568.059
+crowd_score           512.529
+indiv_mean            448.631
+indiv_rms_to_io        16.971
+crowd_rms_to_io         9.239
+io_rms_to_hmean        21.368
+indiv_wagree_io         0.641
+crowd_wagree_io         0.726
+frac_large_corr_io      0.587
+dtype: float64
+IO vs crowd score TtestResult(statistic=np.float64(8.413103944028105), pvalue=np.float64(9.000667954998202e-13), df=np.int64(84))
+corr over seqs: IO score vs indiv mean score r=0.64; vs crowd score r=0.72
+frac seqs where crowd beats IO: 0.18
+IO overall mean score over the 100 seqs: 573.0; mean over the 450 blocks: 569.0

@@ -1,0 +1,168 @@
+\input{preamble}
+\fancyhead[R]{\footnotesize\color{ink2}\sffamily Random-walk experiment: data overview, short version}
+\titlespacing*{\section}{0pt}{10pt}{3pt}
+\setlength{\textfloatsep}{8pt plus 2pt}\setlength{\floatsep}{6pt plus 2pt}\setlength{\intextsep}{6pt plus 2pt}
+\captionsetup{font=footnotesize}
+\newcommand{\full}[1]{{\color{ink2}\small[full report \S#1]}}
+\begin{document}
+\thispagestyle{fancy}
+{\sffamily\bfseries\LARGE The random-walk experiment: the data in nine pages\par}
+\vspace{3pt}
+{\small\color{ink2} Experiment 2 of Foucault, Weber \& Hunt (2026). Short companion to the full data overview; bracketed numbers point to its sections. Every number was computed from the public data and independently re-derived. \hfill 22 November 2026\par}
+\vspace{2pt}\hrule\vspace{6pt}
+
+\section{What you have}
+
+On each trial a participant places a \emph{paddle} on a ring and picks its width, small ($60\deg$) or large ($120\deg$), to catch the next \emph{beam}. A catch pays $+10$ (small) or $+5$ (large); a miss costs 10; each 100-trial block starts with 110 points. The beam is drawn from a wrapped Normal around a hidden mean that random-walks with step SD $15\deg$. Its SD is hidden too and switches between $10\deg$ (low-variance regime) and $30\deg$ (high-variance regime) about five times per block. Paddle location reads out the estimated mean; paddle width reads out the estimated variance. Thirty participants did 15 blocks each: 45{,}000 trials, self-paced at about 1.5 s per trial, with no per-trial timing in the public files.
+
+\textbf{Conventions.} Indices are 0-based as in the data (participants \sub{0}--\sub{29}, blocks 0--14, trials 0--99). The paddle on trial $t$ is set \emph{before} beam $t$. Prediction error $\pe_t$ = beam $-$ paddle centre; tracking error = paddle centre $-$ hidden mean; update = paddle move made after beam $t$; learning rate (LR) = slope of update on $\pe$ through the origin. All differences are circular. Statistics are mean $\pm$ s.e.m.\ over the 30 participants unless marked pooled.
+
+\textbf{The files can be trusted.} All trials are present, and the rule ``hit if $|\pe| \le$ half the paddle width'' reproduces all 450 block scores exactly; no trial is a borderline call. Beam $t$ is centred on \code{hmean[t]} with SD \code{hsd[t]}, so no index shift is needed. Three encodings need care: \code{betwid} is stored as 59.999\ldots/119.999\ldots; \code{score} includes the 110-point bank (337 points per block are earned); and \code{betloc} is a running angle in $(-360\deg, 360\deg)$ that restarts at 0 in each block, so it must be wrapped and never differenced raw (raw differences are off by $360\deg$ on 236 of 44{,}550 steps). \full{1, 10}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lr@{\hspace{2.2em}}lr@{}}\toprule
+beams caught & $77.1 \pm 1.4\%$ & learning rate, low / high regime & 0.54 / 0.56 \\
+large paddle chosen & $46.5 \pm 4.8\%$ & updates that are exactly zero & 30\% (0.3--70\%) \\
+score per block, incl.\ bank & $446.8 \pm 11.2$ & RMS tracking error, low / high & $23.7\deg$ / $30.6\deg$ \\
+\quad range over participants & 282--541 & P(large), low / high regime & 0.39 / 0.54 \\
+distinct stimulus sequences & 100 (reused) & keyboard / mouse users & 15 / 15 \\ \bottomrule
+\end{tabular}
+\end{table}
+\vspace{-4pt}
+The first three rows on the left reproduce the paper's summary exactly. Tracking error excludes the first ten trials of each block.
+
+\section{One block, read closely}
+
+\fig[width=0.97\linewidth]{sec13_gallery/figs/anatomy_block.pdf}{fig:anat}{\textbf{One block (\sub{17}, block 2, score 455).} Violet line: hidden mean. Grey dots: beams; red rings: misses. Orange bars: the paddle (centre $\pm$ half-width), so long bars are the large paddle. Top strips: chosen width (green small, magenta large) and true regime (blue low, orange high). Angles are unwrapped around the mean so the trace does not jump at $0/360\deg$.}
+
+Figure~\ref{fig:anat} shows what the later statistics describe. (1)~The trial-0 paddle has nothing to do with the beams: the paddle starts every block at $0\deg$, and in 130 of 450 blocks it is confirmed there untouched. Trial 0 is not a prediction; start any likelihood at trial 1. The mean is found within about two trials. (2)~In a low-variance stretch the small paddle follows the mean closely. (3)~After the regime switches to high variance, the large paddle appears several trials later. (4)~After a miss the paddle moves most of the way to the beam. (5)~After a sizeable error the paddle sometimes does not move at all. The full report has about forty more blocks chosen by rule, including the best and worst block and the same sequence played by different people. \full{2}
+
+\section{The scoreboard, and what was achievable}
+
+Table~\ref{tab:ladder} places participants among reference agents run on the same sequences. Participants score what a paddle parked on the last beam scores. An ideal Bayesian observer (exact filtering over the mean and the regime, choosing location and width to maximise expected points) earns about 120 points more. Participants collect $73.5 \pm 2.5\%$ of its earned points (range 35--92\%), and all 30 are below it. \full{5}
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Yardsticks.} Points per block including the 110-point bank. Agents are run on the 100 stimulus sequences; participants are scored on their own 450 blocks, on which the ideal observer earns 569. ``Oracle width'' means small in low variance, large in high variance.}\label{tab:ladder}
+\begin{tabular}{@{}lrr@{\hspace{2em}}lrr@{}}\toprule
+agent & score & hit rate & agent & score & hit rate \\ \midrule
+oracle: true mean, oracle width & 830 & 0.98 & last beam, always large & 459 & 0.90 \\
+Kalman filter told the regime, oracle width & 625 & 0.86 & last beam, always small & 451 & 0.67 \\
+\textbf{ideal observer} & \textbf{573} & 0.84 & \textbf{participants} & \textbf{447} & 0.77 \\
+delta rule $\alpha = 0.6$, always small & 521 & 0.71 & paddle left at $0\deg$, large & $-381$ & 0.34 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Where the points go.} Between 60\% and 80\% of the gap to the ideal observer is paddle location and the rest width choice, depending on how the two are separated (74 vs 48 points per block if each participant is first given the best width for their own paddle locations; about 91 vs 31 averaging over orders). Low-variance trials earn about four fifths of the points: 5.2 points per trial against 1.5 in high variance. The worst cell is the small paddle in high variance (22\% of trials): it catches 52\% of beams, which is break-even. Keeping each participant's own paddle locations, \emph{always choosing the large paddle would have scored 460}, no worse than the widths they chose (447), and a rule that knew the regime would have scored 495. As chosen, the width decision adds almost nothing. \full{4, 5}
+
+\textbf{Tracking error dominates.} After the first ten trials of a block, RMS tracking error is $23.7\deg$ / $30.6\deg$ (low / high), about 1.3 times the ideal observer's $18.7\deg$ / $23.7\deg$. In low variance, tracking error is about 85\% of the variance of the prediction error; the star contributes little. Across participants, score follows RMS tracking error closely ($r = -0.87$). Learning over the session is slight ($+2.8$ points per block); block 0 is a warm-up, about 55 points worse and much slower (2.2 vs 1.5 s per trial). \full{4, 12}
+
+\section{Same stimulus, different people}
+
+The most useful structural fact is not in the paper: \textbf{only 100 distinct stimulus sequences exist}. Each participant got a random 15 of them, so each sequence was played by 1--10 people (mean 4.5) as an exact replay. Figure~\ref{fig:overlay} shows what that makes visible. \full{1, 11}
+
+\fig[width=0.97\linewidth]{report/synth/overlay_seq7.pdf}{fig:overlay}{\textbf{Nine participants on the identical sequence.} Top: hidden mean, beams, and each participant's paddle centre from trial 1 on (thin lines); shading marks the high-variance regime. Bottom: each participant's width on every trial (green small, magenta large), rows sorted by share of large; dashed lines mark regime switches. Block scores on this sequence range from 375 to 640.}
+
+\begin{itemize}
+\item \textbf{Location is stimulus-locked; width is personal.} On the same sequence two participants' paddles sit a median $12\deg$ apart and their tracking errors correlate at $r = 0.65$ trial by trial (updates: 0.51). Their widths agree on 54\% of trials, against 50\% expected from base rates. Of the trial-level variance in width, roughly a quarter is the participant's overall bias, a sixth is drift between blocks, under a tenth is locked to the stimulus, and half is idiosyncratic.
+\item \textbf{The sequence matters more than the person for a block's score.} Sequence explains 35\% of block-score variance, participant 26\%. Difficulty is mostly the share of high-variance trials, which runs from 17\% to 74\% across sequences. Simulate models on the sequences each participant saw, and compare scores as a fraction of the ideal observer's on those sequences.
+\item \textbf{Noise ceilings.} A single prediction that depends only on the stimulus can explain at most about 0.4 of the variance of trial-wise updates (about 0.5 if each participant's updates may be rescaled by their own gain). The ideal observer is already at that ceiling. To do better a model needs participant-specific parameters and the participant's own history.
+\item \textbf{Standard errors over participants are too small for anything driven by the stimulus}, because participants share sequences.
+\end{itemize}
+
+\section{How the paddle moves}
+
+\fig[width=0.97\linewidth]{sec06_location/figs/f2_update_vs_pe.pdf}{fig:upd}{\textbf{Update against prediction error.} (a, b) Pooled density of the update after trial $t$ against $\pe_t$, by regime; black: mean update per $\pe$ bin over participants; aqua: Kalman gain for a known regime; dashed: identity. The dark horizontal band is the no-move trials. (c) Learning rate against $|\pe|$, here computed as $\sum$ update$\cdot$sign($\pe$) / $\sum |\pe|$ within each bin, for all trials (solid) and moved trials only (dotted).}
+
+\textbf{A plain delta rule that ignores the regime.} The mean update is linear in the error with slope about 0.55 (Figure~\ref{fig:upd}). The slope is the same in both regimes: $0.54 \pm 0.03$ (low) and $0.56 \pm 0.02$ (high), and only 15 of 30 participants have a lower slope in high variance. A Kalman filter told the regime would use 0.75 and 0.39. Weights on earlier beams decay exponentially at the same rate ($\alpha = 0.545$) in both regimes, there is no momentum, and the learning rate does not change around regime switches. \full{6}
+
+\fig[width=0.97\linewidth]{sec06_location/figs/f1_moves.pdf}{fig:moves}{\textbf{No-move trials.} (a) Share of updates under $1.5\deg$ per participant, by device; dots: exactly zero. (b) Probability of moving against $|\pe|$ by regime; thin lines are participants. (c) Size of the moves that are made, by device.}
+
+\textbf{A third of updates are zero.} 30.2\% of updates (pooled) are exactly zero, from 0.3\% to 70\% by participant (Figure~\ref{fig:moves}). The probability of moving rises smoothly with the error and passes 50\% at about $10\deg$ for the median participant. This is why the learning rate looks lower for small errors (Figure~\ref{fig:upd}c): it is an error-size dead zone, not a response to reward. At the paddle edge there is no jump: a miss rather than a hit at the same error size changes neither the next update nor the next width detectably (any pure outcome effect on the learning rate is below about 0.05). \full{6, 8}
+
+\fig[width=0.97\linewidth]{sec06_location/figs/f4_ratio_mixture.pdf}{fig:ratio}{\textbf{What single updates look like.} (a) Pooled distribution of the single-trial ratio update/$\pe$ for $|\pe| > 10\deg$, by regime. (b) Per participant (sorted by learning rate, black line): share of such trials that are no move, away from the beam, a tiny, partial or roughly full step, or an overshoot.}
+
+\textbf{Moves are partial steps, not jumps.} When participants move, the step size has a single broad peak near half the error (Figure~\ref{fig:ratio}a). Only 2 of 30 participants most often move all the way to the beam. Differences between people in the slope-based learning rate come mostly from step size ($\rho = 0.90$) and little from how often they move ($\rho = 0.23$); estimators that weight small errors more depend more on move frequency. So the right response model is ``move or not'' followed by a noisy partial step, not a mixture of 0 and 1.
+
+\textbf{A skipped update is lost.} If the paddle stayed put while a hidden belief kept updating, the next move would catch up on the skipped beam. It does not: after a no-move trial the skipped beam gets weight $0.02 \pm 0.01$ in the next move, against 0.23 for a simulated model with a continuously updating belief. The paddle position behaves as the belief; at most about a fifth of no-move trials could hide an updated one. \full{6}
+
+\textbf{The estimator matters.} The same data give a mean learning rate anywhere from 0.43 (median of single-trial ratios) to 0.62 (slope on moved trials only). Compare model and data through one estimator.
+
+\section{How the width is chosen}
+
+\fig[width=0.97\linewidth]{sec07_width/figs/width_base_rates.pdf}{fig:wbase}{\textbf{Width and the regime.} (a) P(large) in low vs high variance per participant. (b) Within-block width switches per block, sorted; dashed: regime switches per block. (c) Sensitivity, P(large $|$ high) $-$ P(large $|$ low), against switch rate.}
+
+\textbf{Two kinds of participant.} Switch rate is bimodal with nobody in between (Figure~\ref{fig:wbase}b). Twelve \emph{rare switchers} change width at most 2.3 times per block; their width is unrelated to the regime (sensitivity $0.02 \pm 0.02$). Five of them use the small paddle on over 90\% of trials and rank in the bottom ten by score; two use the large one almost always. Three participants (\sub{10}, \sub{13}, \sub{15}) switch from small to large wholesale at one block boundary. Eighteen \emph{regular switchers} change width 6--29 times per block and do follow the regime (sensitivity $0.23 \pm 0.01$). Even for them width is a weak classifier of the regime: it matches the normative choice on 62\% of trials (58\% over everyone), and P(large) settles near 0.7 in high variance and stays above 0.3 in long low-variance runs. \full{7, 9}
+
+\fig[width=0.97\linewidth]{sec07_width/figs/width_eventlocked.pdf}{fig:wevt}{\textbf{Width around regime switches.} (a, b) P(large) against beams seen since a switch to high (a) or to low (b) variance, for regular (black) and rare (grey) switchers; thin lines are individual regular switchers. (c) Regular switchers' P(large) against time since the current regime began. (d) Per-participant half-time for increases vs decreases.}
+
+\textbf{What moves it.} Width reacts to the size of the last one or two prediction errors and is otherwise very sticky. With the small paddle, P(large next) rises smoothly from 0.03 for errors under $10\deg$ to about 0.75 beyond $60\deg$. In a per-participant logistic regression (regular switchers, $n = 18$) the last error weighs 2.1 logits per $30\deg$, the one before 0.6, and earlier ones nothing; the current width itself weighs a median 4.8 logits. Increases in variance are picked up faster than decreases (half-times 2.7 and 3.8 beams; Figure~\ref{fig:wevt}d), as they should be: one outlying beam is diagnostic, one central beam is not. Width follows the error the participant sees, including error caused by their own mistracking, and not the hidden noise. There is no group-level trend in width behaviour across the 15 blocks. \full{7}
+
+\textbf{How fast could anyone be?} The stimulus limits this. Within a regime, a single beam-to-beam change separates low from high variance with AUC 0.73 and five changes with 0.93, but a classifier using the last five changes before each choice is right only 72\% of the time, and is below chance for the first three trials after a switch. The fair yardstick is the ideal observer (next section). The switches are not memoryless: runs last 5--40 trials (no switch before age 5, hazard 1/16 from 5 to 39, forced switch at 40). An ideal observer told this rule scores no better than one assuming a flat hazard, so it can be ignored in models. \full{3, 5}
+
+\section{Location and width share one uncertainty state}
+
+Run the ideal observer's responses through the same estimators as the participants' (Figure~\ref{fig:io}, Table~\ref{tab:io}; these use trials 3--99, which is why the participants' learning rates read 0.53 / 0.55 here and 0.54 / 0.56 over all trials) and three things become clear. \full{14}
+
+\fig[width=0.97\linewidth]{report/synth/io_vs_human_lr.pdf}{fig:io}{\textbf{Learning rate, participants vs ideal observer, same estimator and sequences.} Slope of update on $\pe$ within $|\pe|$ bins by true regime, for participants (a) and the ideal observer (b); trials 3--99, mean $\pm$ s.e.m.\ over participants. Dotted lines: paddle half-widths. (c) The slope by true regime and chosen paddle.}
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Participants vs the ideal observer on identical statistics} (each participant's own 15 sequences; trials 3--99 for learning rates, tracking error and autocorrelation).}\label{tab:io}
+\footnotesize\begin{tabular}{@{}lrr@{\hspace{1.5em}}lrr@{}}\toprule
+ & people & ideal & & people & ideal \\ \midrule
+P(large $|$ low) & 0.39 & 0.25 & LR, low regime & 0.53 & 0.60 \\
+P(large $|$ high) & 0.54 & 0.70 & LR, high regime & 0.55 & 0.44 \\
+width sensitivity & 0.15 & 0.45 & LR, high $-$ low & $+0.02$ & $-0.16$ \\
+width switches per block & 9.0 & 12.7 & LR, large $-$ small paddle & $-0.13$ & $-0.13$ \\
+RMS tracking error, low / high & $24\deg$ / $31\deg$ & $19\deg$ / $24\deg$ & lag-1 PE autocorr., low / high & $+.30$ / $-.08$ & $+.18$ / $-.07$ \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+\item \textbf{The fair normative learning rates are 0.60 and 0.44, not 0.75 and 0.39.} The ideal observer has to infer the regime and hedges. Participants show no regime difference overall. At matched error size they update slightly less in high variance (by about 0.05), a third of the ideal observer's 0.13; the average hides this because errors are larger in high variance and the human learning rate rises with error size.
+\item \textbf{Dependence on error size has the opposite sign.} The ideal observer discounts large errors (they suggest high variance). Participants' learning rate rises with the error, mostly because small errors often produce no move.
+\item \textbf{The coupling between the two responses matches the ideal observer's.} With the large paddle chosen, participants update 0.13 less per unit error (27 of 30 participants), and so does the ideal observer ($-0.16$ for both when regime and error size are matched). The chosen width predicts a participant's learning rate better than the true regime does. The natural reading: the location update does depend on \emph{believed} variance, and what is weak is the link between believed variance and the true regime. The missing regime effect on the learning rate and the weak regime effect on width are then one deficit, not two. This is a correlation between two responses, so other readings (for example, less careful placement when the forgiving large paddle is up) are not excluded; but the ideal observer's inferred probability of high variance also predicts participants' width better than the true regime does (AUC 0.73 vs 0.59).
+\end{itemize}
+
+Prediction errors are autocorrelated ($+0.30$ at lag 1 in low variance, $-0.08$ in high), which is the signature of one regime-blind learning rate: too low for low variance, slightly too high for high variance. Across participants the autocorrelation tracks their learning rate almost perfectly ($\rho = -0.92$), and the ideal observer shows a milder version. \full{8}
+
+\textbf{What is not there.} No jump in behaviour between hit and miss at the same error size (regression discontinuity at the paddle edge). No momentum: the previous error carries 3--6\% of the current error's weight, which is slight extra averaging, not extrapolation. No carry-over between blocks. No clockwise bias, no attraction to cardinal angles. \textbf{Small but real:} no-move trials cluster over about five trials beyond what error size explains; a third of the moves made after errors under $5\deg$ go the wrong way; 13\% of updates after errors above $60\deg$ overshoot the beam. Response noise is not a constant-SD Gaussian around gain $\times$ error. \full{8}
+
+\section{People differ, stably}
+
+\fig[width=0.97\linewidth]{sec09_individuals/figs/score_predictors.pdf}{fig:indiv}{\textbf{What separates high from low scorers.} (a) Score against tracking-error SD. (b) Tracking-error SD against update noise (residual SD of updates around the participant's own linear rule). (c) Score against learning rate. Violet: keyboard users; yellow: mouse users; marker shape: width policy.}
+
+Nearly every per-participant measure has split-half reliability above 0.86 (odd vs even blocks): hit rate, P(large), no-move share, learning rate, tracking error. Not reliable are the low-vs-high-regime learning-rate difference (reliability 0.36, mean about 0), the score trend across blocks and block-to-block score variability. Score follows tracking precision ($\rho = -0.81$ with tracking-error SD over all trials; the $-0.87$ above is the same relation with RMS error after trial 10), which follows the scatter of a participant's updates around their own rule ($\rho = 0.92$); within the observed range (0.38--0.81) the learning rate is unrelated to score (Figure~\ref{fig:indiv}). Update style varies continuously with no evidence of clusters; only width policy has discrete modes. \full{9}
+
+\begin{table}[H]\centering\footnotesize
+\caption{\textbf{The 30 participants, sorted by score.} dev.: keyboard (K) or mouse (M). P(large) in the low / high regime. LR: slope of update on $\pe$. stay: \% of updates that are exactly zero. track: tracking-error SD in degrees over all trials, including the blind trial 0, so it runs higher than the RMS values in the text. More columns in the full report.}\label{tab:people}
+\input{synth/participants_table}
+\end{table}
+
+\textbf{Input device.} Half the participants used the keyboard (every move a multiple of $1.5\deg$) and half a mouse or touchpad; the split is unambiguous from the data. Keyboard users almost never make small corrections (6\% of their moves are under $6\deg$, against 20\% for mouse users), track slightly more tightly ($21.0\deg$ vs $23.1\deg$ mean absolute tracking error), are faster, and score somewhat more (468 vs 425). At matched error size the two groups update alike, and device was self-chosen, so treat it as a covariate, not a cause. To compare no-move rates across devices use $|$update$| < 1.5\deg$. \full{10}
+
+\section{Anomalies and exclusions}
+
+Nobody is near chance: participants score 282--541, and a paddle left at $0\deg$ would score about $-380$. After the first trials of a block, the paddle is more than $90\deg$ from the mean on 247 trials (0.55\%), which a Kalman tracker never is. They are concentrated: six participants produce 61\% of the trials in such episodes, and 77\% of the trials come from mouse users, mostly one-trial excursions that return on the next trial. \sub{21} moved the paddle the wrong way on about 40\% of moves in blocks 0--2 (worst block in the data, $-70$ points) and \sub{14} has the most slips and three blocks with long pauses. Long runs without moving (up to 28 trials) are a strategy, not disengagement: the hit rate during them is 91\%. Blocks that look bad are mostly hard sequences. The recommendation is to keep all 30 participants, start the likelihood at trial 1, and add a uniform lapse component (0--5\% by participant). \full{13}
+
+\section{If you model this}
+
+\begin{keybox}[Build]
+\begin{itemize}
+\item \textbf{Location:} per-participant delta rule (learning rate 0.4--0.8), a move/no-move stage whose probability rises with $|\pe|$, and noisy partial steps. Treat a no-move as a lost update.
+\item \textbf{Width:} per-participant bias, strong persistence of the previous width, and a short-memory response to recent $|\pe|$. The ideal observer switches width about as often as the regular switchers do (12.7 vs a median 12 times per block); what a posterior readout gets wrong is the stickiness, the weak regime sensitivity, and the twelve rare switchers.
+\item \textbf{Couple them:} one believed-variance state should lower the learning rate and raise P(large) together. Feed it the participant's own prediction errors.
+\item \textbf{Leave out:} reward terms, momentum, the non-flat hazard.
+\item \textbf{Add:} a uniform lapse term; a device covariate; block 0 as warm-up; trial 0 excluded. Do not start from a flat prior that jumps onto the first beam: the first update of a block has a learning rate of 0.74, not 1, and regular switchers favour the large paddle on trials 0--2.
+\end{itemize}
+\end{keybox}
+\begin{modelbox}[Evaluate]
+\begin{itemize}
+\item Simulate on each participant's own sequences; report score as a fraction of the ideal observer's.
+\item Judge fits against the noise ceilings (about 0.4--0.5 of update variance for a stimulus-only model). A per-participant delta rule driven by the participant's own prediction errors reaches $R^2 = 0.62$ on updates, a realistic target.
+\item Use one learning-rate estimator for model and data; use Table~\ref{tab:io} as the target list.
+\item Fit per participant: pooled fits average over behaviours no individual shows.
+\end{itemize}
+\end{modelbox}
+
+\textbf{Open questions the data raise.} Why does believed variance follow the true regime so weakly, with a third of the ideal observer's width sensitivity and a third of its regime effect on the learning rate? What generates the scatter in updates that makes tracking error 1.3 times ideal, given that a single learning rate costs only about $1\deg$? And is the no-move behaviour a threshold on the error, a cost of moving, or a state that comes and goes?
+\end{document}

@@ -1,0 +1,29 @@
+After k consecutive misses (ending at t), |pe|<90: per-subject median gain / P(next large) (subjects with >=5 trials)
+  k=1: gain 0.561±0.027 (n=30), P(next large) 0.430±0.050, mean|pe| 53.0, frac hi 0.63, trials/subj 205
+  k=2: gain 0.594±0.024 (n=30), P(next large) 0.471±0.057, mean|pe| 55.5, frac hi 0.72, trials/subj 61
+  k=3+: gain 0.613±0.032 (n=28), P(next large) 0.453±0.059, mean|pe| 56.1, frac hi 0.78, trials/subj 35
+matched gain, >=2 misses minus 1 miss: 0.032 ± 0.015 (CI [0.003, 0.060]; median 0.029 [IQR -0.001, 0.084]; range -0.176..0.188; t=2.17, p=0.038; Wilcoxon p=0.025; 22/30 > 0)
+matched P(next large), >=2 misses minus 1 miss: 0.018 ± 0.019 (CI [-0.018, 0.057]; median -0.007 [IQR -0.046, 0.058]; range -0.191..0.294; t=0.93, p=0.36; Wilcoxon p=0.7; 14/30 > 0)
+[human] after miss (|pe| 15..90): P(gain in [0.9,1.1]) 0.083±0.009, P(gain>=0.9) 0.159±0.024, median gain 0.580±0.025; max subj onto 0.194
+[human] after hit (|pe| 15..90): P(gain in [0.9,1.1]) 0.063±0.007, P(gain>=0.9) 0.137±0.020, median gain 0.370±0.044; max subj onto 0.161
+[delta] after miss (|pe| 15..90): P(gain in [0.9,1.1]) 0.059±0.013, P(gain>=0.9) 0.090±0.021, median gain 0.542±0.026; max subj onto 0.250
+[delta] after hit (|pe| 15..90): P(gain in [0.9,1.1]) 0.070±0.008, P(gain>=0.9) 0.150±0.022, median gain 0.435±0.045; max subj onto 0.164
+human - delta null, P(onto) after miss: 0.023 ± 0.008 (CI [0.007, 0.039]; median 0.030 [IQR 0.006, 0.050]; range -0.113..0.122; t=2.79, p=0.0093; Wilcoxon p=0.0037; 24/30 > 0)
+per-subject P(onto | miss) sorted: 0.00 0.01 0.02 0.02 0.03 0.03 0.04 0.04 0.05 0.05 0.05 0.05 0.07 0.08 0.08 0.08 0.08 0.09 0.09 0.09 0.11 0.11 0.11 0.13 0.13 0.15 0.15 0.16 0.17 0.19
+[human] no-move residual per doubling of hit streak: -0.001 ± 0.005 (CI [-0.011, 0.009]; median -0.003 [IQR -0.013, 0.014]; range -0.075..0.088; t=-0.24, p=0.81; Wilcoxon p=0.63; 12/30 > 0)
+[delta] no-move residual per doubling of hit streak: 0.001 ± 0.001 (CI [-0.000, 0.003]; median 0.000 [IQR 0.000, 0.002]; range -0.008..0.017; t=1.26, p=0.22; Wilcoxon p=0.33; 11/30 > 0)
+      nomove    res        n
+sb                          
+1      0.524  0.007  101.567
+16+    0.489 -0.001   45.250
+2-3    0.515 -0.002  140.700
+4-7    0.520  0.007  152.500
+8-15   0.508 -0.005  104.767
+P(next large) residual (vs subject x regime mean) by hit streak:
+       mean    sem
+sb                
+1    -0.004  0.024
+2-3  -0.019  0.011
+4-7  -0.025  0.008
+8-15  0.011  0.019
+16+   0.067  0.049

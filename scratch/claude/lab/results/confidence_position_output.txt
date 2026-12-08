@@ -1,0 +1,25 @@
+P1_power_by_z [position]                         8  3.4282 ± 0.1083 | vs paper: -0.0572 ± 0.0076 (28/2, p=0.000) | vs position_refit: -0.0012 ± 0.0010 (13/17, p=0.626)
+    68 s; training gain per fold 6.47 nats; wide-belief share mean 0.391, max 1.000, folds over 5%: 66
+    log_noise_sd     median +3.254 (+2.572 to +4.082); participants below/above 0: 0/30; SD across a participant's folds 0.346, between participants 0.683; folds at bounds 0/36
+    power_level      median -0.345 (-0.671 to +1.234); participants below/above 0: 18/12; SD across a participant's folds 0.638, between participants 0.934; folds at bounds 0/26
+    power_slope      median +0.334 (-0.579 to +0.717); participants below/above 0: 12/18; SD across a participant's folds 0.260, between participants 0.829; folds at bounds 8/12
+P3_power_by_log_density [position]               8  3.4283 ± 0.1083 | vs paper: -0.0570 ± 0.0076 (29/1, p=0.000) | vs position_refit: -0.0011 ± 0.0010 (16/14, p=0.465)
+    65 s; training gain per fold 5.96 nats; wide-belief share mean 0.134, max 1.000, folds over 5%: 27
+    log_noise_sd     median +2.846 (+2.472 to +3.405); participants below/above 0: 0/30; SD across a participant's folds 0.265, between participants 0.547; folds at bounds 0/13
+    power_level      median -0.042 (-0.650 to +1.131); participants below/above 0: 17/13; SD across a participant's folds 0.538, between participants 0.924; folds at bounds 1/26
+    power_slope      median +0.241 (-0.288 to +0.529); participants below/above 0: 13/17; SD across a participant's folds 0.278, between participants 0.682; folds at bounds 5/12
+E1_evidence_by_z [position]                      7  3.4206 ± 0.1098 | vs paper: -0.0648 ± 0.0088 (29/1, p=0.000) | vs position_refit: -0.0088 ± 0.0031 (20/10, p=0.006)
+    18 s; training gain per fold 14.27 nats; wide-belief share mean 0.000, max 0.003, folds over 5%: 0
+    log_noise_sd     median +2.932 (+2.648 to +3.201); participants below/above 0: 0/30; SD across a participant's folds 0.059, between participants 0.487; folds at bounds 0/0
+    evidence_slope   median +0.146 (-0.023 to +0.370); participants below/above 0: 8/22; SD across a participant's folds 0.072, between participants 0.333; folds at bounds 0/0
+E2_evidence_by_log_density [position]            7  3.4206 ± 0.1098 | vs paper: -0.0648 ± 0.0087 (29/1, p=0.000) | vs position_refit: -0.0088 ± 0.0030 (21/9, p=0.003)
+    20 s; training gain per fold 14.78 nats; wide-belief share mean 0.000, max 0.000, folds over 5%: 0
+    log_noise_sd     median +2.905 (+2.621 to +3.139); participants below/above 0: 0/30; SD across a participant's folds 0.061, between participants 0.471; folds at bounds 0/0
+    evidence_slope   median +0.059 (-0.009 to +0.202); participants below/above 0: 9/21; SD across a participant's folds 0.042, between participants 0.167; folds at bounds 0/0
+PE_both [position]                               9  3.4196 ± 0.1102 | vs paper: -0.0658 ± 0.0092 (29/1, p=0.000) | vs position_refit: -0.0098 ± 0.0035 (19/11, p=0.006)
+    116 s; training gain per fold 20.63 nats; wide-belief share mean 0.363, max 1.000, folds over 5%: 65
+    log_noise_sd     median +3.169 (+2.777 to +4.068); participants below/above 0: 0/30; SD across a participant's folds 0.210, between participants 0.680; folds at bounds 0/37
+    power_level      median -0.137 (-0.616 to +1.118); participants below/above 0: 18/12; SD across a participant's folds 0.522, between participants 0.903; folds at bounds 0/23
+    power_slope      median +0.371 (-0.560 to +0.827); participants below/above 0: 11/19; SD across a participant's folds 0.327, between participants 0.798; folds at bounds 10/7
+    evidence_slope   median +0.212 (-0.046 to +0.643); participants below/above 0: 9/21; SD across a participant's folds 0.151, between participants 0.472; folds at bounds 0/1
+python3 -m lab.ideas.confidence_models position P1_power_by_z    PE_both  561.69s user 1.02s system 195% cpu 4:48.07 total

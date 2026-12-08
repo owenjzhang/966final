@@ -1,0 +1,70 @@
+\section{Where everything is}\label{sec:app}
+
+Everything behind this document lives in \code{966/final/scratch/claude/}. Nothing there depends on the other project folders.
+
+\subsection*{The tidy tables}
+
+\code{shared/build\_data.py} reads the raw JSON files of \code{data/random-walk-env/} and writes \code{shared/rw\_trials.csv} (45{,}000 rows, one per trial), \code{shared/rw\_blocks.csv} (450 rows) and \code{shared/rw\_events.json} (the session event logs). Block scores recomputed from the trial table match the stored scores exactly. To load them:
+
+\begin{quote}\small\ttfamily
+import sys; sys.path.insert(0, '<...>/966/final/scratch/claude/shared')\\
+from common import *\\
+T, B = load() \qquad \# trial table, block table\\
+ev = load\_events() \quad \# dict: participant id -> event lists
+\end{quote}
+
+\code{common.py} also provides \code{cdiff(a, b)} (signed circular difference $a-b$ in $[-180, 180)$), \code{sem}, \code{boot\_ci}, and the plotting style and colours used in every figure.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Columns of the trial table} \code{rw\_trials.csv}. Derived columns use circular differences throughout.}\label{tab:app-cols}
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+column & meaning \\ \midrule
+\code{sub\_id}, \code{sub} & pseudonymous participant ID; index 0--29 in the order of \code{subjects.csv} (\sub{0}--\sub{29} in the text) \\
+\code{block}, \code{trial}, \code{gtrial} & block 0--14, trial 0--99, and $100\times$block $+$ trial \\
+\code{seq} & sequence ID 0--99, numbered by first appearance; identical beams, means and SDs for every participant who saw it \\
+\code{obs}, \code{hmean}, \code{hsd}, \code{hi} & beam angle, hidden mean, hidden SD (10 or 30), and \code{hi} = 1 in the high-variance regime \\
+\code{betloc\_raw} & paddle centre as stored: a running angle in $(-360, 360)$ that restarts at 0 in each block (Section~\ref{sec:s10}) \\
+\code{betloc} & paddle centre wrapped to $[0, 360)$ \\
+\code{betwid}, \code{large} & paddle width 60 or 120 (rounded from the stored 59.999\ldots/119.999\ldots); \code{large} = 1 for 120 \\
+\code{pe} & prediction error, \code{cdiff(obs, betloc)} \\
+\code{err\_mean} & tracking error, \code{cdiff(betloc, hmean)} \\
+\code{noise} & \code{cdiff(obs, hmean)} \\
+\code{hit}, \code{points} & 1 if $|$\code{pe}$| \le$ \code{betwid}/2; $+10$ / $+5$ / $-10$ \\
+\code{upd\_c} & update made after this trial's beam: shortest circular path from this trial's paddle to the next; missing on trial 99 \\
+\code{upd} & the same from raw stored values; off by $\pm 360$ on 236 rows, so do not use it for analysis \\
+\code{next\_large}, \code{prev\_large}, \code{prev\_hit}, \code{prev\_pe} & within-block shifts of the corresponding columns; missing at block edges \\
+\code{d\_hmean} & random-walk step into this trial, \code{cdiff(hmean[t], hmean[t-1])} \\
+\code{hsd\_switch} & 1 if the regime differs from the previous trial's \\
+\code{on\_grid} & 1 if \code{betloc\_raw} is a multiple of $1.5\deg$; classify device from updates, not positions (Section~\ref{sec:s10}) \\ \bottomrule
+\end{tabularx}
+\end{table}
+
+The block table has \code{sub\_id}, \code{sub}, \code{block}, \code{seq}, \code{score}, \code{pounds}, \code{totalScore}, \code{totalPounds}.
+
+\subsection*{Section folders}
+
+Each section has a folder with its scripts (all results regenerate in seconds to a few minutes), figures (\code{figs/}, as PDF and PNG) and tables (\code{tables/}, CSV). The folder numbers reflect the order in which the analyses were set up, not the order of the sections in this document.
+
+\begin{table}[H]\centering\small
+\begin{tabularx}{\linewidth}{@{}llX@{}}\toprule
+section & folder & tables worth knowing about \\ \midrule
+\ref{sec:s01} dataset & \code{sec01\_anatomy} & \code{sequences.csv}, \code{assignment\_matrix.csv} (which participant saw which sequence) \\
+\ref{sec:s13} gallery & \code{sec13\_gallery} & selection rules for every example block and episode \\
+\ref{sec:s03} stimulus & \code{sec03\_stimulus} & per-sequence statistics \\
+\ref{sec:s05} performance & \code{sec05\_performance} & outcome table, counterfactual width rules, block trends \\
+\ref{sec:s04} yardsticks & \code{sec04\_benchmarks} & \code{ideal\_observer\_by\_seq.csv}: the ideal observer's paddle, width, P(high) and predictive SD on every trial of every sequence \\
+\ref{sec:s06} location & \code{sec06\_location} & per-participant learning rates under each estimator \\
+\ref{sec:s07} width & \code{sec07\_width} & \code{per\_participant\_width.csv}, event-locked curves \\
+\ref{sec:s08} sequential & \code{sec08\_sequential} & one text file per tested effect; parameters of the null agents \\
+\ref{sec:s09} individuals & \code{sec09\_individuals} & \code{participant\_metrics.csv}: about 40 metrics per participant \\
+\ref{sec:s10} device & \code{sec10\_motor} & \code{participants\_device.csv} \\
+\ref{sec:s11} shared sequences & \code{sec11\_shared} & agreement, ceilings, sequence difficulty \\
+\ref{sec:s02} session & \code{sec02\_session} & per-participant timelines, quiz attempts, block durations \\
+\ref{sec:s12} anomalies & \code{sec12\_anomalies} & \code{flagged\_trials.csv}, \code{flagged\_episodes.csv}, \code{flagged\_blocks.csv} with reasons \\
+\ref{sec:syn} synthesis & \code{report/synth} & \code{io\_vs\_human.csv} \\ \bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection*{How the numbers were checked}
+
+Each section was written by a separate analysis pass and then handed to an independent checker that re-derived its numbers with its own code from the tidy tables or the raw files, without starting from the section's scripts. About 1{,}200 numbers were re-derived this way; the handful that did not match were corrected, and where two sections quoted the same quantity under different definitions the text now says which is which. The ideal observer was implemented twice, independently, and the two implementations agree on the probability of the high-variance regime to $2\times10^{-13}$ and on 99\% of width choices. The folders \code{verify\_A} to \code{verify\_H} hold the checkers' scripts.

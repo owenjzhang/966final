@@ -1,0 +1,162 @@
+\section{Individual differences: the 30 participants}\label{sec:s09}
+
+With only 30 participants it pays to know each of them. This section gives every participant one row of descriptive metrics. It then asks which differences are stable traits rather than noise, what separates high from low scorers, and whether participants fall into types. A modeller needs this to decide which parameters must be fitted per person, and which participants need special handling.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item Participants differ a lot, and the differences are stable traits. Mean block score ranges from 282 to 541 points (447 $\pm$ 11). Split-half reliability (odd vs even blocks, Spearman--Brown corrected) is $\ge 0.86$ for almost every metric. The exceptions are the low-minus-high-variance learning-rate difference (0.36), the score trend over blocks (0.43) and block-to-block score variability (0.56).
+  \item Score is predicted by tracking precision, not by learning rate. Tracking-error SD alone gives $\rho=-0.81$ with score. Tracking error in turn follows \emph{update noise} (scatter of updates around the participant's own linear rule, $\rho=0.92$). Within the observed range of learning rates (0.38--0.81) the learning rate is unrelated to score ($\rho=0.00$; with n = 30 the 95\% CI is about $\pm 0.36$).
+  \item Width use comes in discrete policies. Five participants are always-small (P(large) $<0.1$) and all five rank in the bottom ten. Keeping each participant's own paddle placements, a fixed large paddle would have beaten a fixed small one for 29 of 30 participants. Three participants switch policy wholesale mid-session (\sub{13}, \sub{10}, \sub{15}).
+  \item Stickiness is a large and very stable trait. After a hit, i.e.\ after a small error, P(no move) ranges from 0.01 to 0.91 across participants (reliability 1.00), against 0.04 after misses on average. This is an error-size dead zone, not a response to reward (Section~\ref{sec:s08}). It is unrelated to score ($\rho=-0.01$ for the overall no-move fraction).
+  \item A PCA finds three dimensions: imprecision/slowness, update size with width switching, and stickiness. There is no evidence of clusters in update style: clustering is no better than for a Gaussian cloud, although a 30-point test has little power. Only width use has categorical modes.
+  \item Styles persist from blocks 0--4 to 10--14 (across-participant $\rho$ 0.78--0.93 for stickiness, width switching and pace). On average participants get somewhat more precise and faster.
+\end{itemize}
+\end{keybox}
+
+\subsection{Per-participant metrics and their reliability}
+
+Table~\ref{tab:s09-defs} defines the metrics; all are computed per participant over all 15 blocks. ``Update rows'' are trials 0--98 of each block, which have a following paddle position (1{,}485 per participant). To test whether a metric measures a stable trait, I computed it separately on odd and even blocks, correlated the two halves across participants (Pearson $r$), and applied the Spearman--Brown correction $2r/(1+r)$. All reliabilities in this section are corrected values; uncorrected split-half $r$ as reported in Sections~\ref{sec:s05} and \ref{sec:s06} is lower (e.g.\ score 0.76 $\to$ 0.86 corrected). Each metric is computed from the pooled trials of each half, which matters for two of them. Width sensitivity computed as P(large $|$ high) $-$ P(large $|$ low) on the pooled trials of each half gives $r=0.81$ (corrected 0.90); averaging per-block sensitivities instead, as Section~\ref{sec:s05} does, gives $r=0.70$ (0.82). My learning-rate regime difference uses OLS slopes with an intercept ($r=0.22$, corrected 0.36); the through-origin slopes of Section~\ref{sec:s06} give $r=0.24$ (0.38). Nearly everything is very reliable (Figure~\ref{fig:s09-metric_distributions}). The spread is therefore real, and these quantities can be treated as per-person parameters.
+
+The learning rate here is the OLS slope with an intercept. Across participants it is identical to the through-origin slope used in Section~\ref{sec:s06} ($\rho=1.00$; 0.54 $\pm$ 0.03 low vs 0.56 $\pm$ 0.02 high). The no-move fraction pools to 30.3\% of updates with $|$update$|<0.01\deg$ (30.2\% exactly zero, Section~\ref{sec:s06}).
+
+The important negative result concerns regimes. Individual differences in how much the learning rate changes between the low- and high-variance regimes cannot be resolved (corrected reliability 0.36, 95\% CI $-0.31$ to 0.72). The group shows no change either (15 of 30 participants have the higher rate in the low-variance regime). A known-regime Kalman filter would use 0.75 vs 0.39.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Metric definitions.} Range is across the 30 participants. Rel.\ is split-half reliability (odd vs even blocks, Pearson $r$ with Spearman--Brown correction; metrics computed on the pooled trials of each half). Full table with more metrics: \code{sec09\_individuals/tables/participant\_metrics.csv} and \code{sec09\_individuals/tables/metric\_reliability.csv}.}\label{tab:s09-defs}
+\begin{tabular}{@{}llrr@{}}\toprule
+Metric & Definition & Range & Rel.\\\midrule
+Score & mean block score (110 + points) & 282 to 541 & 0.86 \\
+Hit & fraction of beams captured & 0.59 to 0.89 & 0.98 \\
+P(L) & fraction of trials with the large paddle & 0.00 to 0.97 & 0.98 \\
+Width sens. & P(L $|$ high) $-$ P(L $|$ low variance) & $-$0.03 to 0.32 & 0.90 \\
+Switches & width changes per 100 within-block transitions & 0.1 to 29.3 & 0.99 \\
+Track SD & SD of tracking error (deg) & 25.1 to 37.8 & 0.92 \\
+LR & OLS slope of update on PE, with intercept & 0.38 to 0.81 & 0.95 \\
+LR diff. & LR low $-$ LR high variance & $-$0.20 to 0.15 & 0.36 \\
+Update noise & residual SD of that fit (deg) & 9.1 to 36.3 & 0.93 \\
+No-move & fraction of updates with $|$update$|<0.01\deg$ & 0.00 to 0.70 & 1.00 \\
+Stay & P(no move $|$ hit) & 0.01 to 0.91 & 1.00 \\
+Over-update & update/PE $>1.1$, among $|\pe|>10\deg$ & 0.00 to 0.26 & 0.97 \\
+s/trial & median block duration / 100 (s) & 1.15 to 1.91 & 0.97 \\
+Score slope & OLS slope of block score on block (points/block) & $-$13 to 26 & 0.43 \\
+\bottomrule\end{tabular}\end{table}
+
+\fig{sec09_individuals/figs/metric_distributions.pdf}{fig:s09-metric_distributions}{\textbf{Spread and reliability of participant metrics.} One dot per participant (n = 30; violet = keyboard users, yellow = mouse users), computed over all 15 blocks; black bar = median. Below each panel: split-half reliability (odd vs even blocks, Spearman--Brown), in red when $<0.7$.}
+
+\subsection{What separates good from poor participants}
+
+Score correlates with many metrics, so I looked at which ones carry the variance. Tracking-error SD (SD of paddle centre minus generative mean) runs from $25\deg$ to $38\deg$ and predicts score with $\rho=-0.81$ (univariate $R^2=0.78$; Figure~\ref{fig:s09-score_predictors}a).
+
+What sets tracking error is not the learning rate ($\rho=0.02$) or how often participants stay put ($\rho=0.03$). It is \emph{update noise}: the residual SD of each participant's update around a linear fit on PE ($\rho=0.92$; a robust version based on the median absolute deviation (MAD) gives 0.80; panel b). Good participants are consistent updaters whatever their gain; the learning rate is unrelated to score (panel c). This link is partly mechanical, since noisy updates produce a noisy paddle. The informative part is that the gain is unrelated to score within the observed range (0.38--0.81; with n = 30 the 95\% CI on $\rho$ is about $\pm 0.36$).
+
+Pace goes with precision: slower participants track \emph{worse} ($\rho=0.77$ between seconds per trial and tracking SD). The relation holds within each device ($\rho=0.54$ mouse, 0.49 keyboard). Pace adds nothing to score once tracking precision is in the model, however (below).
+
+A five-predictor OLS (z-scored tracking SD, P(large), width sensitivity, keyboard, seconds per trial) explains $R^2=0.93$ of between-participant score variance, or 0.89 leave-one-out. This $R^2$ is largely accounting, because score is nearly a deterministic function of placement accuracy and width use. General dominance assigns 0.40 of the $R^2$ to tracking SD, 0.31 to width use (P(large) plus sensitivity), 0.18 to pace and 0.04 to device. Pace's share is variance it shares with tracking SD (variance inflation factor, VIF, 3.2): its own coefficient is $+1.2$ points per SD ($p=0.84$).
+
+Keyboard users score 468 $\pm$ 16 vs 425 $\pm$ 14 for mouse users (Section~\ref{sec:s10}). That gap is carried by their better tracking: in the five-predictor model the adjusted keyboard-minus-mouse difference is $-2.9$ points ($p=0.71$).
+
+\fig{sec09_individuals/figs/score_predictors.pdf}{fig:s09-score_predictors}{\textbf{What predicts a participant's score.} (a) Mean block score vs tracking-error SD. (b) Tracking-error SD vs update noise (residual SD of update on PE, deg). (c) Score vs learning rate (OLS slope of update on PE). One point per participant (n = 30). Colour = device; marker = width policy (circle mixed, square P(large) $<0.1$, diamond $>0.9$).}
+
+\paragraph{Width policy.} Width use is the clearest qualitative difference between participants, and the classification here matches Section~\ref{sec:s07}. Five participants are always-small, with P(large) $<0.1$: \sub{3}, \sub{14}, \sub{19}, \sub{21}, \sub{27}. Two are always-large, with P(large) $>0.9$: \sub{1}, \sub{2}. The other 23 mix. (\sub{15}, at P(large) 0.14, was always-small until block 12.) The always-small group averages 359 points vs 467 for mixers (Mann--Whitney $p=0.001$), and all five rank in the bottom ten.
+
+To see what the width policy itself is worth, I kept each participant's actual paddle placements and rescored every trial with a fixed small or a fixed large paddle. For 29 of 30 participants, a fixed large paddle beats a fixed small one. The always-small participants would have earned 49--127 more points per block with the large paddle at their own placement accuracy. Only 13 of 30 participants beat their own best fixed-width score; the seven highest scorers beat it by 16--41 points (largest for \sub{6}, $+41$). This gain correlates with width sensitivity ($\rho=0.60$). The counterfactual assumes placement would not change with width, so it is a rough bound.
+
+Section~\ref{sec:s04} offers another way to compare participants, as the fraction of the ideal observer's points on their own sequences. That measure correlates $\rho=0.95$ with raw score; it is included in Table~\ref{tab:s09-participants}. Section~\ref{sec:syn} compares participants with the ideal observer on identical statistics.
+
+\subsection{Dimensions, not types}
+
+To ask whether participants form types, I ran a PCA on 14 z-scored behavioural metrics (excluding score and hit rate). Three components exceed a parallel-analysis null (31.7\%, 25.9\%, 16.7\% of variance; null 95th percentiles 19\%, 16\%, 14\%):
+\begin{itemize}
+  \item PC1 is \emph{imprecision}: tracking SD, update noise and slowness load positively; width sensitivity and switching load negatively. Its extremes are \sub{14}, \sub{21}, \sub{15} vs \sub{28}, \sub{5}, \sub{11}, and it gives $\rho=-0.84$ with score.
+  \item PC2 is \emph{update size and width switching}. Gain and the fractions of full and over-shooting updates load on it (0.43--0.49), and so do width switching and miss-driven width choice (0.31, 0.33). \sub{12}, \sub{20}, \sub{3} make big updates; \sub{8}, \sub{29}, \sub{9} small ones. It gives $\rho=0.05$ with score.
+  \item PC3 is \emph{stickiness}: many no-move trials, then large jumps. \sub{4}, \sub{17}, \sub{19} are sticky, while \sub{10}, \sub{1}, \sub{2} move on almost every trial ($\rho=0.13$ with score).
+\end{itemize}
+
+k-means silhouettes on PC1--3 are no higher than for Gaussian data with the same covariance (k = 2--5, all $p\ge 0.13$). There is no evidence of clusters in update style, although a 30-point test has little power. Only the width policy has categorical modes.
+
+The Spearman correlation matrix tells the same story (\code{sec09\_individuals/figs/correlation\_matrix.pdf}). Score clusters with tracking SD, update noise and pace. Learning rate, full and over-update fractions form one separate block, no-move metrics another, and width sensitivity, switching and miss-driven width choice a third.
+
+\fig{sec09_individuals/figs/pca_participants.pdf}{fig:s09-pca_participants}{\textbf{Participants in PCA space.} PCA of 14 z-scored behavioural metrics (n = 30). (a) PC1 vs PC2. (b) PC1 vs PC3. Labels are participant indices; colour and marker as in Figure~\ref{fig:s09-score_predictors}. (c) Loadings. Signs are set so that + means more tracking error (PC1), larger learning rate and more width switching (PC2) and more no-move trials (PC3).}
+
+\subsection{Meeting the participants}
+
+Figures~\ref{fig:s09-fingerprint_updates} and \ref{fig:s09-fingerprint_width} give one panel per participant, sorted by score, and Table~\ref{tab:s09-participants} lists the key numbers. The update fingerprints show the slope, the scatter, and the dead zone for small errors (horizontal band at zero). Pooled over small-paddle trials, P(no move) falls smoothly with $|\pe|$: 0.65 at 0--$5\deg$, 0.31 at 15--$20\deg$, 0.17 at 25--$30\deg$ and 0.05 beyond $30\deg$. The width fingerprints show regime-tracking mixers, fixed-width users and block-by-block switchers. \sub{8}, \sub{9} and \sub{29} change width between blocks with little regime tracking within a block. Pooled over all 450 blocks, 20\% are played entirely with the small paddle and 12\% entirely with the large one ($\le 2$ trials of the other width).
+
+\fig{sec09_individuals/figs/fingerprint_updates.pdf}{fig:s09-fingerprint_updates}{\textbf{Update fingerprints.} One panel per participant, sorted by mean score (title: participant, K/M = keyboard/mouse, score). Each point is one trial: update after trial $t$ vs PE on trial $t$, pooled over 15 blocks (blue = low-variance, orange = high-variance regime; $|\pe|\le 90\deg$ shown). Lines are per-regime OLS slopes; dashed = full update. Text: ``stay'' = no-move \%, update noise (deg), ``L'' = P(large) in the high-variance (orange) and low-variance (blue) regime.}
+
+\fig{sec09_individuals/figs/fingerprint_width.pdf}{fig:s09-fingerprint_width}{\textbf{Width fingerprints.} One panel per participant, sorted by score: P(large paddle) in each block on low-variance (blue) and high-variance (orange) trials. ``sw'' = width switches per 100 within-block transitions (one decimal).}
+
+\begin{table}[H]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{All 30 participants, sorted by score.} Dev.\ K/M = keyboard/mouse user. Frac.\ IO = fraction of the ideal observer's points earned on the participant's own sequences, excluding the 110-point bank: (score $-$ 110)/(IO $-$ 110) (from Section~\ref{sec:s04}). P(L) lo/hi = P(large) in the low/high-variance regime. Sw = width switches per 100 within-block transitions. Track = tracking-error SD (deg). LR = slope of update on PE. Noise = update noise (deg). Stay = P(no move $|$ hit). s/tr = seconds per trial. $\Delta$fix = score minus best fixed-width counterfactual at the same placements (points/block).}\label{tab:s09-participants}
+\begin{tabular}{@{}lcrrrcrrrrrrr@{}}\toprule
+ & Dev. & Score & Frac.\ IO & Hit & P(L) lo/hi & Sw & Track & LR & Noise & Stay & s/tr & $\Delta$fix\\\midrule
+\sub{11} & K & 541 & 0.92 & 0.79 & 0.24/0.52 & 14.0 & 26.1 & 0.58 & 11.9 & 0.22 & 1.18 & +39 \\
+\sub{6} & M & 521 & 0.88 & 0.86 & 0.60/0.76 & 27.8 & 26.5 & 0.64 & 12.5 & 0.29 & 1.18 & +41 \\
+\sub{7} & K & 516 & 0.84 & 0.81 & 0.33/0.62 & 12.2 & 26.9 & 0.48 & 11.8 & 0.63 & 1.28 & +32 \\
+\sub{28} & K & 515 & 0.90 & 0.84 & 0.47/0.75 & 21.5 & 25.1 & 0.53 & 9.1 & 0.30 & 1.29 & +20 \\
+\sub{23} & K & 511 & 0.88 & 0.85 & 0.56/0.81 & 6.5 & 27.2 & 0.62 & 11.3 & 0.31 & 1.33 & +31 \\
+\sub{0} & K & 509 & 0.86 & 0.82 & 0.46/0.64 & 7.6 & 25.3 & 0.49 & 9.2 & 0.22 & 1.29 & +16 \\
+\sub{16} & K & 506 & 0.90 & 0.80 & 0.35/0.58 & 12.3 & 26.3 & 0.56 & 9.7 & 0.24 & 1.17 & +19 \\
+\sub{25} & K & 485 & 0.82 & 0.81 & 0.46/0.66 & 24.0 & 28.6 & 0.67 & 14.6 & 0.59 & 1.44 & +8 \\
+\sub{24} & M & 474 & 0.80 & 0.82 & 0.53/0.73 & 7.6 & 29.8 & 0.38 & 13.9 & 0.24 & 1.58 & +7 \\
+\sub{18} & K & 473 & 0.78 & 0.79 & 0.38/0.57 & 29.3 & 28.5 & 0.50 & 16.1 & 0.44 & 1.60 & +9 \\
+\sub{9} & K & 472 & 0.80 & 0.76 & 0.27/0.44 & 2.4 & 26.2 & 0.53 & 9.5 & 0.45 & 1.32 & $-$12 \\
+\sub{5} & K & 469 & 0.81 & 0.75 & 0.22/0.49 & 14.3 & 27.1 & 0.50 & 13.8 & 0.13 & 1.15 & $-$8 \\
+\sub{8} & K & 464 & 0.75 & 0.78 & 0.44/0.49 & 2.0 & 28.6 & 0.41 & 13.0 & 0.54 & 1.27 & $-$22 \\
+\sub{22} & M & 458 & 0.73 & 0.78 & 0.37/0.59 & 17.4 & 28.8 & 0.74 & 14.1 & 0.02 & 1.57 & $-$3 \\
+\sub{2} & M & 454 & 0.77 & 0.89 & 0.97/0.96 & 0.7 & 29.6 & 0.50 & 17.3 & 0.06 & 1.60 & $-$2 \\
+\sub{4} & M & 448 & 0.71 & 0.80 & 0.52/0.66 & 7.9 & 30.1 & 0.51 & 17.5 & 0.84 & 1.68 & +5 \\
+\sub{29} & K & 446 & 0.81 & 0.82 & 0.61/0.74 & 6.3 & 28.8 & 0.40 & 11.1 & 0.75 & 1.30 & $-$23 \\
+\sub{17} & M & 445 & 0.73 & 0.78 & 0.38/0.68 & 10.1 & 32.6 & 0.69 & 20.8 & 0.75 & 1.83 & +19 \\
+\sub{26} & M & 444 & 0.77 & 0.75 & 0.26/0.58 & 9.5 & 30.1 & 0.44 & 21.4 & 0.41 & 1.47 & $-$7 \\
+\sub{20} & M & 437 & 0.69 & 0.79 & 0.50/0.75 & 9.0 & 33.4 & 0.76 & 26.0 & 0.42 & 1.57 & +11 \\
+\sub{27} & M & 435 & 0.70 & 0.67 & 0.02/0.03 & 0.1 & 27.7 & 0.44 & 13.2 & 0.55 & 1.32 & $-$49 \\
+\sub{13} & M & 427 & 0.66 & 0.79 & 0.61/0.60 & 0.2 & 31.1 & 0.62 & 22.9 & 0.45 & 1.77 & $-$13 \\
+\sub{1} & K & 421 & 0.69 & 0.86 & 0.95/0.92 & 0.9 & 32.3 & 0.40 & 19.2 & 0.04 & 1.32 & $-$10 \\
+\sub{19} & K & 415 & 0.67 & 0.66 & 0.02/0.07 & 2.0 & 26.8 & 0.59 & 10.3 & 0.91 & 1.31 & $-$79 \\
+\sub{12} & M & 410 & 0.62 & 0.73 & 0.25/0.55 & 26.4 & 31.4 & 0.76 & 17.9 & 0.08 & 1.34 & $-$34 \\
+\sub{10} & M & 398 & 0.69 & 0.83 & 0.82/0.84 & 0.1 & 32.2 & 0.48 & 19.5 & 0.01 & 1.57 & $-$24 \\
+\sub{3} & M & 369 & 0.59 & 0.63 & 0.02/0.03 & 0.4 & 31.1 & 0.81 & 17.2 & 0.01 & 1.56 & $-$74 \\
+\sub{15} & M & 366 & 0.58 & 0.66 & 0.12/0.15 & 0.2 & 33.7 & 0.69 & 26.6 & 0.31 & 1.66 & $-$63 \\
+\sub{14} & M & 292 & 0.35 & 0.59 & 0.01/0.00 & 0.1 & 37.8 & 0.49 & 36.3 & 0.65 & 1.89 & $-$108 \\
+\sub{21} & K & 282 & 0.37 & 0.60 & 0.03/0.06 & 0.3 & 37.6 & 0.42 & 23.1 & 0.81 & 1.91 & $-$127 \\
+\bottomrule\end{tabular}\end{table}
+
+\paragraph{Profiles.}
+\begin{itemize}
+  \item \sub{11} (keyboard, 541, best) is the textbook good participant. Updates are partial and consistent (slope 0.58, noise $11.9\deg$, 18\% no-move), P(large) rises from 0.24 in the low-variance regime to 0.52 in the high-variance one, and the participant is among the fastest (1.18 s per trial).
+  \item \sub{6} (mouse, 521, best mouse user) relies on width: 28 width switches per 100 trials, P(large) 0.60/0.76, and the largest gain over a fixed width ($+41$).
+  \item \sub{4} (mouse, 448) is the stickiest participant: no move on 70\% of trials (84\% after hits) and median $28\deg$ jumps when moving. Still a median scorer.
+  \item \sub{2} (mouse, 454) uses the large paddle on 97\% of trials. This gives the highest hit rate (0.89) but only a median score.
+  \item \sub{14} (mouse, 292) and \sub{21} (keyboard, 282) are the two lowest scorers. Both are always-small, have noisy updates (\sub{14} the noisiest at $36\deg$; \sub{21} fourth at $23\deg$, behind \sub{15} and \sub{20}), and are the slowest (1.9 s per trial). \sub{21} has a minimum step of about $15\deg$: the median move is $21\deg$ (IQR 16.5--$36\deg$), about $16.5\deg$ for $|\pe|<20\deg$, growing to $47\deg$ for $|\pe|>60\deg$. 22\% of its moves go against the PE (58\% for $|\pe|<10\deg$, 20\% above; 19\% after errors above $20\deg$, Section~\ref{sec:s12}). Its first two blocks score $-70$ and 10 (Section~\ref{sec:s12}).
+\end{itemize}
+
+\subsection{Stability and strategy changes}
+
+Comparing blocks 0--4 with 10--14, styles persist: the across-participant $\rho$ is 0.93 for width switching, 0.85 for pace and 0.78 for no-move. On average participants improve (19 of 30 in score, 22 of 30 in tracking SD; score 431 $\to$ 465, $p=0.016$; tracking SD $30.6\deg\to28.6\deg$, $p=0.003$; pace 1.58 $\to$ 1.42 s, $p<0.001$; Wilcoxon). Block 0 is a warm-up (395 vs 450 points for blocks 1--14).
+
+To find individual strategy changes I scanned each participant's per-block series for the best single split point, compared with 1{,}000 block-order permutations. Six participants are flagged (Figure~\ref{fig:s09-strategy_changes}). The same one-step width switches appear in Sections~\ref{sec:s07} and \ref{sec:s13}:
+\begin{itemize}
+  \item \sub{13} uses the small paddle in blocks 0--5 and the large one from block 6.
+  \item \sub{10} uses the large paddle from block 3.
+  \item \sub{15} uses the large paddle from block 13.
+  \item \sub{23} drops from 57\% to 19\% no-move after block 2.
+  \item \sub{8} rises from 23\% to 50\% no-move.
+  \item \sub{21} recovers from a disastrous start.
+\end{itemize}
+In the three width-switchers, hit rate rose from about 0.63 to 0.89.
+
+\fig{sec09_individuals/figs/strategy_changes.pdf}{fig:s09-strategy_changes}{\textbf{Discrete strategy changes.} Per-block series for the six participants flagged by a single-split permutation scan ($p<0.01$ and a minimum effect size): P(large) for \sub{13}, \sub{10}, \sub{15}; no-move fraction for \sub{23}, \sub{8}; block score for \sub{21}. Dashed line: block where the change happens (start of the new policy).}
+
+\begin{modelbox}
+\begin{itemize}
+  \item Fit parameters per participant. The traits are highly reliable, and pooling averages over very different behaviour (0.3--70\% no-move trials, P(large) 0.00--0.97).
+  \item Give each participant an update/motor noise parameter. Noise, not gain, separates good from poor participants; a deterministic delta rule with a free learning rate will not reproduce score differences.
+  \item Model stickiness explicitly, as a $|\pe|$-dependent dead zone or a move/no-move stage (Section~\ref{sec:s06}), rather than letting it pull the learning rate down. Do not add hit/miss outcome terms (Section~\ref{sec:s08}).
+  \item Do not try to estimate per-participant learning-rate differences between regimes; they are unreliable and $\approx 0$.
+  \item Width choice needs a per-participant bias (always-small, always-large, mixed) on top of any regime- or uncertainty-driven term. \sub{13}, \sub{10} and \sub{15} change width policy mid-session, so allow block-varying bias or flag them. Treat block 0 as warm-up.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+Block score = 110 + sum of trial points was checked for all 450 blocks, and the per-participant mean reproduces 447 $\pm$ 11. Device is constant per participant. The exception is \sub{8} (keyboard), which has off-grid stretches in blocks 1, 5 and 7: real mouse use for about 25 trials in block 5, and otherwise keyboard steps from an off-grid starting point (Section~\ref{sec:s10}); 96\% of \sub{8}'s moves are $1.5\deg$ multiples. Counting within-block width switches per block as in Section~\ref{sec:s07} reproduces its 12 rare switchers ($\le 2.33$ per block, the highest being \sub{9}; the next participant is at 6.27). Update noise includes no-move trials and occasional wrap-related outliers; the MAD-based version gives the same picture. The width counterfactual holds placements fixed, so it is a bound, not a policy evaluation. The strategy scan ran 120 tests; about one false positive is expected at $p<0.01$, but the three width switches are unambiguous (change in P(large) 0.68--0.97). Nulls: learning rate vs score $\rho=0.00$; no-move vs score $\rho=-0.01$; device beyond tracking and pace $p=0.71$; pace beyond tracking $p=0.84$; clustering vs Gaussian null $p\ge 0.13$. Tables and scripts are in \code{sec09\_individuals/}.

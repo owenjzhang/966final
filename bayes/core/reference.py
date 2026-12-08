@@ -255,3 +255,44 @@ def location_log_likelihood_landing(paddle, ideal, columns, anchors, aim_columns
     moved = np.log(p_move) + landing
     stayed = np.log(p_stay) + base._von_mises_logpdf(nxt, prev, base.KAPPA_NO_MOVE)
     return np.logaddexp(moved, stayed)
+
+
+def rule_log_density(move, gate, aim, error, values, execution="minimum", lapse=False):
+    """Log density (per degree) of each response of a rule model (core/rule.py), one response at a time.
+
+    move: the responses, new paddle location minus old, in degrees.
+    gate, aim: each response's gate and aim columns, [response, column].
+    error: each response's last error (used by the "nudge" execution term only).
+    values: the fitted numbers as reported, in the order gate weights, aim
+        weights, min_move_deg (when there is an execution term), move_sd_deg,
+        wide_sd_deg, wide_share, distance_power, lapse_share (when lapse).
+    """
+    from scipy.stats import vonmises
+    values = list(values)
+    k, j = gate.shape[1], aim.shape[1]
+    gate_weights, aim_weights, rest = values[:k], values[k:k + j], values[k + j:]
+    min_move = rest.pop(0) if execution else 0.0
+    narrow, wide, wide_share, power = rest[:4]
+    lapse_share = rest[4] if lapse else 0.0
+    out = np.empty(len(move))
+    for t in range(len(move)):
+        log_odds = sum(w * c for w, c in zip(gate_weights, gate[t]))
+        p_move = min(max(1 / (1 + np.exp(-log_odds)), 0.0001), 0.9999)
+        intended = sum(w * c for w, c in zip(aim_weights, aim[t]))
+        if execution == "minimum":
+            executed = np.sign(intended) * np.sqrt(intended ** 2 + min_move ** 2)
+        elif execution == "added":
+            executed = intended + np.sign(intended) * min_move
+        elif execution == "nudge":
+            executed = intended + min_move * np.tanh(error[t] / 10.0)
+        else:
+            executed = intended
+        growth = (1 + abs(executed) / DISTANCE_SCALE) ** power
+        landing = 0.0
+        for share, width in ((1 - wide_share, narrow * growth), (wide_share, wide * growth)):
+            kappa = 3283.0 / (1 + width ** 2)
+            landing += share * vonmises.pdf(np.deg2rad(move[t] - executed), kappa) * np.pi / 180
+        landing = (1 - lapse_share) * landing + lapse_share / 360
+        stay = vonmises.pdf(np.deg2rad(move[t]), 3283.0) * np.pi / 180
+        out[t] = np.log((1 - p_move) * stay + p_move * landing)
+    return out

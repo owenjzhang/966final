@@ -1,0 +1,195 @@
+=== How the three variables relate (fixed constant_noise learner, all scored responses)
+  trials: narrow catch 36.2%, wide catch 40.9%, miss 22.9%
+  participants who used each paddle on at least 5% of trials: 24; on 20-80%: 21
+  reward prediction error: positive on 100.0% of catches, negative on 100.0% of misses
+  correlation of reward prediction error with caught/missed: 0.911; with points received: 0.947
+  narrow catch: expected points mean +4.60, SD 2.28; reward prediction error mean +5.40, SD 2.28
+  wide catch: expected points mean +4.01, SD 1.19; reward prediction error mean +0.99, SD 1.19
+  miss: expected points mean +3.12, SD 3.80; reward prediction error mean -13.12, SD 3.80
+  share of the reward prediction error's variance that is within a kind of trial: 10.3%
+  among catches, correlation of expected points with relative error r: -0.034; with wide paddle: -0.164
+
+=== Idea 1, chance of moving (learner fixed; change is from `position`, 3.4295)
+  m1a_points_added            7  3.4274 ± 0.1082   -0.0021 ± 0.0017   14/16  wilcoxon p=0.543  t p=0.223
+  m1b_points_replace          6  3.4474 ± 0.1074   +0.0179 ± 0.0037    8/22  wilcoxon p=0.000  t p=0.000
+  points in place of the split, minus the free version: +0.0200 ± 0.0045 (7/23, wilcoxon p=0.000)
+    m1a_points_added points: median +0.10 (quartiles -0.91 to +0.98); positive for 13, negative for 11, zero for 0 of 24; SD across a participant's folds 0.27; folds at the largest value seen 7
+    m1b_points_replace points: median -2.87 (quartiles -3.42 to -2.25); positive for 1, negative for 29, zero for 0 of 30; SD across a participant's folds 0.13; folds at the largest value seen 1
+    m1b_points_replace const: median -0.22 (quartiles -0.83 to +1.09); positive for 13, negative for 17, zero for 0 of 30; SD across a participant's folds 0.12; folds at the largest value seen 4
+  without position terms (change is from `paper`, 3.4854):
+  m1c_size                    4  3.4815 ± 0.1043   -0.0039 ± 0.0060   15/15  wilcoxon p=0.570  t p=0.525
+  m1c_size_outcome            5  3.4713 ± 0.1059   -0.0141 ± 0.0077   19/11  wilcoxon p=0.088  t p=0.077
+  m1c_size_points             5  3.4743 ± 0.1053   -0.0111 ± 0.0072   17/13  wilcoxon p=0.146  t p=0.132
+  m1c_size_free               6  3.4595 ± 0.1060   -0.0259 ± 0.0080   25/5   wilcoxon p=0.001  t p=0.003
+  error size + points, minus error size + caught/missed: +0.0029 ± 0.0016 (12/18, wilcoxon p=0.191)
+  error size + free shifts, minus error size + caught/missed: -0.0118 ± 0.0034 (20/10, wilcoxon p=0.004)
+  error size + free shifts, minus error size + points: -0.0148 ± 0.0038 (20/10, wilcoxon p=0.001)
+    m1c_size_free miss: median +0.58 (quartiles -0.78 to +1.48); positive for 14, negative for 10, zero for 0 of 24; SD across a participant's folds 0.36; folds at the largest value seen 8
+    m1c_size_free wide_catch: median -0.87 (quartiles -1.58 to -0.49); positive for 3, negative for 21, zero for 0 of 24; SD across a participant's folds 0.12; folds at the largest value seen 6
+
+=== Idea 1, evidence (noise SD refitted; change is from `position_refit`, 3.4294, or `paper_refit`, 3.4853)
+  response formula: position
+  e1_binary_position          7  3.4261 ± 0.1082   -0.0033 ± 0.0013   16/14  wilcoxon p=0.114  t p=0.019
+  e1_points_position          7  3.4262 ± 0.1082   -0.0032 ± 0.0013   17/13  wilcoxon p=0.092  t p=0.020
+  e1_free_position            8  3.4251 ± 0.1079   -0.0043 ± 0.0013   18/12  wilcoxon p=0.011  t p=0.003
+  e1_free3_position           9  3.4182 ± 0.1081   -0.0113 ± 0.0025   25/5   wilcoxon p=0.000  t p=0.000
+  points rule minus miss-only rule: +0.0001 ± 0.0001 (15/15, wilcoxon p=0.700)
+  free (2) minus points rule: -0.0011 ± 0.0008 (11/19, wilcoxon p=0.700)
+  free (3) minus points rule: -0.0081 ± 0.0020 (23/7, wilcoxon p=0.000)
+  free (3) minus free (2): -0.0070 ± 0.0018 (22/8, wilcoxon p=0.001)
+    e1_points_position k_points: median -0.04 (quartiles -0.50 to +0.24); positive for 14, negative for 16, zero for 0 of 30; SD across a participant's folds 0.11; folds at the largest value seen 1
+    e1_free_position k_miss: median -0.26 (quartiles -0.46 to +0.17); positive for 9, negative for 15, zero for 0 of 24; SD across a participant's folds 0.12; folds at the largest value seen 1
+    e1_free_position k_wide_catch: median -0.28 (quartiles -0.67 to +0.08); positive for 9, negative for 15, zero for 0 of 24; SD across a participant's folds 0.14; folds at the largest value seen 9
+    wide catch's log multiplier lies between a narrow catch's (0) and a miss's for 7 of 24 two-paddle participants; below both for 13, above both for 4
+    median multipliers: miss 0.77, wide catch 0.76 (narrow catch = 1)
+    e1_free3_position k_miss_narrow: median -0.16 (quartiles -0.46 to +0.19); positive for 8, negative for 16, zero for 0 of 24; SD across a participant's folds 0.13; folds at the largest value seen 1
+    e1_free3_position k_miss_wide: median -0.73 (quartiles -1.06 to -0.34); positive for 3, negative for 21, zero for 0 of 24; SD across a participant's folds 0.18; folds at the largest value seen 9
+    e1_free3_position k_wide_catch: median -0.56 (quartiles -1.04 to -0.34); positive for 3, negative for 21, zero for 0 of 24; SD across a participant's folds 0.16; folds at the largest value seen 10
+  response formula: paper
+  e1_binary_paper             5  3.4817 ± 0.1051   -0.0036 ± 0.0014   18/12  wilcoxon p=0.070  t p=0.015
+  e1_points_paper             5  3.4818 ± 0.1051   -0.0035 ± 0.0014   17/13  wilcoxon p=0.067  t p=0.016
+  e1_free_paper               6  3.4806 ± 0.1048   -0.0047 ± 0.0014   21/9   wilcoxon p=0.002  t p=0.002
+  e1_free3_paper              7  3.4732 ± 0.1050   -0.0121 ± 0.0025   25/5   wilcoxon p=0.000  t p=0.000
+  points rule minus miss-only rule: +0.0001 ± 0.0001 (14/16, wilcoxon p=0.570)
+  free (2) minus points rule: -0.0012 ± 0.0008 (12/18, wilcoxon p=0.919)
+  free (3) minus points rule: -0.0086 ± 0.0020 (24/6, wilcoxon p=0.000)
+  free (3) minus free (2): -0.0074 ± 0.0019 (23/7, wilcoxon p=0.001)
+    e1_points_paper k_points: median -0.05 (quartiles -0.47 to +0.25); positive for 14, negative for 16, zero for 0 of 30; SD across a participant's folds 0.11; folds at the largest value seen 1
+    e1_free_paper k_miss: median -0.27 (quartiles -0.45 to +0.16); positive for 8, negative for 16, zero for 0 of 24; SD across a participant's folds 0.12; folds at the largest value seen 1
+    e1_free_paper k_wide_catch: median -0.28 (quartiles -0.69 to +0.02); positive for 8, negative for 16, zero for 0 of 24; SD across a participant's folds 0.14; folds at the largest value seen 9
+    wide catch's log multiplier lies between a narrow catch's (0) and a miss's for 7 of 24 two-paddle participants; below both for 14, above both for 3
+    median multipliers: miss 0.76, wide catch 0.75 (narrow catch = 1)
+    e1_free3_paper k_miss_narrow: median -0.22 (quartiles -0.46 to +0.19); positive for 8, negative for 16, zero for 0 of 24; SD across a participant's folds 0.13; folds at the largest value seen 1
+    e1_free3_paper k_miss_wide: median -0.76 (quartiles -1.12 to -0.37); positive for 3, negative for 21, zero for 0 of 24; SD across a participant's folds 0.16; folds at the largest value seen 9
+    e1_free3_paper k_wide_catch: median -0.59 (quartiles -1.07 to -0.38); positive for 1, negative for 23, zero for 0 of 24; SD across a participant's folds 0.14; folds at the largest value seen 10
+
+=== Idea 2, chance of moving (change is from `position`)
+  m2a_rpe_added               7  3.4275 ± 0.1081   -0.0020 ± 0.0012   16/14  wilcoxon p=0.477  t p=0.095
+  m2a_rpe_capped              7  3.4274 ± 0.1081   -0.0021 ± 0.0012   16/14  wilcoxon p=0.349  t p=0.078
+  m2a_expected_added          7  3.4292 ± 0.1082   -0.0003 ± 0.0004   15/15  wilcoxon p=0.700  t p=0.364
+  m2a_points_expected         8  3.4275 ± 0.1082   -0.0020 ± 0.0016   17/13  wilcoxon p=0.477  t p=0.240
+  m2b_rpe_replace             6  3.4634 ± 0.1065   +0.0339 ± 0.0055    2/28  wilcoxon p=0.000  t p=0.000
+  m2b_rpe_only                5  3.5207 ± 0.1037   +0.0912 ± 0.0106    1/29  wilcoxon p=0.000  t p=0.000
+  plus reward prediction error, minus plus points: +0.0001 ± 0.0008 (17/13, wilcoxon p=0.655)
+  free weights on received and expected, minus the single weight: +0.0000 ± 0.0007 (12/18, wilcoxon p=0.715)
+  prediction error in place of the split, minus points in place of the split: +0.0160 ± 0.0039 (7/23, wilcoxon p=0.000)
+    m2a_rpe_added rpe: median +0.10 (quartiles -0.61 to +0.59); positive for 16, negative for 14, zero for 0 of 30; SD across a participant's folds 0.21; folds at the largest value seen 1
+    m2a_expected_added expected: median -0.18 (quartiles -0.80 to +0.67); positive for 14, negative for 16, zero for 0 of 30; SD across a participant's folds 0.38; folds at the largest value seen 1
+    m2a_points_expected points: median -0.08 (quartiles -1.10 to +0.93); positive for 11, negative for 13, zero for 0 of 24; SD across a participant's folds 0.32; folds at the largest value seen 8
+    m2a_points_expected expected: median +0.20 (quartiles -0.68 to +0.65); positive for 13, negative for 11, zero for 0 of 24; SD across a participant's folds 0.42; folds at the largest value seen 1
+    m2b_rpe_replace rpe: median -2.35 (quartiles -3.13 to -1.76); positive for 2, negative for 28, zero for 0 of 30; SD across a participant's folds 0.17; folds at the largest value seen 1
+  without position terms (change is from `paper`):
+  m2c_size_rpe                5  3.4752 ± 0.1053   -0.0101 ± 0.0070   20/10  wilcoxon p=0.164  t p=0.160
+  error size + prediction error, minus error size + caught/missed: +0.0039 ± 0.0018 (12/18, wilcoxon p=0.092)
+  error size + prediction error, minus error size + points: +0.0010 ± 0.0010 (15/15, wilcoxon p=0.452)
+
+=== Idea 2, evidence
+  response formula: position
+  e2_rpe_position             7  3.4264 ± 0.1081   -0.0030 ± 0.0013   16/14  wilcoxon p=0.213  t p=0.030
+  e2_rpe_miss_position        8  3.4249 ± 0.1081   -0.0045 ± 0.0019   16/14  wilcoxon p=0.171  t p=0.023
+  e2_expected_position        7  3.4293 ± 0.1081   -0.0001 ± 0.0006    9/21  wilcoxon p=0.237  t p=0.861
+  prediction-error rule minus miss-only rule: +0.0003 ± 0.0003 (13/17, wilcoxon p=0.371)
+  miss + prediction error, minus miss only: -0.0012 ± 0.0014 (11/19, wilcoxon p=0.349)
+  miss + prediction error, minus free (3) kinds: +0.0068 ± 0.0020 (8/22, wilcoxon p=0.002)
+    e2_rpe_position k_rpe: median +0.04 (quartiles -0.10 to +0.21); positive for 16, negative for 14, zero for 0 of 30; SD across a participant's folds 0.05; folds at the largest value seen 1
+    e2_rpe_miss_position k_miss: median +0.71 (quartiles -0.03 to +2.16); positive for 22, negative for 8, zero for 0 of 30; SD across a participant's folds 0.58; folds at the largest value seen 17
+    e2_rpe_miss_position k_rpe: median +0.40 (quartiles -0.04 to +1.32); positive for 20, negative for 10, zero for 0 of 30; SD across a participant's folds 0.30; folds at the largest value seen 1
+    e2_expected_position k_expected: median -0.09 (quartiles -1.01 to +0.31); positive for 14, negative for 16, zero for 0 of 30; SD across a participant's folds 0.31; folds at the largest value seen 3
+  response formula: paper
+  e2_rpe_paper                5  3.4821 ± 0.1050   -0.0032 ± 0.0013   17/13  wilcoxon p=0.164  t p=0.024
+  e2_rpe_miss_paper           6  3.4804 ± 0.1050   -0.0049 ± 0.0020   16/14  wilcoxon p=0.129  t p=0.018
+  e2_expected_paper           5  3.4853 ± 0.1049   -0.0000 ± 0.0005    9/21  wilcoxon p=0.221  t p=0.971
+  prediction-error rule minus miss-only rule: +0.0004 ± 0.0003 (12/18, wilcoxon p=0.318)
+  miss + prediction error, minus miss only: -0.0014 ± 0.0014 (11/19, wilcoxon p=0.393)
+  miss + prediction error, minus free (3) kinds: +0.0072 ± 0.0020 (7/23, wilcoxon p=0.001)
+    e2_rpe_paper k_rpe: median +0.02 (quartiles -0.11 to +0.20); positive for 16, negative for 14, zero for 0 of 30; SD across a participant's folds 0.05; folds at the largest value seen 1
+    e2_rpe_miss_paper k_miss: median +0.75 (quartiles +0.11 to +2.00); positive for 23, negative for 7, zero for 0 of 30; SD across a participant's folds 0.59; folds at the largest value seen 16
+    e2_rpe_miss_paper k_rpe: median +0.37 (quartiles -0.01 to +1.37); positive for 22, negative for 8, zero for 0 of 30; SD across a participant's folds 0.31; folds at the largest value seen 1
+    e2_expected_paper k_expected: median -0.11 (quartiles -0.98 to +0.31); positive for 13, negative for 17, zero for 0 of 30; SD across a participant's folds 0.31; folds at the largest value seen 2
+
+=== Idea 4, chance of moving (change is from `position`)
+  m4a_gain_loss_added         8  3.4275 ± 0.1081   -0.0020 ± 0.0012   15/15  wilcoxon p=0.598  t p=0.106
+  m4b_gain_loss_replace       7  3.4450 ± 0.1073   +0.0155 ± 0.0046    6/24  wilcoxon p=0.001  t p=0.002
+  separate weights minus one weight, added to the best formula: +0.0000 ± 0.0004 (11/19, wilcoxon p=0.092)
+  separate weights minus one weight, in place of the split: -0.0184 ± 0.0041 (24/6, wilcoxon p=0.000)
+  separate weights in place of the split, minus best formula + points: +0.0176 ± 0.0042 (4/26, wilcoxon p=0.000)
+    m4a_gain_loss_added gain: median -0.04 (quartiles -0.91 to +0.57); positive for 15, negative for 15, zero for 0 of 30; SD across a participant's folds 0.25; folds at the largest value seen 1
+    m4a_gain_loss_added loss: median -0.60 (quartiles -2.13 to +0.69); positive for 13, negative for 17, zero for 0 of 30; SD across a participant's folds 0.75; folds at the largest value seen 4
+    m4b_gain_loss_replace gain: median -0.54 (quartiles -1.17 to +0.11); positive for 12, negative for 18, zero for 0 of 30; SD across a participant's folds 0.26; folds at the largest value seen 1
+    m4b_gain_loss_replace loss: median +4.03 (quartiles +3.59 to +11.61); positive for 29, negative for 1, zero for 0 of 30; SD across a participant's folds 0.24; folds at the largest value seen 48
+    m4b_gain_loss_replace const: median -1.51 (quartiles -2.51 to -0.43); positive for 5, negative for 25, zero for 0 of 30; SD across a participant's folds 0.15; folds at the largest value seen 8
+    |loss weight| exceeds |gain weight| for 27 of 30; loss weight positive and gain weight negative for 18
+  without position terms (change is from `paper`):
+  m4c_size_gain_loss          6  3.4628 ± 0.1062   -0.0226 ± 0.0079   23/7   wilcoxon p=0.005  t p=0.008
+  separate weights minus one weight: -0.0125 ± 0.0031 (25/5, wilcoxon p=0.000)
+    m4c_size_gain_loss gain: median +1.19 (quartiles +0.42 to +2.15); positive for 25, negative for 5, zero for 0 of 30; SD across a participant's folds 0.25; folds at the largest value seen 5
+    m4c_size_gain_loss loss: median +1.27 (quartiles +0.50 to +3.00); positive for 25, negative for 5, zero for 0 of 30; SD across a participant's folds 0.23; folds at the largest value seen 23
+
+=== Idea 4, evidence
+  response formula: position
+  e4_gain_loss_position       8  3.4229 ± 0.1077   -0.0066 ± 0.0016   22/8   wilcoxon p=0.000  t p=0.000
+  separate weights minus one weight: -0.0036 ± 0.0013 (21/9, wilcoxon p=0.009)
+  separate weights minus free (3) kinds: +0.0047 ± 0.0023 (12/18, wilcoxon p=0.067)
+    e4_gain_loss_position k_gain: median +0.94 (quartiles +0.16 to +1.59); positive for 25, negative for 5, zero for 0 of 30; SD across a participant's folds 0.18; folds at the largest value seen 24
+    e4_gain_loss_position k_loss: median +0.22 (quartiles +0.06 to +0.33); positive for 23, negative for 7, zero for 0 of 30; SD across a participant's folds 0.08; folds at the largest value seen 1
+    worse-than-expected raises evidence (k_loss > 0) for 23 of 30; better-than-expected lowers it (k_gain < 0) for 5; k_loss > |k_gain| for 4
+    noise SD: median 20.8
+  response formula: paper
+  e4_gain_loss_paper          6  3.4784 ± 0.1046   -0.0069 ± 0.0016   21/9   wilcoxon p=0.000  t p=0.000
+  separate weights minus one weight: -0.0037 ± 0.0013 (21/9, wilcoxon p=0.007)
+  separate weights minus free (3) kinds: +0.0052 ± 0.0023 (12/18, wilcoxon p=0.067)
+    e4_gain_loss_paper k_gain: median +0.95 (quartiles +0.18 to +1.63); positive for 26, negative for 4, zero for 0 of 30; SD across a participant's folds 0.18; folds at the largest value seen 23
+    e4_gain_loss_paper k_loss: median +0.24 (quartiles +0.10 to +0.35); positive for 23, negative for 7, zero for 0 of 30; SD across a participant's folds 0.07; folds at the largest value seen 1
+    worse-than-expected raises evidence (k_loss > 0) for 23 of 30; better-than-expected lowers it (k_gain < 0) for 4; k_loss > |k_gain| for 4
+    noise SD: median 21.0
+
+=== Prediction error on top of free kinds (response: current best formula; change is from `position_refit`)
+  e1_free3_position           9  3.4182 ± 0.1081   -0.0113 ± 0.0025   25/5   wilcoxon p=0.000  t p=0.000
+  e2_rpe_free3_position      10  3.4189 ± 0.1081   -0.0105 ± 0.0026   22/8   wilcoxon p=0.000  t p=0.000
+  e4_gain_loss_free3_position 11  3.4165 ± 0.1080   -0.0129 ± 0.0027   24/6   wilcoxon p=0.000  t p=0.000
+  kinds + prediction error, minus kinds alone: +0.0007 ± 0.0012 (10/20, wilcoxon p=0.124)
+  kinds + separate gain and loss weights, minus kinds alone: -0.0016 ± 0.0015 (14/16, wilcoxon p=0.503)
+  gain and loss weights alone, minus kinds alone: +0.0047 ± 0.0023 (12/18, wilcoxon p=0.067)
+    e2_rpe_free3_position k_rpe: median -0.11 (quartiles -0.48 to +1.01); positive for 13, negative for 17, zero for 0 of 30; SD across a participant's folds 0.37; folds at the largest value seen 1
+    e4_gain_loss_free3_position k_gain: median +1.19 (quartiles +0.70 to +1.94); positive for 28, negative for 2, zero for 0 of 30; SD across a participant's folds 0.49; folds at the largest value seen 24
+    e4_gain_loss_free3_position k_loss: median +0.64 (quartiles -0.26 to +2.34); positive for 21, negative for 9, zero for 0 of 30; SD across a participant's folds 0.73; folds at the largest value seen 19
+
+=== Engine cross-check of the bell-curve learner (run reward_check.py first)
+  e1_free_position: bell-curve 3.42511, engine 3.42512, largest participant gap 0.00010
+  e1_points_position: bell-curve 3.42623, engine 3.42623, largest participant gap 0.00012
+
+=== Run times (seconds, 2 processes)
+  e1_binary_paper                       9
+  e1_binary_position                   15
+  e1_free3_paper                       22
+  e1_free3_position                    28
+  e1_free_paper                        16
+  e1_free_position                     23
+  e1_points_paper                      10
+  e1_points_position                   16
+  e2_expected_paper                    10
+  e2_expected_position                 14
+  e2_rpe_free3_position                47
+  e2_rpe_miss_paper                    18
+  e2_rpe_miss_position                 25
+  e2_rpe_paper                          9
+  e2_rpe_position                      15
+  e4_gain_loss_free3_position          68
+  e4_gain_loss_paper                   16
+  e4_gain_loss_position                22
+  m1a_points_added                     15
+  m1b_points_replace                    6
+  m1c_size                              4
+  m1c_size_free                         8
+  m1c_size_outcome                      6
+  m1c_size_points                       5
+  m2a_expected_added                   16
+  m2a_points_expected                  21
+  m2a_rpe_added                        14
+  m2a_rpe_capped                       15
+  m2b_rpe_only                          3
+  m2b_rpe_replace                       6
+  m2c_size_rpe                          5
+  m4a_gain_loss_added                  19
+  m4b_gain_loss_replace                 8
+  m4c_size_gain_loss                    8

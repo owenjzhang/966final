@@ -1,0 +1,6 @@
+\input{../report/preamble}
+% local test override: preamble \fig passes [\figpos] unexpanded to the float
+\renewcommand{\fig}[4][]{\begin{figure}[H]\centering\includegraphics[#1]{#2}\caption{#4}\label{#3}\end{figure}}
+\begin{document}
+\input{section}
+\end{document}

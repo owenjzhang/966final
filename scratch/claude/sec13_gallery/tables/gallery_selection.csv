@@ -1,0 +1,26 @@
+fig,role,sub,block,seq,score,rule,stat
+1,Best block,6,11,56,690,highest block score of all 450 blocks,
+1,Worst block,21,0,1,-70,lowest block score of all 450 blocks,
+1,"Same participant, block 14",21,14,23,315,last block of the participant who produced the worst block,
+1,"Typical learner, block 0",29,0,48,365,"excluding the worst-block participant and participants with a block-to-block change in P(large) > 0.8 ([8, 9, 13, 15]), the participant whose block14-block0 score change is closest to the median change (65 pts)",
+1,"Typical learner, block 14",29,14,9,435,"same participant, last block",
+1,Easy sequence,9,14,62,570,lowest fraction of SD-30 trials among sequences seen by >=3 participants; participant with the median score on it,"SD 30 on 17% of trials, seq mean score 606"
+1,Hard sequence,10,11,78,385,highest fraction of SD-30 trials among sequences seen by >=3 participants; participant with the median score on it,"SD 30 on 74% of trials, seq mean score 386"
+2,"Seq 30, top of 10",28,11,30,430,the two sequences seen by most participants; highest / median / lowest score on that sequence,
+2,"Seq 30, median of 10",10,7,30,385,the two sequences seen by most participants; highest / median / lowest score on that sequence,
+2,"Seq 30, bottom of 10",15,7,30,170,the two sequences seen by most participants; highest / median / lowest score on that sequence,
+2,"Seq 7, top of 9",6,10,7,640,the two sequences seen by most participants; highest / median / lowest score on that sequence,
+2,"Seq 7, median of 9",25,1,7,555,the two sequences seen by most participants; highest / median / lowest score on that sequence,
+2,"Seq 7, bottom of 9",14,1,7,375,the two sequences seen by most participants; highest / median / lowest score on that sequence,
+3,Keyboard user,29,12,23,450,"on_grid > 0.9, 0.1<P(large)<0.9, not the rare mover, participant score closest to the median participant; their median-score block",on-grid 1.00
+3,Mouse user,17,7,34,460,"on_grid < 0.1, 0.1<P(large)<0.9, not the rare mover, participant score closest to the median participant; their median-score block",on-grid 0.01
+3,Big updater,3,7,0,350,highest median learning rate upd_c/pe (|pe|>5),"median LR 0.79, no-move 0%"
+3,Partial updater,0,3,3,510,"0.1<P(large)<0.9, no-move < 25% of trials and median LR closest to 0.45","median LR 0.48, no-move 19%"
+3,Rare mover,4,0,51,430,highest fraction of no-move trials (|upd_c| < 0.01 deg),"no-move 70%, median LR -0.00"
+3,Most lapses,14,9,1,170,highest fraction of trials with |paddle - mean| > 90 deg; their block with the largest median tracking error,lapse trials 3.6%
+4,Almost always large,2,7,34,460,highest overall P(large),all blocks 97% large
+4,Almost always small,14,3,76,250,lowest overall P(large),all blocks 0.4% large
+4,Most regime adaptive,26,2,82,430,largest P(large|SD30) - P(large|SD10),P(L|SD30)−P(L|SD10) = 0.32
+4,Most frequent switcher,18,10,40,490,highest rate of width changes between consecutive trials,switches on 29% of trials
+4,Width set per block (before),13,5,88,350,0.3 < P(large) < 0.7 overall and smallest |adaptivity|; the two blocks around their largest block-to-block change in P(large),all blocks 61% large
+4,Width set per block (after),13,6,64,520,0.3 < P(large) < 0.7 overall and smallest |adaptivity|; the two blocks around their largest block-to-block change in P(large),all blocks 61% large

@@ -1,0 +1,166 @@
+== Paired comparisons, both-paddle participants (first minus second; negative = first is better)
+  stickiness + last outcome (missed)
+      vs stickiness (a switch rate per width): -0.0485 ± 0.0070 (20/1, p=0.0000)
+  width x outcome (four cells)
+      vs stickiness + last outcome (missed): +0.0002 ± 0.0004 (12/9, p=0.9187)
+  stickiness + points received
+      vs stickiness + last outcome (missed): -0.0002 ± 0.0002 (10/11, p=0.9187)
+  four cells + reward prediction error
+      vs width x outcome (four cells): -0.0005 ± 0.0005 (9/12, p=0.7079)
+  four cells + learner's surprise
+      vs width x outcome (four cells): -0.0200 ± 0.0033 (19/2, p=0.0000)
+  four cells + size of the error
+      vs width x outcome (four cells): -0.0218 ± 0.0038 (20/1, p=0.0000)
+  four cells + error relative to the paddle
+      vs width x outcome (four cells): -0.0239 ± 0.0036 (20/1, p=0.0000)
+  four cells + beam's distance from the learner's prediction
+      vs width x outcome (four cells): -0.0251 ± 0.0034 (20/1, p=0.0000)
+  four cells + what the other paddle would have earned
+      vs width x outcome (four cells): -0.0020 ± 0.0011 (11/10, p=0.2722)
+  four cells + error + what the other paddle would have earned
+      vs four cells + size of the error: +0.0007 ± 0.0004 (5/16, p=0.0888)
+  four cells + main learner's gain from wide
+      vs width x outcome (four cells): -0.0165 ± 0.0027 (21/0, p=0.0000)
+  four cells + main learner's spread of prediction
+      vs width x outcome (four cells): -0.0164 ± 0.0026 (20/1, p=0.0000)
+  four cells + main learner's chance of high noise
+      vs width x outcome (four cells): -0.0145 ± 0.0021 (20/1, p=0.0000)
+  four cells + the hidden noise level (not knowable)
+      vs width x outcome (four cells): -0.0028 ± 0.0006 (17/4, p=0.0000)
+  four cells + outcomes of the three trials before
+      vs width x outcome (four cells): -0.0051 ± 0.0015 (17/4, p=0.0003)
+  four cells + recent misses (half-life 2)
+      vs width x outcome (four cells): -0.0037 ± 0.0012 (18/3, p=0.0003)
+  four cells + recent misses (half-life 5)
+      vs width x outcome (four cells): -0.0018 ± 0.0008 (13/8, p=0.0319)
+  four cells + recent misses (half-life 10)
+      vs width x outcome (four cells): -0.0010 ± 0.0006 (12/9, p=0.1678)
+  four cells + recent points (half-life 5)
+      vs width x outcome (four cells): -0.0027 ± 0.0008 (15/6, p=0.0043)
+  four cells + recent widths (half-life 5)
+      vs width x outcome (four cells): -0.0039 ± 0.0024 (11/10, p=0.2722)
+  four cells + error relative to the paddle
+      vs stickiness + error relative to the paddle: -0.0015 ± 0.0009 (11/10, p=0.3737)
+  four cells + size of the error
+      vs stickiness + size of the error: -0.0061 ± 0.0020 (16/5, p=0.0049)
+  four cells + learner's surprise
+      vs four cells + size of the error: +0.0018 ± 0.0024 (10/11, p=0.5392)
+  four cells + error relative to the paddle
+      vs four cells + size of the error: -0.0021 ± 0.0007 (17/4, p=0.0022)
+  four cells + beam's distance from the learner's prediction
+      vs four cells + error relative to the paddle: -0.0012 ± 0.0018 (12/9, p=0.5168)
+  four cells + size of the error + main learner's gain
+      vs four cells + size of the error: -0.0064 ± 0.0015 (20/1, p=0.0000)
+  four cells + size of the error + main learner's gain
+      vs four cells + main learner's gain from wide: -0.0118 ± 0.0022 (19/2, p=0.0000)
+  four cells + error + gain + recent misses + recent widths
+      vs four cells + size of the error + main learner's gain: -0.0049 ± 0.0025 (14/7, p=0.0547)
+  everything
+      vs four cells + error + gain + recent misses + recent widths: -0.0015 ± 0.0010 (12/9, p=0.2572)
+  authors' rule (move chance, then best or previous width)
+      vs stickiness (a switch rate per width): -0.0329 ± 0.0040 (20/1, p=0.0000)
+  authors' rule (move chance, then best or previous width)
+      vs stickiness + last outcome (missed): +0.0156 ± 0.0048 (6/15, p=0.0055)
+  main learner's best width, with an error rate
+      vs base rate: -0.0622 ± 0.0092 (19/2, p=0.0000)
+  main learner's gain from wide alone (no stickiness)
+      vs base rate: -0.1136 ± 0.0134 (20/1, p=0.0000)
+  stickiness + main learner's gain from wide
+      vs stickiness + last outcome (missed): +0.0035 ± 0.0049 (11/10, p=0.8117)
+
+== All 30 participants
+  base rate                                                  0.5514 ± 0.0391   vs stickiness +0.2924 ± 0.0327 (0/30, p=0.0000)
+  same as last time, one switch rate                         0.2552 ± 0.0369   vs stickiness -0.0037 ± 0.0068 (9/21, p=0.0221)
+  stickiness (a switch rate per width)                       0.2589 ± 0.0356   vs stickiness +0.0000 ± 0.0000 (0/0, p=1.0000)
+  authors' rule (move chance, then best or previous width)   0.2298 ± 0.0334   vs stickiness -0.0291 ± 0.0071 (24/6, p=0.0000)
+  stickiness + last outcome (missed)                         0.2269 ± 0.0305   vs stickiness -0.0321 ± 0.0068 (20/10, p=0.0002)
+  width x outcome (four cells)                               0.2261 ± 0.0304   vs stickiness -0.0329 ± 0.0066 (20/10, p=0.0001)
+  four cells + size of the error                             0.2201 ± 0.0272   vs stickiness -0.0388 ± 0.0134 (20/10, p=0.0010)
+  four cells + main learner's gain from wide                 0.2158 ± 0.0288   vs stickiness -0.0431 ± 0.0086 (20/10, p=0.0002)
+  four cells + size of the error + main learner's gain       0.2081 ± 0.0272   vs stickiness -0.0509 ± 0.0101 (20/10, p=0.0002)
+  four cells + error + gain + recent misses + recent widths  0.2055 ± 0.0262   vs stickiness -0.0534 ± 0.0108 (20/10, p=0.0002)
+  everything                                                 0.2063 ± 0.0259   vs stickiness -0.0527 ± 0.0115 (20/10, p=0.0005)
+
+== Both-paddle participants: standard error of each model's own mean
+  base rate                                                  0.6788 ± 0.0074
+  stickiness (a switch rate per width)                       0.3467 ± 0.0356
+  width x outcome (four cells)                               0.2984 ± 0.0311
+  four cells + size of the error + main learner's gain       0.2702 ± 0.0280
+  everything                                                 0.2637 ± 0.0272
+
+== The other 9 participants (one width on under 20% of trials): losses
+  base rate                                                  0.2539   vs stickiness +0.1999 ± 0.0552 (0/9, p=0.0039)   worst participant +0.490
+  stickiness (a switch rate per width)                       0.0541   vs stickiness +0.0000 ± 0.0000 (0/0, p=1.0000)   worst participant +0.000
+  stickiness + last outcome (missed)                         0.0604   vs stickiness +0.0063 ± 0.0039 (0/9, p=0.0039)   worst participant +0.037
+  width x outcome (four cells)                               0.0572   vs stickiness +0.0031 ± 0.0005 (0/9, p=0.0039)   worst participant +0.006
+  four cells + size of the error                             0.0882   vs stickiness +0.0341 ± 0.0263 (0/9, p=0.0039)   worst participant +0.242
+  four cells + size of the error + main learner's gain       0.0631   vs stickiness +0.0091 ± 0.0038 (0/9, p=0.0039)   worst participant +0.039
+
+== Fitted weights (mean over a participant's folds), both-paddle participants
+  stickiness (a switch rate per width)
+      const          median -2.12, quartiles -2.29 to -1.62, positive for 0 of 21, at a limit of 12 for 0
+      prev_wide      median +4.37, quartiles +3.12 to +4.99, positive for 21 of 21, at a limit of 12 for 1
+  stickiness + last outcome (missed)
+      const          median -3.92, quartiles -5.28 to -2.69, positive for 0 of 21, at a limit of 12 for 0
+      prev_wide      median +5.74, quartiles +3.63 to +8.43, positive for 21 of 21, at a limit of 12 for 1
+      missed         median +2.97, quartiles +2.22 to +3.48, positive for 21 of 21, at a limit of 12 for 0
+  width x outcome (four cells)
+      const          median -4.02, quartiles -5.63 to -2.97, positive for 0 of 21, at a limit of 12 for 0
+      prev_wide      median +5.74, quartiles +3.56 to +8.74, positive for 21 of 21, at a limit of 12 for 1
+      missed         median +3.00, quartiles +2.34 to +4.13, positive for 20 of 21, at a limit of 12 for 0
+      missed_x_wide  median +2.17, quartiles -0.84 to +11.20, positive for 14 of 21, at a limit of 12 for 0
+  four cells + size of the error
+      missed         median +1.45, quartiles +0.49 to +3.05, positive for 16 of 21, at a limit of 12 for 0
+      error          median +1.42, quartiles +0.98 to +1.61, positive for 21 of 21, at a limit of 12 for 0
+  four cells + error relative to the paddle
+      missed         median +0.82, quartiles -0.19 to +2.41, positive for 13 of 21, at a limit of 12 for 0
+      rel_error      median +2.09, quartiles +1.65 to +2.30, positive for 21 of 21, at a limit of 12 for 0
+  four cells + learner's surprise
+      missed         median +1.89, quartiles +0.57 to +3.21, positive for 20 of 21, at a limit of 12 for 0
+      surprise       median +0.88, quartiles +0.41 to +1.29, positive for 20 of 21, at a limit of 12 for 0
+  four cells + reward prediction error
+      missed         median +4.04, quartiles +2.13 to +6.17, positive for 18 of 21, at a limit of 12 for 1
+      rpe            median +0.71, quartiles -0.34 to +1.21, positive for 14 of 21, at a limit of 12 for 0
+  four cells + main learner's gain from wide
+      missed         median +1.84, quartiles +1.72 to +3.12, positive for 20 of 21, at a limit of 12 for 0
+      gain_wide      median +0.52, quartiles +0.42 to +0.56, positive for 20 of 21, at a limit of 12 for 0
+  four cells + size of the error + main learner's gain
+      missed         median +0.99, quartiles +0.39 to +2.55, positive for 16 of 21, at a limit of 12 for 0
+      error          median +1.09, quartiles +0.83 to +1.34, positive for 20 of 21, at a limit of 12 for 0
+      gain_wide      median +0.35, quartiles +0.31 to +0.43, positive for 20 of 21, at a limit of 12 for 0
+  four cells + outcomes of the three trials before
+      missed         median +2.91, quartiles +2.35 to +4.09, positive for 20 of 21, at a limit of 12 for 0
+      missed_lag1    median +0.88, quartiles +0.50 to +1.32, positive for 20 of 21, at a limit of 12 for 0
+      missed_lag2    median +0.25, quartiles -0.03 to +0.57, positive for 14 of 21, at a limit of 12 for 0
+      missed_lag3    median +0.16, quartiles +0.06 to +0.35, positive for 16 of 21, at a limit of 12 for 0
+  four cells + recent widths (half-life 5)
+      wide_avg5      median +0.19, quartiles -0.43 to +1.25, positive for 12 of 21, at a limit of 12 for 0
+  four cells + error + gain + recent misses + recent widths
+      missed         median +1.29, quartiles +0.34 to +2.71, positive for 17 of 21, at a limit of 12 for 0
+      error          median +1.03, quartiles +0.71 to +1.33, positive for 20 of 21, at a limit of 12 for 0
+      gain_wide      median +0.35, quartiles +0.27 to +0.40, positive for 20 of 21, at a limit of 12 for 0
+      miss_avg5      median +0.17, quartiles -1.50 to +2.77, positive for 11 of 21, at a limit of 12 for 0
+      wide_avg5      median +0.25, quartiles -0.69 to +2.06, positive for 11 of 21, at a limit of 12 for 0
+
+== Four cells as chances of choosing wide next (median over both-paddle participants)
+  narrow, caught 1.8%; narrow, missed 32.7%; wide, caught 86.0%; wide, missed 99.9%
+
+== Switching by where the beam landed (mean over both-paddle participants with at least 8 cases in the bin)
+  narrow paddle (edge at 30): share switching to wide
+      error   0 to 10 :   2.5% ± 0.9 (21 participants)
+      error  10 to 20 :   4.3% ± 1.4 (21 participants)
+      error  20 to 30 :   9.6% ± 3.2 (21 participants)
+      error  30 to 40 :  18.3% ± 4.1 (21 participants)
+      error  40 to 50 :  35.9% ± 5.9 (21 participants)
+      error  50 to 60 :  47.2% ± 5.9 (21 participants)
+      error  60 to 90 :  62.7% ± 6.0 (21 participants)
+      error  90 to 180:  58.6% ± 8.2 (15 participants)
+  wide paddle (edge at 60): share switching to narrow
+      error   0 to 10 :  23.8% ± 3.6 (21 participants)
+      error  10 to 20 :  18.4% ± 3.0 (21 participants)
+      error  20 to 30 :  12.8% ± 2.3 (21 participants)
+      error  30 to 40 :   7.5% ± 1.3 (21 participants)
+      error  40 to 50 :   5.8% ± 1.3 (21 participants)
+      error  50 to 60 :   2.3% ± 0.7 (21 participants)
+      error  60 to 75 :   1.9% ± 0.8 (21 participants)
+      error  75 to 180:   2.3% ± 0.9 (21 participants)

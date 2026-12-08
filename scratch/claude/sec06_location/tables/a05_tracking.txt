@@ -1,0 +1,22 @@
+human RMS tracking error (trials>=5) low: 23.84 +- 0.54 [19.5, 31.4]; high: 30.76 +- 0.76 [25.7, 40.6]
+human mean |err_mean| low 18.46 high 23.98
+fixed-alpha grid RMS (pooled):
+      0.20   0.25   0.30   0.35   0.40   0.45   0.50   0.55   0.60   0.65   0.70   0.75   0.80   0.85   0.90   0.95   1.00
+lo  26.41  23.82  22.12  20.93  20.07  19.44  18.98  18.65  18.43  18.30  18.26  18.28  18.37  18.53  18.75  19.04  19.39
+hi  27.00  25.02  24.04  23.56  23.44  23.58  23.90  24.37  24.97  25.67  26.47  27.36  28.33  29.39  30.52  31.74  33.04
+best fixed alpha: low 0.7 (RMS 18.26), high 0.4 (RMS 23.44)
+  ref last beam (α=1)                               low 19.39  high 33.04
+  ref delta α=0.55                                  low 18.64  high 24.36
+  ref Kalman gains 0.75/0.39 (regime known)         low 17.96  high 23.24
+  ref best fixed α per regime (0.7/0.4)             low 18.00  high 23.26
+human minus delta-0.55 RMS (same sequences): low 5.20 +- 0.56, high 6.39 +- 0.76
+spearman(subject LR ols0, RMS err low/high): -0.354 0.307
+spearman(no-move fraction, RMS err low/high): 0.165 0.049
+coef of err_mean[t] on d_hmean[t-k], k=0..6 (human mean):  [-0.986 -0.458 -0.221 -0.098 -0.059 -0.027 -0.009]  sem [0.007 0.025 0.023 0.018 0.012 0.013 0.011]
+   delta 0.55:  [-0.992 -0.459 -0.208 -0.081 -0.042 -0.006  0.013]   Kalman 0.75/0.39: [-0.993 -0.431 -0.21  -0.106 -0.066 -0.026 -0.001]
+sum of -coef over k=1..6: human 0.871, delta0.55 0.783, Kalman 0.841; theory (1-a)/a for a=0.55: 0.818
+mean err_mean signed by direction of last-3 mean steps (neg = lagging): -11.97 +- 0.36 deg (n<0: 30/30)
+   reference delta0.55: -11.87
+   reference Kalman: -11.69
+mean signed err_mean per subject: mean 0.58, range [-2.84, 3.64]
+corr(paddle increment into t, mean increment into t-k) human mean by k: {-2: -0.0, -1: 0.008, 0: -0.002, 1: 0.323, 2: 0.161, 3: 0.087, 4: 0.032, 5: 0.026, 6: 0.013}

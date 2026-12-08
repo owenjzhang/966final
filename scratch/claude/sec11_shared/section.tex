@@ -1,0 +1,212 @@
+\section{Different people, identical stimuli: agreement, noise ceilings, and sequence difficulty}\label{sec:s11}
+
+The 450 blocks reuse only 100 distinct sequences. Each sequence was shown to 1--10 different participants (median 4).
+The beams, generative means and generative SDs are identical for every viewer of a sequence; I checked this trial by trial.
+Because of this reuse, I can measure directly how much of behaviour is fixed by the stimulus and how much is idiosyncratic.
+That split is a noise ceiling: no model whose output depends only on the beam history can predict more than the stimulus-fixed part.
+This section derives those ceilings. It also shows that the sequence a block used matters more for its score than the participant who played it.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item Location is strongly stimulus-locked. Two participants on the same sequence place their paddles a median $12\deg$ apart, against $90\deg$ on different sequences. Their tracking errors correlate trial by trial at $r = 0.645$, their updates at $r = 0.509$.
+  \item Update ceiling: a single shared stimulus-only prediction can explain about 0.4 of the trial-wise variance in updates (0.31--0.39 depending on the estimate). If each participant's updates may be rescaled by their own gain, the ceiling is about 0.5 (0.51).
+  \item Tracking-error ceiling: 0.56 unscaled, 0.64 rescaled. Location: no stimulus-only prediction gets below about $19\deg$ RMSE.
+  \item Width is mostly a personal policy. Same-sequence pairs pick the same width on 54\% of trials ($\kappa = 0.09$), against 50\% under a base-rate null. Trial-level width variance splits 26\% participant, 16\% block within participant, 9\% stimulus-locked and 49\% idiosyncratic.
+  \item The ideal observer (Section~\ref{sec:s04}) sits at, not beyond, the location and update ceilings. The human crowd paddle lies $9.5\deg$ RMS from it, against $18.2\deg$ for individuals.
+  \item The sequence explains more block-score variance (35\%) than the participant (26\%); the residual is 39\%. The luck of which 15 sequences a participant drew shifts their mean block score by $-42$ to $+18$ points.
+  \item A ``crowd paddle'' (circular-mean location, majority width) scores 512 points per block, against 449 for the average individual. It beats 75\% of individual blocks, almost entirely through averaging locations.
+\end{itemize}
+\end{keybox}
+
+\subsection{How closely do two people on the same beams agree?}
+
+Figure~\ref{fig:s11-overlay} shows the two sequences seen by the most participants, with every viewer's paddle centre overlaid.
+Paddle locations form a tight bundle that follows the beams with a lag; the bundle widens after outlying beams and in the high-variance regime.
+Width choices look different: each participant runs their own horizontal bands of small or large paddle, and these line up only loosely with the regime.
+
+\fig{sec11_shared/figs/overlay_shared_sequences.pdf}{fig:s11-overlay}{\textbf{All viewers of the two most-shared sequences.} (a) Sequence 30, 10 participants; (b) sequence 7, 9 participants. Upper panels: angles relative to the unwrapped generative mean (violet); grey dots = beams; thin grey = each participant's paddle centre (generative mean + tracking error); black = circular mean of all viewers' paddles; shading = high-variance regime. Lower strips: one row per participant, labelled with the block position (0--14) at which they saw the sequence; green = small paddle, magenta = large; black ticks = variance switches.}
+
+To quantify agreement, I compared every pair of blocks on the same sequence: 973 pairs, trials 1--99.
+Trial 0 is excluded because its paddle is placed before any beam; 130 of 450 blocks start at $0\deg$ (Section~\ref{sec:s01}).
+The comparison set is 4000 random pairs of different participants on different sequences.
+Pooled over trials, the median distance between two paddles is $12\deg$, and 85\% of trials lie within $30\deg$ (Figure~\ref{fig:s11-pairs}a).
+More useful are correlations of stimulus-locked quantities.
+Each is computed per pair, averaged within participant, then averaged over participants (n = 30); the $\pm$ is the nominal s.e.m.
+Each pair contributes to two participants, so I also bootstrapped over sequences, which gives similar standard errors (0.009 and 0.011).
+\begin{itemize}
+  \item Tracking error: $r = 0.645 \pm 0.013$.
+  \item Update: $r = 0.509 \pm 0.016$.
+  \item Prediction error: $r = 0.780 \pm 0.009$. This is inflated, because both PEs contain the same beam.
+\end{itemize}
+On different sequences all three are $0.00$.
+
+Width barely agrees (Figure~\ref{fig:s11-pairs}c).
+Two participants choose the same width on $54.0 \pm 0.9\%$ of trials.
+A null that keeps each participant's own base rate predicts 49.6\%.
+A null that adds each participant's own regime sensitivity, $P(\text{large} \mid \text{regime})$, predicts 50.6\%.
+Each participant agrees more with the true regime than with another participant.
+Counting large = high and pooling trials within a participant, regime agreement is $57.8\%$ ($\kappa = 0.15$, mean over participants), against $\kappa = 0.09$ between participants.
+
+\fig{sec11_shared/figs/pairwise_agreement.pdf}{fig:s11-pairs}{\textbf{Same-sequence vs different-sequence agreement.} (a) Distribution of trial-wise $|$paddle A $-$ paddle B$|$ (trials 1--99, pooled) for 973 same-sequence block pairs and 4000 different-sequence pairs. (b) Trial-by-trial correlation of two participants' tracking errors, updates and PEs. Dots = participants (mean over all pairs involving them); open circles = mean $\pm$ 95\% CI (n = 30). (c) Fraction of trials with the same width, against a base-rate null, a regime-plus-base-rate null, and each participant's agreement with the true regime (per-block, pair-weighted in this panel).}
+
+\subsection{Noise ceilings: what a stimulus-only model can explain}
+
+The ceilings rest on a reliability argument.
+Suppose each participant's behaviour on a trial is a shared, stimulus-determined component plus an independent personal deviation.
+Then the correlation between two people on the same sequence, $r_1$, equals the share of variance due to the shared component.
+That share is the most that any function of the stimulus can explain, \emph{provided the prediction may be rescaled to each participant} (a correlation ignores gain).
+I estimated the ceilings two ways.
+\begin{itemize}
+  \item Pairwise: the correlation $r_1$ itself.
+  \item Leave-one-participant-out consensus: each block is predicted from the other viewers of its sequence (their circular-mean paddle, mean update and majority width), varying the number of others $k$.
+\end{itemize}
+To keep the blocks identical at every $k$, the main curves use the 17 sequences seen by $\ge 7$ participants (130 blocks, 29 participants, $k = 1..6$), with up to 30 random subsets of others per $k$.
+On this set $r_1 = 0.50$ for updates and $0.63$ for tracking error.
+
+Two extrapolations to $k \to \infty$ follow.
+The Spearman--Brown formula says that the squared correlation with a $k$-person mean is $r_1 \cdot k r_1/(1+(k-1)r_1)$, which tends to $r_1$.
+Only $k > 1$ tests it, since at $k = 1$ it reproduces $r_1^2$ by construction.
+At $k = 6$ it predicts 0.43 for updates (observed 0.42) and 0.57 for tracking error (observed 0.58); see Figure~\ref{fig:s11-ceiling}b.
+For a prediction that is \emph{not} rescaled, I fit $\mathrm{MSE}_k = a + b/k$ and take $a$ as the limit.
+With randomly sampled viewers, $a$ is the best any single shared prediction can do on average, even if people differ.
+
+\fig{sec11_shared/figs/noise_ceiling.pdf}{fig:s11-ceiling}{\textbf{Noise ceilings from the leave-one-out consensus of $k$ other viewers.} (a) RMSE of paddle location (trials 1--99). Filled = 17 sequences with $\ge 7$ viewers (130 blocks, 29 participants); squares = all sequences; dashed = fit $\sqrt{a+b/k}$; dotted = limit; diamond = ideal observer on the same 17 sequences. (b) Variance explained in updates (black) and tracking errors (grey). Filled = unscaled $R^2$; open = corr$^2$; dashed = Spearman--Brown; dotted = rescaled ceiling $r_1$; dash-dot = unscaled limit; diamonds = ideal observer, unscaled $R^2$ (drawn at $k = 20$). (c) Width: majority of $k$ others vs personal baselines (n = 30). (d) Cross-validated $R^2$ of updates (n = 30). Mean $\pm$ s.e.m. over participants.}
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Noise ceilings for stimulus-only predictors} (trials 1--99). Rescaled = best linear rescaling per participant ($r_1$, or corr$^2$); unscaled = one shared prediction ($a + b/k$ limit, or $R^2$). ICC = intraclass correlation across viewers of the same sequence. Main values use the 17 sequences with $\ge 7$ viewers; all-sequence values in brackets. Ideal observer (Section~\ref{sec:s04}) on the same 17 sequences, same aggregation.}\label{tab:s11-ceilings}
+\begin{tabular}{lcccc}\toprule
+Target & Ceiling, rescaled & Ceiling, unscaled & Consensus $k = 6$ & Ideal observer \\
+ & & & corr$^2$ / $R^2$ & corr$^2$ / $R^2$ \\ \midrule
+Update variance & 0.50 [0.51] & 0.39 [0.31] & 0.42 / 0.29 & 0.47 / 0.42 \\
+Tracking-error variance & 0.63 [0.645] & 0.56 [0.56] & 0.58 / 0.54 & 0.60 / 0.57 \\
+Location RMSE & -- & $19.0\deg$ [$18.6\deg$] & $20.5\deg$ & $20.0\deg$ \\ \midrule
+Width: majority accuracy & \multicolumn{2}{c}{Brier $\to 0.235$ (chance 0.25)} & 0.54 & -- \\
+Width: pairwise $\kappa$ / within-block ICC & \multicolumn{2}{c}{0.09 / 0.15} & -- & -- \\
+Width: within-block AUC (all seq.) & \multicolumn{2}{c}{--} & 0.64 & 0.73 \\ \bottomrule
+\end{tabular}\end{table}
+
+In words, a single deterministic function of the beam sequence, applied identically to everyone, could explain about 0.4 of the trial-wise update variance.
+The estimate is 0.39 on the fixed 17-sequence set and 0.31 from the all-sequence fit.
+I take 0.31--0.39 as the honest range and prefer 0.39.
+The all-sequence fit draws its high-$k$ points only from the few most-shared sequences, so its $k$-trend mixes viewer count with block composition; the fixed set avoids this but is small.
+If each participant's updates may be rescaled by their own gain, the update ceiling rises to about 0.5.
+For tracking error the ceilings are 0.56 unscaled and 0.64 rescaled.
+Paddle location cannot be predicted better than about $19\deg$ RMSE, whereas the paddle sits $28\deg$ RMS from the generative mean.
+For width, a stimulus-only prediction is essentially at chance: the majority of others is right on only 52--54\% of trials, and the Brier score extrapolates to 0.235, against 0.25 for a coin.
+
+What the ceiling does \emph{not} imply: it caps models that give every participant the same (or same-up-to-gain) output for the same beams.
+A model with richer participant-specific parameters can exceed it, and so, by a wide margin, can a model conditioned on the participant's own past responses.
+Figure~\ref{fig:s11-ceiling}d shows this for updates.
+Rescaling the crowd update by the participant's gain (fit on their other blocks) raises cross-validated $R^2$ from 0.27 to 0.36, at the actual $k \approx 4$.
+A delta rule on the participant's \emph{own} PE reaches 0.62, and adding the crowd's target to it adds nothing (Section~\ref{sec:s06}).
+Location deviations carry forward: once a participant is off the crowd, their next update corrects from where \emph{they} are.
+
+For width, the stable personal part dominates.
+I split trial-level width variance (trials 1--99) into four parts: participant 26\%, block within participant 16\%, stimulus-locked 9\% (8.7\%), idiosyncratic 49\%.
+The stimulus-locked share is the within-block intraclass correlation (ICC) across viewers times the 58\% of variance that lies within blocks.
+The ICC is estimated as the mean same-sequence pair covariance divided by the mean within-block variance, giving 0.15.
+The block-level part is not shared by other viewers of the same sequence (ICC of block means $-0.003$), so it is drift rather than a response to the sequence.
+Leave-one-block-out logistic models (Figure~\ref{fig:s11-ceiling}c) tell the same story.
+The participant's own base rate predicts 69\% of choices; adding the true regime or the consensus gives 71\%; adding the participant's previous width gives 91\%.
+This matches Section~\ref{sec:s07}'s picture of width as a personal policy, with 12 rare and 18 regular switchers.
+Updates and tracking errors have almost no participant or block share (under 3\%). With the same estimator, 42\% of update variance and 58\% of tracking-error variance is stimulus-locked; the rest is idiosyncratic.
+
+\subsection{The crowd and the ideal observer}
+
+Averaging participants removes their individual deviations, so the crowd should sit near the stimulus-determined component.
+On the 85 sequences seen by $\ge 3$ participants, the crowd paddle scores 512 points per block, against 449 for the average individual (paired $t(84) = 12.6$).
+It beats 75\% of individual blocks (Figure~\ref{fig:s11-scores}c).
+Measured as root-mean-square over all trials of these sequences, the crowd paddle is $23.4\deg$ from the generative mean, against $28.0\deg$ for individuals.
+Even a crowd built only from the \emph{other} viewers beats the mean score of 26 of the 30 participants.
+Per participant, on sequences with $\ge 4$ viewers, it scores $507 \pm 4$ against their own $446 \pm 11$.
+Nearly all of the gain is in location: the other viewers' crowd location combined with the participant's own width scores 497.
+
+The ideal observer of Section~\ref{sec:s04} still scores more: 568 per block on these sequences, and 573 over all 100.
+The crowd beats it on only 18\% of sequences.
+For location, the two are close.
+Again as root-mean-square over trials, the crowd paddle is $9.5\deg$ from the ideal observer's paddle, against $18.2\deg$ for individuals.
+Compared like for like (Table~\ref{tab:s11-ceilings}), the ideal observer predicts a participant about as well as the stimulus-only ceiling allows, but not better.
+\begin{itemize}
+  \item Location RMSE: $20.0\deg$, between the six-person consensus ($20.5\deg$) and the limit ($19.0\deg$).
+  \item Unscaled $R^2$: 0.42 for updates and 0.57 for tracking error, against limits of 0.39 and 0.56 (within the uncertainty of the extrapolation).
+\end{itemize}
+So, for location, the shared part of human behaviour looks like normative tracking, and the ideal observer captures essentially all of it.
+For width, the ideal observer's $p(\text{high})$ ranks a participant's within-block choices better (AUC 0.73) than the consensus of the others (0.64) or the true regime (0.59).
+The width signal is real but weak, and swamped by personal bias.
+
+\subsection{Sequence difficulty and the luck of the draw}
+
+I decomposed block score with crossed random effects for participant and sequence (REML, n = 450 blocks).
+Sequence takes 35\% of the variance, participant 26\% and residual 39\%, with SDs of 67, 57 and 70 points (Figure~\ref{fig:s11-scores}a).
+This 26/35/39 split is the headline in both this section and Section~\ref{sec:s05}; adding block position as a fixed effect moves the residual to 38\% (shares 26/35/38).
+A two-way fixed-effects ANOVA agrees: adjusted $R^2$ is 0.25 for participant alone, 0.32 for sequence alone and 0.60 for both.
+After removing participant means, the same sequence played by different participants gives scores that correlate at $r = 0.42$ (0.31 on raw scores).
+The sequence effect is reliable (split-half $r = 0.71$).
+What makes a sequence hard (panel b)?
+\begin{itemize}
+  \item Realised beam noise, RMS $|$beam $-$ mean$|$: $r = -0.70$ with the sequence effect.
+  \item Fraction of high-variance trials, which ranges 0.17--0.74 (Section~\ref{sec:s03}): $r = -0.58$.
+  \item Beams more than $60\deg$ from the mean: $r = -0.53$.
+  \item Path length of the mean: a weak effect, $r = -0.22$.
+  \item Number of switches: no effect, $r = -0.02$.
+\end{itemize}
+Together, five sequence properties explain 52\% of the sequence effects.
+
+\fig{sec11_shared/figs/sequence_difficulty_crowd_luck.pdf}{fig:s11-scores}{\textbf{Sequence difficulty, crowd and luck.} (a) Variance shares (dark to light: participant, sequence/stimulus-locked, block within participant, residual) of block score (crossed random effects, n = 450) and of trial-level width, update and tracking error (trials 1--99; stimulus-locked share = variance-share ICC). (b) Sequence fixed effect on score vs realised RMS beam noise (n = 100; colour = fraction of high-variance trials, size = number of viewers). (c) Crowd-paddle score (black dots) vs individual blocks (light grey) and their mean (dashed grey), for the 85 sequences with $\ge 3$ viewers. (d) Each participant's mean block score before and after removing the shrunken (BLUP) effects of the 15 sequences they drew.}
+
+Each participant drew 15 of the 100 sequences, so their mean score carries luck.
+Using shrunken (BLUP) sequence effects, that luck has an SD of 13.5 points per block and ranges from $-42$ to $+18$.
+Over the session that is $-\pounds0.32$ to $+\pounds0.14$ of bonus, and it accounts for 5--9\% of the between-participant variance in mean score.
+Rankings barely move: Spearman $\rho = 0.95$ between raw and adjusted means, with a median rank change of 2 and a maximum of 5 (Figure~\ref{fig:s11-scores}d; Section~\ref{sec:s09}).
+
+Holding the sequence fixed also reveals a modest practice effect.
+I computed each participant's slope of block score on block position after subtracting the sequence effects from the two-way model: $2.1 \pm 0.9$ points per block ($t(29) = 2.3$, $p = 0.03$).
+The size depends on the adjustment.
+Subtracting sequence-only effects gives $1.8 \pm 1.0$ ($p = 0.09$), and the pooled fixed-effects OLS slope is $2.8 \pm 0.9$.
+
+\subsection{Where in a sequence people disagree}
+
+To see where agreement breaks down, I averaged the pairwise disagreement around events (Figure~\ref{fig:s11-time}).
+\begin{itemize}
+  \item Block start: at trial 0 paddles are $55\deg$ apart. They converge to about $20\deg$ within 3--5 trials, then plateau near $17\deg$.
+  \item Regime: disagreement is larger in the high-variance regime ($19.6\deg$ vs $15.6\deg$, paired $t(29) = 12.4$). It rises from about $14\deg$ to $20\deg$ within 2--3 trials of a low$\to$high switch.
+  \item Surprising beams: disagreement grows steeply with how far the previous beam landed from the crowd paddle, from $13\deg$ (beam within $10\deg$) to $43\deg$ (more than $90\deg$ away).
+  \item Width: disagreement is lowest at the end of a low-variance stretch (0.42). It climbs to about 0.49 after a low$\to$high switch, as some participants move to the large paddle and others do not.
+\end{itemize}
+The surprise curve is partly mechanical: a distant beam magnifies any difference in gain.
+It is also confounded with regime, because large surprises occur mostly in high variance.
+Within regime it persists.
+After a low-variance beam, disagreement goes from $12.6\deg$ to $49\deg$ (only 205 pair-trials above $90\deg$); after a high-variance beam, from $14.7\deg$ to $43\deg$.
+How to react to an outlier is the most individual part of location behaviour (Section~\ref{sec:s12}).
+
+\fig{sec11_shared/figs/agreement_trial_resolved.pdf}{fig:s11-time}{\textbf{Where people disagree.} Mean pairwise paddle distance (top, deg) and probability that two widths differ (bottom), plotted against (a, d) trial in block; (b, e) trials since a variance switch (orange = low$\to$high, blue = high$\to$low); (c, f) surprise of the previous beam relative to the crowd paddle (both regimes pooled). Mean $\pm$ s.e.m. over n = 30 participants, each averaged over all same-sequence pairs involving them.}
+
+\begin{modelbox}
+\begin{itemize}
+  \item Judge models against the ceilings in Table~\ref{tab:s11-ceilings}, not against 1.
+    \begin{itemize}
+      \item A single shared stimulus-only model can reach about 0.4 unscaled $R^2$ on updates.
+      \item About 0.5 is reachable if the model's updates are rescaled per participant.
+      \item The ideal observer is already at that level.
+    \end{itemize}
+  \item To go beyond the ceiling, give the model per-participant parameters and simulate it on each participant's own history. The participant's own PE carries their own past deviations; an own-PE delta rule reaches $R^2 = 0.62$.
+  \item Width needs three terms before any stimulus term matters: a participant bias, block-level drift and strong persistence of the participant's own previous choice. The stimulus-locked share of width variance is only about 9\%.
+  \item Compare scores within sequence, or include sequence effects. The sequence explains more score variance than the participant, so raw score differences are confounded with the sequences drawn.
+  \item Leave-one-participant-out is a natural test: does a model fit on the others predict a held-out participant as well as the others' consensus does?
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+Stimulus identity across viewers was verified for every (sequence, trial).
+The ceilings assume exchangeable viewers: a shared signal plus independent deviations.
+Spearman--Brown matches the observed corr$^2$ at $k = 2..6$ to within 0.01.
+The unscaled limits extrapolate from $k \le 6$ on a small set (17 sequences, 29 participants). They should be read as ranges: 0.31--0.39 for update $R^2$, about 0.56 for tracking error, and $18.6$--$19.0\deg$ for location.
+Including trial 0 lowers the pairwise correlations by about 0.03.
+Two details of the width estimates matter:
+\begin{itemize}
+  \item About 30\% of blocks use a single width throughout. This pulls the pairwise $\kappa$ (0.09) down. It would also inflate a geometric-mean ICC (0.24), so I use the variance-share ICC (0.15). The same estimator is applied to updates, where the share is 42\% (it would be 47\% with the geometric mean).
+  \item Leave-one-block-out AUCs of base-rate models fall below 0.5 by construction, so within-block AUCs are reported instead.
+\end{itemize}
+Distances use trials 1--99 and are root-mean-square over trials, pooled within sequence.
+Luck uses the shrunken BLUP estimates; the fixed-effect SD is 17.7. Sequence and block position are uncorrelated ($r = 0.05$).
+Nulls: neither the number of variance switches nor the net displacement of the mean predicts difficulty.

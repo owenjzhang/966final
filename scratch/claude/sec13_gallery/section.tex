@@ -1,0 +1,122 @@
+\section{Looking at the raw data: a guided gallery}\label{sec:s13}
+
+This section comes before any statistics. Its purpose is to show a lot of raw data in one fixed format so that you build visual intuition for what participants actually did. Every example block and episode was chosen by a written rule (stored in \code{sec13\_gallery/tables/}), not picked by eye. The observations listed at the end are qualitative, and each points forward to the section that quantifies it.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item Sequences that are reused across participants are exact replays: beams, mean and SD are identical. On the same input, scores still spread widely (sequence 30, 10 participants: 170--430; sequence 7, 9 participants: 375--640). By eye, most of that spread comes from the \emph{width} choice rather than paddle position: on sequence 30 the median tracking error per block only spans $16.8$--$23.5\deg$.
+  \item Width policy is the most visible individual difference. Per participant, the share of large-paddle trials ranges from 0.4\% (\sub{14}) to 97\% (\sub{2}). 28.7\% of the 450 blocks use one width throughout. The four lowest scorers (\sub{21}, 282; \sub{14}, 292; \sub{15}, 366; \sub{3}, 369) use the small paddle on $\ge 86\%$ of trials.
+  \item Some participants change width policy in a single step between blocks. \sub{13} uses the large paddle on 13\% of trials in block 0 and 0\% in blocks 1--5, then on 96--100\% in every block from 6 to 14 (block score 350 $\to$ 520 across the boundary). \sub{15} makes the same switch at block 13.
+  \item The worst block in the dataset (\sub{21}, block 0, $-70$ points) comes from moves in the wrong direction. In blocks 0--2, 41\%, 49\% and 39\% of \sub{21}'s moves after $|\pe|>20\deg$ go away from the beam, against a median of 1.8\% across participants.
+  \item Trial 0 is a guess: the paddle sits at $0\deg$ in 130 of 450 blocks (29\%), and only 28\% of trial-0 beams are hit (78\% on trials $\ge 10$).
+  \item Update styles differ visibly. Some participants hold the paddle exactly still on 60--70\% of trials (\sub{4}, \sub{17}, \sub{29}); others move on every trial and nearly chase the last beam (\sub{3}).
+\end{itemize}
+\end{keybox}
+
+\subsection{How to read a trace}
+Figure~\ref{fig:s13-anatomy_block} defines the format used throughout the section.
+\begin{itemize}
+  \item Each plot is one block: x is the trial, y is the angle.
+  \item The violet line is the hidden generative mean. Grey dots are beams, and a red ring marks a miss.
+  \item Each orange bar is the paddle on that trial, drawn from centre minus half-width to centre plus half-width, so long bars are the large paddle and short bars the small one.
+  \item Two strips above the plot repeat the regime (blue = low variance, orange = high) and the chosen width (green = small, magenta = large).
+\end{itemize}
+The angle axis is \emph{unwrapped}. The mean is made continuous by summing its circular steps, and beams and paddle are drawn on the branch nearest to it. Dotted horizontal lines mark where the physical $0/360\deg$ seam lies. Without this, the trace would jump whenever the mean crosses the seam (Figure~\ref{fig:s13-episodes}e,f). Within a block the mean can drift by more than $400\deg$ in total.
+
+The annotated example is \sub{17}, block 2, the participant closest to the median score among those who adapt width to the regime. Five features recur across the dataset:
+\begin{enumerate}
+  \item The trial-0 placement is unrelated to the beams.
+  \item During a long low-variance stretch the small paddle stays close to the mean.
+  \item The large paddle appears 7 trials after the switch to high variance.
+  \item A miss can be followed by a move almost all the way to the beam ($\pe=-90\deg$, update $-84\deg$). In the high-variance regime this produces a zig-zag (trials 62--65).
+  \item A sizeable error can be followed by no move at all ($\pe=+52\deg$ at trial 49, identical paddle on trial 50).
+\end{enumerate}
+
+\fig{sec13_gallery/figs/anatomy_block.pdf}{fig:s13-anatomy_block}{\textbf{How to read a block trace.} \sub{17}, block 2 (sequence 31, score 455). x: trial in block. y: angle in degrees, unwrapped around the generative mean; the dotted line is the $0/360\deg$ seam. Violet line: generative mean. Grey dots: beams. Red rings: misses. Orange bars: paddle (centre $\pm$ width/2). Top strips: generative SD (blue $10\deg$ / orange $30\deg$) and chosen width (green small / magenta large). Notes 1--5 are explained in the text.}
+
+\subsection{Gallery}
+Figures~\ref{fig:s13-gallery_1_extremes}--\ref{fig:s13-gallery_4_width} show 25 whole blocks in the same format. Unless stated otherwise, each participant is represented by their median-scoring block.
+
+Figure~\ref{fig:s13-gallery_1_extremes} contrasts the best and worst blocks. In the worst block the paddle visibly moves \emph{away} from the beams around trials 36--38; the same participant's block 14 looks ordinary. The figure also shows a typical learner's first and last block, and an easy and a hard sequence.
+
+\fig[width=\linewidth,height=0.86\textheight,keepaspectratio]{sec13_gallery/figs/gallery_1_extremes.pdf}{fig:s13-gallery_1_extremes}{\textbf{Extremes, learning and sequence difficulty.} Seven whole blocks in the format of Figure~\ref{fig:s13-anatomy_block}. Shown: the best and worst of all 450 blocks; the worst-block participant's block 14; block 0 and block 14 of a typical learner (\sub{29}, $+70$ points). This is the participant whose block-14 minus block-0 score change is closest to the median ($+65$), excluding the worst-block participant and those with a one-step width-policy change (block-to-block change in large-paddle share $>0.8$: \sub{8}, \sub{9}, \sub{13}, \sub{15}); and the median scorer on the sequence with the lowest and the highest share of high-variance trials (0.17 vs 0.74, among sequences seen by $\ge 3$ participants). Each label gives the participant, block, sequence, score, hit rate and large-paddle share.}
+
+Figure~\ref{fig:s13-gallery_2_same_sequence} is the most instructive. Because reused sequences replay identical beams, the top, median and bottom scorer on the same sequence can be compared trial by trial. Their paddle paths look much alike; what differs is mostly the width strip, and with it the number of red rings.
+
+\fig[width=\linewidth,height=0.86\textheight,keepaspectratio]{sec13_gallery/figs/gallery_2_same_sequence.pdf}{fig:s13-gallery_2_same_sequence}{\textbf{Same sequence, different participants.} Highest-, median- and lowest-scoring block on the two most-shared sequences (sequence 30, n = 10 participants; sequence 7, n = 9). Beams and mean are identical within a sequence, and the y range is shared within each sequence. On identical input the paddle paths are similar, and width choice drives the score difference.}
+
+Figure~\ref{fig:s13-gallery_3_input_update} shows:
+\begin{itemize}
+  \item a keyboard user and a mouse user. The keyboard's $1.5\deg$ grid is invisible at this scale;
+  \item three update styles: a big updater, a partial updater, and a rare mover whose paddle forms flat plateaus;
+  \item the participant with the most off-track placements.
+\end{itemize}
+
+\fig[width=\linewidth,height=0.86\textheight,keepaspectratio]{sec13_gallery/figs/gallery_3_input_update.pdf}{fig:s13-gallery_3_input_update}{\textbf{Input device and update style.} Selection rules: keyboard and mouse user: large-paddle share between 0.1 and 0.9, mean score closest to the median participant; big updater: highest median learning rate (update/PE, trials with $|\pe|>5\deg$); partial updater: fewer than 25\% no-move trials and median learning rate closest to 0.45; rare mover: most no-move trials (70\%); most lapses: highest share of trials with tracking error above $90\deg$, shown in that participant's worst-tracking block.}
+
+Figure~\ref{fig:s13-gallery_4_width} shows the width strategies: almost always large, almost always small, the most regime-adaptive participant, the most frequent switcher (\sub{18}, who changes width on 29\% of trials), and \sub{13}'s blocks 5 and 6 on either side of their one-step policy change.
+
+\fig[width=\linewidth,height=0.86\textheight,keepaspectratio]{sec13_gallery/figs/gallery_4_width.pdf}{fig:s13-gallery_4_width}{\textbf{Width strategies.} Shown: the participants with the highest (\sub{2}, 97\%) and lowest (\sub{14}, 0.4\%) large-paddle share; the most regime-adaptive participant (\sub{26}, P(large $\mid$ high) $-$ P(large $\mid$ low) $=0.32$); the most frequent width switcher (\sub{18}); and the two blocks either side of \sub{13}'s largest block-to-block change in large-paddle share. \sub{13} has a mixed overall share (61\%) but no adaptivity to the regime.}
+
+\subsection{Zoomed episodes}
+Figure~\ref{fig:s13-episodes} zooms into 28-trial windows of situations a model must handle:
+\begin{itemize}
+  \item regime switches in both directions. Each episode is chosen to have the median width-change lag (pooled episodes: 3 trials for low $\to$ high, 4 for high $\to$ low). Among switches with at least 20 trials left in the block, the width does not change within 20 trials in 41\% of low $\to$ high switches (91 of 222) and 37\% of high $\to$ low switches (67 of 180);
+  \item the fastest drift of the mean in the dataset ($159\deg$ in 6 trials). The paddle trails the mean by about one trial;
+  \item the longest run of misses (13). It occurs during a high-variance stretch while the participant keeps the small paddle;
+  \item a window in which the mean crosses the seam 9 times, shown both raw and unwrapped;
+  \item an outlier beam in a calm low-variance stretch that is chased, and one that is ignored. Only 14 such outliers exist: a low-variance beam with $|$noise$|\ge 30\deg$ after $\ge 6$ low-variance trials, with the small paddle in use and the next trial also low variance. 6 were chased (update/PE $\ge 0.8$) and 2 ignored ($|$update/PE$|\le 0.2$).
+\end{itemize}
+
+\fig{sec13_gallery/figs/episodes.pdf}{fig:s13-episodes}{\textbf{Zoomed episodes.} Eight 28-trial windows in the format of Figure~\ref{fig:s13-anatomy_block}. (a) Low $\to$ high and (b) high $\to$ low regime switch, each with the median width-change lag; dashed line = switch; (c) the largest 6-trial displacement of the mean in the dataset (grey band); (d) the longest run of misses (grey band); (e) a window where the mean crosses the seam 9 times, in raw $0$--$360\deg$ coordinates; (f) the same window unwrapped; (g) an outlier beam (noise $-42\deg$) that was chased (learning rate 0.83) and (h) one (noise $+33\deg$) that was ignored (learning rate 0.04). The dashed line is just before the outlier.}
+
+\subsection{The whole dataset at a glance}
+Figure~\ref{fig:s13-overview_heatmaps} shows all 45{,}000 trials. Rows are participants sorted by score; columns are the 1{,}500 trials of the session.
+\begin{itemize}
+  \item Regime map (a): this is just the stimulus, different for each participant.
+  \item Width map (b): this is where individual policy shows. The bottom rows are almost solid green, two participants are almost solid magenta, \sub{13} and \sub{15} change colour at a single block boundary, and the best participants alternate finely.
+  \item Tracking-error map (c): there is a dark column at every block start, from the trial-0 guess.
+  \item Miss map (d): misses get denser toward the bottom of the ranking.
+\end{itemize}
+
+\fig{sec13_gallery/figs/overview_heatmaps.pdf}{fig:s13-overview_heatmaps}{\textbf{All 45{,}000 trials at once.} Rows: the 30 participants sorted by mean block score, best on top. Each label gives the participant and K (keyboard) or M (mouse) by \code{on\_grid}; labels alternate between the left and right edge. Columns: the 1{,}500 trials in session order; white hairlines separate blocks. Panels: (a) generative SD; (b) chosen width; (c) tracking error in degrees, capped at $90\deg$; (d) misses.}
+
+Figure~\ref{fig:s13-overview_regime_vs_width} stacks each participant's regime row directly above their width row. In the top half of the ranking, magenta stretches line up under orange ones with a short lag; in the bottom third they do not.
+
+\fig{sec13_gallery/figs/overview_regime_vs_width.pdf}{fig:s13-overview_regime_vs_width}{\textbf{Regime against width, per participant.} For blocks 0--2 (a) and 12--14 (b), each participant's generative regime (thin row: blue low, orange high) sits directly above their chosen width (thick row: green small, magenta large). Rows are sorted by mean score, best on top; labels alternate between the left and right edge. Black lines mark block boundaries.}
+
+
+\subsection{What one notices by eye}
+\begin{enumerate}
+  \item On the same sequence, paddle positions look alike across participants, while widths differ (Figure~\ref{fig:s13-gallery_2_same_sequence}). See Section~\ref{sec:s11}.
+  \item Width is often fixed for whole blocks (28.7\% of blocks), or the policy changes once per session (\sub{13} at block 6, \sub{15} at block 13). See Section~\ref{sec:s07}.
+  \item The lowest scorers use the small paddle almost exclusively. See Sections~\ref{sec:s05} and~\ref{sec:s09}.
+  \item Width lags regime switches by a few trials, and often does not change at all (Figure~\ref{fig:s13-episodes}a,b). See Section~\ref{sec:s07}.
+  \item Trial 0 is a one-trial transient, often left at the $0\deg$ default (Figure~\ref{fig:s13-overview_heatmaps}c). See Section~\ref{sec:s12}.
+  \item Some participants hold the paddle exactly still on most trials and move in all-or-nothing steps. Others make partial steps toward the beam. See Section~\ref{sec:s06}.
+  \item In the high-variance regime some participants chase every beam and zig-zag (Figure~\ref{fig:s13-anatomy_block}, trials 62--65). See Sections~\ref{sec:s06} and~\ref{sec:s08}.
+  \item There are isolated single-trial placements far from the mean: $|$tracking error$|>90\deg$ while both neighbouring trials are $<45\deg$ (101 trials pooled, mostly \sub{14}, \sub{15}, \sub{3}, \sub{20}), and \sub{21} moves in the wrong direction in blocks 0--2. See Section~\ref{sec:s12}.
+  \item In the longest miss run, the misses come mostly from keeping the small paddle in a high-variance stretch, though the paddle is also off the mean on several trials (Figure~\ref{fig:s13-episodes}d). See Sections~\ref{sec:s05} and~\ref{sec:s08}.
+  \item The device difference is not visible in the traces; the $1.5\deg$ keyboard grid needs histograms. See Section~\ref{sec:s10}.
+  \item Mostly-high-variance sequences score lower for everyone ($r=-0.54$ between a sequence's share of high-variance trials and its mean score, 100 sequences). See Section~\ref{sec:s03}.
+  \item How these observations fit together for a model is drawn together in Section~\ref{sec:syn}.
+\end{enumerate}
+
+\begin{modelbox}
+\begin{itemize}
+  \item Treat width as partly a participant- or block-level policy. A width rule driven only by inferred variance cannot produce all-small participants, all-large participants, or the one-step changes of \sub{13} and \sub{15}.
+  \item Drop trial 0 or model it separately.
+  \item Allow a no-move response mode alongside graded updates.
+  \item Add a lapse component for isolated off-track placements, and treat \sub{21}'s blocks 0--2 as suspect.
+  \item Always work with unwrapped angles or circular differences; the mean crosses the seam often.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+\begin{itemize}
+  \item \textbf{Selection.} All examples follow written selection rules. Where a rule's first pick duplicated another example or confounded a contrast, I added a stated exclusion: the device and update-style examples exclude width-extreme participants and the rare mover, and the annotated block excludes blocks already in the gallery. Extremes are extreme by construction, so these are illustrations, not estimates.
+  \item \textbf{Unwrapping.} Checked against raw coordinates (Figure~\ref{fig:s13-episodes}e,f). A paddle more than $180\deg$ from the mean is drawn on the opposite branch; this affects only trial-0 placements and a few lapses.
+  \item \textbf{Wrong-direction moves.} The measure uses the sign of the circular difference, so it could misclassify moves larger than $180\deg$; Figure~\ref{fig:s13-gallery_1_extremes} supports the interpretation visually.
+  \item \textbf{Pooled numbers.} Switch lags, outlier counts and trial-0 rates are pooled over episodes or trials.
+  \item \textbf{Identical replays.} Beams within a reused sequence were checked to be identical (one distinct value per sequence $\times$ trial).
+\end{itemize}

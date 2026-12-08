@@ -1,0 +1,8 @@
+over_all: human 0.131±0.015, delta null 0.092±0.016; human-null: 0.040 ± 0.005 (CI [0.029, 0.050]; median 0.046 [IQR 0.022, 0.058]; range -0.030..0.081; t=7.46, p=3.2e-08; Wilcoxon p=4.7e-07; 27/30 > 0)
+wrong_all: human 0.053±0.010, delta null 0.060±0.010; human-null: -0.008 ± 0.003 (CI [-0.014, -0.001]; median -0.004 [IQR -0.017, 0.001]; range -0.059..0.030; t=-2.24, p=0.033; Wilcoxon p=0.026; 9/30 > 0)
+over_small: human 0.180±0.030, delta null 0.069±0.026; human-null: 0.111 ± 0.019 (CI [0.075, 0.149]; median 0.081 [IQR 0.040, 0.142]; range -0.072..0.389; t=5.71, p=3.5e-06; Wilcoxon p=1.1e-05; 28/30 > 0)
+wrong_small: human 0.132±0.025, delta null 0.065±0.024; human-null: 0.067 ± 0.013 (CI [0.042, 0.093]; median 0.037 [IQR 0.015, 0.120]; range -0.062..0.219; t=5.11, p=1.9e-05; Wilcoxon p=2.1e-05; 26/30 > 0)
+over_big: human 0.129±0.023, delta null 0.018±0.007; human-null: 0.110 ± 0.018 (CI [0.077, 0.147]; median 0.082 [IQR 0.022, 0.183]; range 0.000..0.303; t=6.12, p=1.2e-06; Wilcoxon p=3.8e-06; 28/30 > 0)
+wrong_big: human 0.028±0.007, delta null 0.004±0.002; human-null: 0.024 ± 0.005 (CI [0.015, 0.036]; median 0.014 [IQR 0.008, 0.034]; range -0.009..0.115; t=4.58, p=8.1e-05; Wilcoxon p=1.9e-05; 25/30 > 0)
+p_away_moves_small: human 0.321±0.033, delta null 0.407±0.013; human-null: -0.023 ± 0.020 (CI [-0.058, 0.013]; median -0.011 [IQR -0.061, 0.009]; range -0.098..0.051; t=-1.16, p=0.29; Wilcoxon p=0.3; 2/7 > 0)
+|pe|>60 pooled: n=4469, median gain 0.62, frac gain>1 0.149, frac gain>1.5 0.013

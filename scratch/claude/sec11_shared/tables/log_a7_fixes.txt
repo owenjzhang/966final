@@ -1,0 +1,26 @@
+>=7-viewer set: 17 sequences, 130 blocks, 29 participants
+IO on >=7 set: {'rmse_loc': np.float64(19.957), 'R2_upd': np.float64(0.419), 'corr2_upd': np.float64(0.465), 'R2_err': np.float64(0.572), 'corr2_err': np.float64(0.598)}
+pairwise r1 on >=7 set: upd 0.501 err 0.625 ; all sequences: upd 0.509 err 0.645
+consensus k=6 on >=7 set: corr2_err 0.579, corr2_upd 0.419
+frac_hi >=7 set 0.494 vs all 0.490
+sequence-bootstrap SE of participant-averaged pairwise r (err, upd, pe): [0.009  0.0106 0.0069]
+own vs regime, per-block then per-participant mean: agree 0.578 kappa 0.138; pooled within participant: agree 0.578 kappa 0.150
+sqrt mean MSE over 85 seqs: crowd-IO 9.45, indiv-IO 18.19, crowd-hmean 23.37, indiv-hmean 28.04
+per participant (LOO crowd, seqs >=4 viewers): own 446.1, crowd 506.6, crowd loc + own width 497.3
+per-participant slope of score adjusted by adj_seqonly: 1.76 +- 1.00 (t=1.77, p=0.087)
+per-participant slope of score adjusted by adj_two: 2.14 +- 0.92 (t=2.32, p=0.028)
+   regime  lo  hi_  n_trials  mean_absdiff
+0      lo   0   10     17426          12.6
+1      lo  10   20     12995          13.5
+2      lo  20   30      9490          15.4
+3      lo  30   45      6544          18.1
+4      lo  45   60      1865          25.3
+5      lo  60   90       387          27.5
+6      lo  90  180       205          49.0
+7      hi   0   10      9224          14.7
+8      hi  10   20      8916          15.6
+9      hi  20   30      7600          16.1
+10     hi  30   45      9183          19.0
+11     hi  45   60      5690          23.8
+12     hi  60   90      5326          29.6
+13     hi  90  180      1476          43.1

@@ -1,0 +1,7 @@
+sub 17 block 2 score 455; lo->hi [(40, 47), (76, 81)]; hi->lo [66, 92]; SD10 small run start 3 len 37; miss 63 pe -89.9 upd -84.0; nomove 49 pe 51.6
+Annotated 'how to read a block trace' figure (figs/anatomy_block).
+Selection rule: participant = among those with regime adaptivity P(L|SD30)-P(L|SD10) >= 0.15 and 0.1 < P(large) < 0.9,
+the one whose mean block score is closest to the median participant's; block = among that participant's blocks not already in the gallery that
+contain a low->high switch preceded by >= 10 low-SD trials and followed by a change to the large paddle within 15 trials,
+a high->low switch, at least one miss and at least one no-move trial after |pe| > 8 deg, the one with score closest
+to the participant's median score.

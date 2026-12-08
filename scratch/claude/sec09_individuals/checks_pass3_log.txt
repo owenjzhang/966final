@@ -1,0 +1,12 @@
+raw keyboard coef -2.86 p 0.713  secs coef/SD 1.24 0.836
+improve score 19  improve track 22
+block0 395.2 blocks1-14 450.5
+P21 median move 21.000000000000114 IQR [16.5 36. ]
+P21 |pe| 0-10: n 43 median |upd| 16.5 wrong-dir 0.58
+P21 |pe| 10-1000000000.0: n 707 median |upd| 22.5 wrong-dir 0.20
+P21 |pe| 0-20: n 88 median |upd| 16.5 wrong-dir 0.50
+P21 |pe| 60-1000000000.0: n 190 median |upd| 46.5 wrong-dir 0.17
+upd noise rank [[14.0, 36.30278429540163], [15.0, 26.6159486229339], [20.0, 26.029163936710013], [21.0, 23.076151437865303], [13.0, 22.89691028000715]]
+rare switchers (<=2.33/block): 12 [1, 2, 3, 8, 9, 10, 13, 14, 15, 19, 21, 27] next 6.27
+{Interval(0, 5, closed='right'): 0.65, Interval(5, 10, closed='right'): 0.51, Interval(10, 15, closed='right'): 0.41, Interval(15, 20, closed='right'): 0.31, Interval(20, 25, closed='right'): 0.26, Interval(25, 30, closed='right'): 0.17, Interval(30, 40, closed='right'): 0.05, Interval(40, 60, closed='right'): 0.05, Interval(60, 180, closed='right'): 0.05}
+{'const': np.float64(175.54), 'track_sd': np.float64(3.29), 'p_large': np.float64(1.06), 'width_sens': np.float64(1.24), 'keyboard': np.float64(1.4), 'secs_trial': np.float64(3.23)}

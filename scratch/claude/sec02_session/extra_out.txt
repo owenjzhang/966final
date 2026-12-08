@@ -1,0 +1,8 @@
+consent >60s: 9 top: [[23.0, 1381.0], [21.0, 1100.0], [13.0, 965.0], [5.0, 847.0]]
+participants with any break >60 s: 11 ; >120: 5
+review time per failed attempt (s): median 139.5
+block-1 s/trial median 1.96; blocks 2-15 participant-median s/trial median 1.38
+share of session in task (median): 0.78
+break total min median 2.7
+sub 29 consent/instr min {'consent': 1.4, 'instr_first': 5.4, 'instr_total': 24.2}
+fastest participant mean s/trial {5: 1.159, 16: 1.18, 11: 1.22} slowest {14: 2.523, 17: 2.006, 21: 1.974}

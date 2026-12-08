@@ -1,0 +1,287 @@
+\section{Aggregate performance: the scoreboard}\label{sec:s05}
+
+This section gives the base rates: how often beams were captured, how often each paddle was used, where
+points were won and lost, and how these numbers move with the hidden regime, with time (across and within
+blocks), and across participants. It also asks where the errors come from. That matters for a modeller,
+because most of the misses turn out to come from where the paddle was placed, not from the beam noise.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item The paper's summary reproduces exactly: per participant, beams captured $77.1 \pm 1.4\%$, small/large
+  paddle $53.5/46.5 \pm 4.8\%$, score $446.8 \pm 11.2$ points per block. The block score \emph{includes} the
+  110-point starting bank; points earned in the trials are $336.8$ per block ($3.37$ per trial).
+  \item Almost all points come from the low-variance regime ($5.19 \pm 0.10$ vs $1.46 \pm 0.17$ points per
+  trial). The small paddle in the high-variance regime hits only $52.3 \pm 0.8\%$, which is break-even. That
+  cell earns 8 points per block and loses 108 to misses.
+  \item Tracking error, not beam noise, dominates prediction error. Excluding the first 10 trials of each block,
+  RMS tracking error (paddle$-$mean) is $23.7\deg$ (low) and $30.6\deg$ (high). That is about $1.3\times$ the
+  ideal: $17.3\deg$ / $24.0\deg$ for a steady-state Kalman filter that knows the regime, and $18.7\deg$ /
+  $23.7\deg$ for the regime-uncertain ideal observer of Section~\ref{sec:s04}. Tracking error is about 85\% of
+  low-variance PE variance. Across participants, score correlates $r = -0.87$ with RMS tracking error.
+  \item The width choices add little. With participants' own paddle locations, ``always large'' would have scored
+  $459.9$ vs $446.8$ actual (n.s.; 17/30 would gain). Width sensitivity,
+  $P(\text{large}\mid\text{high}) - P(\text{large}\mid\text{low}) \approx 0.15$, does not improve over blocks.
+  \item Time effects are small. Score rises $+2.8 \pm 1.4$ points per block ($p = .046$). The start-of-block
+  transient lasts about 2 trials (trial 0 is a guess: 28\% hits). Large-paddle use in the low-variance regime
+  rises late in each block.
+  \item Hit rate and fraction large are stable participant traits (uncorrected odd/even split-half $r = 0.97$). A single block score is a noisy
+  measure of a participant: the sequence explains more of its variance (35\%) than the participant does (26\%; residual 39\%).
+  \item Misses cluster: $P(\text{hit}\mid\text{previous miss}) = 0.70$ vs $0.80$ after a hit. The gap holds
+  within every regime $\times$ width cell.
+\end{itemize}
+\end{keybox}
+
+\subsection{The scoreboard and where points come from}
+
+A trial earns $+10$ for a small-paddle hit, $+5$ for a large-paddle hit and $-10$ for a miss. Averaged per
+participant (n = 30), beams were captured on $77.1 \pm 1.4\%$ of trials. The small paddle was used on
+$53.5 \pm 4.8\%$, and the score was $446.8 \pm 11.2$ points per block. The paper reports $77 \pm 1\%$,
+$54/46 \pm 5\%$ and $447 \pm 11$, so the match is exact to the reported precision. One trap: \code{score} in
+the block table, like the paper's score, includes the 110 points each block starts with. The points actually
+earned in a block's 100 trials average $336.8 \pm 11.2$. Block scores range from $-70$ to $690$; 4 of 450
+blocks ended below the 110 bank.
+
+To see where points are won and lost, I split trials by the hidden regime and the chosen width
+(Table~\ref{tab:s05-outcome}, Figure~\ref{fig:s05-fig1_outcome_table}).
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Outcome by regime $\times$ chosen width.} Per-participant mean $\pm$ s.e.m. (n = 30; n = 29
+for high $\cdot$ large, since one participant never used it). The last column is pooled. Contributions sum to
+336.8 earned points per block.}\label{tab:s05-outcome}
+\begin{tabular}{lrrrrr}\toprule
+regime $\cdot$ width & share of trials & hit rate & points/trial & points/block & lost to misses/block \\\midrule
+low $\cdot$ small  & $31.1 \pm 2.4\%$ & $0.790 \pm 0.007$ & 5.79 & $178.9 \pm 13.0$ & 66.0 \\
+low $\cdot$ large  & $19.9 \pm 2.3\%$ & $0.938 \pm 0.016$ & 4.07 & $86.3 \pm 10.3$ & 8.8 \\
+high $\cdot$ small & $22.4 \pm 2.5\%$ & $0.523 \pm 0.008$ & 0.45 & $8.0 \pm 3.5$ & 108.1 \\
+high $\cdot$ large & $26.6 \pm 2.5\%$ & $0.827 \pm 0.008$ & 2.40 & $63.6 \pm 6.7$ & 46.2 \\\bottomrule
+\end{tabular}\end{table}
+
+Low-variance trials are where the points are. The low $\cdot$ small cell alone earns 179 of the 337 points per
+block. The worst cell is high $\cdot$ small, used on 22\% of trials. Its 52\% hit rate makes it a coin flip
+on a $\pm 10$ bet: it nets 8 points per block and loses 108 to misses, the largest loss of any cell. At the
+other extreme, the large paddle in the low-variance regime hits 94\% of the time, so there it mostly gives away
+5 points per hit. Pooled, $P(\text{large}\mid\text{low}) = 0.39$ and $P(\text{large}\mid\text{high}) = 0.54$.
+
+\fig[width=\linewidth]{sec05_performance/figs/fig1_outcome_table.pdf}{fig:s05-fig1_outcome_table}{\textbf{Where points are
+won and lost.} (a) Points per block won on hits (solid) and lost on misses (pale), pooled over 450 blocks, per
+regime $\times$ width cell; labels give the share of trials and the net. (b) Hit rate per cell; dots =
+participants, black = mean $\pm$ s.e.m.; aqua bars = hit probability of a known-regime steady-state Kalman
+filter (KF). (c) Score per block (110 bank included) under alternative width rules, using participants' own
+paddle locations; grey dots = participants, black = mean $\pm$ s.e.m. (the shuffled-width rule is averaged over 200 within-block permutations), dashed = actual mean.}
+
+How much does the width choice matter? A simple test is to keep each participant's paddle locations and
+re-score every trial under a fixed width rule (Table~\ref{tab:s05-cf}, Figure~\ref{fig:s05-fig1_outcome_table}c).
+Always choosing large would have scored slightly \emph{more} than participants did. A rule that knew the
+hidden regime would have gained 48 points per block. (The ``best width in hindsight at human locations''
+benchmark of Section~\ref{sec:s04} happens to score 495.1 too; it is a different rule, and the match is a
+coincidence.) Shuffling each participant's own widths within a block costs 19 points on average over 200
+permutations, so the widths carry some information, but in net they do no better than a blanket ``large''.
+Section~\ref{sec:s04} gives the ideal-observer version of this decomposition, and Section~\ref{sec:s07} covers
+what drives the width choice. These rules hold location fixed, so they are approximate if people place the
+paddle differently depending on its width.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Counterfactual width rules with participants' own paddle locations.} Score per block (110
+included), mean $\pm$ s.e.m. over participants; $\Delta$ vs actual with Wilcoxon $p$.}\label{tab:s05-cf}
+\begin{tabular}{lrrr}\toprule
+rule & score & $\Delta$ vs actual & n who gain \\\midrule
+actual & $446.8 \pm 11.2$ & -- & -- \\
+always small & $390.3 \pm 10.6$ & $-56.5 \pm 6.1$ & 0 \\
+always large & $459.9 \pm 5.1$ & $+13.1 \pm 7.7$ ($p = .26$) & 17 \\
+small in low, large in high & $495.0 \pm 9.5$ & $+48.3 \pm 7.0$ & 28 \\
+own widths shuffled (200 perm.) & $427.7 \pm 9.5$ & $-19.1 \pm 3.1$ & 2 \\
+best width per trial (knows the beam) & $780.0 \pm 7.5$ & $+333$ & 30 \\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Errors: the paddle, not the star}
+
+The PE splits exactly (circularly) into beam noise minus tracking error, where tracking error is paddle centre
+minus generative mean. Comparing the two parts shows whether misses come from the environment or from the
+participant. Mean $|\pe|$ is $21.0 \pm 0.4\deg$ in the low-variance regime and $35.3 \pm 0.4\deg$ in the
+high-variance regime, with heavy tails (pooled 99th percentile $86\deg$ / $124\deg$).
+
+Trial 0 is a blind guess about $88\deg$ off (see below), so it inflates every tracking-error summary. To compare
+fairly with a \emph{steady-state} filter, the tracking-error numbers here use trials $\ge 10$ unless stated;
+Table~\ref{tab:s05-err} shows how they change with the trial window.
+
+\begin{itemize}
+  \item Beam noise matches the generative SDs: RMS $10.1\deg$ and $30.4\deg$.
+  \item Tracking error is larger than ideal: RMS $23.7 \pm 0.5\deg$ (low) and $30.6 \pm 0.7\deg$ (high). A
+  steady-state Kalman filter that knows the regime (step SD $15\deg$) is off by $17.3\deg$ and $24.0\deg$, and the
+  regime-uncertain ideal observer of Section~\ref{sec:s04} by $18.7\deg$ and $23.7\deg$. Humans are therefore
+  about $1.3\times$ ideal.
+  \item Tracking error is unbiased ($+0.48 \pm 0.25\deg$ over all trials, $p = .07$). Its tails are moderately
+  heavy: per-participant excess kurtosis is 1.2 (low) and 0.65 (high), and 1.6\% / 5.3\% of trials are more than
+  $60\deg$ off. The very heavy all-trials tail (kurtosis 4.3) comes mostly from trial 0.
+\end{itemize}
+
+In the low-variance regime (trials $\ge 10$), tracking error makes up 568 of the 669~deg$^2$ of PE variance
+(85\%). Even when the beam lands within $5\deg$ of the true mean, the small paddle misses 17\% of the time in
+the low-variance regime (pooled; 31\% in the high-variance regime). Over all trials, 99.5\% of low-variance
+misses would have been hits had the paddle been centred on the true mean.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Tracking error by trial window.} RMS of paddle$-$generative mean (mean $\pm$ s.e.m. over
+participants), mean per-participant excess kurtosis, and the pooled share of PE variance due to tracking error.
+Reference: KF with known regime $17.3\deg$ / $24.0\deg$; regime-uncertain ideal observer
+(Section~\ref{sec:s04}) $18.7\deg$ / $23.7\deg$.}\label{tab:s05-err}
+\begin{tabular}{lrrrrr}\toprule
+trials & RMS low & RMS high & kurtosis low & kurtosis high & share of low-regime PE var. \\\midrule
+all & $26.0 \pm 0.6\deg$ & $32.9 \pm 0.7\deg$ & 4.3 & 2.4 & 87.2\% \\
+$\ge 1$ & $24.2 \pm 0.6\deg$ & $31.2 \pm 0.8\deg$ & 1.6 & 0.9 & 85.5\% \\
+$\ge 10$ & $23.7 \pm 0.5\deg$ & $30.6 \pm 0.7\deg$ & 1.2 & 0.65 & 84.9\% \\\bottomrule
+\end{tabular}\end{table}
+
+Misses are mostly not near-misses: 21\% land within $5\deg$ of the paddle edge, 36\% within $10\deg$ and 60\%
+within $20\deg$. The large paddle would have caught 74\% of the small-paddle misses. Hit rate falls smoothly
+with the beam's distance from the true mean (Figure~\ref{fig:s05-fig2_error_distributions}d). It also falls
+with the size of the latest random-walk step: in the low-variance regime, 93\% after steps under $5\deg$ and
+57\% after steps of $30$--$45\deg$. The paddle lags big jumps; Section~\ref{sec:s06} analyses the update rule.
+
+\fig{sec05_performance/figs/fig2_error_distributions.pdf}{fig:s05-fig2_error_distributions}{\textbf{Error
+distributions.} (a) Pooled density (log scale) of $|\pe|$ by regime (blue low, orange high); dotted lines mark
+the paddle half-widths. (b) Pooled density of signed tracking error by regime, trials $\ge 10$ only; dashed
+Gaussians have the known-regime KF prior SD ($17.3\deg$ / $24.0\deg$). (c) Distance of misses beyond the paddle edge, by width (pooled, 10,312
+misses). (d) Hit rate vs $|$beam $-$ generative mean$|$ by width; mean $\pm$ s.e.m. over participants.}
+
+\subsection{Learning across blocks}
+
+I computed per-block score, hit rate, fraction large, RMS tracking error (trials $\ge 10$) and width
+sensitivity, then tested each participant's linear slope over blocks against zero
+(Figure~\ref{fig:s05-fig3_learning_across_blocks}). Per-block changes:
+
+\begin{itemize}
+  \item score: $+2.8 \pm 1.4$ points ($p = .046$; about $+40$ over the session)
+  \item hit rate: $+0.32 \pm 0.12$ percentage points ($p = .013$)
+  \item tracking error: $-0.14 \pm 0.07\deg$ ($p = .040$)
+  \item fraction large: $+0.75 \pm 0.46$ percentage points ($p = .11$; significant in a block-level model with
+  participant and sequence fixed effects, $p = 10^{-4}$)
+\end{itemize}
+
+Width sensitivity stays at about 0.15 from the first block to the last ($p = .50$): participants do not learn
+to match the paddle to the regime. Block 0 is clearly worse than the rest (395 vs 450 points, $p = .018$).
+Block scores are noisy mostly because sequences differ in difficulty, so the sequence-adjusted curve is much
+smoother than the raw one.
+
+\fig[width=\linewidth]{sec05_performance/figs/fig3_learning_across_blocks.pdf}{fig:s05-fig3_learning_across_blocks}{\textbf{Learning
+across the 15 blocks.} Block-level score, hit rate, fraction large, RMS tracking error (trials $\ge 10$) and
+width sensitivity $P(\text{large}\mid\text{high}) - P(\text{large}\mid\text{low})$. Thin grey lines =
+participants; black = mean $\pm$ s.e.m. (n = 30); grey dashed = score with sequence fixed effects removed.
+$p$ = t-test of per-participant slopes against 0.}
+
+\subsection{Within a block: start transient and end drift}
+
+Trial 0 is a guess. In 29\% of blocks the paddle was not moved from its $0\deg$ default (Section~\ref{sec:s12}).
+Mean tracking error is $88\deg$, close to the $90\deg$ of a random guess, and the hit rate is 28\%. One
+beam is enough to get roughly on target: pooled median tracking error is $27\deg$ on trial 1 and $20\deg$ on trial 2, close to
+the steady pooled median of $17\deg$ (trials $\ge 20$). The first trial with $|$tracking error$| \le 30\deg$ has median 1
+and 99th percentile 8. Hit rate in each regime reaches its steady value by trials 2--3. Participants also start
+unsure of the regime: on trials 0--2 they use the large paddle $55 \pm 7\%$ of the time (per-participant mean; pooled 53\%) even
+in the low-variance regime, falling to $27\%$ on trial 4. The transient costs about 16 points per block: trials
+0--9 earn $19.4$ points, against 10 times the per-trial rate in trials $\ge 20$ ($35.0$).
+
+At the end of the block, large-paddle use in the low-variance regime rises: 0.39 in trials 20--89 vs 0.46 in
+trials 90--99 ($p = .001$). Points per trial fall by $0.36 \pm 0.10$ after controlling for regime ($p = .003$).
+Large use in the low-variance regime also creeps up across the whole block. The raw end dip is partly a
+sequence artefact. Only 100 sequences exist, so the share of high-variance trials varies with trial index: for
+example 0.57 in trials 90--99 vs 0.48 in trials 20--89, and 0.62 at trials 45--49. Any curve against trial
+index should therefore be split by regime.
+
+\fig{sec05_performance/figs/fig4_within_block.pdf}{fig:s05-fig4_within_block}{\textbf{Within-block time course.}
+Top row, first 16 trials: (a) hit rate by regime (dotted = level in trials 20--99); (b) median $|$tracking
+error$|$ (dashed = $90\deg$ random guess); (c) fraction large by regime. Bottom row, whole block in 5-trial
+bins: (d) points per trial by regime; (e) fraction large by regime; (f) mean $|$tracking error$|$. The grey band
+marks the last 10 trials. Mean $\pm$ s.e.m. over participants.}
+
+\subsection{Between participants and the hit-rate/width trade-off}
+
+Participants differ widely (Figure~\ref{fig:s05-fig5_participants}a):
+
+\begin{itemize}
+  \item score: 282 (\sub{21}) to 541 (\sub{11}) points per block
+  \item hit rate: 59--89\%
+  \item fraction large: 0.4--97\%; five participants almost never chose the large paddle and two almost always did
+  \item width sensitivity: $-0.03$ to $0.32$; ten participants are below 0.05, i.e.\ essentially insensitive to the
+  regime
+\end{itemize}
+
+These differences are stable. Uncorrected odd/even-block split-half $r$ is 0.97 for hit rate, 0.97 for fraction
+large, 0.86 for tracking error, 0.76 for score and 0.70 for width sensitivity; Section~\ref{sec:s09} reports the
+Spearman--Brown-corrected values (e.g.\ score 0.86). A single block score, though, is a noisy measure of a
+participant, even though the 15-block mean is reliable. In a crossed random-effects decomposition (fitted by
+restricted maximum likelihood, REML), participant explains 26\% of
+block-score variance, sequence 35\% and residual 39\%. The same sequence played by different participants gives
+correlated scores: $r = 0.42$ for participant-centred block scores and $r = 0.31$ for raw scores (973 pairs). Section~\ref{sec:s11} treats this in full. Section~\ref{sec:s09} profiles the
+individual differences.
+
+\fig{sec05_performance/figs/fig5_participants.pdf}{fig:s05-fig5_participants}{\textbf{Participant spread and
+sources of block variance.} (a) Per-participant (n = 30) score, hit rate, fraction large, RMS tracking error and
+width sensitivity, with box plots and uncorrected odd/even split-half $r$ (Spearman--Brown-corrected values in Section~\ref{sec:s09}). (b) Share of block-level variance (450 blocks)
+attributed to participant (black), sequence (grey) and residual (light) (crossed random effects, REML, intercept only, as in
+Section~\ref{sec:s11}).}
+
+Is score driven by hit rate or by width use? The two are mechanically coupled: the large paddle buys hits but
+caps the reward. Across participants, hit rate and fraction large correlate $\rho = 0.91$, so neither alone
+predicts score well ($R^2 = 0.59$ and $0.24$). Score follows an exact identity: points per trial $=
+\text{hit} \times (20 - 5s) - 10$, where $s$ is the share of hits made with the large paddle. This gives
+iso-score lines in the hit-rate $\times$ width plane (Figure~\ref{fig:s05-fig6_tradeoff_plane}a). Participants
+lie along the trade-off, and high scorers sit above the cloud. What separates them is tracking accuracy: score
+vs RMS tracking error gives $r = -0.87$, and tracking error plus fraction large explain hit rate almost fully
+($R^2 = 0.98$).
+
+\fig{sec05_performance/figs/fig6_tradeoff_plane.pdf}{fig:s05-fig6_tradeoff_plane}{\textbf{The width trade-off
+and what drives score.} (a) Hit rate vs share of hits made with the large paddle, coloured by score per block;
+grey curves are exact iso-score lines. (b) Score per block vs RMS tracking error (trials $\ge 10$), coloured by
+fraction large (magenta scale); grey = OLS fit. Each dot is a participant (n = 30).}
+
+\subsection{Streaks}
+
+If hits were independent given regime and width, a miss would be followed by a hit as often as a hit is. It is
+not: $P(\text{hit}\mid\text{previous miss}) = 0.70 \pm 0.02$ vs $P(\text{hit}\mid\text{previous hit}) = 0.80
+\pm 0.01$ ($p = 4\times10^{-9}$). The gap holds within every regime $\times$ width cell (e.g.\ low $\cdot$
+small: 0.73 vs 0.81). It follows from autocorrelated tracking error (lag-1 autocorrelation of $|$tracking
+error$|$ = 0.28): when the paddle has fallen behind the mean, it stays behind for a few trials. Runs of 3 or
+more misses make up 10.5\% of miss runs, vs 7.0\% when trials are shuffled within block. The longest miss run is
+13 trials and the longest hit run is 62. Section~\ref{sec:s08} covers sequential effects more broadly.
+
+\begin{modelbox}
+\begin{itemize}
+  \item Paddle location drives most of the fit to hits and points. Human tracking error after the start transient is about $1.3\times$
+  the ideal (RMS $23.7\deg$ / $30.6\deg$, trials $\ge 10$) with moderately heavy tails, so the update rule needs
+  extra noise or occasional lapses.
+  \item Drop trial 0 or model it separately, since it is a blind guess, often left at the $0\deg$ default.
+  The regime prior at block start matters: the large paddle is used on 55\% of trials 0--2 (per-participant
+  mean), even in the low-variance regime.
+  \item Width choices are weakly regime-sensitive and do not improve with practice. Participants have strong,
+  stable width biases (fraction large 0--0.97), which call for a participant-level width bias or risk-attitude
+  parameter.
+  \item Compare model and human scores on the same sequences, because sequence difficulty outweighs participant
+  differences in block score. Condition within-block curves on regime.
+  \item Misses are autocorrelated through tracking error. A trial-wise likelihood is only valid if the model's
+  state carries that error forward.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+\begin{itemize}
+  \item \textbf{Paper summary:} block scores were rebuilt from the trial table. Points summed per block plus 110
+  equal \code{score} in all 450 blocks, and \code{totalScore} equals the sum of block scores for every
+  participant.
+  \item \textbf{Kalman reference values:} verified analytically (prior SD $17.32\deg$ / $24.01\deg$, predictive
+  SD $20.0\deg$ / $38.4\deg$, gain 0.75 / 0.39).
+  \item \textbf{Identities:} PE $=$ noise $-$ tracking error holds to $10^{-13}$. The score identity holds to
+  $10^{-15}$.
+  \item \textbf{Sequence share of score variance:} the REML split was cross-checked with a two-way ANOVA and with
+  the correlation of same-sequence block pairs from different participants (participant-centred $r = 0.42$ vs a
+  permutation null $\le 0.07$; raw $r = 0.31$). Including a linear block term changes the split by at most 1
+  point (26/35/38).
+  \item \textbf{Counterfactual width rules} hold paddle location fixed, so they are approximate if location
+  depends on width.
+  \item \textbf{Trial windows:} RMS tracking error in the error table and text is given for trials $\ge 10$ unless
+  marked otherwise; block- and participant-level metrics (Figures~\ref{fig:s05-fig3_learning_across_blocks},
+  \ref{fig:s05-fig5_participants}, \ref{fig:s05-fig6_tradeoff_plane}) also use trials $\ge 10$. $|\pe|$, hit
+  rates, scores and miss statistics use all trials. The shuffled-width counterfactual is averaged over 200
+  permutations; a single permutation gave $-21.7$.
+  \item \textbf{Nulls:} tracking-error bias ($p = .07$); number of regime switches in a sequence vs its score
+  ($\rho = 0.01$); learning of width sensitivity ($p = .50$).
+\end{itemize}

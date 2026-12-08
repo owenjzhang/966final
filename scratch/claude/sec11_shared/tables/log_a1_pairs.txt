@@ -1,0 +1,17 @@
+same-seq pairs 973 diff pairs 4000
+           metric  same_mean  same_sem  diff_mean  diff_sem  pooled_same_median  pooled_diff_median
+0     med_absdiff     12.783     0.347     90.416     0.313              12.156              91.144
+1    mean_absdiff     17.150     0.477     90.387     0.251              16.401              90.752
+2   frac_within30      0.846     0.008      0.163     0.001               0.859               0.146
+3           r_err      0.645     0.013      0.003     0.001               0.668               0.001
+4           r_upd      0.509     0.016      0.005     0.001               0.526               0.007
+5            r_pe      0.780     0.009      0.005     0.001               0.807               0.006
+6         w_agree      0.540     0.009      0.503     0.003               0.556               0.505
+7    w_agree_null      0.496     0.005      0.502     0.003               0.501               0.502
+8         w_kappa      0.090     0.013      0.002     0.002               0.000               0.000
+9      w_kappa_hi      0.131     0.010      0.134     0.010               0.110               0.122
+10     w_agree_hi      0.571     0.005      0.577     0.005               0.566               0.581
+pooled trial |diff| median same/diff: 12.000000000000057 90.56296947464244  within 30: 0.8458999034538602 0.1630530303030303
+kappa pair vs kappa hi (per-sub, paired t): TtestResult(statistic=np.float64(-6.9519470464501385), pvalue=np.float64(1.2155330994636716e-07), df=np.int64(29))
+agree vs base-rate null (per sub): TtestResult(statistic=np.float64(6.861011397661401), pvalue=np.float64(1.5482865365306492e-07), df=np.int64(29))
+width agreement observed vs regime-only null (per sub): 0.5404189955285971 0.5058229419689825 TtestResult(statistic=np.float64(7.008305358731586), pvalue=np.float64(1.0467322875195793e-07), df=np.int64(29))

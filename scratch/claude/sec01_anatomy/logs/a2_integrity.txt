@@ -1,0 +1,103 @@
+rows 45000 subs 30 blocks/sub [15] trials/block [100]
+duplicate (sub,block,trial) rows: 0 ; NaN cells: 0
+score = 110 + sum(points) with raw width (59.999..), |pe| <= w/2: fraction of 450 blocks matching = 1.0000
+score = 110 + sum(points) with raw width (59.999..), |pe| < w/2: fraction of 450 blocks matching = 1.0000
+score = 110 + sum(points) with rounded width (60/120), |pe| <= w/2: fraction of 450 blocks matching = 1.0000
+score = 110 + sum(points) with rounded width (60/120), |pe| < w/2: fraction of 450 blocks matching = 1.0000
+max |score - score_re| 0
+pounds == 0.0005*score: max abs diff 5.551115123125783e-17
+totalScore == sum block scores: True ; totalPounds - sum pounds max abs 4.440892098500626e-16 ; totalPounds - 0.0005*totalScore max abs 4.440892098500626e-16
+min running score within any block -70 ; blocks whose running score ever < 110: 361 ; ever <= 0: 6
+                 pooled %  per-participant mean %  s.e.m.  min %  max %
+outcome                                                                
+large hit (+5)       41.0                    41.0     4.2    0.2   86.9
+miss (-10)           22.9                    22.9     1.4   11.1   40.9
+small hit (+10)      36.1                    36.1     2.9    2.0   64.4
+hit rate small paddle (per-participant mean ± sem) 0.678 0.01 ; large 0.865 0.014
+per-participant hit rate mean, sem (0.7708, 0.0143) ; large-paddle fraction (0.4649, 0.0476)
+
+block score: pooled min/median/max -70 460.0 690 ; per-participant mean of means 446.8 ± sem 11.2 range 282.3 541.0
+max possible per block = 110 + 100*10 = 1110 ; best block reaches 690 (62.2%)
+fraction of blocks with score < 110 (net loss): 0.008888888888888889
+totalScore range 4235 8115 mean 6701.5 ; bonus £ range 2.1175 4.0575 mean 3.351 sum over participants 100.522
+max possible total = 15*1110 = 16650 -> £ 8.325 (paper says bonus "up to £4.20")
+total implied by "£4.20": points = 8400.0 ; per block 560.0
+SD of block scores within participant (mean over subs) 92.4 ; SD of participant mean scores 61.4
+block scores all multiples of 5: True
+
+closest call: min | |pe| - w/2 | = 0.0028468881498326937 deg
+  trials with | |pe| - w/2 | < 1e-06: 0
+  trials with | |pe| - w/2 | < 0.01: 4
+  trials with | |pe| - w/2 | < 0.1: 86
+  trials with | |pe| - w/2 | < 0.5: 427
+  trials with | |pe| - w/2 | < 1.0: 889
+  trials whose hit status depends on a ±0.1 deg change of the edge: 86 (0.191%)
+  trials whose hit status depends on a ±0.5 deg change of the edge: 427 (0.949%)
+  trials whose hit status depends on a ±1.0 deg change of the edge: 889 (1.976%)
+       sub  block  trial         pe  betwid    margin
+15038   10      0     38 -30.002847    60.0  0.002847
+32126   21      6     26  30.003427    60.0  0.003427
+17011   11      5     11  29.994892    60.0 -0.005108
+7128     4     11     28 -29.991818    60.0 -0.008182
+808      0      8      8  59.989925   120.0 -0.010075
+
+Timing: SD of cdiff(obs[t], hmean[t+lag]) by regime of hsd[t] (pooled within blocks)
+    lag            regime      n      sd   mean
+0    -3   low (hsd[t]=10)  22297  28.004 -0.526
+1    -3  high (hsd[t]=30)  21353  39.938  0.666
+2    -2   low (hsd[t]=10)  22514  23.613 -0.241
+3    -2  high (hsd[t]=30)  21586  36.704  0.551
+4    -1   low (hsd[t]=10)  22731  17.981 -0.001
+5    -1  high (hsd[t]=30)  21819  33.537  0.306
+6     0   low (hsd[t]=10)  22948  10.119  0.081
+7     0  high (hsd[t]=30)  22052  30.383  0.379
+8     1   low (hsd[t]=10)  22736  18.304  0.158
+9     1  high (hsd[t]=30)  21814  33.744  0.398
+10    2   low (hsd[t]=10)  22525  23.682  0.091
+11    2  high (hsd[t]=30)  21575  36.671  0.446
+12    3   low (hsd[t]=10)  22333  28.160  0.141
+13    3  high (hsd[t]=30)  21317  39.647  0.565
+switch trials (hsd[t] != hsd[t-1]): 2327
+  on switch trials, RMS noise when hsd[t]=10: 10.72 (n=1161)
+  on switch trials, RMS noise when hsd[t]=30: 29.76 (n=1166)
+  on switch trials, RMS noise when hsd[t-1]=10: 29.76 (n=1166)
+  on switch trials, RMS noise when hsd[t-1]=30: 10.72 (n=1161)
+  on the trial before a switch, RMS noise when hsd[t]=10: 10.27 (n=1166)
+  on the trial before a switch, RMS noise when hsd[t]=30: 30.33 (n=1161)
+  hsd=10: mean noise 0.081, RMS 10.119, frac |z|<1 0.6797, <2 0.9495, max |noise| 41.9
+  hsd=30: mean noise 0.379, RMS 30.383, frac |z|<1 0.6832, <2 0.9539, max |noise| 103.0
+
+Paddle vs observations: per-participant median |cdiff(betloc[t], obs[t+k])| (trials 3..96)
+   k     label  med_per_sub_mean   sem  pooled_median
+0 -3  obs[t-3]             18.81  0.39          18.68
+1 -2  obs[t-2]             15.77  0.28          15.69
+2 -1  obs[t-1]             12.07  0.55          11.76
+3  0    obs[t]             21.33  0.26          21.28
+4  1  obs[t+1]             24.17  0.24          24.13
+per-participant corr(update betloc[t+1]-betloc[t], pe[t]) mean 0.782 min 0.513 ; with pe[t+1] -0.176
+trials with |betloc[t]-obs[t]| < 0.01: 10 ; with |betloc[t]-obs[t-1]| < 0.01: 25
+
+betloc raw range -355.95776858359307 358.543870019724 ; never |betloc| >= 360: True
+within-block transitions 44550 ; raw step != shortest-path step (differ by ±360): 236 (0.53%) ; by device (kbd True/False): {False: 199, True: 37}
+  keyboard users: on those transitions the shortest-path move is |dc| median 63.0 deg while the raw step |draw| median 297.0 (raw step would need 198.0 key presses of 1.5 deg)
+  negative betloc fraction overall 0.474 ; per participant range {'min': 0.25, 'max': 0.64}
+  exact-integer betloc fraction 0.021
+
+betloc at trial 0 of each block (450 blocks)
+  exactly 0.0: 129
+  blocks with a previous block: 420 ; betloc[0] == previous block last betloc (raw, |d|<1e-6): 1 ; mod 360: 1
+  median |betloc[0] - 0 deg| = 21.0 deg; frac < 15 deg = 0.419
+  median |betloc[0] - prev-block last paddle| = 92.8 deg; frac < 15 deg = 0.081
+  median |betloc[0] - prev-block last obs| = 89.4 deg; frac < 15 deg = 0.086
+  median |betloc[0] - prev-block last hmean| = 96.8 deg; frac < 15 deg = 0.081
+  median |betloc[0] - this block hmean[0]| = 86.5 deg; frac < 15 deg = 0.102
+  median |betloc[0] - this block obs[0]| = 87.2 deg; frac < 15 deg = 0.093
+  all 450 blocks: median |betloc[0] - 0| = 21.0 ; frac within 30 deg of 0: 0.569 ; frac within 60: 0.796 ; uniform expectation within 30: 0.16666666666666666
+  block 0 only: frac betloc[0]==0 0.13333333333333333 ; blocks>0 frac ==0 0.2976190476190476
+  per-participant: frac of blocks with betloc[0]==0: [0.   0.2  0.27 0.   0.33 0.   0.27 0.93 0.67 0.67 0.   0.07 0.   0.4
+ 0.13 0.   0.   0.4  0.53 0.8  0.07 0.27 0.13 0.73 0.   0.07 0.6  0.
+ 0.13 0.93]
+  betloc[0]==0 by device: {False: 0.173, True: 0.4}
+  betwid at trial 0: frac large 0.533 ; vs previous block last trial large 0.533
+  width[0] == previous block last width: 0.674 n 420
+  width[0] large by block==0: 0.23333333333333334  block>0: 0.555

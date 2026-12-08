@@ -1,0 +1,4 @@
+360 score 572.3 expected 568.4674153953234 frac large 0.4675
+720 score 573.0 expected 568.4108576018497 frac large 0.4675
+1440 score 573.0 expected 568.4496366336098 frac large 0.4675
+width agreement 720 vs 1440 1.0 max |p_high| diff 2.1582735598713043e-13 median |loc| diff 0.25

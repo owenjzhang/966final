@@ -1,0 +1,17 @@
+trial 0,1,2,5,10,50,99 median-pair |diff| (per-sub mean): [np.float64(55.1), np.float64(34.1), np.float64(24.4), np.float64(20.6), np.float64(16.3), np.float64(18.8), np.float64(18.7)]
+width disagreement trial 0,1,5,50: [np.float64(0.518), np.float64(0.5), np.float64(0.4), np.float64(0.411)]
+mean |diff| trials 10-99: 16.7
+lo2hi l [15.3 14.8 14.  13.9 13.6 14.1 17.2 18.  20.1 18.4 18.7 19.4 19.1 20.5
+ 20.8 17.6 17.9 17.6 17.8 16.7 16.1] 
+   w [0.462 0.444 0.447 0.427 0.422 0.422 0.435 0.455 0.466 0.487 0.483 0.491
+ 0.491 0.495 0.488 0.479 0.482 0.514 0.498 0.481 0.499]
+hi2lo l [20.1 20.5 18.9 20.5 19.5 20.3 18.1 17.  15.4 14.5 14.3 14.3 14.5 14.6
+ 14.1 15.4 14.5 16.3 15.9 15.8 15.8] 
+   w [0.468 0.466 0.472 0.466 0.475 0.48  0.484 0.488 0.496 0.482 0.471 0.479
+ 0.48  0.479 0.469 0.476 0.472 0.463 0.48  0.459 0.451]
+surprise bins [  0  10  20  30  45  60  90 180] l [13.4 14.3 15.7 18.6 24.4 29.  42.9] w [0.442 0.455 0.471 0.493 0.468 0.448 0.434]
+regime lo/hi: |diff| 15.6 vs 19.6; width disagreement 0.456 vs 0.466
+step bins [ 0  5 10 15 20 30 60] [16.8 16.3 16.2 17.6 18.  19.3]
+regime lo vs hi |diff| paired t TtestResult(statistic=np.float64(-12.390547214108294), pvalue=np.float64(4.145085595385659e-13), df=np.int64(29))
+trial-0 paddle location: circular R of betloc across all blocks 0.704; median |err_mean| at trial 0 = 87.9 deg
+trial-0 betloc most common values: {0.0: 129, 9.0: 8, 33.0: 7, 16.0: 7, 18.0: 7}

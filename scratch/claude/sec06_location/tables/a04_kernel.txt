@@ -1,0 +1,30 @@
+kernel windows (K=8): 40587 ; pure low: 13689 ; pure high: 12258
+[all] kernel weights mean (sem): 0.542(0.024), 0.241(0.009), 0.101(0.009), 0.050(0.006), 0.027(0.004), 0.013(0.003), 0.002(0.005), 0.001(0.003)
+[all] sum of weights 0.977; fitted exponential alpha 0.545 +- 0.023; R2 free 0.891 vs exp 0.889
+[all] w1/w0 mean 0.478; implied (1-alpha) from fitted alpha 0.455
+[low] kernel weights mean (sem): 0.540(0.027), 0.244(0.011), 0.111(0.012), 0.046(0.010), 0.022(0.006), 0.015(0.006), -0.006(0.006), 0.008(0.006)
+[low] sum of weights 0.980; fitted exponential alpha 0.544 +- 0.027; R2 free 0.918 vs exp 0.915
+[low] w1/w0 mean 0.495; implied (1-alpha) from fitted alpha 0.456
+[high] kernel weights mean (sem): 0.539(0.026), 0.244(0.008), 0.097(0.010), 0.053(0.006), 0.026(0.007), 0.013(0.004), 0.003(0.008), -0.002(0.004)
+[high] sum of weights 0.972; fitted exponential alpha 0.544 +- 0.025; R2 free 0.871 vs exp 0.867
+[high] w1/w0 mean 0.493; implied (1-alpha) from fitted alpha 0.456
+upd ~ pe + prev_pe (no intercept): pe: 0.541+-0.024 (n>0 30/30, p=3.8e-20); prev_pe: 0.008+-0.006 (n>0 18/30, p=0.2)
+upd ~ pe + prev_upd (no intercept): pe: 0.539+-0.024 (n>0 30/30, p=5e-20); prev_upd: 0.001+-0.009 (n>0 15/30, p=0.93)
+upd ~ pe + prev_pe + prev_upd (no intercept): pe: 0.536+-0.024 (n>0 30/30, p=6.3e-20); prev_pe: 0.016+-0.009 (n>0 20/30, p=0.081); prev_upd: -0.016+-0.015 (n>0 13/30, p=0.27)
+upd ~ pe + pe_prevobs (no intercept): pe: 0.536+-0.023 (n>0 30/30, p=2.8e-20); pe_prevobs: 0.027+-0.010 (n>0 23/30, p=0.01)
+prev_move=0: upd ~ pe + (obs[t-1]-betloc[t]):  pe 0.467+-0.024; prev-obs 0.018+-0.013 (n>0 17/30, p=0.17)
+prev_move=0: upd ~ pe + prev_pe:  pe 0.467; prev_pe 0.018+-0.013 (n>0 17/30, p=0.17)
+prev_move=1: upd ~ pe + (obs[t-1]-betloc[t]):  pe 0.564+-0.022; prev-obs 0.030+-0.010 (n>0 22/30, p=0.0036)
+prev_move=1: upd ~ pe + prev_pe:  pe 0.569; prev_pe 0.011+-0.006 (n>0 19/30, p=0.062)
+hi=0: upd ~ pe + prev_pe + prev_upd: 0.531+-0.028, -0.021+-0.009, 0.030+-0.012
+hi=1: upd ~ pe + prev_pe + prev_upd: 0.540+-0.024, 0.040+-0.011, -0.045+-0.019
+corr(upd[t], upd[t-1]) per subject: mean -0.135 +- 0.019 range -0.364 0.044
+  reference delta a=0.55: upd ~ pe + prev_pe + prev_upd: 0.550, 0.000, 0.000
+  reference Kalman 0.75/0.39: upd ~ pe + prev_pe + prev_upd: 0.471, -0.023, 0.048
+  sim [hidden belief, paddle catches up] prev_move=1: pe 0.481; prev-beam weight -0.004+-0.001
+  sim [hidden belief, paddle catches up] prev_move=0: pe 0.483; prev-beam weight 0.234+-0.011
+  sim [hidden belief, paddle catches up] overall no-move fraction 0.331
+  sim [paddle = belief (skipped updates lost)] prev_move=1: pe 0.479; prev-beam weight -0.004+-0.001
+  sim [paddle = belief (skipped updates lost)] prev_move=0: pe 0.481; prev-beam weight -0.004+-0.002
+  sim [paddle = belief (skipped updates lost)] overall no-move fraction 0.340
+fig6b: prev-beam weight after move 0.03 +- 0.01  after no-move 0.018 +- 0.013  paired: n=30, mean_a=0.01792, sem_a=0.01278, mean_b=0.03023, sem_b=0.00955, mean_diff=-0.01231, sem_diff=0.0132, ci=[-0.03923399  0.01193121], t=-0.932, p_t=0.359, p_w=0.4898, n_a_gt_b=13

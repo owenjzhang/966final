@@ -1,0 +1,40 @@
+== How often each width is used
+  wide paddle overall: 46.5% of trials; per participant: min 0.4%, quartiles 35.1% / 47.6% / 61.9%, max 96.6%
+  both-paddle participants (each width on 20-80% of trials): 21 of 30; under 5% wide: 5, over 95% wide: 1, 5-20% wide: 1, 80-95% wide: 2
+  share wide, sorted: 0% 2% 3% 5% 5% 14% 35% 35% 36% 39% 41% 46% 47% 47% 47% 48% 53% 55% 56% 59% 61% 62% 62% 62% 67% 68% 68% 83% 94% 97%
+
+== How sticky the width is
+  width changes on 9.1% of responses overall; per participant median 7.6% (quartiles 0.8% to 13.6%; both-paddle group median 10.1%)
+  for comparison, the paddle's location changes on 69.8% of responses
+  runs of the same width: median 4 trials, mean 10.0; blocks with no width change at all: 28.7%
+  a width change comes with a location change 74.6% of the time (location changes on 69.3% of responses without a width change)
+
+== Does the last outcome change the next width? (both-paddle participants, within participant)
+ both-paddle participants:
+  narrow paddle: switch to wide after a miss vs after a catch: 36.4 vs 4.9; difference +31.5 ± 3.8 points, higher for 21 of 21, p = 0.0000
+  wide paddle: switch to narrow after a catch vs after a miss: 14.6 vs 2.1; difference +12.5 ± 1.8 points, higher for 21 of 21, p = 0.0000
+ all participants with enough cases:
+  narrow paddle: switch to wide after a miss vs after a catch: 27.0 vs 3.7; difference +23.2 ± 3.6 points, higher for 30 of 30, p = 0.0000
+  wide paddle: switch to narrow after a catch vs after a miss: 12.3 vs 2.0; difference +10.3 ± 1.9 points, higher for 24 of 27, p = 0.0000
+ pooled over the both-paddle participants' responses:
+   after a catch with the narrow paddle:  10595 responses, next paddle wide 4.5%
+   after a miss with the narrow paddle:   4397 responses, next paddle wide 34.3%
+   after a catch with the wide paddle:  14247 responses, next paddle wide 86.3%
+   after a miss with the wide paddle:   1946 responses, next paddle wide 98.0%
+
+== Does it last? Switches to wide from the narrow paddle, by the outcome one trial further back (both-paddle group)
+  narrow, beam t caught: switch to wide when t-1 was missed vs caught: 5.8 vs 4.8; difference +1.0 ± 1.4 points, higher for 14 of 21, p = 0.2790
+  narrow, beam t missed: switch to wide when t-1 was also missed vs caught: 44.3 vs 34.1; difference +10.2 ± 3.1 points, higher for 16 of 21, p = 0.0071
+  wide, beam t caught: switch to narrow when t-1 was caught vs missed: 17.3 vs 7.0; difference +10.3 ± 1.9 points, higher for 20 of 21, p = 0.0000
+
+== Is the width related to how noisy things really are, and to what the main learner believes?
+  wide paddle used when the hidden noise is high vs low (all): 54.2 vs 39.3; difference +14.9 ± 2.1 points, higher for 26 of 30, p = 0.0000
+  the same, both-paddle participants: 62.8 vs 41.9; difference +20.9 ± 1.8 points, higher for 20 of 21, p = 0.0000
+  wide chosen when the main learner's best paddle is wide vs narrow (both-paddle): 67.5 vs 30.0; difference +37.6 ± 2.9 points, higher for 20 of 21, p = 0.0000
+  the main learner's best paddle is wide on 58.8% of trials; participants agree with it on 62.4% of responses (both-paddle group 68.5%); it changes its best paddle on 14.8% of trials
+  correlation between the main learner's probability of high noise and the next width, per both-paddle participant: median 0.44, range 0.01 to 0.59, positive for 21 of 21
+
+== Is the chosen width related to how far the paddle then moves? (responses where it moved, both-paddle group)
+  errors of 10 to 30 degrees: share of the error corrected, narrow vs wide paddle: 0.636 vs 0.659; difference -0.023 ± 0.036 (share of the error), higher for 11 of 21, p = 0.5168
+  errors of 30 to 60 degrees: share of the error corrected, narrow vs wide paddle: 0.617 vs 0.514; difference +0.103 ± 0.029 (share of the error), higher for 18 of 21, p = 0.0016
+  errors of 60 to 180 degrees: share of the error corrected, narrow vs wide paddle: 0.727 vs 0.588; difference +0.139 ± 0.030 (share of the error), higher for 18 of 21, p = 0.0002

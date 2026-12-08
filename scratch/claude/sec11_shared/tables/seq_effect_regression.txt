@@ -1,0 +1,31 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             seq_eff_fe   R-squared:                       0.521
+Model:                            OLS   Adj. R-squared:                  0.496
+Method:                 Least Squares   F-statistic:                     20.47
+Date:                Sun, 22 Nov 2026   Prob (F-statistic):           8.98e-14
+Time:                        03:11:32   Log-Likelihood:                -540.92
+No. Observations:                 100   AIC:                             1094.
+Df Residuals:                      94   BIC:                             1109.
+Df Model:                           5                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const          2.22e-15      5.577   3.98e-16      1.000     -11.072      11.072
+frac_hi        -50.8667      5.702     -8.922      0.000     -62.187     -39.546
+n_switch        -3.2866      5.686     -0.578      0.565     -14.575       8.002
+rms_step       -13.0793      5.778     -2.264      0.026     -24.551      -1.608
+rms_noise_lo   -13.2256      5.872     -2.252      0.027     -24.884      -1.567
+rms_noise_hi   -26.3600      5.747     -4.587      0.000     -37.770     -14.950
+==============================================================================
+Omnibus:                        9.378   Durbin-Watson:                   1.745
+Prob(Omnibus):                  0.009   Jarque-Bera (JB):               18.843
+Skew:                           0.231   Prob(JB):                     8.10e-05
+Kurtosis:                       5.076   Cond. No.                         1.39
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+frac_hi only: R2=0.335, slope=-348.1

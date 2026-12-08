@@ -1,0 +1,30 @@
+sub,sub_id,block,seq,score,hit,nomove,large,dur_s,z_score,seq_loo_z,seq_n,reasons
+2,67856abfd996dd759b990859,0,28,350,0.74,0.141,0.56,407.7,-1.78,-0.92,6,large-paddle frac 0.56 (z=-3.6)
+3,67d01f812bf82a710cd2193f,6,46,190,0.54,0.0,0.0,148.6,-1.69,-1.41,3,score 190<200
+4,5c702ac4bc6ab00001d7a47c,5,54,375,0.79,0.808,0.72,167.9,-0.78,0.27,7,no-move 0.81
+9,60f43127b2b2e32120869426,0,8,290,0.68,0.535,0.44,156.1,-1.58,-0.88,5,8 trials in gross-error episodes
+10,67cdc3c7ea7918dcd6f2ab2d,1,81,110,0.5,0.02,0.0,148.6,-2.95,-1.68,4,score z=-2.9 within participant; score 110<200; 6 trials in gross-error episodes
+12,5c437f6a4fe4f800016e3d52,3,46,260,0.67,0.051,0.51,156.9,-1.44,-1.53,3,7 trials in gross-error episodes
+12,5c437f6a4fe4f800016e3d52,6,15,310,0.7,0.071,0.5,131.6,-0.96,-0.44,5,5 trials in gross-error episodes
+13,5ef877bb6b0ed15b3f6ae106,0,43,310,0.62,0.121,0.13,206.7,-1.49,0.14,8,6 trials in gross-error episodes
+13,5ef877bb6b0ed15b3f6ae106,10,1,400,0.86,0.535,1.0,213.5,-0.34,-0.53,7,6 trials in gross-error episodes
+14,67d18c20050ecfd766de3af3,0,12,150,0.52,0.081,0.0,201.7,-0.95,-0.05,7,score 150<200; 6 trials in gross-error episodes
+14,67d18c20050ecfd766de3af3,1,7,375,0.64,0.051,0.06,223.6,0.56,0.97,9,5 trials in gross-error episodes; large-paddle frac 0.06 (z=3.6)
+14,67d18c20050ecfd766de3af3,8,14,90,0.49,0.495,0.0,126.9,-1.35,-0.1,6,score 90<200; 12 trials in gross-error episodes
+14,67d18c20050ecfd766de3af3,9,1,170,0.53,0.525,0.0,162.1,-0.81,-0.45,7,score 170<200; 6 trials in gross-error episodes
+14,67d18c20050ecfd766de3af3,10,60,150,0.52,0.414,0.0,148.3,-0.95,-0.69,6,score 150<200
+14,67d18c20050ecfd766de3af3,11,93,170,0.53,0.485,0.0,196.8,-0.81,-0.19,2,score 170<200
+15,67d3f4de57bfcf3e3f5c45d0,2,29,30,0.46,0.101,0.0,168.4,-2.49,-1.3,5,score 30<200
+15,67d3f4de57bfcf3e3f5c45d0,6,17,530,0.71,0.394,0.0,154.2,1.21,1.18,5,6 trials in gross-error episodes
+15,67d3f4de57bfcf3e3f5c45d0,7,30,170,0.53,0.263,0.0,165.5,-1.45,-1.04,10,score 170<200
+19,66ed3470848a6d95128ef46e,0,0,390,0.73,0.576,0.42,147.0,-0.2,-0.6,7,large-paddle frac 0.42 (z=3.3)
+19,66ed3470848a6d95128ef46e,8,48,155,0.55,0.576,0.12,134.9,-2.06,-0.81,7,score 155<200
+20,672f246d1d67d71960402ef8,2,39,295,0.67,0.283,0.47,257.0,-1.15,-0.92,6,6 trials in gross-error episodes
+20,672f246d1d67d71960402ef8,9,89,195,0.65,0.192,0.63,178.0,-1.95,-0.81,2,score 195<200
+20,672f246d1d67d71960402ef8,14,0,370,0.73,0.384,0.5,164.1,-0.54,-0.54,7,10 trials in gross-error episodes
+21,5bd2a0799afb5b00015be460,0,1,-70,0.41,0.121,0.0,314.2,-2.15,-0.23,7,score -70<200; 18 trials in gross-error episodes
+21,5bd2a0799afb5b00015be460,1,31,10,0.45,0.455,0.0,214.0,-1.66,0.45,5,score 10<200; 9 trials in gross-error episodes
+21,5bd2a0799afb5b00015be460,2,90,290,0.68,0.667,0.45,172.3,0.05,0.6,3,7 trials in gross-error episodes; large-paddle frac 0.45 (z=3.1)
+21,5bd2a0799afb5b00015be460,6,43,150,0.52,0.485,0.0,204.8,-0.81,0.04,8,score 150<200
+24,5d12ce9596919a0019367dd4,0,81,230,0.68,0.465,0.58,284.6,-2.75,-1.75,4,score z=-2.8 within participant
+27,5d0c90dc3382180015624ad9,5,42,425,0.75,0.333,0.4,138.7,-0.13,0.3,4,large-paddle frac 0.40 (z=3.6)

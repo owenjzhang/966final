@@ -1,0 +1,54 @@
+moved responses on held-out blocks: 31078 (of 44550); first response of a block: 409
+
+All moved responses (first response of each block left out)
+  group                              responses   toward the beam  learner    past the ideal  SD around ideal median |miss of ideal|
+  all                                    30669       0.60 ± 0.02     0.68      +0.00 ± 0.02             17.8                    7.7   (past-the-ideal slope above 0 for 14 of 30)
+
+By outcome
+  group                              responses   toward the beam  learner    past the ideal  SD around ideal median |miss of ideal|
+  beam caught                            21215       0.55 ± 0.03     0.69      +0.00 ± 0.06             13.8                    6.7   (past-the-ideal slope above 0 for 13 of 30)
+  beam missed                             9454       0.61 ± 0.02     0.68      -0.01 ± 0.02             24.5                   11.0   (past-the-ideal slope above 0 for 13 of 30)
+
+By size of the learner's surprise, |beam - expected| / predicted spread
+  group                              responses   toward the beam  learner    past the ideal  SD around ideal median |miss of ideal|
+  |z| 0 to 0.5                            8532       0.62 ± 0.03     0.90      -0.08 ± 0.20             15.5                    6.4   (past-the-ideal slope above 0 for 12 of 30)
+  |z| 0.5 to 1                            8296       0.58 ± 0.03     0.75      -0.20 ± 0.14             14.6                    6.7   (past-the-ideal slope above 0 for 11 of 30)
+  |z| 1 to 1.5                            5731       0.60 ± 0.03     0.68      -0.10 ± 0.10             15.9                    7.8   (past-the-ideal slope above 0 for 11 of 30)
+  |z| 1.5 to 2                            3405       0.60 ± 0.03     0.64      -0.09 ± 0.06             18.7                    9.5   (past-the-ideal slope above 0 for 13 of 30)
+  |z| 2 to 3                              3158       0.61 ± 0.02     0.63      +0.00 ± 0.03             22.7                   11.2   (past-the-ideal slope above 0 for 17 of 30)
+  |z| over 3                              1547       0.66 ± 0.04     0.69      +0.06 ± 0.07             32.7                   16.8   (past-the-ideal slope above 0 for 11 of 19)
+
+By surprise and outcome
+  group                              responses   toward the beam  learner    past the ideal  SD around ideal median |miss of ideal|
+  caught, |z| 0 to 1                     15141       0.60 ± 0.03     0.77      -0.06 ± 0.13             13.0                    6.2   (past-the-ideal slope above 0 for 18 of 30)
+  caught, |z| 1 to 2                      5073       0.54 ± 0.03     0.62      -0.07 ± 0.08             14.5                    7.9   (past-the-ideal slope above 0 for 13 of 29)
+  caught, |z| over 2                      1001       0.53 ± 0.04     0.61      -0.01 ± 0.11             20.8                   10.8   (past-the-ideal slope above 0 for 8 of 17)
+  missed, |z| 0 to 1                      1687       0.57 ± 0.04     0.83      -0.94 ± 0.19             27.3                   11.4   (past-the-ideal slope above 0 for 2 of 24)
+  missed, |z| 1 to 2                      4063       0.63 ± 0.03     0.69      -0.14 ± 0.07             19.7                    9.2   (past-the-ideal slope above 0 for 8 of 30)
+  missed, |z| over 2                      3704       0.62 ± 0.03     0.63      +0.04 ± 0.03             27.7                   13.5   (past-the-ideal slope above 0 for 15 of 30)
+
+By size of the error (degrees from the old paddle location to the beam)
+  group                              responses   toward the beam  learner    past the ideal  SD around ideal median |miss of ideal|
+  0 to 10 deg                             4909       0.70 ± 0.07     0.65      +0.80 ± 0.09             13.5                    6.3   (past-the-ideal slope above 0 for 25 of 28)
+  10 to 20 deg                            5989       0.63 ± 0.03     0.68      +0.37 ± 0.15             11.6                    5.4   (past-the-ideal slope above 0 for 27 of 29)
+  20 to 30 deg                            5637       0.59 ± 0.03     0.68      +0.04 ± 0.08             13.1                    6.4   (past-the-ideal slope above 0 for 19 of 30)
+  30 to 45 deg                            6477       0.57 ± 0.02     0.68      -0.18 ± 0.05             16.0                    8.6   (past-the-ideal slope above 0 for 8 of 30)
+  45 to 60 deg                            3632       0.59 ± 0.03     0.68      -0.10 ± 0.05             21.6                   11.5   (past-the-ideal slope above 0 for 5 of 30)
+  60 to 90 deg                            3092       0.62 ± 0.03     0.68      -0.04 ± 0.04             25.4                   14.5   (past-the-ideal slope above 0 for 9 of 30)
+  90 to 181 deg                            933       0.62 ± 0.04     0.69      +0.07 ± 0.09             42.8                   21.0   (past-the-ideal slope above 0 for 14 of 25)
+
+Shape of the scatter around the ideal location (each participant's own SD as the unit)
+  beyond 1 SD: 0.2286   (bell curve: 0.3173)
+  beyond 2 SD: 0.0489   (bell curve: 0.0455)
+  beyond 3 SD: 0.0134   (bell curve: 0.0027)
+  beyond 4 SD: 0.0050   (bell curve: 0.0001)
+  excess kurtosis 8.3
+
+Scatter around the ideal location, by how far the ideal location is from the old paddle location
+    0 to   5 deg:   3764 responses, SD  11.9, median |landing - ideal|   6.5
+    5 to  10 deg:   4434 responses, SD  12.1, median |landing - ideal|   4.9
+   10 to  20 deg:   8354 responses, SD  12.3, median |landing - ideal|   5.8
+   20 to  40 deg:   9634 responses, SD  17.7, median |landing - ideal|   9.9
+   40 to 181 deg:   4483 responses, SD  30.9, median |landing - ideal|  17.0
+
+landing within 2 deg of the beam: 0.096; within 5: 0.230; within 2 deg of the ideal: 0.145; within 5: 0.346

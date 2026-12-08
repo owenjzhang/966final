@@ -1,0 +1,5 @@
+all per-sub RMS: to IO 17.7, to LOO consensus 19.2, consensus to IO 10.6, to hmean 27.9; corr(err, IO err) = 0.781 (n=30)
+k>=6 per-sub RMS: to IO 18.6, to LOO consensus 19.0, consensus to IO 8.7, to hmean 28.5; corr(err, IO err) = 0.766 (n=29)
+note: 1 - MSE(to IO)/MSE(to hmean) per sub mean 0.604
+IO update vs human update: r = 0.673 ± 0.022 (r^2 of mean r = 0.454); unscaled R2 = 0.416; pairwise human r_upd = 0.509 (ceiling)
+IO p(high) within-block AUC for human width: 0.728 ± 0.024; agreement with IO width 0.640

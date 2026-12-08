@@ -1,0 +1,33 @@
+trial 0: P(betloc exactly 0) = 0.287 (129 of 450 blocks); per subject: P(trial-0 paddle at 0): 0.287 ± 0.056 (CI [0.182, 0.396]; median 0.167 [IQR 0.000, 0.500]; range 0.000..0.933; t=5.11, p=1.9e-05; Wilcoxon p=5.8e-05; 21/30 > 0)
+trial 0: P(|betloc| within 30 deg of 0) = 0.573; within 90: 0.902
+trial 0 betloc_raw==betloc for 0.760; raw<0 for 0.240
+trial 0 large: 0.533; by whether paddle left at 0: at0 0.388, moved 0.592
+trial-0 paddle == previous block last paddle (±0.01): 0.002; median |trial-0 paddle - prev last paddle| 92.8 deg; median |trial-0 paddle - prev last beam| 89.4
+  among moved trial-0 paddles (n=295): median |.-prev last paddle| 87.6, |.-prev last beam| 88.6 (uniform expectation 90)
+P(trial-0 width == prev block final width) minus independence expectation: 0.019 ± 0.025 (CI [-0.024, 0.071]; median 0.000 [IQR -0.041, 0.000]; range -0.204..0.490; t=0.78, p=0.44; Wilcoxon p=0.86; 7/30 > 0)
+first 10 trials (|pe|>5): per-subject median gain, P(gain in [0.9,1.1]), P(large):
+               gain          onto         large       
+               mean    sem   mean    sem   mean    sem
+agent  trial                                          
+human  0      0.743  0.045  0.285  0.036  0.536  0.072
+       1      0.555  0.043  0.087  0.017  0.571  0.069
+       2      0.515  0.056  0.083  0.018  0.498  0.060
+       3      0.451  0.056  0.063  0.013  0.448  0.054
+       4      0.346  0.059  0.052  0.011  0.414  0.050
+       5      0.405  0.055  0.096  0.025  0.408  0.049
+       6      0.442  0.040  0.063  0.013  0.444  0.049
+       7      0.444  0.042  0.087  0.016  0.462  0.052
+       8      0.405  0.051  0.081  0.016  0.444  0.055
+       9      0.413  0.048  0.079  0.013  0.461  0.053
+kalman 0      0.950  0.006  1.000  0.000  0.536  0.072
+       1      0.584  0.016  0.000  0.000  0.563  0.070
+       2      0.575  0.027  0.000  0.000  0.507  0.059
+       3      0.528  0.027  0.000  0.000  0.432  0.052
+       4      0.538  0.029  0.000  0.000  0.411  0.048
+       5      0.601  0.031  0.000  0.000  0.401  0.048
+       6      0.469  0.024  0.000  0.000  0.437  0.049
+       7      0.504  0.030  0.000  0.000  0.449  0.051
+       8      0.516  0.030  0.000  0.000  0.429  0.054
+       9      0.510  0.029  0.000  0.000  0.464  0.054
+per-subject Spearman(block index, trial-0 gain): -0.142 ± 0.039 (CI [-0.214, -0.066]; median -0.144 [IQR -0.293, -0.082]; range -0.657..0.321; t=-3.63, p=0.0011; Wilcoxon p=0.0021; 6/30 > 0)
+trial-0 gain per block (mean of subject values): 0.84 0.71 0.74 0.81 0.62 0.84 0.71 0.73 0.51 0.56 0.40 0.61 0.79 0.67 0.54

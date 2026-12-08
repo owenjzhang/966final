@@ -1,0 +1,71 @@
+\section{The session timeline: instructions, quiz, pacing, breaks}\label{sec:s02}
+
+The only timing data in the public release is one event file per participant, with times in ms since the page loaded. This section describes what those logs contain and what a session looked like. It then asks whether pace, breaks or the comprehension quiz relate to behaviour. For a modeller the main questions are whether block 0 is special, whether response speed carries information about the participant, and whether any blocks were interrupted.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item The paper's ``2 min 34 s $\pm$ 5 s per block'' is the mean $\pm$ s.e.m.\ over participants of each participant's mean block duration: we get $154.7 \pm 5.5$\,s, i.e.\ 1.55\,s per trial. The median participant is faster (1.46\,s/trial; range 1.16--2.52).
+  \item Block 0 is slow: 2.16\,s/trial vs 1.50 for blocks 1--14 (paired $t = 5.6$, $p = 5\times10^{-6}$). After block 0, pace keeps improving by about 0.9\% per block (blocks 1--14; 26/30 participants speed up).
+  \item Pace is a stable trait tied to performance and device. Slower participants score less ($\rho = -0.56$) and track the generative mean worse ($\rho = +0.74$). Keyboard users are faster than mouse users (1.40 vs 1.70\,s/trial, mean over each participant's 15 blocks; $p = 0.004$). With $n = 30$ these two effects cannot be separated.
+  \item Within a participant, slower blocks are blocks with more paddle movement (block pace vs mean $|$update$|$: $\rho = +0.34$, CI 0.22--0.45). They are only marginally worse in score ($\rho \approx -0.12$).
+  \item The quiz answer key is D-D-A-C for everyone, and only 13/30 passed at the first attempt; Q1 caused most failures. The number of attempts predicts nothing about later behaviour ($|\rho| \le 0.13$), including for \sub{29}, who needed 13 submissions.
+  \item Some blocks contain long pauses at trials we cannot locate. \sub{14}'s blocks 3, 4 and 13 last 6.6--14.8 min, and \sub{2}'s block 0 lasted 6.8 min. Between blocks, \sub{25} took an 18-min break.
+\end{itemize}
+\end{keybox}
+
+\subsection{What the event logs contain}
+
+Each file holds seven event types. \code{startConsent}, \code{didAcceptConsent} and \code{startInstructions} occur once each, with no value. \code{viewInstruction} carries an instruction page index, 0--14 (16--256 events per participant, median 38). \code{submitQuizAnswers} normally carries the four answer letters (1--13 per participant; \sub{4}'s first submission has only three). \code{startBlock} and \code{finishBlock} carry the block index and occur exactly 15 times each. All 30 logs are complete and in order: no block starts before the previous one finished, no duration is negative, and nothing is logged after block 14 ends. There is \emph{no per-trial timing}, so pace can only be measured per block (duration / 100 trials), and that measure includes any pause inside the block. Timestamps are fractional ms on a 0.1-ms grid for 28 participants and whole ms for \sub{24} and \sub{29}. This is the signature of \code{performance.now()} in different browsers. Pages 6 and 7 (interactive pages, probably the paddle practice) re-log the same page in bursts 31\,ms apart (median). These 414 repeats, 31\% of all \code{viewInstruction} events, are logging artefacts, not navigation.
+
+\subsection{The shape of a session}
+
+Table~\ref{tab:s02-phases} and Figure~\ref{fig:s02-session_gantt} give the overall structure. A typical session lasts about 55 min: roughly 20\,s on consent, 6 min of instructions, the quiz, a minute on two post-quiz pages, then 15 blocks of about 2.5 min separated by breaks of a few seconds. The span from the start of block 0 to the end of block 14, breaks included, is 78\% of the session (median). Time inside blocks alone is 72\%. The long sessions (up to 112 min) come from four sources: four participants left the consent page open for 14--23 min, some failed the quiz repeatedly, some were slow throughout, and a few took long pauses.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Session phases.} Medians over the 30 participants, except breaks, which are pooled over the 420 between-block gaps.}\label{tab:s02-phases}
+\begin{tabular}{lrl}\toprule
+phase & median & spread \\ \midrule
+consent page & 18.9 s & range 1.6--1381 s; 9 participants $>$ 60 s \\
+instructions, first pass (to first quiz submission) & 6.1 min & IQR 3.9--8.6 min \\
+instructions incl.\ re-reads (to passing submission) & 8.5 min & range 1.9--44.5 min \\
+passing quiz $\to$ start of block 0 & 55.6 s & range 5.5--412 s \\
+participant's mean block duration & 146.0 s & range 115.9--252.3 s \\
+between-block break (pooled, $n = 420$) & 6.4 s & IQR 3.5--13.9 s, max 1065 s \\
+whole session (page load $\to$ end of block 14) & 55.5 min & range 36.9--111.9 min \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\fig{sec02_session/figs/session_gantt.pdf}{fig:s02-session_gantt}{\textbf{Session timeline per participant.} One row per participant (K/M = keyboard/mouse user), sorted by session length (page load to end of block 14). Light grey: consent page. Grey: instructions up to the first quiz submission. Tan: re-reading after failed submissions. Blue: post-quiz pages. Black/dark grey: the 15 blocks, in alternating shades; gaps are breaks. Ticks mark failed (red) and passing (green) quiz submissions. $n = 30$.}
+
+\subsection{Instructions and the comprehension quiz}
+
+The instructions have 15 pages (Figure~\ref{fig:s02-instructions_quiz}c). Page 12 is the quiz, and pages 13--14 appear only after passing. Participants spend longest on page 6 (median 46\,s) and on the quiz page (61\,s). The answer key, inferred from final submissions, is D-D-A-C for all 30. Every other answer set was followed by a return to page 0 (all 34 failures) and every D-D-A-C by page 13. Only 13/30 passed first time. Q1 caused most failures: 14/30 were wrong on the first attempt, 9 of them answering C (13 of the 20 wrong Q1 answers across all failed submissions were C). The re-reads are fast (median 2--4\,s per page). The logs suggest the quiz reported only pass or fail. Participants often changed answers that were already correct, \sub{17} resubmitted an identical wrong set, and \sub{29}'s 13 submissions look like a search through the answer space (panel d). None of this predicts later behaviour: the number of attempts is unrelated to score, hit rate, large-paddle use and pace ($|\rho| \le 0.13$, $p > 0.48$), and \sub{29} scores at the group median.
+
+\fig{sec02_session/figs/instructions_quiz.pdf}{fig:s02-instructions_quiz}{\textbf{Instructions and quiz.} (a) Number of quiz submissions needed to pass. (b) Participants wrong on each question at the first attempt (red) and at any attempt (grey); key in brackets. (c) Time on each instruction page in the first pass, log axis (dots = participants, bar = median). Page 12 is the quiz (time until submission); pages 13--14 follow the passing submission. (d) \sub{29}'s 13 submissions (green = correct, red = wrong). $n = 30$.}
+
+\subsection{Pace across the session}
+
+Figure~\ref{fig:s02-pace_blocks_breaks}a shows seconds per trial for every participant and block. Block 0 is slow (2.16\,s/trial vs 1.50 for blocks 1--14) and is the slowest block for 20/30 participants; Section~\ref{sec:s05} shows it is also the worst-scoring block. After block 0, pace keeps improving by 0.87\% per block (per-participant log-pace slope over blocks 1--14, 95\% CI 0.5--1.2\%; 26/30 speed up). Fitted across blocks 0--14 the slope is 1.5\% per block. Blocks 12--14 are 16\% faster than blocks 0--2. Variance in log pace splits about equally between participants (0.026) and between blocks within a participant (0.030). Breaks are short (median 6.4\,s; 78 of 420 are under 3\,s), with a long tail: 11 participants paused for more than a minute at least once (panel b). Two cases matter. \sub{25} took 17.8 min before block 12. \sub{14}'s blocks 3, 4 and 13 lasted 7.9, 6.6 and 14.8 min, so they must contain pauses \emph{inside} the block, at trials the public data cannot locate. \sub{2}'s block 0 lasted 6.8 min, partly the warm-up.
+
+\fig{sec02_session/figs/pace_blocks_breaks.pdf}{fig:s02-pace_blocks_breaks}{\textbf{Pace and breaks.} (a) Block duration / 100 (s per trial, log axis) across blocks 0--14. Thin lines are participants (violet = keyboard users, yellow = mouse users); bold = median and dashed = mean over participants. The mean's bump at block 13 is \sub{14}'s 14.8-min block. (b) Histogram of the 420 between-block breaks (log axis); vertical line = median. $n = 30$.}
+
+\subsection{Does pace relate to behaviour?}
+
+Between participants, pace goes with performance (Figure~\ref{fig:s02-pace_vs_performance}a,b). Slower participants score less ($\rho = -0.56$, $p = 0.001$; $-0.47$ without the three slowest) and keep the paddle further from the generative mean ($\rho = +0.74$). Pace is confounded with input device. Averaging each participant's 15 blocks, keyboard users take $1.40 \pm 0.06$\,s/trial and mouse users $1.70 \pm 0.08$ (Mann--Whitney $p = 0.004$). Using each participant's median block instead gives 1.35 vs 1.57, as reported in Section~\ref{sec:s10}. Within each device group the pace--score correlation is weak ($\rho = -0.24$, $n = 15$ each), so 30 participants cannot tell ``slow'' apart from ``mouse''. See Sections~\ref{sec:s10} and \ref{sec:s09}. Slow participants also read the instructions longer ($\rho = +0.54$).
+
+Within a participant, we correlated block pace with block-level measures after subtracting the group block profile from both (panel c). The clear link is mechanical: slower blocks have larger mean $|$update$|$ ($\rho = +0.34$; 25/30 positive) and fewer trials without paddle movement ($\rho = -0.18$, CI $-0.30$ to $-0.06$). Slower blocks score only slightly worse ($\rho = -0.12$, CI $-0.23$ to $-0.01$; $p = 0.067$ without block 0), and paddle-size choice is unrelated to pace ($\rho = -0.04$). There is no fatigue signal tied to time. Break length does not predict the next block's score ($p = 0.24$), the block after each participant's longest break is not worse ($+12 \pm 15$ points), and elapsed minutes add nothing beyond block index.
+
+\fig{sec02_session/figs/pace_vs_performance.pdf}{fig:s02-pace_vs_performance}{\textbf{Pace vs behaviour.} (a) Participant mean seconds per trial vs mean block score (points) and (b) vs mean absolute tracking error (deg). Colour = input device ($n = 15 + 15$). (c) Within-participant Spearman $\rho$ between block pace (log s/trial) and block measures, both with the group-average block profile removed. Grey = participants; black = mean with bootstrap 95\% CI ($n = 30$).}
+
+\begin{modelbox}
+\begin{itemize}
+  \item There are no trial-level response times. Block pace is the only timing covariate. It is stable within a participant and predicts score, but it is confounded with input device (Section~\ref{sec:s10}).
+  \item Block 0 differs in pace as well as performance. Fit with and without it.
+  \item Moving the paddle costs time. A ``stay'' policy is also a time-saving policy, which may help explain the many no-move trials.
+  \item Quiz attempts and instruction time need not enter a model, and \sub{29} need not be excluded for the quiz.
+  \item Flag \sub{14}'s blocks 3, 4 and 13 (unlocated pauses inside the block) for any model in which real time matters. \sub{25}'s long break falls between blocks.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+The paper's pace figure was matched as mean $\pm$ s.e.m.\ of per-participant mean block duration ($154.7 \pm 5.48$\,s). The answer key and the return to page 0 were checked for all 64 submissions, but we do not have the question texts. ``Pass/fail feedback only'' is an inference from behaviour: answers that were correct stayed correct on only 94\% of the next attempts. The within-participant analysis is rank-based. A linear mixed model on raw log pace gave a non-significant pace--score coefficient ($p = 0.63$, with convergence warnings), driven by \sub{14}'s extreme blocks, so the pace--score link is weak. The pace--$|$update$|$ link is robust across methods. Device is classified as keyboard when a participant's mean \code{on\_grid} is $> 0.5$. Stimulus sequence does not drive pace: the spread of pace across the 100 sequences equals a label-permutation null ($p = 0.66$). Consent time is unrelated to any measure ($|\rho| \le 0.16$).

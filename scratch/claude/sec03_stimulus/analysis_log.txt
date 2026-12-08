@@ -1,0 +1,228 @@
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_ksstats.py:165: RuntimeWarning: divide by zero encountered in matmul
+  H = np.matmul(H, H)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_ksstats.py:165: RuntimeWarning: overflow encountered in matmul
+  H = np.matmul(H, H)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_ksstats.py:165: RuntimeWarning: invalid value encountered in matmul
+  H = np.matmul(H, H)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_ksstats.py:163: RuntimeWarning: divide by zero encountered in matmul
+  Hpwr = np.matmul(Hpwr, H)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_ksstats.py:163: RuntimeWarning: overflow encountered in matmul
+  Hpwr = np.matmul(Hpwr, H)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_ksstats.py:163: RuntimeWarning: invalid value encountered in matmul
+  Hpwr = np.matmul(Hpwr, H)
+/Users/owenjz/Workspace/Docs/966/final/scratch/claude/sec03_stimulus/analysis.py:313: RuntimeWarning: divide by zero encountered in matmul
+  Dm = rng.multivariate_normal(np.zeros(k), inc_cov(k, r), 20000)
+/Users/owenjz/Workspace/Docs/966/final/scratch/claude/sec03_stimulus/analysis.py:313: RuntimeWarning: overflow encountered in matmul
+  Dm = rng.multivariate_normal(np.zeros(k), inc_cov(k, r), 20000)
+/Users/owenjz/Workspace/Docs/966/final/scratch/claude/sec03_stimulus/analysis.py:313: RuntimeWarning: invalid value encountered in matmul
+  Dm = rng.multivariate_normal(np.zeros(k), inc_cov(k, r), 20000)
+copies_identical : True
+seq_copies_counts : {1: 3, 2: 12, 3: 19, 4: 21, 5: 16, 6: 12, 7: 9, 8: 6, 9: 1, 10: 1}
+seq_copies_var : 3.7475
+seq_copies_binom_var : 3.825
+n_unique_regime_vectors : 100
+n_unique_hmean_paths : 100
+blockpos_frac_hi_spearman : [np.float64(-0.04018551381308688), np.float64(0.39508269733314816)]
+obs_is_continuous : 1.0
+hmean_is_integer : 1.0
+step_n : 9900
+step_mean : 0.0465
+step_sd : 15.0375
+step_skew : -0.0002
+step_exkurt : -0.0021
+step_absmax : 58.0
+step_n_abs_gt45 : 21
+step_exp_abs_gt45 : 26.728
+step_frac_zero : 0.0274
+step_exp_frac_zero : 0.0266
+step_chi2 : 21.2363
+step_chi2_df : 18
+step_chi2_p : 0.2677
+step_ks_p : 0.5665
+step_sd_per_seq_range : [np.float64(12.005109542301359), np.float64(18.446739816391364)]
+step_sd_per_seq_sd : 1.2931
+step_sd_per_seq_sd_theory : 1.0714
+step_sd_per_seq_mean : 14.9698
+step_absmax_sim_q : [np.float64(53.0), np.float64(60.0), np.float64(73.52499999999998)]
+step_acf : [0.0028793528879364552, 0.008680058757199585, 0.007829863537404867, -5.370579798380842e-05, -0.001088766750489069, 0.005114831213558621, -0.005026221066396381, -0.008116150785312304, 0.00042641843279542783, 0.007220994270210692]
+absstep_acf : [0.006461114265583782, 0.002015410941652864, 0.010299691103525455, 0.022510040382258054, 0.012314511203349384, 0.0018860933283327205, 0.002476265120214914, -0.0029144316213230493, -0.010255754091940296, -0.001309207499593718]
+acf_se : 0.0101
+step_sd_lo : 15.0543
+step_sd_hi : 15.0212
+step_levene_p : 0.6835
+step_sd_at_switch : 15.476
+n_switch_steps : 511
+step_sd_not_switch : 15.011
+step_corr_abs_with_hsd : 0.0079
+net_sd : 161.4412
+net_sd_theory : 149.2481
+net_absmax : 390.0
+net_abs_median : 108.5
+path_mean : 1188.48
+path_theory : 1184.8586
+path_range : [np.float64(927.0), np.float64(1448.0)]
+range_median : 212.5
+range_q : [np.float64(105.0), np.float64(174.25), np.float64(269.5), np.float64(409.0)]
+n_range_ge_360 : 6
+n_range_ge_180 : 71
+n_abs_net_ge_360 : 3
+n_seq_with_0_360_crossing : 64
+n_crossings_total : 327
+n_obs_raw_jumps_gt180 : 726
+sim_range_median : 209.0
+sim_frac_range_ge_360 : 0.0464
+ks_range_vs_sim_p : 0.5695
+ks_net_vs_normal_p : 0.424
+msd_ratio_lag1_10_50_99 : [np.float64(1.0049086419753086), np.float64(1.0292991604938273), np.float64(0.9911939377777778), np.float64(1.1593167227833894)]
+msd_frac_lags_outside_band : 0.0
+samesign_run_mean : 1.9067
+samesign_run_max : 13
+samesign_run_frac_ge5 : 0.0497
+samesign_run_geom_frac_ge5 : 0.0625
+frac_starts_move_gt45_in5 : 0.2285
+frac_starts_move_gt90_in5 : 0.0111
+frac_abs_disp5_gt45 : 0.18
+theory_abs_disp5_gt45 : 0.1797
+frac_abs_disp5_gt90 : 0.0096
+theory_abs_disp5_gt90 : 0.0073
+episodes90_per_block_mean : 0.6
+episodes90_frac_blocks_ge1 : 0.43
+episodes45_per_block_mean : 8.62
+sim_episodes90_per_block_mean : 0.4465
+sim_episodes45_per_block_mean : 8.6725
+init_mean_rayleigh_R : 0.043
+init_mean_rayleigh_p : 0.8316
+init_mean_ks_uniform_p : 0.5182
+init_mean_is_integer : True
+n_runs : 611
+n_runs_complete : 511
+n_runs_last : 100
+complete_min_max : [5, 40]
+last_min_max : [1, 37]
+n_last_lt5 : 32
+first_mean : 18.46
+interior_mean : 17.253
+complete_mean : 17.4892
+n_complete_eq40 : 44
+n_complete_eq5 : 40
+n_first_eq40 : 8
+modelA_mean : 18.4329
+modelB_mean : 16.0913
+modelA_p40 : 0.1045
+modelB_p40 : 0.0072
+first_exp_n40_A : 10.4471
+hazard_5_39_pooled : 0.0618
+hazard_5_39_ci : [0.05646437726333006, 0.0674542373910678]
+hazard_1_4_events : 0
+hazard_40 : 1.0
+at_risk_40 : 44
+first_loglik_A : -341.947
+first_loglik_B : -353.8202
+all_loglik_A : -1748.053
+all_loglik_B : -1827.9115
+complete_mean_lo : 18.1323
+complete_mean_hi : 16.8386
+mwu_complete_lo_vs_hi_p : 0.0999
+switches_mean : 5.11
+switches_range : [2, 9]
+switches_counts : {2: 1, 3: 11, 4: 27, 5: 24, 6: 21, 7: 8, 8: 6, 9: 2}
+frac_hi_overall : 0.4873
+frac_hi_range : [np.float64(0.17), np.float64(0.74)]
+frac_hi_sd : 0.1305
+frac_hi_q : [np.float64(0.328), np.float64(0.3975), np.float64(0.495), np.float64(0.58), np.float64(0.65)]
+init_hi_n : 54
+init_hi_binom_p : 0.4841
+n_seq_no_switch : 0
+simA_switches_mean : 5.0633
+simA_switches_sd : 1.4659
+simA_frac_hi_sd : 0.141
+simA_frac_noswitch : 0.0
+simA_frac_hi_mean : 0.5018
+simG_switches_mean : 6.1845
+simG_switches_sd : 2.3815
+simG_frac_hi_sd : 0.1868
+simG_frac_noswitch : 0.0021
+simG_frac_hi_mean : 0.4986
+switches_sd : 1.4832
+ks_switches_vs_A_p : 1.0
+ks_fhi_vs_A_p : 0.4293
+p_hi_by_trial_decile : [np.float64(0.534), np.float64(0.424), np.float64(0.463), np.float64(0.414), np.float64(0.558), np.float64(0.498), np.float64(0.497), np.float64(0.498), np.float64(0.42), np.float64(0.567)]
+noise_lo_n : 5127
+noise_lo_mean : 0.1741
+noise_lo_sd : 10.1076
+noise_lo_mean_se : 0.1412
+noise_lo_skew : -0.0107
+noise_lo_exkurt : 0.0118
+noise_lo_absmax : 41.9364
+noise_lo_n_gt3sd : 14
+noise_lo_exp_gt3sd : 13.8419
+noise_lo_ks_p : 0.4239
+noise_lo_sd_ci : [np.float64(9.915663704890306), np.float64(10.307109719018857)]
+noise_lo_per_seq_sd_range : [np.float64(7.337725303273328), np.float64(12.740029984049952)]
+noise_hi_n : 4873
+noise_hi_mean : 0.558
+noise_hi_sd : 30.3352
+noise_hi_mean_se : 0.4346
+noise_hi_skew : 0.0063
+noise_hi_exkurt : 0.0741
+noise_hi_absmax : 102.9799
+noise_hi_n_gt3sd : 25
+noise_hi_exp_gt3sd : 13.1561
+noise_hi_ks_p : 0.5888
+noise_hi_sd_ci : [np.float64(29.744697383884684), np.float64(30.949775798971594)]
+noise_hi_per_seq_sd_range : [np.float64(22.859659943886594), np.float64(39.16169271187722)]
+timing_sd_obs_vs_hmean_shift-1_lo : 17.9937
+timing_sd_obs_vs_hmean_shift-1_hi : 33.5292
+timing_sd_obs_vs_hmean_shift1_lo : 18.2627
+timing_sd_obs_vs_hmean_shift1_hi : 33.7327
+noise_rms_around_switch : {'lo2hi': {-3: 10.848568866556416, -2: 10.020110502092217, -1: 10.072098878036483, 0: 29.798810385657177, 1: 29.74055288280745, 2: 31.9323118279366, 3: 32.05722932273762}, 'hi2lo': {-3: 30.762866327137193, -2: 32.59509689017251, -1: 30.233372146573156, 0: 10.99091217948878, 1: 10.27135850530252, 2: 9.99999645575204, 3: 9.372758050276722}}
+noise_frac_part_ks_uniform_p : 0.0886
+inc_lo_sd : 20.7005
+inc_lo_sd_theory : 20.6155
+inc_lo_n : 4827
+inc_lo_absmax : 71.7816
+inc_lo_acf1 : -0.2343
+inc_lo_acf1_theory : -0.2353
+inc_lo_acf2 : -0.0022
+inc_hi_sd : 45.7366
+inc_hi_sd_theory : 45.0
+inc_hi_n : 4562
+inc_hi_absmax : 164.4313
+inc_hi_acf1 : -0.4587
+inc_hi_acf1_theory : -0.4444
+inc_hi_acf2 : 0.0102
+inc_hi_frac_abs_gt90 : 0.0491
+inc_lo_frac_abs_gt60 : 0.0037
+discrim : [{'k': 1, 'n_hi': 4562, 'n_lo': 4827, 'auc_llr': 0.7309, 'auc_msq': 0.7309, 'acc_llr0': 0.6778, 'auc_theory': 0.7257, 'acc_theory': 0.6826}, {'k': 2, 'n_hi': 4254, 'n_lo': 4529, 'auc_llr': 0.8161, 'auc_msq': 0.8153, 'acc_llr0': 0.7487, 'auc_theory': 0.8177, 'acc_theory': 0.7534}, {'k': 3, 'n_hi': 3950, 'n_lo': 4238, 'auc_llr': 0.8669, 'auc_msq': 0.866, 'acc_llr0': 0.7972, 'auc_theory': 0.8683, 'acc_theory': 0.7989}, {'k': 4, 'n_hi': 3649, 'n_lo': 3953, 'auc_llr': 0.9001, 'auc_msq': 0.8988, 'acc_llr0': 0.8324, 'auc_theory': 0.9027, 'acc_theory': 0.8318}, {'k': 5, 'n_hi': 3353, 'n_lo': 3670, 'auc_llr': 0.9264, 'auc_msq': 0.9246, 'acc_llr0': 0.8609, 'auc_theory': 0.9285, 'acc_theory': 0.8616}, {'k': 6, 'n_hi': 3084, 'n_lo': 3404, 'auc_llr': 0.9472, 'auc_msq': 0.9453, 'acc_llr0': 0.89, 'auc_theory': 0.9471, 'acc_theory': 0.8817}, {'k': 8, 'n_hi': 2600, 'n_lo': 2921, 'auc_llr': 0.9718, 'auc_msq': 0.9709, 'acc_llr0': 0.9295, 'auc_theory': 0.9704, 'acc_theory': 0.9182}, {'k': 10, 'n_hi': 2191, 'n_lo': 2491, 'auc_llr': 0.9857, 'auc_msq': 0.9854, 'acc_llr0': 0.9503, 'auc_theory': 0.9824, 'acc_theory': 0.9378}, {'k': 12, 'n_hi': 1842, 'n_lo': 2105, 'auc_llr': 0.993, 'auc_msq': 0.9929, 'acc_llr0': 0.9674, 'auc_theory': 0.9896, 'acc_theory': 0.956}, {'k': 15, 'n_hi': 1411, 'n_lo': 1628, 'auc_llr': 0.997, 'auc_msq': 0.9968, 'acc_llr0': 0.9805, 'auc_theory': 0.9949, 'acc_theory': 0.9704}, {'k': 20, 'n_hi': 889, 'n_lo': 1027, 'auc_llr': 0.9997, 'auc_msq': 0.9994, 'acc_llr0': 0.9915, 'auc_theory': 0.9986, 'acc_theory': 0.9862}, {'k': 25, 'n_hi': 534, 'n_lo': 611, 'auc_llr': 0.9998, 'auc_msq': 0.9997, 'acc_llr0': 0.9981, 'auc_theory': 0.9997, 'acc_theory': 0.9933}, {'k': 30, 'n_hi': 277, 'n_lo': 319, 'auc_llr': 1.0, 'auc_msq': 1.0, 'acc_llr0': 1.0, 'auc_theory': 0.9999, 'acc_theory': 0.9964}]
+trailing_acc_overall : {1: 0.675, 3: 0.747375, 5: 0.76275, 10: 0.7235, 20: 0.62325}
+trailing_acc_overall_note : trials t>=20, all trials (pure + straddling windows)
+seq_frac_hi_summary : {'mean': np.float64(0.48729999999999996), 'sd': np.float64(0.1305068209061515), 'min': np.float64(0.17), 'max': np.float64(0.74)}
+seq_n_switch_summary : {'mean': np.float64(5.11), 'sd': np.float64(1.4832056465301735), 'min': np.int64(2), 'max': np.int64(9)}
+seq_path_summary : {'mean': np.float64(1188.48), 'sd': np.float64(108.51965143454318), 'min': np.float64(927.0), 'max': np.float64(1448.0)}
+seq_kf_score_summary : {'mean': np.float64(624.2), 'sd': np.float64(83.59570816879551), 'min': np.float64(445.0), 'max': np.float64(855.0)}
+seq_kf_ev_summary : {'mean': np.float64(628.0657543234161), 'sd': np.float64(53.241238894851385), 'min': np.float64(526.5064778839812), 'max': np.float64(757.4579859013417)}
+seq_full_score_summary : {'mean': np.float64(829.8), 'sd': np.float64(76.62686713990577), 'min': np.int64(630), 'max': np.int64(995)}
+seq_kf_frac_large_summary : {'mean': np.float64(0.4918999999999999), 'sd': np.float64(0.12872094160656536), 'min': np.float64(0.18), 'max': np.float64(0.74)}
+corr_kfscore_frac_hi : -0.6613
+corr_kfscore_switch : 0.0109
+corr_kfscore_path : -0.3823
+kfscore_vs_frac_hi_slope_intercept : [np.float64(-423.60235112571655), np.float64(830.6214257035614)]
+corr_frac_hi_nswitch : -0.0608
+kf_ss_gain_10 : 0.75
+kf_ss_predSD_10 : 20.0
+kf_ss_ev_small_large_10 : [np.float64(7.327711949245676), np.float64(4.959503059051096)]
+kf_ss_gain_30 : 0.3904
+kf_ss_predSD_30 : 38.4233
+kf_ss_ev_small_large_30 : [np.float64(1.3013197410285535), np.float64(3.2240994034081476)]
+pp_frac_hi_range : [np.float64(0.4326666666666667), np.float64(0.578)]
+pp_frac_hi_sd : 0.0287
+pp_n_hi_trials_range : [np.float64(649.0000000000001), np.float64(867.0000000000002)]
+pp_kf_score_range : [np.float64(582.6666666666666), np.float64(682.3333333333334)]
+pp_kf_score_sd : 19.4059
+pp_kf_ev_range : [np.float64(591.1175648082186), np.float64(649.8833736313634)]
+pp_kf_ev_sd : 11.6894
+pp_frac_hi_sd_random15 : 0.0312
+corr_human_blockscore_vs_kf_ev_450blocks : 0.3903
+corr_human_blockscore_vs_frac_hi_450blocks : -0.3921
+corr_within_sub_score_vs_kf_ev : 0.4473
+human_score_mean : 446.7667

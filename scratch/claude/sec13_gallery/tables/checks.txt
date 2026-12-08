@@ -1,0 +1,33 @@
+max distinct (obs,hmean,hsd) per (seq,trial) across participants: {'obs': np.int64(1), 'hmean': np.int64(1), 'hsd': np.int64(1)}
+trial-0 paddle exactly at 0 deg: 0.289 of 450 blocks; within 45 deg of 0: 0.716
+per-participant share of blocks starting at exactly 0: [0.   0.   0.   0.   0.   0.   0.   0.   0.   0.07 0.07 0.07 0.13 0.13
+ 0.13 0.2  0.27 0.27 0.27 0.33 0.4  0.4  0.53 0.6  0.67 0.67 0.73 0.8
+ 0.93 1.  ]
+|paddle-mean| trial 0 median 87.9 deg vs trials>=10 median 17.0 (pooled)
+hit rate trial 0 0.284, trials 1-4 0.740, trials>=10 0.780 (pooled)
+trial-0 width equals the previous block's last width: 0.674 (n=420 block pairs)
+block-0 trial-0 large share: 0.233 (n=30)
+share of moves (|upd_c|>0.01) after |pe|>20 that go AWAY from the beam, per participant: median 0.018, max 0.186 (P21)
+worst blocks by wrong-direction share: {(1, 14): 0.25, (14, 6): 0.29, (21, 2): 0.39, (21, 0): 0.41, (21, 1): 0.49}
+isolated off-track placements (|err|>90, both neighbours <45): pooled 101 trials; per participant counts: {14: 17, 15: 12, 3: 12, 20: 10, 13: 8, 17: 7}
+seq 30: n=10, scores min 170 median 387.5 max 430
+seq 7: n=9, scores min 375 median 555.0 max 640
+P13 per-block P(large): [0.13, 0.0, 0.0, 0.0, 0.0, 0.0, 0.96, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+blocks with a single width throughout: 0.287 of 450 (all-small 0.191, all-large 0.096)
+corr(seq fraction SD30, seq mean score) over 100 sequences: r = -0.54
+longest no-move streak (trials) per participant, top 5: {14: 19, 8: 26, 4: 27, 17: 28, 13: 28}
+seq 30: per-block (score, median |err| deg, P(large), hit): [(170, 19.9, 0.0, 0.53), (290, 21.7, 0.52, 0.7), (310, 20.2, 0.0, 0.6), (375, 20.6, 0.82, 0.81), (385, 18.3, 1.0, 0.85), (390, 23.5, 0.98, 0.85), (395, 19.7, 0.28, 0.7), (420, 16.8, 0.31, 0.72), (420, 18.0, 0.48, 0.76), (430, 18.0, 0.73, 0.82)]
+seq 7: per-block (score, median |err| deg, P(large), hit): [(375, 18.4, 0.06, 0.64), (465, 19.0, 0.43, 0.78), (470, 14.5, 0.0, 0.68), (505, 15.5, 0.37, 0.78), (555, 14.0, 0.47, 0.83), (565, 11.4, 1.0, 0.97), (570, 13.0, 0.0, 0.73), (610, 12.8, 0.46, 0.86), (640, 13.9, 0.72, 0.94)]
+P21 per-block share of moves away from the beam (|pe|>20): [0.41, 0.49, 0.39, 0.24, 0.25, 0.15, 0.17, 0.05, 0.13, 0.06, 0.05, 0.08, 0.05, 0.06, 0.05]
+                                         name  sub  block   t                                                   note
+0                          SD 10 to 30 switch    4      1  29  width follows after 3 trials (median of 150 episodes)
+1                          SD 30 to 10 switch   29     13  56  width follows after 4 trials (median of 123 episodes)
+2     Fast drift: mean moves 159° in 6 trials    4      4  11                       5 participants saw this sequence
+3                 Wrap, raw 0–360 coordinates   28      0  17              9 seam crossings by the mean in 25 trials
+4   Same wrap, unwrapped (as everywhere else)   28      0  17              9 seam crossings by the mean in 25 trials
+5                  Longest run of misses (13)   14      8  15                                                       
+6   Outlier beam chased (noise -42°, LR 0.83)    5      8  30                                                       
+7  Outlier beam ignored (noise +33°, LR 0.04)   26      8  31                                                       
+SD-10 trial after >=6 SD-10 trials, |noise|>=30 (3 SD), small paddle; largest |noise| with LR>=0.8 (chased) or |LR|<=0.2 (ignored). Of 14 such outliers, 43% chased (LR>=0.8), 14% ignored (|LR|<=0.2)
+lo->hi: 222 switches with >=20 trials of room; no width change within 20 trials: 91 (41%)
+hi->lo: 180 switches with >=20 trials of room; no width change within 20 trials: 67 (37%)

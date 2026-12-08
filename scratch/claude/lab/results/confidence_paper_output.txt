@@ -1,0 +1,14 @@
+P1_power_by_z [paper]                            6  3.4841 ± 0.1051 | vs paper: -0.0013 ± 0.0010 (13/17, p=0.626) | vs paper_refit: -0.0012 ± 0.0010 (13/17, p=0.730)
+    50 s; training gain per fold 6.49 nats; wide-belief share mean 0.387, max 1.000, folds over 5%: 65
+    log_noise_sd     median +3.256 (+2.501 to +4.081); participants below/above 0: 0/30; SD across a participant's folds 0.341, between participants 0.693; folds at bounds 0/34
+    power_level      median -0.355 (-0.661 to +1.143); participants below/above 0: 18/12; SD across a participant's folds 0.634, between participants 0.918; folds at bounds 0/26
+    power_slope      median +0.322 (-0.583 to +0.691); participants below/above 0: 12/18; SD across a participant's folds 0.270, between participants 0.810; folds at bounds 7/12
+P2_power_slope_only [paper]                      5  3.4840 ± 0.1051 | vs paper: -0.0014 ± 0.0009 (16/14, p=0.371) | vs paper_refit: -0.0013 ± 0.0009 (16/14, p=0.371)
+    10 s; training gain per fold 4.53 nats; wide-belief share mean 0.001, max 0.029, folds over 5%: 0
+    log_noise_sd     median +2.773 (+2.506 to +3.021); participants below/above 0: 0/30; SD across a participant's folds 0.055, between participants 0.474; folds at bounds 0/0
+    power_slope      median +0.176 (-0.287 to +0.546); participants below/above 0: 12/18; SD across a participant's folds 0.171, between participants 0.604; folds at bounds 0/10
+E1_evidence_by_z [paper]                         5  3.4765 ± 0.1067 | vs paper: -0.0089 ± 0.0031 (19/11, p=0.007) | vs paper_refit: -0.0088 ± 0.0031 (20/10, p=0.006)
+    11 s; training gain per fold 14.43 nats; wide-belief share mean 0.000, max 0.003, folds over 5%: 0
+    log_noise_sd     median +2.924 (+2.640 to +3.199); participants below/above 0: 0/30; SD across a participant's folds 0.060, between participants 0.492; folds at bounds 0/0
+    evidence_slope   median +0.141 (-0.030 to +0.378); participants below/above 0: 8/22; SD across a participant's folds 0.072, between participants 0.331; folds at bounds 0/0
+python3 -m lab.ideas.confidence_models paper P1_power_by_z P2_power_slope_onl  139.73s user 0.47s system 194% cpu 1:12.01 total

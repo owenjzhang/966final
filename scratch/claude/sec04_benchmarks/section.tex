@@ -1,0 +1,280 @@
+\section{Yardsticks: what is achievable, and where the points go}\label{sec:s04}
+
+This section gives reference points for reading the human scores: what an agent with exactly the
+participants' information could score on these exact sequences, and how the human shortfall splits into
+paddle-location and paddle-width losses. The agents here are \emph{yardsticks, not cognitive models}: they
+are not fitted to anyone. The main yardstick, the ideal Bayesian observer, assumes the \emph{nominal}
+generative process (random-walk step SD $15\deg$, variance switches with hazard $1/16$ on every trial),
+because participants were never told the 5--40 run-length constraint. All scores are points per block
+\emph{including the 110-point starting bank}, as in the paper.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item On the same 100 sequences, an oracle sitting on the true mean scores 830 per block, the ideal
+  observer 573 $\pm$ 85 (SD over sequences), and humans 446.8 $\pm$ 11.2 --- the level of simply putting
+  the paddle on the last beam with a fixed width (451--459).
+  \item Every participant is below the ideal observer: humans earn 0.735 $\pm$ 0.025 of its points
+  (excluding the bank; 0.786 including it; range 0.35--0.92) on their own 15 sequences, a shortfall of 122 $\pm$ 12 points per block.
+  \item Of that shortfall, about 61\% is paddle location (74 $\pm$ 7) and 39\% is width choice
+  (48 $\pm$ 7) when the width is fixed first at the human's own locations; other orderings give
+  location 82--101 and width 22--40, because of an interaction of 18 points.
+  \item Given their own tracking errors, the large paddle is the better choice in the high-variance regime
+  for all 30 participants, but they use it on only 54\% of those trials.
+  \item The ideal observer is unsure of the regime, so its predictive SD is $26.6\deg$ (low) and $34.8\deg$
+  (high) rather than the known-regime $20.0\deg$/$38.4\deg$, and it switches to the large paddle at about
+  $31\deg$, not at the Gaussian break-even of $27.2\deg$.
+  \item Beating the ideal observer on a block is luck: 38 of 450 blocks do it, but only 9 once beam noise
+  is removed. Knowing the 5--40 run-length rule is worth nothing (572 vs 573).
+\end{itemize}
+\end{keybox}
+
+\subsection{The reference agents}
+
+Every agent is run on each of the 100 distinct sequences, sets the paddle on trial $t$ using only the
+beams on trials $0,\dots,t-1$, and is scored with the task's rules (+10 small hit, +5 large hit, $-10$
+miss). Trial 0 carries no information; heuristics put the paddle at $0\deg$ there, and location learners
+then start from the first beam. The agents are:
+\begin{itemize}
+  \item \textbf{Oracle}: paddle on the true generative mean, best width for the true regime. This is the
+  ceiling set by beam noise alone.
+  \item \textbf{Ideal observer}: exact Bayesian filtering on a $0.5\deg$ grid $\times$ two variance
+  states (wrapped-Normal likelihood with SD $10\deg$ or $30\deg$, wrapped-Gaussian diffusion with SD
+  $15\deg$, switch hazard $1/16$). On each trial it computes the predictive distribution of the next beam
+  and picks the location and width with the highest expected points. A variant also knows the 5--40
+  run-length rule (Section~\ref{sec:s03} shows the pile-up of runs at exactly 40).
+  \item \textbf{Heuristics}: paddle on the last beam (learning rate 1); a delta rule with one fixed
+  learning rate $\alpha$; a two-gain Kalman filter told the true regime (gains 0.75/0.39); and a paddle
+  that never moves from $0\deg$. Each is combined with always-small, always-large or oracle width (large iff the
+  trial is in the high-variance regime).
+\end{itemize}
+
+Table~\ref{tab:s04-ladder} and Figure~\ref{fig:s04-ladder} show the results. Agents that are told the
+true regime (the Kalman filter, or any locations with oracle width) beat the ideal observer: knowing the
+regime is worth about 50 points per block (625 vs 573), and giving only the ideal observer's
+\emph{width} decision the true regime already adds 34 (607). The best agents without privileged
+knowledge other than the ideal observer are the fixed-$\alpha$ delta rules (521 with the small paddle).
+Humans, at 447, sit with the ``paddle on the last beam'' rule, and far above chance (a random paddle
+loses 5--6.7 points per trial; a paddle fixed at $0\deg$ scores $-381$ with the large and $-548$ with the
+small paddle; on the 450 participant blocks the same paddle scores $-388$/$-548$, matching Section~\ref{sec:s12}).
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Yardsticks on the 100 sequences.} Score = points per block including the 110-point
+bank, mean $\pm$ SD over the 100 sequences (humans: mean $\pm$ s.e.m.\ over 30 participants). Tracking
+error = mean $|$paddle $-$ generative mean$|$, trials 1--99. Full list in
+\code{sec04\_benchmarks/tables/yardstick\_ladder.csv}.}\label{tab:s04-ladder}
+\begin{tabular}{lrrrr}\toprule
+agent & score & hit rate & \% large (low / high) & tracking error \\\midrule
+Oracle: true mean, best width per regime & 830 $\pm$ 77 & 0.98 & 0 / 100 & $0\deg$ \\
+Kalman told regime (0.75/0.39), oracle width & 625 $\pm$ 85 & 0.86 & 0 / 100 & $16.5\deg$ \\
+Delta rule $\alpha=0.6$, oracle width & 610 $\pm$ 91 & 0.86 & 0 / 100 & $17.3\deg$ \\
+Ideal-observer locations, oracle width & 607 $\pm$ 91 & 0.85 & 0 / 100 & $16.9\deg$ \\
+\textbf{Ideal observer (hazard 1/16)} & \textbf{573 $\pm$ 85} & 0.84 & 24 / 70 & $16.9\deg$ \\
+Ideal observer knowing 5--40 run lengths & 572 $\pm$ 85 & 0.83 & 23 / 70 & $16.9\deg$ \\
+Last beam, oracle width & 557 $\pm$ 94 & 0.82 & 0 / 100 & $20.6\deg$ \\
+Delta rule $\alpha=0.6$, always small & 521 $\pm$ 118 & 0.71 & 0 / 0 & $17.3\deg$ \\
+Delta rule $\alpha=0.6$, always large & 499 $\pm$ 44 & 0.93 & 100 / 100 & $17.3\deg$ \\
+Last beam, always large & 459 $\pm$ 56 & 0.90 & 100 / 100 & $20.6\deg$ \\
+Last beam, always small & 451 $\pm$ 122 & 0.67 & 0 / 0 & $20.6\deg$ \\
+\textbf{Humans} & \textbf{447 $\pm$ 11} & 0.77 & 39 / 54 & $21.4\deg$ \\
+Never move (fixed at $0\deg$), always large & $-381$ $\pm$ 356 & 0.34 & 100 / 100 & $89.4\deg$ \\
+\bottomrule\end{tabular}\end{table}
+
+\fig{sec04_benchmarks/figs/fig04_1_ladder.pdf}{fig:s04-ladder}{\textbf{Yardstick ladder.} Score per
+block (points, including the 110-point bank) of each reference agent on the 100 sequences (dot = mean,
+bar = $\pm$1 SD over sequences) and of the 30 participants (dots = participant means over 15 blocks; red
+tick = group mean 447). Aqua = ideal observers; dark grey = agents given the true mean or regime; light
+grey = heuristics without privileged knowledge. ``Never move'' keeps the paddle at $0\deg$ throughout.}
+
+\subsection{Closed-form reference values}
+
+For quick mental arithmetic, Table~\ref{tab:s04-closed} gives the steady-state numbers for Gaussian
+errors. The key quantity is the predictive SD of the next beam relative to the paddle: the large paddle
+pays more than the small one when this SD exceeds $27.2\deg$ (solving
+$20\,P(|e|<30\deg)-10 = 15\,P(|e|<60\deg)-10$; at that point both earn 4.59 points per trial). Put
+differently, the small paddle needs a hit rate above 0.5 to beat zero and the large paddle above 2/3.
+With perfect tracking the small paddle is far better in the low-variance regime (9.95 vs 5.00), while
+the large paddle is only mildly better in the high-variance regime (4.32 vs 3.65); with realistic
+tracking the large paddle's advantage in the high regime grows (3.22 vs 1.30 for the Kalman filter).
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Closed-form reference values} (Gaussian errors, steady state). Track SD = SD of paddle
+$-$ generative mean; pred SD = SD of beam $-$ paddle; P = capture probability; EV = expected points per
+trial, better width in bold. Kalman steady prior variance $P=(q+\sqrt{q^2+4qr})/2$ = 300 (low), 576
+(high), gain $P/(P+r)$, $q=15^2$, $r=10^2$ or $30^2$.}\label{tab:s04-closed}
+\begin{tabular}{llrrrcc}\toprule
+regime & agent & gain & track SD & pred SD & P small / large & EV small / large \\\midrule
+low & oracle (paddle on mean) & -- & $0\deg$ & $10.0\deg$ & 0.997 / 1.000 & \textbf{9.95} / 5.00 \\
+low & Kalman, regime known & 0.75 & $17.3\deg$ & $20.0\deg$ & 0.866 / 0.997 & \textbf{7.33} / 4.96 \\
+low & paddle on last beam & 1 & $18.0\deg$ & $20.6\deg$ & 0.854 / 0.996 & \textbf{7.09} / 4.95 \\\midrule
+high & oracle (paddle on mean) & -- & $0\deg$ & $30.0\deg$ & 0.683 / 0.954 & 3.65 / \textbf{4.32} \\
+high & Kalman, regime known & 0.39 & $24.0\deg$ & $38.4\deg$ & 0.565 / 0.882 & 1.30 / \textbf{3.22} \\
+high & paddle on last beam & 1 & $33.5\deg$ & $45.0\deg$ & 0.495 / 0.818 & $-0.10$ / \textbf{2.26} \\
+\bottomrule\end{tabular}\end{table}
+
+\subsection{The ideal observer, checked and corrected}
+
+Before using the ideal observer as a yardstick I checked that it is internally sound
+(Figure~\ref{fig:s04-io}). Its predictive probability of the high-variance regime is calibrated against
+the true regime, the probability-integral transform of each beam under its predictive is flat
+(Kolmogorov--Smirnov $p=0.50$; its 50/80/95\% central intervals contain 50.3/79.9/94.8\% of beams),
+and its self-predicted expected score (570) matches its realised score (573).
+
+Two features change how the naive known-regime numbers should be read. First, the observer is genuinely
+uncertain about the regime: it uses the large paddle on 24\% of low-variance and 70\% of high-variance
+trials (25\%/70\% on the participants' own blocks, Section~\ref{sec:syn}), and its width lags a true switch by a median of about 3 trials (counted from the first trial of
+the new regime to the first trial on which its width matches that regime, over all 511 within-sequence
+switches, censored at 15; medians 3 to high and 4 to low under this definition). Its median predictive SD is therefore $26.6\deg$ in the low-variance regime and
+$34.8\deg$ in the high-variance regime, not the $20.0\deg$/$38.4\deg$ of a filter that knows the regime.
+Run through the same estimators as participants (Section~\ref{sec:syn}), its apparent learning rate
+(through-origin slope of update on PE, trials 3--99) is 0.60 in the low- and 0.44 in the high-variance
+regime rather than the Kalman 0.75/0.39, its RMS tracking error is $18.7\deg$/$23.7\deg$, and its learning
+rate is 0.13 lower on trials where it chose the large paddle --- the same coupling participants show.
+Second, its predictive distribution is a mixture of a narrow and a wide component, which has heavier
+tails than a Gaussian of the same SD, so it switches to the large paddle at a predictive SD of about
+$31\deg$ rather than at $27.2\deg$. The variant that knows the 5--40 run-length rule is slightly better
+calibrated (Brier score 0.179 vs 0.185) but scores the same (572.2 vs 573.0 realised;
++1.5 $\pm$ 0.9 in expected points). The per-trial output is saved in
+\code{sec04\_benchmarks/tables/ideal\_observer\_by\_seq.csv} (location, width, predictive P(high), predictive SD, points).
+
+\fig{sec04_benchmarks/figs/fig04_6_io_validation.pdf}{fig:s04-io}{\textbf{The ideal observer is
+calibrated.} (a) Predictive P(high) on trial $t$ (before the beam) vs the observed fraction of
+high-variance trials, in deciles with $\ge$30 trials; aqua = nominal observer, violet = observer that
+knows the 5--40 run lengths; 9,900 trials. (b) Probability integral transform (PIT) of each beam under the
+predictive (flat = calibrated). (c) Fraction of trials on which the observer picks the large paddle vs its
+predictive SD ($1\deg$ bins with $\ge$20 trials); dashed = Gaussian break-even $27.2\deg$.}
+
+\subsection{Learning rate as a yardstick}
+
+A delta rule with one fixed learning rate is the simplest serious tracker, so it is worth knowing how
+much the choice of $\alpha$ matters (Figure~\ref{fig:s04-alpha}). With oracle width the score peaks at
+$\alpha=0.6$ (610) and stays at 585 or more anywhere between 0.4 and 0.85, but falls steeply below 0.2.
+Scored separately, low-variance trials want $\alpha\approx0.75$ and high-variance trials
+$\alpha\approx0.35$, matching the Kalman gains. Humans earn 5.19 $\pm$ 0.10 points per trial in the low-
+and 1.46 $\pm$ 0.17 in the high-variance regime, below the delta rule for every $\alpha$ from 0.3 to 1
+in both regimes; relative to the ideal observer (6.59 and 2.57) they lose proportionally more in the
+high-variance regime. Learning rates themselves are analysed in Section~\ref{sec:s06}.
+
+\fig{sec04_benchmarks/figs/fig04_2_alpha_sweep.pdf}{fig:s04-alpha}{\textbf{Score of a fixed-$\alpha$
+delta rule.} (a) Points per block (incl.\ bank) vs $\alpha$ with always-small, always-large or oracle
+width, on the 100 sequences; dashed = ideal observer; black dashed line and band = human mean $\pm$ s.e.m.\
+(n = 30). (b) Points per trial with oracle width, by regime; dots = best $\alpha$ per regime; dashed =
+ideal observer, dotted = humans; triangles = mean of participants' median update/PE ratio (trials with
+$|\pe|>5\deg$; crude reference only).}
+
+\subsection{Humans relative to the ideal observer}
+
+Because each participant saw a different set of 15 sequences, I compared each one with the ideal observer
+on \emph{the same} sequences (Figure~\ref{fig:s04-human}). Participants earn 0.735 $\pm$ 0.025 of the
+ideal observer's points (excluding the bank; 0.786 including it, i.e.\ 447 vs 569 on the same sequences; median 0.76, range 0.35--0.92) and 0.47 $\pm$ 0.015 of the
+oracle's. All 30 are below it (paired $t(29)=-10.1$, $p<10^{-10}$); the best participant, \sub{11}, is
+still 36 points per block short. The sequence sets matter: the ideal observer's mean score on each
+participant's set ranges from 524 to 625 (SD 21), and human block scores correlate with the ideal
+observer's score on the same sequence ($r=0.45$ pooled over 450 blocks; 0.57 after removing participant
+means). Raw scores therefore carry sequence-set luck; the fraction of the ideal score is the fairer
+per-participant measure (see Sections~\ref{sec:s09} and~\ref{sec:s11}).
+
+Can a participant beat the ideal observer? On single blocks, yes: 38 of 450 blocks (8.4\%; 19
+participants have at least one) score more than the ideal observer did on the same sequence, by up to 140
+points. But this is beam-noise luck: when both are scored by expected points under the true generative
+distribution, which removes the randomness of where the beams happened to land, only 9 blocks remain.
+Block scores are noisy in general --- the ideal observer's own SD across sequences is 85 points.
+
+\fig{sec04_benchmarks/figs/fig04_3_human_vs_io.pdf}{fig:s04-human}{\textbf{Humans vs the ideal observer
+on the same sequences.} (a) Each participant's mean score per block vs the ideal observer's mean on the
+same 15 sequences (n = 30; dashed = identity). (b) Points earned (excluding the bank) as a fraction of the
+ideal observer's and the oracle's; red = mean. (c) Human minus ideal-observer score for all 450 blocks.}
+
+\subsection{Where the points go}
+
+To split the 122-point shortfall, I re-scored every human trial on the same beams with counterfactual
+paddle locations and widths (Table~\ref{tab:s04-decomp}, Figure~\ref{fig:s04-decomp}). A split into
+``location'' and ``width'' losses is not unique, because the best width depends on where the paddle is:
+a less accurate tracker should use the large paddle more. I therefore report three schemes.
+\begin{itemize}
+  \item \textbf{Sequential (primary).} Keep each human paddle location but give it the width that is
+  best \emph{at that location} under the ideal observer's predictive distribution; then move to the ideal
+  observer's locations and widths. The first step (width) recovers 48 $\pm$ 7 points per block (score
+  447 $\to$ 495), the second (location) 74 $\pm$ 7. Both steps help all 30 participants, and there is no
+  interaction term by construction.
+  \item \textbf{2$\times$2 swap.} Swapping location first (ideal locations with human widths, 529) gives
+  location 82, width 40; swapping width first (human locations with the ideal observer's own widths, 468)
+  gives location 101, width 22. The difference is an interaction of 18 $\pm$ 6: the ideal observer's
+  widths are tuned to its own, more accurate locations. The Shapley average is location 91, width 31.
+  \item \textbf{Hindsight widths.} With each participant's own prediction errors, the best constant width
+  per regime adds 51 points per block (29/30 improve), close to the sequential width step.
+\end{itemize}
+In every scheme location error is the larger loss and width choice a large, avoidable one. Scoring by
+expected points instead of realised points gives the same split (width 43, location 69 of 112).
+
+Are participants' widths sensible given how well they themselves track? Mostly not in the high-variance
+regime. There, participants catch the beam within $\pm60\deg$ on 83\% of trials but within $\pm30\deg$ on
+only 51\%, so the large paddle is worth 2.1 more points per trial for every one of the 30 participants;
+yet they use it on 54\% of those trials, and six participants on fewer than 20\%. In the low-variance
+regime the small paddle is right in hindsight for 27/30, but because human tracking is worse than the
+ideal observer's (mean tracking error $21.4\deg$ vs $16.9\deg$; RMS prediction error $27.9\deg$, right at
+the break-even), the best width at their own locations is large on 45\% of low-variance trials, more than
+the 39\% they use. The two lowest scorers, \sub{21} (282) and \sub{14} (292), almost never use the large
+paddle and lose points on high-variance trials. The simple ``always large'' and ``regime-aware''
+counterfactuals at the participants' own locations are tabulated in Section~\ref{sec:s05}; its
+regime-aware rule (small in low, large in high) scores 495.0, the same as the best width at human
+locations here (495.0) --- different rules, coincidentally the same number; width choice
+itself is the topic of Section~\ref{sec:s07}.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Decomposition of the shortfall} (ideal observer $-$ human, 122 $\pm$ 12 points per
+block). Mean $\pm$ s.e.m.\ over 30 participants, realised scoring. Per-participant values in
+\code{sec04\_benchmarks/tables/decomposition\_realized\_by\_sub.csv}.}\label{tab:s04-decomp}
+\begin{tabular}{lrrl}\toprule
+scheme & location & width & interaction \\\midrule
+sequential: human $\to$ best width at human location $\to$ ideal & 74.0 $\pm$ 6.7 & 48.2 $\pm$ 6.9 & none \\
+swap location first & 82.2 $\pm$ 10.6 & 40.1 $\pm$ 3.4 & in width \\
+swap width first & 100.5 $\pm$ 9.6 & 21.7 $\pm$ 6.3 & in location \\
+Shapley average & 91.3 $\pm$ 9.7 & 30.9 $\pm$ 4.1 & 18.4 $\pm$ 5.7, split \\
+\bottomrule\end{tabular}\end{table}
+
+\fig{sec04_benchmarks/figs/fig04_4_decomposition.pdf}{fig:s04-decomp}{\textbf{Where the points go.}
+(a) Per participant (sorted by total shortfall), points per block lost relative to the ideal observer,
+split sequentially into width choice (best width at the human's own locations) and paddle location;
+black ticks = Shapley location share. (b) Per participant and regime, fraction of trials with the large
+paddle vs the points per trial the large minus the small paddle would have earned given the participant's
+own prediction errors (n = 30 per regime).}
+
+Figure~\ref{fig:s04-example} shows a typical block: \sub{8}, the participant at the median fraction of
+the ideal score (block 8, sequence 28; 460 vs 475). The human paddle lags and overshoots the mean more,
+and the human holds one width for long stretches (large on trials 2--16, small on 17--49, large on
+50--99), while the ideal observer's width follows its belief about the regime trial by trial.
+
+\fig{sec04_benchmarks/figs/fig04_5_example_block.pdf}{fig:s04-example}{\textbf{Ideal observer and a
+participant on the same block} (\sub{8}, block 8, sequence 28). (a) Ideal observer, (b) participant:
+beams (grey dots = hits, red crosses = misses), generative mean (violet), paddle extent (orange band);
+shading = high-variance trials. Angles unwrapped along the generative mean. (c) Ideal observer's
+predictive P(high) (aqua) and the participant's large-paddle choice (black step).}
+
+\begin{modelbox}
+\begin{itemize}
+  \item Compare participants and model fits by the fraction of the ideal observer's points on the same
+  sequences; raw block scores carry $\pm$21 points of sequence-set luck and about 85 points of beam noise.
+  \item To reproduce human scores a model needs both worse-than-optimal tracking (tracking error
+  $21\deg$ vs $17\deg$) and under-use of the large paddle in the high-variance regime; each accounts for a
+  large part of the shortfall.
+  \item Judge human width choices against the ideal observer's P(high), not the true regime: even the
+  ideal observer uses the large paddle on a quarter of low-variance trials and lags switches by about 3
+  trials. Use \code{sec04\_benchmarks/tables/ideal\_observer\_by\_seq.csv}.
+  \item Width decisions depend on the whole predictive distribution: under regime uncertainty the switch
+  point is about $31\deg$ predictive SD, not $27.2\deg$. Thresholding a Gaussian SD will behave differently.
+  \item Score is flat in $\alpha$ between 0.4 and 0.85, so scores constrain learning rates only weakly.
+  \item The 5--40 run-length constraint is worth nothing to a normative observer; no need to build it in.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+The scoring function reproduces every human \code{points} value exactly, and the human means (446.8,
+77.1\% hits, 46.5\% large) match the paper. The closed-form Kalman values match the empirical
+regime-told Kalman agent (625 vs $\approx$637 predicted before start-up trials). The ideal observer makes
+identical width decisions on a $0.25\deg$ grid and scores 572.3 on a $1\deg$ grid. It is optimal for the
+nominal process, not the true one (constrained run lengths, integer-rounded mean), but the run-length-aware
+variant shows this costs nothing. The ``best width at the human's location'' uses the ideal observer's
+beliefs, not the participant's; the hindsight-width scheme, which uses only the participant's own errors,
+gives a similar answer. Every key comparison was repeated with noise-free expected points, with the same
+conclusions. The human update/PE triangles in Figure~\ref{fig:s04-alpha} are crude (several
+participants' medians are exactly 0 because many trials have no update).

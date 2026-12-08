@@ -1,0 +1,47 @@
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/scipy/stats/_axis_nan_policy.py:579: UserWarning: scipy.stats.shapiro: For N > 5000, computed p-value may not be accurate. Current N is 5127.
+  res = hypotest_fun_out(*samples, **kwds)
+per-seq step SD dispersion obs 1.293; sim median 1.066, p(sim>=obs)=0.0020
+kurtosis-based check: per-seq SDs sorted ends [12.00510954 12.22607087 12.53899299 13.04661575 13.05127607] [16.95568818 17.07168366 17.37914952 18.01400083 18.44673982]
+Levene across seqs p 0.004499192241690872 Bartlett p 0.001989221974272261
+hi |noise|>2.0SD obs 225 exp 221.7  poisson p(>=obs) 0.4218
+hi |noise|>2.5SD obs 77 exp 60.5  poisson p(>=obs) 0.0231
+hi |noise|>3.0SD obs 25 exp 13.2  poisson p(>=obs) 0.0023
+hi |noise|>3.5SD obs 0 exp 2.3  poisson p(>=obs) 1.0000
+lo |noise|>2.0SD obs 248 exp 233.3
+lo |noise|>2.5SD obs 68 exp 63.7
+lo |noise|>3.0SD obs 14 exp 13.8
+lo |noise|>3.5SD obs 3 exp 2.4
+hi |noise|>90 at (seq,trial): [[1, 57], [10, 93], [11, 62], [14, 30], [17, 28], [29, 11], [30, 5], [34, 18], [43, 99], [44, 29], [45, 70], [46, 87], [51, 22], [52, 31], [55, 40], [64, 94], [65, 99], [67, 28], [74, 41], [80, 84], [82, 80], [91, 87], [94, 16], [96, 96], [97, 62]]
+Anderson-Darling hi 0.24925479507874115 crit [0.576 0.655 0.786 0.917 1.091]
+Shapiro hi (n>5000 warn) p 0.374363785633041 lo 0.9732648277561985
+    age  at_risk  events    hazard    hazA
+24   25      131       7  0.053435  0.0625
+25   26      123       9  0.073171  0.0625
+26   27      113       2  0.017699  0.0625
+27   28      111       6  0.054054  0.0625
+28   29      104       6  0.057692  0.0625
+29   30       98      15  0.153061  0.0625
+30   31       82       5  0.060976  0.0625
+31   32       76       8  0.105263  0.0625
+32   33       67       3  0.044776  0.0625
+33   34       64       3  0.046875  0.0625
+34   35       61       4  0.065574  0.0625
+35   36       57       4  0.070175  0.0625
+36   37       52       3  0.057692  0.0625
+37   38       48       3  0.062500  0.0625
+38   39       45       1  0.022222  0.0625
+39   40       44      44  1.000000  1.0000
+age30 binom p 0.0011234343978043311
+hazard homogeneity chi2 32.435587784971936 df 35 p 0.5925252498317499
+hazard age slope [-2.77028383  0.00328179] [1.69173938e-179 5.50463460e-001]
+first run KS vs simA p 0.981132653958073 sim mean 18.50305
+per-seq hi noise SD dispersion obs 3.313 sim med 3.219 p 0.322
+spearman step_sd vs frac_hi SignificanceResult(statistic=np.float64(-0.0006783568773026039), pvalue=np.float64(0.9946555839543527))
+spearman step_sd vs n_switch SignificanceResult(statistic=np.float64(-0.08803449111786787), pvalue=np.float64(0.38377082930546724))
+spearman step_sd vs seq SignificanceResult(statistic=np.float64(-0.12175217521752175), pvalue=np.float64(0.22754401009134298))
+spearman step_sd vs n_copies SignificanceResult(statistic=np.float64(-0.08787194061200614), pvalue=np.float64(0.3846529859198098))
+step sd histogram (array([ 2, 13, 21, 31, 20, 11,  2,  0]), array([11.5, 12.5, 13.5, 14.5, 15.5, 16.5, 17.5, 18.5, 19.5]))
+dispersion without 6 most extreme 1.1175732219125891
+per-seq step exkurt mean -0.08464716837681159 sd 0.3997593675194133
+sim exkurt mean sd -0.05731025554081992 0.45820055201431337
+half-split step SD corr PearsonRResult(statistic=np.float64(0.09803653875237409), pvalue=np.float64(0.33185720984250217))

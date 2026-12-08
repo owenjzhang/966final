@@ -1,0 +1,8 @@
+participant  3: noise SD  25.3, slope +1.00, evidence multipliers 0.45 to 37.93; ideal locations differ by more than 0.1 deg on 0.00% of 500 trials, largest 0.05 deg
+participant 26: noise SD  19.2, slope +0.92, evidence multipliers 0.48 to 76.23; ideal locations differ by more than 0.1 deg on 0.00% of 500 trials, largest 0.05 deg
+participant 19: noise SD  22.8, slope +0.87, evidence multipliers 0.50 to 17.94; ideal locations differ by more than 0.1 deg on 0.00% of 500 trials, largest 0.05 deg
+participant 23: noise SD  15.8, slope +0.82, evidence multipliers 0.52 to 85.15; ideal locations differ by more than 0.1 deg on 0.00% of 500 trials, largest 0.05 deg
+participant 18: noise SD  23.2, slope +0.27, evidence multipliers 0.80 to 2.10; ideal locations differ by more than 0.1 deg on 0.00% of 500 trials, largest 0.05 deg
+participant 22: noise SD  16.6, slope -0.27, evidence multipliers 0.24 to 1.24; ideal locations differ by more than 0.1 deg on 0.00% of 500 trials, largest 0.05 deg
+all: more than 0.1 deg on 0.00%, more than 0.5 deg on 0.00%, largest 0.05 deg over 3000 trials
+python3 -m lab.ideas.confidence_with_landing --check  1.51s user 0.23s system 100% cpu 1.731 total

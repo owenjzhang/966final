@@ -1,0 +1,450 @@
+  regime                                agent  gain  sd_paddle_minus_hmean  sd_beam_minus_paddle  p_hit_small  p_hit_large  ev_small  ev_large
+0    low             oracle (paddle on hmean)   NaN                  0.000                10.000        0.997        1.000     9.946     5.000
+1    low  Kalman, known regime (steady state)  0.75                 17.321                20.000        0.866        0.997     7.328     4.960
+2    low                  paddle on last beam  1.00                 18.028                20.616        0.854        0.996     7.088     4.946
+3   high             oracle (paddle on hmean)   NaN                  0.000                30.000        0.683        0.954     3.654     4.317
+4   high  Kalman, known regime (steady state)  0.39                 24.007                38.423        0.565        0.882     1.301     3.224
+5   high                  paddle on last beam  1.00                 33.541                45.000        0.495        0.818    -0.100     2.264
+                                                agent  score_mean  score_sd_over_seq  score_min  score_max  expected_score  hit_rate  frac_large  frac_large_low  frac_large_high  mean_abs_err_hmean
+0               Oracle (hmean, best width per regime)     829.800             76.627    630.000      995.0         830.323     0.976       0.487           0.000            1.000               0.000
+1                            Oracle loc, always small     798.400            107.954    450.000     1010.0         797.981     0.844       0.000           0.000            0.000               0.000
+8   Kalman, regime told (gains .75/.39), oracle width     624.950             85.145    445.000      840.0         622.780     0.864       0.487           0.000            1.000              16.520
+15           Delta rule, best alpha=0.6, oracle width     610.200             90.562    385.000      790.0         609.170     0.855       0.487           0.000            1.000              17.287
+5                          IO locations, oracle width     607.150             91.036    345.000      790.0         609.908     0.854       0.487           0.000            1.000              16.948
+2                            Oracle loc, always large     576.250             23.000    490.000      610.0         576.742     0.978       1.000           1.000            1.000               0.000
+3                Ideal observer (nominal hazard 1/16)     573.000             85.484    390.000      800.0         568.411     0.836       0.468           0.245            0.702              16.948
+4             Ideal observer knowing 5-40 run lengths     572.150             84.871    370.000      770.0         569.918     0.834       0.462           0.233            0.703              16.932
+11                Last beam (alpha = 1), oracle width     556.900             93.519    350.000      770.0         560.669     0.822       0.487           0.000            1.000              20.551
+6          Kalman, regime told (gains .75/.39), small     533.600            120.818    170.000      830.0         530.056     0.712       0.000           0.000            0.000              16.520
+16                  Delta rule, best alpha=0.6, small     521.000            117.770    190.000      790.0         512.251     0.706       0.000           0.000            0.000              17.287
+7          Kalman, regime told (gains .75/.39), large     509.500             40.592    385.000      595.0         513.250     0.933       1.000           1.000            1.000              16.520
+17                  Delta rule, best alpha=0.6, large     499.300             44.250    370.000      595.0         505.800     0.926       1.000           1.000            1.000              17.287
+10                       Last beam (alpha = 1), large     458.650             55.682    310.000      580.0         465.118     0.899       1.000           1.000            1.000              20.551
+9                        Last beam (alpha = 1), small     451.200            121.666     70.000      730.0         447.905     0.671       0.000           0.000            0.000              20.551
+18                 Humans (mean over 30 participants)     446.767             61.412    282.333      541.0         454.134     0.771       0.465           0.390            0.543              21.386
+13                                  Never move, large    -381.200            356.018   -875.000      490.0        -384.362     0.339       1.000           1.000            1.000              89.365
+14                           Never move, oracle width    -466.550            328.136   -890.000      510.0        -473.413     0.252       0.487           0.000            1.000              89.365
+12                                  Never move, small    -547.600            299.498   -890.000      370.0        -551.351     0.171       0.000           0.000            0.000              89.365
+                                                          counterfactual  realized_mean  realized_sem  expected_mean  expected_sem  gain_vs_human_realized  n_subs_improved
+0                                             H: human loc + human width         446.77         11.21         454.13         10.68                    0.00                0
+1                                                  IO: IO loc + IO width         568.99          3.79         566.50          3.00                  122.22               30
+2                                                a: human loc + IO width         468.48          9.12         472.51          8.67                   21.71               22
+3                                                b: IO loc + human width         528.92          4.78         530.85          4.04                   82.16               30
+4  c: human loc + best constant width per regime (hindsight, own errors)         497.53          8.90         503.27          8.79                   50.77               29
+5                 c2: human loc + oracle-regime width (large iff hsd=30)         495.03          9.50         501.22          9.29                   48.27               28
+6                                           d1: human loc + always small         390.27         10.63         395.01         10.22                  -56.50                0
+7                                           d2: human loc + always large         459.90          5.08         464.25          4.79                   13.13               17
+8                         e: human loc + IO-optimal width given that loc         494.96          6.20         497.20          6.04                   48.19               30
+9                                    f: oracle loc (hmean) + human width         715.56         11.48         715.49         10.85                  268.79               30
+{
+ "oracle_wrapped_ev_small_low": 9.946004078734795,
+ "oracle_wrapped_ev_large_low": 4.999999970402369,
+ "oracle_wrapped_ev_small_high": 3.653789842741716,
+ "oracle_wrapped_ev_large_high": 4.317496041554623,
+ "breakeven_pred_sd": 27.23686127555797,
+ "breakeven_p_small": 0.7292984931680246,
+ "breakeven_p_large": 0.9723979908906994,
+ "breakeven_ev": 4.585969863360493,
+ "chance_ev_small": -6.666666666666666,
+ "chance_ev_large": -5.0,
+ "p_hit_breakeven_small": 0.5,
+ "p_hit_breakeven_large": 0.6666666666666666,
+ "delta_best_alpha_oracle_width": 0.6,
+ "delta_best_alpha_low_only": 0.75,
+ "delta_best_alpha_high_only": 0.35,
+ "delta_best_alpha_small": 0.6,
+ "delta_best_alpha_large": 0.35,
+ "human_score_mean": 446.7666666666666,
+ "human_score_sem": 11.212166694815824,
+ "human_hit_mean": 0.7708444444444446,
+ "human_hit_sem": 0.014267466348244778,
+ "human_large_mean": 0.46486666666666676,
+ "human_large_sem": 0.047578890862264425,
+ "io_validation": {
+  "nominal_brier_pred": 0.18467819401980057,
+  "nominal_brier_post": 0.16018876162127335,
+  "nominal_mean_p_high_pred": 0.4964824472598584,
+  "nominal_acc_post": 0.7698,
+  "nominal_pit_ks_p": 0.5023898357214156,
+  "nominal_coverage_50": 0.5027272727272727,
+  "nominal_coverage_80": 0.7986868686868687,
+  "nominal_coverage_95": 0.9481818181818182,
+  "nominal_ev_sum_per_block": 570.2892288000185,
+  "nominal_realized_per_block": 573.0,
+  "nominal_expected_true_per_block": 568.4108576018497,
+  "constrained_brier_pred": 0.17880477626999083,
+  "constrained_brier_post": 0.15561278427360042,
+  "constrained_mean_p_high_pred": 0.49945194954772293,
+  "constrained_acc_post": 0.7757,
+  "constrained_pit_ks_p": 0.6028123073355359,
+  "constrained_coverage_50": 0.5023232323232323,
+  "constrained_coverage_80": 0.7982828282828283,
+  "constrained_coverage_95": 0.9497979797979798,
+  "constrained_ev_sum_per_block": 570.7072355951484,
+  "constrained_realized_per_block": 572.15,
+  "constrained_expected_true_per_block": 569.9180082831477,
+  "nominal_pred_sd_low_median": 26.635166267130653,
+  "nominal_pred_sd_high_median": 34.78762638992989,
+  "nominal_frac_large_given_low": 0.2377484747097028,
+  "nominal_frac_large_given_high": 0.6986926748288027,
+  "io_max_sd_small": 31.954889493929755,
+  "io_min_sd_large": 31.23071142504516,
+  "io_width_lag_to_high_median": 3.0,
+  "io_width_lag_to_low_median": 4.0,
+  "io_width_lag_to_high_mean": 4.124513618677042,
+  "io_width_lag_to_low_mean": 4.122047244094488,
+  "n_switches": 511,
+  "constrained_minus_nominal_mean": -0.85,
+  "constrained_minus_nominal_sem": 2.2111460075414895,
+  "constrained_minus_nominal_expected_mean": 1.507150681297926,
+  "constrained_minus_nominal_expected_sem": 0.8940291165120913
+ },
+ "io_minus_kalman_oracle_expected_mean": -54.369557936989494,
+ "io_minus_kalman_oracle_expected_sem": 2.0439454411920925,
+ "hum_frac_of_io_earned": {
+  "mean": 0.7354527189778342,
+  "sem": 0.024821027593764162,
+  "median": 0.7616131659540823,
+  "min": 0.3527508090614887,
+  "max": 0.9229122055674518,
+  "q25": 0.6904034543007885,
+  "q75": 0.8181385216090447,
+  "ci": [
+   0.6846925507402173,
+   0.779305375071052
+  ]
+ },
+ "hum_frac_of_oracle_earned": {
+  "mean": 0.46819323665639634,
+  "sem": 0.015314807715308642,
+  "median": 0.4809002078051765,
+  "min": 0.2423299244108493,
+  "max": 0.5941320293398533,
+  "q25": 0.43540745539201053,
+  "q75": 0.5158587516422211,
+  "ci": [
+   0.43697757039669144,
+   0.49589172747543026
+  ]
+ },
+ "hum_frac_of_io_score": {
+  "mean": 0.786412300026919,
+  "sem": 0.020227255243731656,
+  "median": 0.8077440441348782,
+  "min": 0.4666666666666667,
+  "max": 0.9376083188908145,
+  "q25": 0.7493067887700289,
+  "q75": 0.8541430799655978,
+  "ci": [
+   0.7451913425415607,
+   0.8222137472564747
+  ]
+ },
+ "hum_frac_of_io_expected_earned": {
+  "mean": 0.7541987262471963,
+  "sem": 0.02321696917173984,
+  "median": 0.7817142855309132,
+  "min": 0.3862900673464108,
+  "max": 0.9338261947375374,
+  "q25": 0.7039190024092858,
+  "q75": 0.8387019850552438,
+  "ci": [
+   0.706382400333832,
+   0.7952899174627541
+  ]
+ },
+ "hum_shortfall_vs_io": {
+  "mean": 122.22222222222223,
+  "sem": 12.120850946668288,
+  "median": 109.50000000000003,
+  "min": 36.0,
+  "max": 333.3333333333333,
+  "q25": 78.8333333333333,
+  "q75": 145.50000000000006,
+  "ci": [
+   101.22166666666669,
+   147.34444444444443
+  ]
+ },
+ "io_score_mean_100seq": 573.0,
+ "io_score_sd_100seq": 85.48435972489797,
+ "io_score_on_human_seqs": 568.9888888888889,
+ "blocks_beat_io": 38,
+ "blocks_tie_io": 6,
+ "subs_with_any_block_beating_io": 19,
+ "blocks_beat_oracle": 0,
+ "blocks_beat_io_expected": 9,
+ "max_block_margin_over_io": 140.0,
+ "best_sub_mean_vs_io": -36.0,
+ "human_minus_io_t": [
+  -10.083633794359791,
+  5.4616734382462656e-11
+ ],
+ "corr_human_block_vs_io_block": 0.44867871483914523,
+ "corr_human_block_vs_io_block_sub_centered": 0.5674585500899609,
+ "human_pts_low": [
+  5.191650461596574,
+  0.10341538096777828
+ ],
+ "human_pts_high": [
+  1.456593283007068,
+  0.1657648059250969
+ ],
+ "io_pts_low": 6.58669787400039,
+ "io_pts_high": 2.571311307202955,
+ "human_lr_med_low": [
+  0.3915531009469439,
+  0.04699909254319503
+ ],
+ "human_lr_med_high": [
+  0.4119028047180405,
+  0.03853848260253473
+ ],
+ "io_lr_med_low": 0.7121012707377404,
+ "io_lr_med_high": 0.4357263702854681,
+ "decomposition": {
+  "realized": {
+   "total": {
+    "mean": 122.22222222222223,
+    "sem": 12.120850946668288,
+    "min": 36.0,
+    "max": 333.3333333333333,
+    "n_pos": 30,
+    "ci": [
+     101.22166666666669,
+     147.34444444444443
+    ]
+   },
+   "seq_width": {
+    "mean": 48.18888888888888,
+    "sem": 6.922665004319246,
+    "min": 12.0,
+    "max": 156.33333333333331,
+    "n_pos": 30,
+    "ci": [
+     36.21055555555555,
+     62.22222222222222
+    ]
+   },
+   "seq_location": {
+    "mean": 74.03333333333332,
+    "sem": 6.726310779690519,
+    "min": 11.333333333333258,
+    "max": 177.0,
+    "n_pos": 30,
+    "ci": [
+     61.64416666666666,
+     87.50055555555554
+    ]
+   },
+   "o1_location": {
+    "mean": 82.15555555555555,
+    "sem": 10.6378530051998,
+    "min": 11.0,
+    "max": 281.6666666666667,
+    "n_pos": 30,
+    "ci": [
+     63.877500000000005,
+     104.54472222222222
+    ]
+   },
+   "o1_width": {
+    "mean": 40.06666666666667,
+    "sem": 3.382525902558839,
+    "min": 3.3333333333332575,
+    "max": 79.33333333333331,
+    "n_pos": 30,
+    "ci": [
+     33.65527777777776,
+     46.86666666666665
+    ]
+   },
+   "o2_width": {
+    "mean": 21.711111111111116,
+    "sem": 6.25821010349178,
+    "min": -39.0,
+    "max": 93.0,
+    "n_pos": 22,
+    "ci": [
+     10.111111111111107,
+     34.17805555555556
+    ]
+   },
+   "o2_location": {
+    "mean": 100.51111111111112,
+    "sem": 9.605483923955491,
+    "min": 21.66666666666663,
+    "max": 243.0,
+    "n_pos": 30,
+    "ci": [
+     83.46611111111112,
+     119.72250000000001
+    ]
+   },
+   "interaction": {
+    "mean": 18.355555555555554,
+    "sem": 5.709259207477748,
+    "min": -38.666666666666686,
+    "max": 97.33333333333337,
+    "n_pos": 21,
+    "ci": [
+     7.632777777777782,
+     29.611944444444443
+    ]
+   },
+   "shapley_location": {
+    "mean": 91.33333333333333,
+    "sem": 9.724490156931651,
+    "min": 17.99999999999997,
+    "max": 262.33333333333337,
+    "n_pos": 30,
+    "ci": [
+     74.41041666666665,
+     111.47291666666665
+    ]
+   },
+   "shapley_width": {
+    "mean": 30.888888888888893,
+    "sem": 4.14179036358936,
+    "min": -4.500000000000028,
+    "max": 80.16666666666666,
+    "n_pos": 28,
+    "ci": [
+     23.410416666666666,
+     39.19513888888888
+    ]
+   }
+  },
+  "expected": {
+   "total": {
+    "mean": 112.36403490451961,
+    "sem": 10.756403381889173,
+    "min": 28.709337579187036,
+    "max": 282.93441497659643,
+    "n_pos": 30,
+    "ci": [
+     93.30164697732252,
+     134.74460019558407
+    ]
+   },
+   "seq_width": {
+    "mean": 43.070291302566574,
+    "sem": 5.903560657392096,
+    "min": 8.424981292678467,
+    "max": 131.41513024802885,
+    "n_pos": 30,
+    "ci": [
+     32.77264020609716,
+     55.164061109411875
+    ]
+   },
+   "seq_location": {
+    "mean": 69.29374360195303,
+    "sem": 5.969339193917446,
+    "min": 20.28435628650857,
+    "max": 151.51928472856758,
+    "n_pos": 30,
+    "ci": [
+     58.501584279125595,
+     81.37080149340694
+    ]
+   },
+   "o1_location": {
+    "mean": 76.71566288120003,
+    "sem": 9.497269808265873,
+    "min": 18.26232220836448,
+    "max": 238.4389993223919,
+    "n_pos": 30,
+    "ci": [
+     60.17624620483349,
+     96.95037240364856
+    ]
+   },
+   "o1_width": {
+    "mean": 35.64837202331954,
+    "sem": 2.5387741929240217,
+    "min": 10.447015370822555,
+    "max": 64.74905680615188,
+    "n_pos": 30,
+    "ci": [
+     31.08798185931211,
+     40.788579823776374
+    ]
+   },
+   "o2_width": {
+    "mean": 18.379815343664248,
+    "sem": 5.915906384720359,
+    "min": -46.031262579482245,
+    "max": 82.6535787717325,
+    "n_pos": 25,
+    "ci": [
+     7.197240087614596,
+     29.99747458778098
+    ]
+   },
+   "o2_location": {
+    "mean": 93.98421956085534,
+    "sem": 8.559811268412616,
+    "min": 25.41962477013442,
+    "max": 200.28083620486393,
+    "n_pos": 30,
+    "ci": [
+     78.57135868691277,
+     111.49181306483273
+    ]
+   },
+   "interaction": {
+    "mean": 17.268556679655294,
+    "sem": 5.553543148839567,
+    "min": -38.15816311752798,
+    "max": 104.44989098986474,
+    "n_pos": 24,
+    "ci": [
+     7.0437912478889935,
+     28.549673662546596
+    ]
+   },
+   "shapley_location": {
+    "mean": 85.3499412210277,
+    "sem": 8.6037079799593,
+    "min": 21.84097348924945,
+    "max": 219.35991776362792,
+    "n_pos": 30,
+    "ci": [
+     70.22461291127352,
+     103.07860330232525
+    ]
+   },
+   "shapley_width": {
+    "mean": 27.014093683491886,
+    "sem": 3.607104240413679,
+    "min": -1.3503984082285,
+    "max": 67.86101542536062,
+    "n_pos": 29,
+    "ci": [
+     20.44152884953425,
+     34.2916804255757
+    ]
+   }
+  }
+ },
+ "own_best_width": {
+  "n_best_large_low": 3,
+  "n_best_large_high": 30
+ },
+ "agree_human_vs_We": 0.6397755331088665,
+ "agree_human_vs_IOW": 0.6400897867564534,
+ "frac_large_We": [
+  0.4522458316836039,
+  0.7999908336770705
+ ],
+ "frac_large_human_by_regime": [
+  0.39018650862820287,
+  0.5425811717758027
+ ],
+ "abs_track_err": {
+  "human": 21.385624058346853,
+  "io": 16.948383838383837,
+  "kalman": 16.51986016830693
+ }
+}

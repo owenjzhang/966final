@@ -4,6 +4,7 @@ Random-walk environment, 30 participants. Lower is better.
 
 | Model | Source | Description | Fitted parameters | Held-out log loss | Change from `constant_noise` | Participants better / worse |
 | :-- | :-- | :-- | :-: | :-: | :-: | :-: |
+| [`tolerance_zone`](models/tolerance_zone/) | ours | No Bayesian learner. The paddle is the belief: after each beam it is shifted by a share of the error, a modest share of the part inside the paddle and nearly all of the part beyond the paddle's own edge. The inside share drifts with the person's own recent updating. Whether to move follows the same edge and recent habit; one number covers the rarity of very small moves; the scatter is `response_landing`'s | 13 | 3.210 ± 0.104 | −0.275 ± 0.016 | 30 / 0 |
 | [`response_landing`](models/response_landing/) | ours | `response_by_position` with a new rule for where the paddle lands when it moves: the aim is pulled back toward the paddle's old location and toward the last beam, and the scatter around it has two widths that grow with the length of the move | 13 | 3.251 ± 0.102 | −0.234 ± 0.013 | 30 / 0 |
 | [`response_by_position_width`](models/response_by_position_width/) | ours | `response_by_position` with its four numbers fitted separately for the narrow and the wide paddle | 10 | 3.428 ± 0.108 | −0.058 ± 0.007 | 30 / 0 |
 | [`response_by_position`](models/response_by_position/) | ours | `constant_noise` with the chance of moving the paddle following where the last beam landed on the paddle and whether the paddle moved last time | 6 | 3.429 ± 0.108 | −0.056 ± 0.007 | 29 / 1 |
@@ -24,13 +25,15 @@ Random-walk environment, 30 participants. Lower is better.
 | Random-walk, main model † | authors | The same model, as scored in the authors' own result files | 3 | 3.523 ± 0.104 | +0.038 ± 0.007 | 2 / 28 |
 | Change-point model † | authors | Main model that assumes the mean jumps instead of drifting | 3 | 3.675 ± 0.111 | +0.190 ± 0.020 | 0 / 30 |
 
-`constant_noise` is the baseline: it is the best of the authors' models, and every model of ours is built on it. All but `response_landing` and the two `response_by_position` models contain it as a special case; those three keep its learner and replace its formula for the chance of moving, and `response_landing` also replaces its rule for where a move lands. The last two columns compare each model with it, participant by participant; negative is better.
+`constant_noise` is the baseline: it is the best of the authors' models, and every model of ours but `tolerance_zone` is built on it. All but `tolerance_zone`, `response_landing` and the two `response_by_position` models contain it as a special case. The last three keep its learner and replace its formula for the chance of moving, and `response_landing` also replaces its rule for where a move lands. `tolerance_zone` has no learner at all: it keeps `response_by_position`'s formula for the chance of moving and `response_landing`'s shape of scatter, and replaces the learner with a rule that shifts the paddle by a share of the last error. The last two columns compare each model with the baseline, participant by participant; negative is better.
 
-The Source column says whose model it is. Rows marked "authors" are read from the result files in the paper's code repository and were not rerun by us. `baseline_paper`, `constant_noise` and `constant_noise_authors_grid` are authors' models that we reran ourselves. The four `response` models, the four `evidence_mult` models and the two `confidence` models are ours. † marks models the authors fitted to location and width together (see the notes on the authors' models).
+The Source column says whose model it is. Rows marked "authors" are read from the result files in the paper's code repository and were not rerun by us. `baseline_paper`, `constant_noise` and `constant_noise_authors_grid` are authors' models that we reran ourselves. `tolerance_zone`, the four `response` models, the four `evidence_mult` models and the two `confidence` models are ours. † marks models the authors fitted to location and width together (see the notes on the authors' models).
 
 How to read the top of the table:
 
-- **`response_landing` is far ahead of everything else.** It is 0.234 ± 0.013 better than the baseline and 0.178 ± 0.012 better than `response_by_position`, the model it is built on, in both cases for all 30 participants. Its gain over the baseline is four times that of any other model. It is the only model that changes where the paddle goes when it moves; all of its gain over `response_by_position` is on responses that moved.
+- **`tolerance_zone` is the best row, and it stands for a claim about learning that its notes test against rivals.** It is 0.275 ± 0.016 better than the baseline (30 of 30 participants) and 0.041 ± 0.007 better than `response_landing` (27 of 30), with the same count of 13 fitted numbers and no Bayesian learner. Its claim has three parts, each tested by a control in its notes: people keep no belief apart from the paddle (a Bayesian belief with a realistic memory as the aim is 0.081 worse, for all 30); the paddle's own edge sets how much is learned (one share for the whole error is 0.025 worse, for 28); and a learner that only believes in a noise level per paddle width, which also corrects less with the wide paddle, cannot stand in for the edge (one share per width is 0.025 worse, for 29).
+- **Read that row with its own cautions,** which its notes spell out. A belief with a very short memory and the same edge is 0.004 better, so a faint trace of older beams is not ruled out. 70% of its gain over `response_landing` comes from the 15 participants who used the arrow keys, and part of that is one number that describes the hand, not learning. Its fits carry a small fixed penalty, unlike the other rows'. And a purely descriptive mixture with no learning hypothesis, which we were given and which is not in this table, reaches 3.147.
+- **`response_landing` is second, far ahead of everything below it.** It is 0.234 ± 0.013 better than the baseline and 0.178 ± 0.012 better than `response_by_position`, the model it is built on, in both cases for all 30 participants. Its gain over the baseline is four times that of any model below it. It was the first model to change where the paddle goes when it moves; all of its gain over `response_by_position` is on responses that moved.
 - **Read that row with four cautions,** which its notes spell out. It has 13 fitted numbers per participant, against 4 to 10 for the others. The shapes in its landing rule (a straight line in position on the paddle, a power of distance, two widths) were chosen while looking at these participants' data, although every score in the table is held-out. Its pull toward the paddle's old location has more than one reading. And its learner's noise SD is not pinned down by the data, so the model says little about how fast people learn.
 - **The two `response_by_position` models come next, well ahead of the rest.** `response_by_position` is 0.056 ± 0.007 better than the baseline, for 29 of the 30 participants, and 0.038 ± 0.005 better than `response_by_outcome`, for 28. Its gain over the baseline is about three times that of any model below it. Both change only the chance of moving the paddle, not where it goes.
 - **Fitting the formula separately for each paddle adds nothing detectable:** `response_by_position_width` is 0.002 ± 0.003 better than `response_by_position`, with four more fitted numbers. It helps participants who used both paddles a lot and hurts those who rarely used one of them.
@@ -51,7 +54,7 @@ How to read the top of the table:
 - **Change from `constant_noise`:** the mean of each participant's own difference from the baseline ± its standard error. Participants differ from each other far more than models do, so this column, not the overlap of the two ± ranges, is the one to read when comparing models.
 - **Participants better / worse:** how many of the 30 score better and how many worse than the baseline on held-out blocks.
 
-How the parameters are fitted, for the models run on our engine (every linked row except `baseline_paper`, which has its own simple fit):
+How the parameters are fitted, for the models run on our engine (every linked row except `baseline_paper`, which has its own simple fit, and `tolerance_zone`, described in the last bullet):
 
 - **Two kinds of parameter.** A model has learner parameters (the noise SD and any evidence multipliers or confidence powers), which set where the paddle ideally goes, and response parameters, which set how the participant's actual paddle scatters around that: whether it moves at all, and how widely it lands around the ideal location when it does (`move_sd_deg`). In most models the chance of moving is the paper's formula with its two numbers, `sigma_resp` and `p_stay_lapse`.
 - **Response parameters** are fitted by maximum likelihood for every learner setting that is tried.
@@ -63,8 +66,9 @@ How the parameters are fitted, for the models run on our engine (every linked ro
 - **Parameters the data cannot pin down.** If a parameter makes no difference to a fold's training fit (a multiplier for a kind of trial that does not occur in those blocks), it stays at the simpler model's value. This applies in two participant-folds of `evidence_mult_width`, three of `confidence_by_outcome_width`, and two of `response_by_position_width` (where the participant never used the wide paddle in the training blocks, so its four numbers stay at `response_by_position`'s).
 - **A parameter that another one can stand in for.** In `response_landing` the noise SD and the pull toward the beam do nearly the same job, so the search's choice of noise SD is close to arbitrary there: it ends at the upper limit of 60 in 15 of the 150 participant-folds and differs from `response_by_position`'s by more than a factor of 1.5 in 136. The held-out score does not depend on it (see that model's notes).
 - **`constant_noise_authors_grid`** is the exception: its noise SD is the best of the authors' 18 values, with no further search.
+- **`tolerance_zone` does not use the engine.** It has no learner, so there is nothing to search over: all 13 numbers are fitted together, per participant and fold, by maximum likelihood on the training blocks with a small fixed penalty (0.1 × half the sum of the squared move-decision and aim weights, the same for everyone), from four starting points with the best kept. The code is `core/rule.py`. No other row's fit is penalised; inside the training blocks the penalty was worth about 0.0006. The move-decision weights are kept between −12 and 12 as in the `response_by_position` models (none reaches a limit), the chance of moving between 0.0001 and 0.9999, and no landing can be more exact than a paddle that was not moved.
 
-To regenerate a row, run `python3 evaluate.py` in the model's folder under `models/`; it writes `results.json` there. A model that starts from another needs that one's `results.json` to exist first. [README.md](README.md) describes the layout and how to add a model.
+To regenerate a row, run `python3 evaluate.py` in the model's folder under `models/`; it writes `results.json` there. A model that starts from another needs that one's `results.json` to exist first. `tolerance_zone`'s controls are run by `python3 variants.py` in its folder, which writes `variants.json`. [README.md](README.md) describes the layout and how to add a model.
 
 ## Notes on `constant_noise` (the baseline)
 
@@ -84,9 +88,90 @@ The streak, near-miss and width models each contain `evidence_mult` as a special
 | `evidence_mult_width` | −0.008 ± 0.002 | 21 / 9 |
 | `evidence_mult_streak` | +0.0007 ± 0.0004 | 9 / 21 |
 
-`response_by_outcome` does not contain `evidence_mult` (it has no multiplier). It is 0.014 ± 0.006 better, for 22 participants against 8. `response_by_position` does not contain it either, and is 0.052 ± 0.007 better, for 29 participants against 1. `response_landing` is 0.230 ± 0.013 better, for all 30.
+`response_by_outcome` does not contain `evidence_mult` (it has no multiplier). It is 0.014 ± 0.006 better, for 22 participants against 8. `response_by_position` does not contain it either, and is 0.052 ± 0.007 better, for 29 participants against 1. `response_landing` is 0.230 ± 0.013 better, for all 30, and `tolerance_zone` 0.271 ± 0.016 better, for all 30.
 
 The two confidence models do not contain it either. `confidence_by_outcome_width` is 0.005 ± 0.002 better than `evidence_mult`, for 19 participants against 11, and `confidence_by_outcome` is 0.003 ± 0.001 worse, for 20 participants against 10.
+
+## Notes on `tolerance_zone`
+
+- **What it is.** A model with no Bayesian learner. It says that people keep no belief apart from the paddle, and that after each beam they shift the paddle by a share of the error (the distance from the paddle's centre to the beam). The paddle's own edge splits that error in two:
+  - intended shift = `share_inside` × (the part of the error inside the paddle) + `share_outside` × (the part beyond the paddle's edge). With the narrow paddle and an error of 50°, 30° is inside and 20° beyond; with the wide paddle all 50° is inside.
+  - `share_inside` is not fixed: it is `share_inside` + `recent_gain` × (recent update fraction − 0.6), where the recent update fraction is a running average of move ÷ error over about the person's last 5 moves in the block.
+  - whether to move: `response_by_position`'s four numbers, plus `stay_rate` × (the share of about the last 10 responses that were stays).
+  - carrying out the move: the executed distance is √(intended² + `min_move_deg`²), so very small moves are rare.
+  - scatter: `response_landing`'s two widths growing with the length of the move.
+
+  That is 13 numbers: 3 for learning, 5 for whether to move, 1 for carrying out the move, 4 for scatter.
+- **The claim.** The paddle is a tolerance zone. An error the paddle tolerates is corrected modestly, the excess beyond its edge almost in full, so the same error teaches less with the wide paddle. A Bayesian learner that takes the wide paddle because it believes the beams are widely scattered also learns less with it, but by one share for every size of error, with no edge.
+- **Why.** [OBSERVATIONS.md](models/tolerance_zone/OBSERVATIONS.md) lists the evidence, most important first, with two figures, and says what goes against the claim.
+- **Where it came from.** We were given a purely descriptive model, a mixture with 263 fitted numbers per participant and no learning hypothesis, that scores 3.147. It is not in this repository or this table. We took it apart to see which of its ingredients were about learning, and built this model from those: the bend at the paddle's edge, the drift of the share, and the absence of any memory beyond the paddle and the last beam.
+- **It does not contain any other row,** and no other row contains it.
+
+Scores:
+
+- **3.210 ± 0.104.** That is 0.041 ± 0.007 better than `response_landing` (27 participants better, 3 worse, by 0.034 at most), 0.219 ± 0.015 better than `response_by_position` (30 / 0) and 0.275 ± 0.016 better than `constant_noise` (30 / 0).
+- **Against `response_landing`** the median participant gains 0.035 and the three largest gains are 30% of the total. Moves of 10° to 20° supply 90% of the gain; moves under 5° are predicted worse (they take back 21%).
+- **Against the descriptive mixture** it is 0.064 ± 0.008 worse, for all 30 participants. It closes 39% of the gap between `response_landing` and that mixture. By our diagnosis the rest of the mixture's lead is a richer history of stays and moves, a mix of move types that changes from trial to trial, and averaging several fits, not a better account of learning.
+
+The controls. Each is the same model with one piece changed, scored with the same folds; the difference is the control minus `tolerance_zone`, so positive means the control is worse. The first nine were declared before the model was scored; the last three were added after seeing A2.
+
+| Control | Fitted numbers | Held-out | Minus `tolerance_zone` | Worse / better |
+| :-- | :-: | :-: | :-: | :-: |
+| A: the aim is a share of (Bayesian ideal − paddle), noise SD chosen per fold | 13 | 3.231 | +0.021 ± 0.004 | 25 / 5 |
+| A2: the same, with the paddle's edge applied to (ideal − paddle) | 14 | 3.206 | −0.004 ± 0.001 | 9 / 21 |
+| B: one share for the whole error, no edge | 12 | 3.235 | +0.025 ± 0.004 | 28 / 2 |
+| C: the edge fixed at 30° for both paddles | 13 | 3.222 | +0.011 ± 0.003 | 22 / 8 |
+| C: the edge fixed at 60° for both paddles | 13 | 3.224 | +0.014 ± 0.003 | 24 / 6 |
+| D: one share per paddle width, no edge | 13 | 3.235 | +0.025 ± 0.005 | 29 / 1 |
+| E: the inside share does not drift | 12 | 3.223 | +0.013 ± 0.002 | 26 / 4 |
+| F: no `min_move_deg` | 12 | 3.227 | +0.017 ± 0.004 | 21 / 9 |
+| G: no `stay_rate` | 12 | 3.220 | +0.010 ± 0.003 | 25 / 5 |
+| A with the noise SD fixed at 17 (added later) | 12 | 3.291 | +0.081 ± 0.009 | 30 / 0 |
+| A2 with the noise SD fixed at 17 (added later) | 13 | 3.284 | +0.073 ± 0.009 | 30 / 0 |
+| H: plus a share of the beam before last (added later) | 14 | 3.208 | −0.002 ± 0.001 | 12 / 18 |
+
+What the controls show:
+
+- **No belief with a real memory.** A Bayesian learner at the noise SD `constant_noise` fits (about 17) is 0.081 worse as the aim, for all 30, and still 0.073 worse with the edge applied. Left to choose, the training folds pick a noise SD of 2 to 8 in 144 of 150 cases and never above 12; at those settings the learner is almost the last beam.
+- **The edge is the paddle's own.** `share_outside` is larger than `share_inside` for all 30 participants and in 144 of the 150 folds (medians 0.87 and 0.48). One share costs 0.025. A bend at a fixed 30° or 60° recovers only about half of that.
+- **A share per width is not enough.** With one share per width (D), the fitted share is smaller with the wide paddle for 22 of 30 (0.50 against 0.60). A Bayesian learner predicts that direction too (about 0.39 against 0.75 for an ideal one), so the direction does not separate the two. The shape does: D is 0.025 worse than the edge and no better than one share for everything.
+- **The drift is real.** `recent_gain` is positive for 29 of 30 and worth 0.013.
+- **Both input devices.** 15 participants moved only in multiples of 1.5°, the step of the arrow keys in the authors' task code. `share_outside` is the larger for 15 of 15 of them and 15 of 15 of the others, and B and D are worse for at least 14 of 15 in each group.
+
+The fitted numbers, taking each participant's mean over their five folds:
+
+| Number | Median across participants | Middle half of participants | Keyboard users | Others |
+| :-- | :-: | :-: | :-: | :-: |
+| `share_inside` | 0.48 | 0.41 to 0.55 | 0.44 | 0.53 |
+| `share_outside` | 0.87 | 0.77 to 1.06 | 0.83 | 0.95 |
+| `recent_gain` | 0.40 | 0.30 to 0.48 | 0.36 | 0.43 |
+| `floor` | −1.14 | −1.93 to +0.08 | −0.80 | −1.59 |
+| `slope` | +5.10 | +3.88 to +5.68 | +5.08 | +5.13 |
+| `moved_last_time` | +0.86 | +0.42 to +1.38 | +0.80 | +1.16 |
+| `after_miss` | +4.43 | +3.84 to +5.48 | +4.85 | +4.15 |
+| `stay_rate` | −2.76 | −3.47 to −1.13 | −2.75 | −2.92 |
+| `min_move_deg` | 5.4° | 2.5° to 7.2° | 7.1° | 3.3° |
+| `move_sd_deg` | 3.1° | 2.3° to 5.9° | 2.3° | 5.5° |
+| `wide_sd_deg` | 10.1° | 6.0° to 19.8° | 6.2° | 14.8° |
+| `wide_share` | 0.19 | 0.07 to 0.25 | 0.19 | 0.18 |
+| `distance_power` | +0.92 | +0.76 to +1.20 | +1.11 | +0.84 |
+
+- **The shares are stable within a person:** `share_inside` varies by 0.01 and `share_outside` by 0.03 (standard deviation) across a participant's five folds, against 0.13 and 0.18 between participants. No move-decision or aim weight is at a limit in any fold.
+- **The widths are not comparable number for number with `response_landing`'s.** Here a width has 1° added in quadrature before it is used. One participant's `wide_sd_deg` is 722, a flat scatter.
+
+Cautions:
+
+- **A faint trace of older beams is not ruled out.** A2, a belief with a very short memory and the edge applied, is 0.004 ± 0.001 better (21 of 30) with one more number; H, which adds the beam before last directly, is 0.002 ± 0.001 better (18 of 30). The claim that survives is "no belief with a realistic memory", not "nothing but the last beam".
+- **Part of the gain is the input device.** Keyboard users supply 70% of the gain over `response_landing`. `min_move_deg` is worth 0.029 for them and 0.004 for the others. It is there so that the stretched small moves of a key tap are not read as learning, but it is above 3° for 9 of the 15 others too, so it is not purely a keyboard effect. The device was not recorded; it is inferred from the 1.5° steps.
+- **The own-edge result leans on keyboard users.** For the 15 others a fixed edge at 30° costs only 0.003 ± 0.002 and at 60° 0.007 ± 0.003. That the share is larger beyond a bend holds in both groups; that the bend sits exactly at each paddle's own edge is less sure for them.
+- **How its design was chosen.** Which stay-history column, the two memory lengths, the form of the execution term and the penalty were chosen by cross-validation inside each fold's 12 training blocks, never on held-out blocks, and the held-out score was computed once. So this row is less flattered by choices than `response_landing`'s. Across the five folds every block did take part in choosing, and the model's starting form came from a diagnosis that had seen all the data.
+- **Penalised fits, and fixed constants.** The small penalty is the same for everyone and no other row has one. Three constants were never varied: the neutral update fraction 0.6, the rule that only moves after errors over 5° count toward the recent update fraction, and the scatter's 15° scale.
+- **What it predicts badly.** Moves under 5° (worse than `response_landing` by 0.009 per response) and the 8.5% of moves that go away from the beam, which it can only put in the wide scatter. With the wide paddle it under-predicts moving after errors of 10° to 30° by 3 to 4 points.
+- **A flat lapse scatter was left out** by a rule set in advance: inside the training blocks it gained 0.004 ± 0.002 with participants split 15 / 15. Its held-out score was not computed.
+
+Landings on held-out blocks, for every response that moved: 43.9% are within 5° of the model's aim and it expects 44.1%; it rates 0.38% as rarer than a 3-SD event, where 0.27% would be exactly right. The spread around the aim, observed against expected, is 14.2° against 13.7° for moves aimed under 5° away, 11.2° against 10.8° for 5° to 10°, 11.6° against 12.4° for 10° to 20°, 17.1° against 17.9° for 20° to 40°, and 32.0° against 33.2° beyond.
+
+Fitting: all 13 numbers together by penalised maximum likelihood, four starting points per fold, in under 10 seconds for everything. See "How the number is computed" above.
 
 ## Notes on `response_landing`
 
@@ -100,9 +185,9 @@ The two confidence models do not contain it either. `confidence_by_outcome_width
 
 Four cautions, and one difference from the version that was explored:
 
-- **Thirteen fitted numbers per participant.** That is more than any other model here, fitted on 1,188 training responses per fold. The score is held-out, so extra numbers are not rewarded for fitting noise, and the gain holds for every participant; but the comparison with a 4- or 6-number model is not like for like.
+- **Thirteen fitted numbers per participant.** That is as many as `tolerance_zone` and more than any other model here, fitted on 1,188 training responses per fold. The score is held-out, so extra numbers are not rewarded for fitting noise, and the gain holds for every participant; but the comparison with a 4- or 6-number model is not like for like.
 - **The shapes were chosen with the data in view.** The model came out of exploratory fits of about a dozen landing rules to these same participants and folds, and it combines the ones that scored best. The straight line in position on the paddle, the power of distance with its scale of 15°, and the use of two widths were all picked that way. Each score is held-out with respect to the fitted numbers, but not with respect to that choice, so the score is somewhat flattering; by how much is not known. The simplest ingredients are large on their own (a width that grows with distance, one extra number, was worth 0.057 in those fits, and a constant pull toward the old location 0.024), so most of the gain does not hinge on the fine choices.
-- **The pull toward the old location has more than one reading.** It could mean that people go only part of the way; that their belief sits at their paddle and not where a learner that updates on every beam would be; or that small corrective tweaks are mixed in with full moves. The fits do not separate these.
+- **The pull toward the old location has more than one reading.** It could mean that people go only part of the way; that their belief sits at their paddle and not where a learner that updates on every beam would be; or that small corrective tweaks are mixed in with full moves. The fits of this model do not separate these. `tolerance_zone` was built to test the second reading, and its controls support it.
 - **The learner's noise SD is not pinned down.** A pull toward the beam and a faster learner do nearly the same thing, so the fitted noise SD, `mix_beam` and `mix_beam_error` have no meaning one by one (details below). The score is not affected. The conclusion that is affected is anything about how fast people learn.
 - **One deliberate difference from the explored version.** Here neither width can be narrower than 1.0°, the exactness of a paddle that was not moved. Without that limit a fit can call every stay a very exact move to the old location and gain likelihood from the narrower peak alone; a test fit of that kind turned up when the engine support was built. The limit is reached in 1 of the 150 participant-folds.
 
@@ -244,7 +329,7 @@ What it fixes:
 
 What it still gets wrong:
 
-- **Persistence lasts longer than one response.** The formula looks only at the previous response. After exactly one stay it predicts too little moving (39% against 44%), and after six or more stays in a row too much (21% against 13%). A memory of several past responses would fit both.
+- **Persistence lasts longer than one response.** The formula looks only at the previous response. After exactly one stay it predicts too little moving (39% against 44%), and after six or more stays in a row too much (21% against 13%). A memory of several past responses would fit both; `tolerance_zone` adds one (the share of about the last 10 responses that were stays), worth 0.010 ± 0.003 there.
 - **Persistence after a miss is left out.** After a missed beam people move 97.5% of the time if their previous response was a move and 90.1% if it was a stay. The single constant predicts 96% and 94%.
 - **The two paddles do not line up exactly.** With the wide paddle people move more after beams near the centre than the shared numbers predict (50% observed against 45% in the central quarter) and somewhat less near the edge. The per-paddle version below addresses this.
 - **The first response of a block** is treated as following a stay, and is underpredicted (73% observed against 54%). That is only 128 responses.
@@ -325,7 +410,7 @@ So what matters in the data is how close to the edge the beam landed, on both si
 
 - **What it adds.** The evidence from each beam is weighted according to whether the participant's paddle caught it and whether that paddle was narrow (60) or wide (120). That is four kinds of trial. Beams caught with the narrow paddle keep multiplier 1, and the other three kinds each get a multiplier relative to them. A fourth free multiplier would only rescale the noise SD.
 - **Contains `evidence_mult`** (the caught-wide multiplier at 1 and the two miss multipliers equal).
-- **The effect has a consistent direction.** Evidence on wide-paddle trials is weighted less. The multiplier for beams caught with the wide paddle has a median of 0.51 (half of the folds between 0.31 and 0.88) and is clearly below 1 (under 0.83) for 22 participants, against 4 clearly above. For beams missed with the wide paddle the median is 0.41 (0.27 to 0.68), clearly below 1 for 26 participants and above for 4. Participants learn less from a beam when they have chosen the wide paddle, which is what a person who believes the noise is currently high should do. The constant-noise learner has no such belief, and the paddle width supplies it.
+- **The effect has a consistent direction.** Evidence on wide-paddle trials is weighted less. The multiplier for beams caught with the wide paddle has a median of 0.51 (half of the folds between 0.31 and 0.88) and is clearly below 1 (under 0.83) for 22 participants, against 4 clearly above. For beams missed with the wide paddle the median is 0.41 (0.27 to 0.68), clearly below 1 for 26 participants and above for 4. Participants learn less from a beam when they have chosen the wide paddle, which is what a person who believes the noise is currently high should do. The constant-noise learner has no such belief, and the paddle width supplies it. (`tolerance_zone` later gave a second reading of the same pattern: with the wide paddle more of the error falls inside the paddle, where little is corrected. Both readings predict less learning with the wide paddle; the edge fits the shape better. Its notes compare the two.)
 - **Misses with the narrow paddle lean the same way, more weakly:** median 0.80, clearly below 1 for 18 participants and clearly above for 8.
 - **Who benefits.** It beats `evidence_mult` for 21 participants and loses for 9 (by 0.009 at most). The gain is spread more evenly than in the other models: the three largest gains are 34% of the total.
 - **Thin data for some participants.** Seven participants have a kind of trial with fewer than 10 trials in some fold's training blocks. For six of them it is a wide-paddle kind (one participant used the wide paddle on 6 trials in total), and one participant used the narrow paddle on only 51. Their fitted values for those kinds are noise.
@@ -378,10 +463,10 @@ So what matters in the data is how close to the edge the beam landed, on both si
 
 ## Notes on the engine
 
-- **What runs on it.** Every linked row except `baseline_paper` runs on the shared engine in [`core/`](core/): a fast C++ learner and response fit, with the search over learner parameters on top.
-- **Checks.** `python3 core/check.py` runs sixteen checks and must print `PASS`. They compare the engine with a plain Python definition of the learner, with `baseline_paper`, with the authors' own constant-noise fits, and with slow Python fits of each response model (the paper's formula, the same with response groups, the formula built from supplied terms that the `response_by_position` models use, and the landing rule that `response_landing` uses); and they test the searches against exhaustive ones on small cases.
+- **What runs on it.** Every linked row except `baseline_paper` and `tolerance_zone` runs on the shared engine in [`core/`](core/): a fast C++ learner and response fit, with the search over learner parameters on top. `tolerance_zone` has no learner and runs on `core/rule.py`, plain vectorised Python with exact gradients.
+- **Checks.** `python3 core/check.py` runs seventeen checks and must print `PASS`. They compare the engine with a plain Python definition of the learner, with `baseline_paper`, with the authors' own constant-noise fits, and with slow Python fits of each response model (the paper's formula, the same with response groups, the formula built from supplied terms that the `response_by_position` models use, and the landing rule that `response_landing` uses); they test the searches against exhaustive ones on small cases; and the seventeenth compares the rule code with its own plain definition (log densities, gradients, the density's integral over the circle, and a fit's training likelihood).
 - **Three ways to model the response.** A model can use the paper's formula, optionally fitted separately for groups of trials (`response_by_outcome`); replace the chance of moving with a formula built from terms it supplies (the `response_by_position` models); and, with the second, also say where a move lands, by supplying pulls on the aim and choosing one of four shapes of scatter (`response_landing`). [README.md](README.md) describes each.
-- **Run times,** as recorded in each `results.json` from the last runs. On 4 cores: `constant_noise_authors_grid` 0.4 s, `constant_noise` 1 s, `response_by_outcome` 2 s, `evidence_mult` 4 s, `evidence_mult_streak` 6 s, `evidence_mult_near_miss` 26 s, `evidence_mult_width` 61 s. On 6 cores: `confidence_by_outcome` 64 s, `confidence_by_outcome_width` 173 s. On 8 cores: `response_by_position` 0.7 s, `response_by_position_width` 0.8 s, `response_landing` 43 s. One participant at one learner setting takes about 2.7 ms, 4.9 ms with two response groups, 3.4 ms and 3.9 ms in the two `response_by_position` models, and 5.4 ms on average in the confidence models. In `response_landing` it takes 105 ms, because twelve response numbers are fitted from nine starting points each time; that is about 30 times `response_by_position`'s cost per setting, and its search also tries twice as many settings (3,154 against 1,531).
+- **Run times,** as recorded in each `results.json` from the last runs. On 4 cores: `constant_noise_authors_grid` 0.4 s, `constant_noise` 1 s, `response_by_outcome` 2 s, `evidence_mult` 4 s, `evidence_mult_streak` 6 s, `evidence_mult_near_miss` 26 s, `evidence_mult_width` 61 s. On 6 cores: `confidence_by_outcome` 64 s, `confidence_by_outcome_width` 173 s. On 8 cores: `response_by_position` 0.7 s, `response_by_position_width` 0.8 s, `response_landing` 43 s. `tolerance_zone`, off the engine, takes under 10 s, and its twelve controls about 2 minutes. One participant at one learner setting takes about 2.7 ms, 4.9 ms with two response groups, 3.4 ms and 3.9 ms in the two `response_by_position` models, and 5.4 ms on average in the confidence models. In `response_landing` it takes 105 ms, because twelve response numbers are fitted from nine starting points each time; that is about 30 times `response_by_position`'s cost per setting, and its search also tries twice as many settings (3,154 against 1,531).
 - **How the free search was validated.** On a one-parameter model it reaches the best of all 337 possible noise SD steps while trying about a sixth of them (this is one of the checks). In development tests on `evidence_mult`, `evidence_mult_streak` and `evidence_mult_near_miss`, no participant-fold ended more than 0.5 nats of training likelihood short of the best fit any method found. For `evidence_mult_width`, 2 of 150 did, which is the several-optima problem described in its notes. The two confidence models were compared with earlier fits on grids instead: the free search fits the training blocks at least as well in 146 and 144 of the 150 participant-folds, and is at most 0.3 nats short in the rest.
 - **How the landing fit was validated.** These figures are from the development tests of the engine's landing support and were not rerun for this document. The likelihood has several peaks, so each fold is fitted from nine starting points. Against the best of 100 to 150 random starts per fold, at several fixed noise SDs, that fit was within 0.01 nats in 1,048 of 1,050 fold fits and 0.12 nats short at worst. With the noise SD held at `constant_noise`'s fitted values, the engine scored 3.2539 where the exploratory Python fit of the same model, which has no lower limit on the widths, scored 3.2540.
 - **Free fitting versus the earlier grids.** Before the free search, each model chose its learner parameters from coarse grids: the authors' 18 noise SDs, and 13 multiplier values or 25 confidence-power values from 1/8 to 8. Refitting freely moved no model's held-out score by a detectable amount:

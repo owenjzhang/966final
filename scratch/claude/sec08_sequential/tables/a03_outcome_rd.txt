@@ -1,0 +1,52 @@
+
+=== paddle 60 (edge 30), window +-10 deg; per-subject RD jump c (miss minus hit at the edge) ===
+[human] n subjects=29, median trials/subject=221, median misses=94
+  [human] gain: -0.052 ± 0.032 (CI [-0.117, 0.007]; median -0.054 [IQR -0.127, 0.028]; range -0.601..0.247; t=-1.63, p=0.11; Wilcoxon p=0.1; 10/29 > 0) | sep-slope version mean -0.056±0.033 | raw means hit 0.528 miss 0.550
+  [human] moved: 0.032 ± 0.028 (CI [-0.017, 0.090]; median -0.005 [IQR -0.048, 0.052]; range -0.147..0.477; t=1.16, p=0.26; Wilcoxon p=0.86; 11/29 > 0) | sep-slope version mean 0.036±0.028 | raw means hit 0.825 miss 0.950
+  [human] absupd: -1.457 ± 0.998 (CI [-3.424, 0.436]; median -2.077 [IQR -3.104, 0.840]; range -18.334..10.412; t=-1.46, p=0.16; Wilcoxon p=0.12; 10/29 > 0) | sep-slope version mean -1.633±1.016 | raw means hit 13.499 miss 19.869
+  [human] next_large: -0.003 ± 0.013 (CI [-0.027, 0.024]; median -0.002 [IQR -0.027, 0.005]; range -0.119..0.169; t=-0.20, p=0.84; Wilcoxon p=0.46; 8/29 > 0) | sep-slope version mean -0.007±0.013 | raw means hit 0.070 miss 0.140
+  [human] onto: -0.021 ± 0.018 (CI [-0.055, 0.014]; median -0.014 [IQR -0.077, 0.047]; range -0.186..0.153; t=-1.18, p=0.25; Wilcoxon p=0.22; 11/29 > 0) | sep-slope version mean -0.026±0.017 | raw means hit 0.079 miss 0.065
+  [human] wch: -0.003 ± 0.013 (CI [-0.027, 0.024]; median -0.002 [IQR -0.027, 0.005]; range -0.119..0.169; t=-0.20, p=0.84; Wilcoxon p=0.46; 8/29 > 0) | sep-slope version mean -0.007±0.013 | raw means hit 0.070 miss 0.140
+[kalman] n subjects=29, median trials/subject=214, median misses=78
+  [kalman] gain: 0.023 ± 0.013 (CI [-0.001, 0.048]; median 0.021 [IQR -0.015, 0.058]; range -0.143..0.241; t=1.79, p=0.084; Wilcoxon p=0.076; 18/29 > 0) | sep-slope version mean 0.018±0.013 | raw means hit 0.605 miss 0.571
+  [kalman] moved: 0.000 ± 0.000 (CI [-0.000, 0.000]; median 0.000 [IQR -0.000, 0.000]; range -0.000..0.000; t=0.60, p=0.56; Wilcoxon p=0.61; 16/29 > 0) | sep-slope version mean 0.000±0.000 | raw means hit 1.000 miss 1.000
+  [kalman] absupd: 0.570 ± 0.385 (CI [-0.140, 1.331]; median 0.341 [IQR -0.769, 1.666]; range -4.302..7.059; t=1.48, p=0.15; Wilcoxon p=0.18; 18/29 > 0) | sep-slope version mean 0.495±0.405 | raw means hit 14.903 miss 19.769
+  [kalman] next_large: -0.008 ± 0.013 (CI [-0.035, 0.017]; median 0.000 [IQR -0.024, 0.026]; range -0.237..0.143; t=-0.63, p=0.54; Wilcoxon p=0.69; 12/29 > 0) | sep-slope version mean -0.009±0.016 | raw means hit 0.095 miss 0.167
+  [kalman] onto: -0.001 ± 0.007 (CI [-0.012, 0.015]; median 0.000 [IQR -0.007, 0.000]; range -0.066..0.182; t=-0.11, p=0.91; Wilcoxon p=0.13; 4/29 > 0) | sep-slope version mean -0.000±0.008 | raw means hit 0.004 miss 0.007
+  [kalman] wch: -0.008 ± 0.013 (CI [-0.035, 0.017]; median 0.000 [IQR -0.024, 0.026]; range -0.237..0.143; t=-0.63, p=0.54; Wilcoxon p=0.69; 12/29 > 0) | sep-slope version mean -0.009±0.016 | raw means hit 0.095 miss 0.167
+[delta] n subjects=30, median trials/subject=226, median misses=84
+  [delta] gain: 0.021 ± 0.028 (CI [-0.031, 0.076]; median 0.027 [IQR -0.046, 0.084]; range -0.330..0.535; t=0.74, p=0.46; Wilcoxon p=0.39; 16/30 > 0) | sep-slope version mean 0.026±0.027 | raw means hit 0.486 miss 0.535
+  [delta] moved: 0.012 ± 0.021 (CI [-0.026, 0.054]; median 0.000 [IQR -0.000, 0.000]; range -0.230..0.395; t=0.55, p=0.59; Wilcoxon p=0.73; 16/30 > 0) | sep-slope version mean 0.015±0.020 | raw means hit 0.862 miss 0.964
+  [delta] absupd: 0.069 ± 0.557 (CI [-0.953, 1.123]; median -0.029 [IQR -2.043, 1.642]; range -7.223..8.055; t=0.12, p=0.9; Wilcoxon p=0.94; 15/30 > 0) | sep-slope version mean 0.198±0.558 | raw means hit 13.034 miss 19.052
+  [delta] next_large: 0.040 ± 0.018 (CI [0.007, 0.074]; median 0.014 [IQR -0.007, 0.095]; range -0.134..0.265; t=2.26, p=0.032; Wilcoxon p=0.052; 16/30 > 0) | sep-slope version mean 0.035±0.019 | raw means hit 0.078 miss 0.140
+  [delta] onto: 0.023 ± 0.014 (CI [-0.003, 0.051]; median 0.018 [IQR -0.021, 0.065]; range -0.144..0.257; t=1.61, p=0.12; Wilcoxon p=0.13; 16/30 > 0) | sep-slope version mean 0.025±0.015 | raw means hit 0.078 miss 0.077
+  [delta] wch: 0.040 ± 0.018 (CI [0.007, 0.074]; median 0.014 [IQR -0.007, 0.095]; range -0.134..0.265; t=2.26, p=0.032; Wilcoxon p=0.052; 16/30 > 0) | sep-slope version mean 0.035±0.019 | raw means hit 0.078 miss 0.140
+
+=== paddle 120 (edge 60), window +-10 deg; per-subject RD jump c (miss minus hit at the edge) ===
+[human] n subjects=25, median trials/subject=82, median misses=32
+  [human] gain: -0.013 ± 0.035 (CI [-0.081, 0.056]; median 0.012 [IQR -0.164, 0.073]; range -0.344..0.367; t=-0.37, p=0.71; Wilcoxon p=0.69; 13/25 > 0) | sep-slope version mean -0.012±0.037 | raw means hit 0.459 miss 0.466
+  [human] moved: 0.010 ± 0.019 (CI [-0.022, 0.048]; median -0.000 [IQR -0.043, 0.008]; range -0.114..0.329; t=0.54, p=0.59; Wilcoxon p=0.58; 11/25 > 0) | sep-slope version mean 0.013±0.019 | raw means hit 0.911 miss 0.969
+  [human] absupd: -0.929 ± 2.162 (CI [-5.099, 3.299]; median -0.212 [IQR -9.552, 4.804]; range -21.578..21.311; t=-0.43, p=0.67; Wilcoxon p=0.65; 12/25 > 0) | sep-slope version mean -0.868±2.246 | raw means hit 25.377 miss 30.225
+  [human] next_large: -0.012 ± 0.014 (CI [-0.042, 0.013]; median -0.000 [IQR -0.014, 0.000]; range -0.222..0.104; t=-0.87, p=0.39; Wilcoxon p=0.89; 12/25 > 0) | sep-slope version mean -0.010±0.014 | raw means hit 0.981 miss 0.983
+  [human] onto: -0.031 ± 0.017 (CI [-0.064, 0.002]; median -0.000 [IQR -0.084, 0.018]; range -0.234..0.153; t=-1.78, p=0.088; Wilcoxon p=0.14; 7/25 > 0) | sep-slope version mean -0.032±0.018 | raw means hit 0.056 miss 0.039
+  [human] wch: 0.012 ± 0.014 (CI [-0.013, 0.042]; median 0.000 [IQR 0.000, 0.014]; range -0.104..0.222; t=0.87, p=0.39; Wilcoxon p=0.65; 7/25 > 0) | sep-slope version mean 0.010±0.014 | raw means hit 0.019 miss 0.017
+[kalman] n subjects=24, median trials/subject=68, median misses=26
+  [kalman] gain: 0.031 ± 0.012 (CI [0.009, 0.054]; median 0.016 [IQR -0.007, 0.074]; range -0.052..0.165; t=2.59, p=0.016; Wilcoxon p=0.042; 15/24 > 0) | sep-slope version mean 0.022±0.012 | raw means hit 0.428 miss 0.419
+  [kalman] moved: -0.000 ± 0.000 (CI [-0.000, 0.000]; median -0.000 [IQR -0.000, 0.000]; range -0.000..0.000; t=-0.14, p=0.89; Wilcoxon p=0.83; 11/24 > 0) | sep-slope version mean 0.000±0.000 | raw means hit 1.000 miss 1.000
+  [kalman] absupd: 1.657 ± 0.697 (CI [0.384, 3.017]; median 0.708 [IQR -0.621, 4.104]; range -3.216..9.240; t=2.38, p=0.026; Wilcoxon p=0.074; 14/24 > 0) | sep-slope version mean 1.149±0.742 | raw means hit 23.463 miss 27.213
+  [kalman] next_large: 0.012 ± 0.011 (CI [-0.009, 0.033]; median 0.000 [IQR -0.000, 0.027]; range -0.118..0.133; t=1.12, p=0.27; Wilcoxon p=0.34; 13/24 > 0) | sep-slope version mean 0.013±0.011 | raw means hit 0.987 miss 0.986
+  [kalman] onto: 0.003 ± 0.011 (CI [-0.017, 0.024]; median 0.000 [IQR 0.000, 0.004]; range -0.097..0.118; t=0.28, p=0.78; Wilcoxon p=0.65; 8/24 > 0) | sep-slope version mean 0.002±0.012 | raw means hit 0.011 miss 0.017
+  [kalman] wch: -0.012 ± 0.011 (CI [-0.033, 0.009]; median 0.000 [IQR -0.027, 0.000]; range -0.133..0.118; t=-1.12, p=0.27; Wilcoxon p=0.28; 3/24 > 0) | sep-slope version mean -0.013±0.011 | raw means hit 0.013 miss 0.014
+[delta] n subjects=25, median trials/subject=75, median misses=33
+  [delta] gain: -0.009 ± 0.022 (CI [-0.056, 0.029]; median -0.011 [IQR -0.024, 0.060]; range -0.436..0.118; t=-0.41, p=0.69; Wilcoxon p=0.81; 12/25 > 0) | sep-slope version mean -0.010±0.022 | raw means hit 0.527 miss 0.543
+  [delta] moved: -0.000 ± 0.000 (CI [-0.000, 0.000]; median 0.000 [IQR -0.000, 0.000]; range -0.000..0.000; t=-0.25, p=0.8; Wilcoxon p=0.89; 14/25 > 0) | sep-slope version mean 0.000±0.000 | raw means hit 1.000 miss 1.000
+  [delta] absupd: -0.541 ± 1.254 (CI [-3.125, 1.633]; median -0.477 [IQR -1.528, 3.353]; range -22.986..8.278; t=-0.43, p=0.67; Wilcoxon p=0.96; 11/25 > 0) | sep-slope version mean -0.621±1.241 | raw means hit 28.859 miss 35.228
+  [delta] next_large: 0.004 ± 0.013 (CI [-0.020, 0.029]; median 0.000 [IQR -0.022, 0.000]; range -0.158..0.176; t=0.30, p=0.77; Wilcoxon p=0.87; 14/25 > 0) | sep-slope version mean 0.009±0.011 | raw means hit 0.966 miss 0.979
+  [delta] onto: -0.015 ± 0.014 (CI [-0.043, 0.011]; median 0.000 [IQR -0.044, 0.000]; range -0.187..0.143; t=-1.08, p=0.29; Wilcoxon p=0.28; 5/25 > 0) | sep-slope version mean -0.012±0.013 | raw means hit 0.056 miss 0.040
+  [delta] wch: -0.004 ± 0.013 (CI [-0.029, 0.020]; median 0.000 [IQR 0.000, 0.022]; range -0.176..0.158; t=-0.30, p=0.77; Wilcoxon p=0.97; 8/25 > 0) | sep-slope version mean -0.009±0.011 | raw means hit 0.034 miss 0.021
+[human-delta, wid 60] gain: -0.069 ± 0.038 (CI [-0.143, 0.001]; median -0.057 [IQR -0.145, 0.073]; range -0.557..0.292; t=-1.83, p=0.077; Wilcoxon p=0.13; 11/29 > 0)
+[human-delta, wid 60] moved: 0.021 ± 0.042 (CI [-0.057, 0.103]; median -0.000 [IQR -0.062, 0.046]; range -0.440..0.596; t=0.49, p=0.63; Wilcoxon p=0.98; 14/29 > 0)
+[human-delta, wid 60] next_large: -0.036 ± 0.021 (CI [-0.075, 0.006]; median -0.017 [IQR -0.134, 0.000]; range -0.245..0.232; t=-1.68, p=0.1; Wilcoxon p=0.074; 8/29 > 0)
+[human-delta, wid 120] gain: -0.004 ± 0.042 (CI [-0.081, 0.083]; median -0.020 [IQR -0.106, 0.032]; range -0.441..0.618; t=-0.10, p=0.92; Wilcoxon p=0.44; 10/25 > 0)
+[human-delta, wid 120] moved: 0.010 ± 0.019 (CI [-0.022, 0.048]; median -0.000 [IQR -0.043, 0.008]; range -0.114..0.329; t=0.54, p=0.59; Wilcoxon p=0.46; 8/25 > 0)
+[human-delta, wid 120] next_large: -0.016 ± 0.025 (CI [-0.067, 0.030]; median -0.000 [IQR -0.032, 0.040]; range -0.398..0.262; t=-0.66, p=0.52; Wilcoxon p=0.96; 12/25 > 0)

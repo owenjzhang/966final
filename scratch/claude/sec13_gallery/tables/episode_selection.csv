@@ -1,0 +1,9 @@
+name,sub,block,t,rule,note
+SD 10 to 30 switch,4,1,29,"lo->hi switch with >=12 trials of each regime around it, old-regime width on the 3 trials before; width-change lag = median over 150 such episodes (3 trials); participant score nearest median",width follows after 3 trials (median of 150 episodes)
+SD 30 to 10 switch,29,13,56,"hi->lo switch with >=12 trials of each regime around it, old-regime width on the 3 trials before; width-change lag = median over 123 such episodes (4 trials); participant score nearest median",width follows after 4 trials (median of 123 episodes)
+Fast drift: mean moves 159° in 6 trials,4,4,11,largest 6-trial displacement of the unwrapped mean in the dataset; participant with median score on that sequence,5 participants saw this sequence
+"Wrap, raw 0–360 coordinates",28,0,17,25-trial window with the most crossings of the 0/360 seam by the mean; participant with median score on that sequence,9 seam crossings by the mean in 25 trials
+"Same wrap, unwrapped (as everywhere else)",28,0,17,25-trial window with the most crossings of the 0/360 seam by the mean; participant with median score on that sequence,9 seam crossings by the mean in 25 trials
+Longest run of misses (13),14,8,15,longest run of consecutive misses in the dataset (runs starting at trial 0 excluded),
+"Outlier beam chased (noise -42°, LR 0.83)",5,8,30,"SD-10 trial after >=6 SD-10 trials, |noise|>=30 (3 SD), small paddle; largest |noise| with LR>=0.8 (chased) or |LR|<=0.2 (ignored). Of 14 such outliers, 43% chased (LR>=0.8), 14% ignored (|LR|<=0.2)",
+"Outlier beam ignored (noise +33°, LR 0.04)",26,8,31,"SD-10 trial after >=6 SD-10 trials, |noise|>=30 (3 SD), small paddle; largest |noise| with LR>=0.8 (chased) or |LR|<=0.2 (ignored). Of 14 such outliers, 43% chased (LR>=0.8), 14% ignored (|LR|<=0.2)",

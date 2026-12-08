@@ -1,0 +1,239 @@
+\section{The dataset: what is on disk and how far to trust it}\label{sec:s01}
+
+This section establishes the facts every later analysis rests on: which files exist, what each stored
+field means and how it is encoded, whether the bookkeeping is internally consistent, and how the stimuli
+were assigned to participants. The short answer is that the data are complete and exactly
+self-consistent, but two encodings (the paddle angle and the block-start paddle) and one design feature
+(only 100 distinct stimulus sequences, reused across participants) will bite a modeller who does not know
+about them. All integrity checks were computed directly from the raw JSON, independently of the shared
+tidy tables, and agree with them.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item The data are complete and clean: 30 participants $\times$ 15 blocks $\times$ 100 trials = 45{,}000
+  trials, no missing values, no duplicate rows, contiguous 0-based block and trial indices.
+  \item Scoring is exactly reproducible: for all 450 blocks, block score = 110 + sum of trial points
+  (hit iff $|\pe| \le$ width/2), bonus = \pounds0.0005 per point, and the main-file totals are the block sums.
+  No hit is borderline: the closest beam is $0.0028\deg$ from a paddle edge.
+  \item The timing convention is confirmed two ways: the beam on trial $t$ is centred on \code{hmean[t]}
+  (residual SD $10.1\deg$ / $30.4\deg$ at lag 0, about $18\deg$ / $34\deg$ at lag $\pm1$), and the paddle
+  \code{betloc[t]} sits nearest the \emph{previous} beam (median distance $12.1\deg$) rather than the
+  current one ($21.3\deg$).
+  \item Only 100 distinct stimulus sequences exist. Each of the 450 blocks is a bit-identical copy of one
+  (beams, generative mean, generative SD) triple. No participant sees a sequence twice; each sequence was
+  seen by 1--10 participants (mean 4.5); two participants share 2.24 sequences on average. The assignment
+  is indistinguishable from an independent random 15-of-100 draw per participant.
+  \item The stored paddle angle \code{betloc} is neither a $0$--$360\deg$ angle nor a freely accumulating
+  unwrapped angle: it always lies strictly inside $(-360\deg, 360\deg)$, 47\% of values are negative, and raw
+  consecutive differences are off by exactly $\pm360\deg$ on 0.53\% of steps. Always wrap it.
+  \item The paddle starts every block at $0\deg$: in 130 of 450 blocks it was confirmed on trial 0 without
+  being moved, and 57\% of trial-0 positions lie within $30\deg$ of $0\deg$.
+  \item The paper's bonus description does not match the files: the maximum possible bonus is \pounds8.33
+  (not ``up to \pounds4.20''; observed maximum \pounds4.06), and block scores are not floored at zero
+  (one block scored $-70$).
+\end{itemize}
+\end{keybox}
+
+\subsection{Files and fields}
+
+The folder \code{data/random-walk-env/} holds \code{subjects.csv} (30 rows: \code{sub\_id},
+\code{data\_file}; not sorted by ID; its row order defines \sub{0}--\sub{29}) and one folder per participant
+with exactly 17 files, 3.1\,MB in total. These are one main file (about 2.4\,kB), one session-event file
+(0.9--4.0\,kB; see Section~\ref{sec:s02}) and 15 block files (6.3--6.9\,kB each). Participant IDs are
+24-character lowercase hex strings, Prolific-style pseudonyms; I made no attempt to decode them. The main
+file has seven keys: \code{subjectId}, \code{version} (always \code{rw}), \code{expEventDataFile},
+\code{blockDataFiles}, \code{blockEventDataFiles}, \code{totalScore} and \code{totalPounds}. All 450 files
+listed under \code{blockEventDataFiles} (within-trial interface logs such as mouse movements) are absent,
+as \code{data/README.md} states. The public data therefore contain no per-trial response times and no
+movement traces; the only timing information is block start and finish times.
+
+Each block file holds a few scalars and six 100-long arrays (Table~\ref{tab:s01-fields}). Block files are
+numbered 1--15 in their file names, but \code{blockIdx} inside them is 0--14 (file \code{block-k} has
+\code{blockIdx} = $k-1$ in all 450 files), and \code{trialIdx} runs 0--99 in every block.
+Figure~\ref{fig:s01-fig01_block_anatomy} shows one block exactly as stored; more raw traces are in
+Section~\ref{sec:s13}.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Raw block-file fields.} Values as stored in the JSON, verified over all 450 block files
+(45{,}000 trials).}\label{tab:s01-fields}
+\begin{tabularx}{\linewidth}{@{}l l l X@{}}\toprule
+field & JSON type & stored values & notes \\ \midrule
+\code{subjectId}, \code{version} & string & 24-hex ID; \code{rw} & same as main file \\
+\code{blockIdx} & int & 0--14 & file \code{block-k} has $k$ = \code{blockIdx} + 1 \\
+\code{nTrials} & int & always 100 & \\
+\code{trialIdx} & int[100] & 0--99 & \\
+\code{obs} & float[100] & 0.087--359.934 & beam angle, full precision, never an integer \\
+\code{hmean} & int[100] & 0--359 & generative mean, rounded to whole degrees; centre of \code{obs[t]} \\
+\code{hsd} & int[100] & 10 or 30 & 22{,}948 low- / 22{,}052 high-variance trials \\
+\code{betloc} & float/int[100] & $-355.96$ to $358.54$ & paddle centre; strictly inside $\pm360$; 47\% negative; use \code{betloc \% 360} \\
+\code{betwid} & float[100] & 59.999\ldots, 119.999\ldots & paddle width (14 nines); 24{,}081 small / 20{,}919 large; round it \\
+\code{score} & int & $-70$ to 690 & 110 + sum of trial points \\
+\code{pounds} & float & $0.0005\times$\code{score} & can be negative \\ \bottomrule
+\end{tabularx}
+\end{table}
+
+\fig{sec01_anatomy/figs/fig01_block_anatomy.pdf}{fig:s01-fig01_block_anatomy}{\textbf{One block as stored.}
+(a) \sub{17}, block 7 (file \code{block-8}), score 460, chosen for a median score, 3--5 variance switches
+and mixed paddle use. Grey dots: beams (\code{obs}); violet line: generative mean (\code{hmean}); orange
+bars: paddle interval \code{betloc} $\pm$ \code{betwid}/2, darker for the small paddle, lighter for the large
+paddle; shading: high-variance regime (\code{hsd} = 30). Angles are unwrapped around \code{hmean} for display
+only. (b) Points earned per trial: +10 small-paddle hit (green), +5 large-paddle hit (magenta), $-10$ miss
+(grey).}
+
+\subsection{Integrity checks}
+
+I checked everything that can be checked against something else, and nothing failed. The data are
+complete: 450 blocks of exactly 100 trials, contiguous indices, no NaN, no duplicate rows, and the 450
+response vectors are all distinct.
+
+\textbf{Reward bookkeeping.} Recomputing each trial's outcome from the stored beam, paddle centre and width
+(hit iff the circular $|\pe| \le$ width/2; +10 for a small-paddle hit, +5 for a large-paddle hit, $-10$ for a
+miss) reproduces the stored \code{score} as 110 + sum of points in all 450 blocks.
+\code{pounds} = $0.0005\times$\code{score} (largest error $6\times10^{-17}$), \code{totalScore} is the sum of
+block scores, and \code{totalPounds} = $0.0005\times$\code{totalScore} for all 30 participants. Because the
+rule reproduces every score, hit classification is a fact, not a modelling assumption. It is also never
+borderline: no beam lands within $0.0028\deg$ of a paddle edge, and neither the choice of $\le$ versus $<$
+nor using the stored width $59.999\ldots$ instead of 60 changes any block score.
+
+\textbf{Timing convention.} Every model depends on knowing which beam each paddle setting predicts and
+which generative parameters produced each beam, so I checked both. If \code{obs[t]} is drawn around
+\code{hmean[t]}, the residual \code{obs[t]} $-$ \code{hmean[t+k]} should be smallest at lag $k=0$ and equal
+the nominal SD there. It is (Figure~\ref{fig:s01-fig04_integrity_checks}a): $10.12\deg$ in the low-variance
+regime and $30.38\deg$ in the high-variance regime at lag 0, rising to about $18\deg$ and $34\deg$ at lag
+$\pm1$. The z-scored residuals fall inside $\pm1$ and $\pm2$ SD on 68\% and 95\% of trials, as for a Gaussian.
+On the 2{,}327 trials where \code{hsd} switches, the residual follows the new value (RMS $10.7\deg$ and
+$29.8\deg$), so \code{hsd[t]} applies to \code{obs[t]} itself. The paddle \code{betloc[t]} is closest to the
+previous beam (per-participant median distance $12.07 \pm 0.55\deg$) and farther from the current one
+($21.33 \pm 0.26\deg$, trials 3--96; Figure~\ref{fig:s01-fig04_integrity_checks}b). The update \code{betloc[t+1]} $-$
+\code{betloc[t]} correlates with $\pe_t$ at $r = 0.78$ on average (minimum 0.51 across participants). So
+\code{betloc[t]} is the prediction for \code{obs[t]}, made after seeing \code{obs[t-1]}.
+
+\fig{sec01_anatomy/figs/fig04_integrity_checks.pdf}{fig:s01-fig04_integrity_checks}{\textbf{Timing,
+block-start and paddle-edge checks.} (a) RMS of beam minus generative mean at lag $k$, split by the current
+regime; dashed lines mark the nominal $10\deg$ and $30\deg$ (pooled, about 22{,}000 trials per regime per
+lag). (b) Median $|$\code{betloc[t]} $-$ \code{obs[t+k]}$|$ per participant (thin lines, n = 30) and their
+mean (thick), trials 3--96. (c) Paddle centre on trial 0 of all 450 blocks, wrapped to $[-180, 180)$,
+$10\deg$ bins; the black bar counts the 130 blocks where it was left at $0\deg$. (d) Distance of the beam
+beyond the paddle edge ($|\pe|$ $-$ width/2, $0.25\deg$ bins); negative = captured.}
+
+\subsection{Encodings that need care}
+
+\textbf{The paddle angle.} \code{betwid} is stored as 59.99999999999999 or 119.99999999999999 (round it);
+\code{hmean} is an integer 0--359; \code{obs} is a float in $[0, 360)$; \code{hsd} is exactly 10 or 30 (49.0\%
+of trials high). \code{betloc} is the odd one. It is not in $[0, 360)$, and it is not a freely accumulating
+unwrapped angle: every value lies strictly between $-360\deg$ and $360\deg$ (observed $-355.96$ to
+$358.54$), so a physical angle $\theta$ is stored either as $\theta$ or as $\theta - 360$, and 47\% of values
+are negative (25--64\% per participant). The stored value is a running sum of paddle rotations that starts
+at 0 in every block and is folded back by a sign-preserving modulo (JavaScript-style \code{fmod}) whenever it
+passes $\pm360\deg$. The raw difference of consecutive values disagrees with the shortest circular move by
+exactly $\pm360\deg$ on 236 of 44{,}550 within-block steps (0.53\%): 73 of these are such folds, where the raw
+difference is not a movement, and the other 163 are genuine long-way-round net rotations.
+The practical rule is unchanged: wrap with \code{\% 360} and difference with a circular difference.
+The evidence for this rule, by input device, is in Section~\ref{sec:s10}.
+
+\textbf{The block-start paddle.} The paddle resets to $0\deg$ at the start of every block. On trial 0,
+130 of 450 blocks have \code{betloc} = 0 (129 stored as exactly 0, plus \sub{29} block 0 stored as $-4\times10^{-16}$), meaning the participant
+confirmed without moving the paddle, and 57\% of trial-0 positions lie within $30\deg$ of $0\deg$ against
+17\% expected if they were uniform (Figure~\ref{fig:s01-fig04_integrity_checks}c). The trial-0 position is
+unrelated to the previous block's last paddle position (median distance $93\deg$), last beam or
+generative mean. How often participants leave the paddle at $0\deg$ varies from 0\% to 100\% of their
+blocks (\sub{29} in all 15, \sub{7} in 14). The paddle width on trial 0 is neither reset nor carried over: it
+matches the previous block's final width in 67\% of 420 blocks. Trial 0 therefore records an interface
+default, not a belief (see also Section~\ref{sec:s12}).
+
+\subsection{The sequence-reuse design}
+
+The 450 blocks contain only 100 distinct stimulus sequences, and what is reused is the whole generative
+triple, bit for bit: there are exactly 100 distinct beam vectors, 100 generative-mean vectors, 100
+generative-SD vectors and 100 triples, and no two distinct sequences share a noise vector (beam minus
+mean). Sequence IDs (the \code{seq} column of the shared tables, reproduced exactly from the raw files) are
+numbered in order of first appearance in \code{subjects.csv} order, so \sub{0} has sequences 0--14 by
+construction and the staircase in Figure~\ref{fig:s01-fig02_sequence_reuse}a means nothing.
+
+Everything else is consistent with each participant receiving an independent random 15 of a 100-sequence
+pool, in random order. No participant sees a sequence twice. Each sequence was seen by 1--10 participants
+(mean 4.5; SD 1.94 against 1.96 expected from random draws, 95\% interval 1.69--2.23). Two participants
+share 2.24 sequences on average (range 0--7; hypergeometric expectation 2.25); only 26 of 435 pairs share
+none. When two participants saw the same sequence, it sat at the same block position in 7.1\% of cases
+(chance 1/15 = 6.7\%); a sequence's identity does not predict its block position (permutation $p = 0.41$),
+nor does its share of high-variance trials ($\rho = -0.04$, $p = 0.40$, n = 450 blocks). Participants'
+sets are not balanced for variance: sequences range from 17\% to 74\% high-variance trials, and
+participants' averages over their 15 sequences range from 43\% to 58\%, as spread as random draws would
+give (SD 0.029 vs.\ 0.031). Simulation puts the pool at 100--102 sequences: observing exactly 100 distinct
+ones has probability 0.46 for a pool of 100, 0.05 for 103 and under 0.005 for 105 or more.
+
+This matters in two ways. Identical stimuli across people are a resource: 85 sequences were seen by at
+least three participants, covering 42{,}300 of the 45{,}000 trials, which allows direct cross-participant
+comparison on the same beams (Section~\ref{sec:s11}). They are also a trap: blocks are not independent
+stimulus draws, so stimulus-level statistics should be clustered by sequence (stimulus properties are in
+Section~\ref{sec:s03}).
+
+\fig[width=\linewidth]{sec01_anatomy/figs/fig02_sequence_reuse.pdf}{fig:s01-fig02_sequence_reuse}{\textbf{Only 100 sequences,
+reused across participants.} (a) Each dot is one block: x = its sequence ID (0--99, numbered by first
+appearance, hence the staircase), row = participant, colour = block position (0--14). (b) Number of
+sequences seen by $k$ participants (black, 100 sequences) against the mean of 5{,}000 simulations of random
+15-of-100 draws (aqua). (c) Number of the 435 participant pairs sharing $k$ sequences (black) against the
+hypergeometric expectation (aqua).}
+
+\subsection{Rewards}
+
+Block scores (Figure~\ref{fig:s01-fig03_rewards}a) are unimodal around 450--500 points. The per-participant
+mean is $446.8 \pm 11.2$ (range 282--541), the hit rate is $77.1 \pm 1.4\%$ and the large paddle is used on
+$46.5 \pm 4.8\%$ of trials, all matching the paper. Pooled block scores run from $-70$ to 690 against a
+ceiling of $110 + 100\times10 = 1110$; the best block reaches 62\% of the ceiling. Only 4 of 450 blocks end
+below the 110-point start. Block-to-block SD within a participant (92 points) exceeds the SD of
+participants' mean scores (61), so a single block is a noisy measure of a person. Pooled outcomes split
+into 36.1\% small-paddle hits, 41.0\% large-paddle hits and 22.9\% misses. Participants differ far more in
+their paddle-size mix than in miss rate (Figure~\ref{fig:s01-fig03_rewards}c): the large-paddle hit share
+ranges from 0.2\% (\sub{14}) to 86.9\% (\sub{2}), whereas the miss rate stays within 11--41\%. Total bonuses
+range from \pounds2.12 to \pounds4.06 (mean \pounds3.35).
+
+\fig{sec01_anatomy/figs/fig03_rewards.pdf}{fig:s01-fig03_rewards}{\textbf{Reward bookkeeping.} (a) Histogram
+of the 450 block scores (points, 20-point bins); ticks below the axis are the 30 per-participant means;
+dashed line = 110-point starting score. (b) Total bonus per participant (\pounds\ = $0.0005\times$ total
+score), sorted; dashed line = the paper's ``up to \pounds4.20''. (c) Share of each participant's 1{,}500
+trials that were small-paddle hits, large-paddle hits or misses, sorted by small-hit share.}
+
+\subsection{Discrepancies between README, paper and files}
+
+The README says angles are $0$--$360\deg$; \code{betloc} is not. It says widths are 60 or 120; they are
+stored as $59.999\ldots$ and $119.999\ldots$. It does not mention \code{subjectId}, \code{version},
+\code{nTrials} or \code{blockIdx} (0-based, while file names are 1-based). The paper never mentions that
+sequences are reused. It describes the bonus as ``up to \pounds4.20'', but the theoretical maximum is
+$15\times1110\times0.0005$ = \pounds8.33 (\pounds4.20 corresponds to 560 points per block; the observed
+maximum is \pounds4.06). It says points translated into a bonus that ``could only be positive'', yet block
+scores are not floored: \sub{21}'s block 0 scored $-70$ (\pounds$-0.035$), and the running score fell to 0
+or below in 6 blocks. The paper's Experiment~2 summary statistics (77\% captured, 54/46\% small/large,
+447 points per block) reproduce exactly.
+
+\begin{modelbox}
+\begin{itemize}
+  \item Treat \code{betloc[t]} as the prediction of \code{obs[t]}, formed after \code{obs[t-1]};
+  \code{hmean[t]} and \code{hsd[t]} are the true parameters of \code{obs[t]} itself. No off-by-one shift is needed.
+  \item Always wrap \code{betloc} (\code{\% 360}) and compute updates with a circular difference; raw
+  differences differ from the circular step by $\pm360\deg$ on about 0.5\% of steps (folds or long-way-round paths).
+  \item Treat trial 0 of every block as special: the paddle starts at $0\deg$ and stays there in 29\% of
+  blocks. Exclude it or model the default. Nothing carries over between blocks, since the generative mean
+  restarts at a random position.
+  \item Hits and scores are deterministic functions of beam, paddle centre and width, so a model can be
+  scored exactly; there is no feedback noise to model. Section~\ref{sec:syn} collects the modelling advice.
+  \item Stimuli are shared: cluster stimulus-level statistics by sequence, use the overlap for
+  cross-participant comparisons, and simulate each model once per sequence (100 runs) rather than once per block.
+  \item Judge fits on trial-level behaviour; single-block scores are noisy within a person (SD 92 points).
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+
+All numbers were computed from the raw JSON (scripts \code{a1}--\code{a4} in \code{sec01\_anatomy/}) and agree
+with the shared tables (identical sequence IDs, identical scores). Score reconstruction was checked under
+four rule variants ($\le$ or $<$, stored or rounded width); all match all 450 blocks. The lag analysis is
+pooled over trials, but every per-regime curve has a sharp minimum at lag 0, and the regime-switch check
+confirms it independently. The pool-size estimate assumes random draws, so a pool of 101--102 cannot be
+ruled out. There are no absolute timestamps, so session order across participants is unknown;
+consecutive rows of \code{subjects.csv} share no more sequences than other pairs (1.86 vs.\ 2.24). One
+unexplained oddity: about 50 fewer beams than expected land in the last $0.5\deg$ inside the
+small paddle's edge (127 vs.\ 177; scan-corrected $p \approx 0.01$; Figure~\ref{fig:s01-fig04_integrity_checks}d),
+in both device groups and not for the large paddle; scoring is unaffected and it is probably chance.
+Nulls: no within-participant repeats, no block-position structure in the assignment, no variance
+balancing per participant, and no link between the trial-0 paddle and the previous block.

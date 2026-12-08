@@ -1,0 +1,6 @@
+\input{../report/preamble}
+% local test workaround: preamble's \fig passes [\figpos] unexpanded to figure, which LaTeX rejects
+\renewcommand{\fig}[4][]{\begin{figure}[!htbp]\centering\includegraphics[#1]{#2}\caption{#4}\label{#3}\end{figure}}
+\begin{document}
+\input{section}
+\end{document}

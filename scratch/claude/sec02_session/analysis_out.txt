@@ -1,0 +1,189 @@
+=== event counts per participant
+                     min  median    max     sum
+event                                         
+didAcceptConsent    1.0     1.0    1.0    30.0
+finishBlock        15.0    15.0   15.0   450.0
+startBlock         15.0    15.0   15.0   450.0
+startConsent        1.0     1.0    1.0    30.0
+startInstructions   1.0     1.0    1.0    30.0
+submitQuizAnswers   1.0     2.0   13.0    64.0
+viewInstruction    16.0    38.0  256.0  1320.0
+integrity issues: [('5d8a29c082fec30001d9c24a', 'dup time', 'viewInstruction')]
+n events 2374 min t 261.39999985694885
+fraction of integer-ms timestamps per participant: {0: 0.12, 1: 0.14, 2: 0.05, 3: 0.12, 4: 0.14, 5: 0.08, 6: 0.09, 7: 0.13, 8: 0.08, 9: 0.07, 10: 0.08, 11: 0.13, 12: 0.08, 13: 0.09, 14: 0.14, 15: 0.15, 16: 0.12, 17: 0.12, 18: 0.11, 19: 0.1, 20: 0.05, 21: 0.14, 22: 0.13, 23: 0.09, 24: 1.0, 25: 0.13, 26: 0.12, 27: 0.08, 28: 0.1, 29: 1.0}
+max deviation from 0.1-ms grid among non-integer-only subs: 0.0
+
+=== participant timeline summary (s)
+                 count     mean     std  ...      50%      75%      max
+t_consent_start   30.0     2.15    2.72  ...     1.10     1.88    10.13
+consent           30.0   194.68  383.41  ...    18.93    82.75  1380.90
+acc_to_instr      30.0     0.23    0.31  ...     0.08     0.33     1.32
+instr_first       30.0   461.59  385.17  ...   367.12   515.34  2136.33
+instr_total       30.0   633.38  509.67  ...   511.03   742.08  2670.02
+quiz_to_block1    30.0    80.19   86.38  ...    55.58    88.31   412.11
+n_quiz            30.0     2.13    2.22  ...     2.00     2.00    13.00
+n_views           30.0    44.00   43.83  ...    38.00    46.75   256.00
+n_back            30.0     0.73    1.36  ...     0.00     1.00     5.00
+n_samepage_rep    30.0    13.80   14.03  ...    11.00    16.75    76.00
+first_pass        30.0     0.43    0.50  ...     0.00     1.00     1.00
+n_answers_first   30.0     3.97    0.18  ...     4.00     4.00     4.00
+mean_block        30.0   154.71   30.02  ...   146.03   171.58   252.25
+sd_block          30.0    30.62   36.25  ...    22.88    35.72   202.61
+min_block         30.0   128.96   14.39  ...   124.24   137.69   172.78
+max_block         30.0   246.13  140.60  ...   212.17   277.92   890.59
+block1            30.0   216.42   73.69  ...   196.12   254.81   407.69
+task_time         30.0  2549.56  531.42  ...  2423.61  2832.50  3993.03
+break_total       30.0   228.94  254.21  ...   159.85   276.18  1396.67
+break_median      30.0     7.78    5.77  ...     5.42     9.68    26.34
+break_max         30.0    88.73  189.96  ...    37.95   110.37  1065.03
+session           30.0  3460.18  992.14  ...  3328.13  3965.93  6715.88
+pre_task          30.0   910.63  659.50  ...   650.56  1142.43  2722.85
+last_ok           30.0     1.00    0.00  ...     1.00     1.00     1.00
+
+[24 rows x 8 columns]
+
+mean block duration over participants: mean 154.7 s, sd 30.0, sem 5.48, median 146.0, range 115.9-252.3
+pooled over 450 blocks: mean 154.7 sd 54.2 median 142.1 min 112.3 max 890.6
+s/trial per participant: mean 1.547, median 1.460, range 1.159-2.523
+session (page load->last finish) min: mean 57.7 sd 16.5 median 55.5 range 36.9-111.9
+pre-task (page load->block1) min: mean 15.2 median 10.8 range 2.3-45.4
+task (block1 start->block15 finish) min: mean 42.5 median 40.4 range 31.2-66.6
+consent s: median 18.9 range 1.6-1380.9; startConsent after load: median 1.10 s range 0.26-10.13
+instr first pass min: median 6.1 IQR 3.9-8.6 range 1.7-35.6
+instr total min: median 8.5 range 1.9-44.5
+quiz->block1 s: median 55.6 range 5.5-412.1
+n quiz attempts distribution {1: 13, 2: 12, 3: 2, 4: 2, 13: 1} first-pass rate 0.43333333333333335 all final=key True
+n_back (non-reset backward page moves) counts: {0: 20, 1: 5, 2: 2, 4: 2, 5: 1}
+breaks pooled (420): median 6.4 s, mean 16.4, IQR 3.5-13.9, max 1065.0; >60s: 19, >120s: 7, >300 s 1
+breaks min 1.33 s; < 3 s: 78
+longest breaks:
+      sub  block  brk_before
+387   25     12   1065.0312
+383   25      8    154.9521
+171   11      6    144.5749
+31     2      1    141.6053
+308   20      8    130.1273
+233   15      8    123.2538
+fastest/slowest blocks:
+      sub  block       dur  score     still  large
+86     5     11  112.2973    675  0.030303   0.13
+134    8     14  112.6548    550  0.545455   0.00
+176   11     11  112.6686    535  0.141414   0.27
+175   11     10  112.9734    600  0.111111   0.22
+172   11      7  113.2546    630  0.090909   0.20 
+      sub  block       dur  score
+223   14     13  890.5926    590
+213   14      3  475.2479    250
+30     2      0  407.6915    350
+214   14      4  394.3412    410
+270   18      0  338.2978    580
+
+=== per-page dwell (s)
+       median_s_first_pass  ...  median_s_review_per_attempt
+page                       ...                             
+0                    25.2  ...                          2.9
+1                    21.7  ...                          1.9
+2                    22.0  ...                          4.1
+3                    18.3  ...                          2.0
+4                    17.5  ...                          2.4
+5                    10.5  ...                          2.2
+6                    45.6  ...                         13.4
+7                    28.4  ...                          7.3
+8                    10.3  ...                          5.2
+9                    17.4  ...                          1.9
+10                   11.9  ...                          1.2
+11                   15.2  ...                          1.5
+12                   61.1  ...                         14.2
+13                    NaN  ...                         18.8
+14                    NaN  ...                         21.7
+
+[15 rows x 6 columns]
+same-page re-logs: n 414, % of all view logs 30.7, pages {6: 273, 7: 141}, gap median 0.031 s, % <0.5 s 67.6
+page-12 (quiz page) dwell by attempt, median s: {0: 61.1, 1: 19.8, 2: 14.9, 3: 21.2}
+
+failed submissions 34 of 64 by 17 participants
+Q1: wrong in 20 of failed submissions; wrong answers {'C': 13, 'B': 5, 'A': 2}; participants ever wrong 15; wrong on first attempt 14
+Q2: wrong in 14 of failed submissions; wrong answers {'C': 6, 'A': 5, 'B': 3}; participants ever wrong 5; wrong on first attempt 5
+Q3: wrong in 16 of failed submissions; wrong answers {'B': 8, 'C': 5, 'D': 3}; participants ever wrong 5; wrong on first attempt 4
+Q4: wrong in 3 of failed submissions; wrong answers {'D': 2, '': 1}; participants ever wrong 3; wrong on first attempt 3
+n wrong per failed submission {1: 19, 2: 11, 3: 4}
+first-attempt answer patterns {'DDAC': 13, 'CDAC': 6, 'BDAC': 2, 'BDDC': 1, 'DAD': 1, 'CCAC': 1, 'DDBC': 1, 'ADAC': 1, 'BCAC': 1, 'CAAD': 1, 'DDAD': 1, 'CBBC': 1}
+incomplete submissions [[4, 1, 'DAD']]
+identical consecutive resubmissions {17: 1}
+sub 29 attempts ['CBBC', 'CABC', 'CDBC', 'DDBC', 'DABC', 'DBBC', 'DDCC', 'DDDC', 'DACC', 'DBCC', 'DDCC', 'DCCC', 'DDAC']
+sub 29 quiz-page dwell per attempt s [73.6, 11.0, 5.6, 41.8, 22.0, 14.6, 26.7, 8.7, 6.1, 2.9, 3.0, 2.7, 4.8] instr total min 24.2
+transition: P(right now | prev right) = 0.94 (n 83), P(right now | prev wrong) = 0.58 (n 53)
+  excluding sub 29: 0.96 (n 57) / 0.81 (n 31)
+
+mean s/trial by block (over 30): [2.164, 1.656, 1.614, 1.594, 1.56, 1.483, 1.415, 1.427, 1.471, 1.483, 1.444, 1.445, 1.412, 1.632, 1.405]
+sem by block: [0.135, 0.075, 0.077, 0.118, 0.092, 0.041, 0.036, 0.043, 0.054, 0.048, 0.044, 0.044, 0.04, 0.254, 0.046]
+block1 vs mean(2-15): 2.164 vs 1.503 s/trial; diff 0.661, paired t=5.60 p=4.8e-06, wilcoxon p=6.9e-07; n block1 slowest = 20
+blocks1-3 vs 13-15: 1.811 vs 1.483, ratio 0.84, paired t=3.01 p=0.0053, n faster at end 27/30
+per-participant log-pace slope per block: mean -0.0155 (-1.5%/block), CI [-0.02053126 -0.01092672], n negative 27
+log pace variance: between-participant (of means) 0.0258, within 0.0296
+participant mean s/trial SD 0.300; CV of block durations within participant median 0.146
+
+=== between-participant Spearman correlations with s/trial (n=30)
+  score: rho=-0.56 p=0.001  (pearson r=-0.69 p=0.000)
+  hit: rho=-0.25 p=0.177  (pearson r=-0.43 p=0.019)
+  large: rho=-0.00 p=0.997  (pearson r=-0.20 p=0.298)
+  still: rho=0.06 p=0.766  (pearson r=0.13 p=0.498)
+  absupd: rho=0.45 p=0.012  (pearson r=0.46 p=0.011)
+  abserr: rho=0.74 p=0.000  (pearson r=0.76 p=0.000)
+  instr_first: rho=0.54 p=0.002  (pearson r=0.72 p=0.000)
+  n_quiz: rho=0.07 p=0.724  (pearson r=-0.06 p=0.742)
+  break_median: rho=0.34 p=0.063  (pearson r=0.26 p=0.168)
+keyboard n=15 mouse n=15
+  spt: kbd 1.395±0.057  mouse 1.699±0.077  MWU p=0.004 welch p=0.004
+  score: kbd 468.356±16.203  mouse 425.178±13.845  MWU p=0.016 welch p=0.053
+  hit: kbd 0.784±0.018  mouse 0.758±0.022  MWU p=0.320 welch p=0.377
+  large: kbd 0.469±0.059  mouse 0.461±0.076  MWU p=0.901 welch p=0.930
+  still: kbd 0.341±0.048  mouse 0.264±0.056  MWU p=0.263 welch p=0.300
+  absupd: kbd 13.822±0.718  mouse 18.223±1.329  MWU p=0.014 welch p=0.008
+  instr_first: kbd 409.376±66.689  mouse 513.809±125.101  MWU p=0.561 welch p=0.469
+OLS score ~ spt + kbd: {'Intercept': 666.05, 'spt': -141.75, 'kbd': 0.01} p {'Intercept': 0.0, 'spt': 0.0, 'kbd': 0.999}
+
+=== instruction/quiz predictors of performance (spearman, n=30)
+  instr_first vs score: rho=-0.28 p=0.140
+  instr_first vs hit: rho=-0.43 p=0.018
+  instr_first vs large: rho=-0.42 p=0.020
+  instr_first vs spt: rho=0.54 p=0.002
+  instr_total vs score: rho=-0.41 p=0.023
+  instr_total vs hit: rho=-0.37 p=0.042
+  instr_total vs large: rho=-0.29 p=0.117
+  instr_total vs spt: rho=0.54 p=0.002
+  n_quiz vs score: rho=-0.13 p=0.502
+  n_quiz vs hit: rho=-0.13 p=0.489
+  n_quiz vs large: rho=-0.03 p=0.862
+  n_quiz vs spt: rho=0.07 p=0.724
+  consent vs score: rho=-0.02 p=0.915
+  consent vs hit: rho=-0.16 p=0.391
+  consent vs large: rho=-0.10 p=0.585
+  consent vs spt: rho=0.06 p=0.750
+score first-pass (n=13) 458.2±13.1 vs needed retry (n=17) 438.0±17.1, MWU p=0.558
+sub 29 rank of score (1=best): 17.0 score 446.0 spt 1.337
+
+=== within-participant: block outcome ~ log pace (demeaned) + block (linear), per-participant slopes
+  score: mean slope per +1 SD of within-participant log pace = -18.6611, CI [-32.9257  -3.7548], t=-2.49 p=0.019, n>0 11
+  hit: mean slope per +1 SD of within-participant log pace = -0.0117, CI [-0.0218 -0.0019], t=-2.31 p=0.028, n>0 14
+  large: mean slope per +1 SD of within-participant log pace = -0.0060, CI [-0.0272  0.0152], t=-0.54 p=0.590, n>0 13
+  still: mean slope per +1 SD of within-participant log pace = -0.0145, CI [-0.032   0.0018], t=-1.67 p=0.105, n>0 14
+  absupd: mean slope per +1 SD of within-participant log pace = 1.3053, CI [0.7083 1.9833], t=3.97 p=0.000, n>0 24
+  abserr: mean slope per +1 SD of within-participant log pace = 0.7325, CI [0.3947 1.0687], t=4.24 p=0.000, n>0 26
+mixedlm score ~ within log pace + block: {'Intercept': 428.36, 'lspt_c': -13.6, 'block': 2.63, 'sub Var': 0.34} p {'Intercept': 0.0, 'lspt_c': 0.6335, 'block': 0.0205, 'sub Var': 0.002}
+mixedlm with block dummies: lspt_c coef 10.1 p 0.7461
+mixedlm + frac_hi:  {'Intercept': 599.36, 'lspt_c': -17.0, 'block': 2.15, 'frac_hi': -342.12, 'sub Var': 0.43} p {'Intercept': 0.0, 'lspt_c': 0.5058, 'block': 0.0344, 'frac_hi': 0.0, 'sub Var': 0.0015}
+within log pace ~ frac_hi + block: {'Intercept': 0.1169, 'frac_hi': -0.0161, 'block': -0.0156, 'sub Var': 0.0002} p {'Intercept': 0.0004, 'frac_hi': 0.7895, 'block': 0.0, 'sub Var': nan}
+seq-level mean within-participant log pace: SD across seqs 0.0839 (n seqs 100, mean viewers 4.5)
+  permutation null SD 0.0900 [95% 0.1113], p=0.664
+
+=== breaks: break length before block vs. that block (within participant)
+  score ~ log break (within) + block: coef -6.2389 p 0.242
+  lspt_c ~ log break (within) + block: coef 0.0181 p 0.021
+  hit ~ log break (within) + block: coef -0.0028 p 0.432
+  large ~ log break (within) + block: coef 0.0025 p 0.824
+break length vs block number: median break by block [7.8, 6.3, 6.2, 5.5, 6.4, 5.2, 8.0, 5.8, 5.0, 7.0, 7.5, 5.9, 6.4, 5.0]
+  per-participant spearman(block, break): mean -0.11, t p=0.120
+block after each participant's longest break: score_c mean 12.4±14.7 (t p=0.406); longest break median 38 s
+score ~ block + elapsed minutes: {'Intercept': 427.83, 'block': 5.28, 'elapsed': -0.87, 'sub Var': 0.32} p {'Intercept': 0.0, 'block': 0.232, 'elapsed': 0.57, 'sub Var': 0.005} corr(block,elapsed)=0.924
+score blocks 1-3 vs 13-15 (brief): 428.3 vs 468.1

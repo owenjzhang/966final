@@ -1,0 +1,39 @@
+\input{preamble}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{1.6in}
+{\sffamily\bfseries\Huge The random-walk experiment\par}
+\vspace{0.15in}
+{\sffamily\LARGE A data overview\par}
+\vspace{0.5in}
+{\large Experiment 2 of Foucault, Weber \& Hunt (2026), \emph{Environmental dynamics shape human learning: change points versus random walks}\par}
+\vspace{0.25in}
+{\large 30 participants $\times$ 15 blocks $\times$ 100 trials = 45{,}000 trials\par}
+\vfill
+{\small\color{ink2} Prepared for Owen Zhang, 9.66 final project \hfill 22 November 2026\par}
+\end{titlepage}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+\input{intro}
+\clearpage
+\IfFileExists{glance.tex}{\input{glance}\clearpage}{}
+\newcommand{\sect}[1]{\IfFileExists{../#1/section.tex}{\input{../#1/section}\clearpage}{\section{(pending)}}}
+\sect{sec01_anatomy}
+\renewcommand{\figpos}{H}\sect{sec13_gallery}\renewcommand{\figpos}{!htbp}
+\sect{sec03_stimulus}
+\sect{sec05_performance}
+\sect{sec04_benchmarks}
+\sect{sec06_location}
+\sect{sec07_width}
+\sect{sec08_sequential}
+\sect{sec09_individuals}
+\sect{sec10_motor}
+\sect{sec11_shared}
+\sect{sec02_session}
+\sect{sec12_anomalies}
+\IfFileExists{checklist.tex}{\input{checklist}}{}
+\clearpage\appendix
+\input{appendix}
+\end{document}

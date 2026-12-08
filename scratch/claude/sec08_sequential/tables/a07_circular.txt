@@ -1,0 +1,37 @@
+p_pos - 0.5: 0.007 ± 0.003 (CI [0.000, 0.014]; median 0.005 [IQR -0.005, 0.015]; range -0.036..0.065; t=1.98, p=0.057; Wilcoxon p=0.048; 18/30 > 0)
+p_pos_pe - 0.5: -0.002 ± 0.003 (CI [-0.008, 0.005]; median -0.002 [IQR -0.014, 0.011]; range -0.039..0.039; t=-0.56, p=0.58; Wilcoxon p=0.56; 13/30 > 0)
+mean_upd: -0.014 ± 0.090 (CI [-0.185, 0.164]; median 0.032 [IQR -0.425, 0.346]; range -1.090..1.074; t=-0.15, p=0.88; Wilcoxon p=0.73; 15/30 > 0)
+mean_pe: -0.273 ± 0.234 (CI [-0.719, 0.173]; median -0.356 [IQR -0.903, 0.365]; range -2.890..2.319; t=-1.17, p=0.25; Wilcoxon p=0.19; 12/30 > 0)
+mean_err: 0.422 ± 0.254 (CI [-0.091, 0.890]; median 0.624 [IQR -0.196, 1.173]; range -3.111..2.986; t=1.66, p=0.11; Wilcoxon p=0.061; 20/30 > 0)
+dk: 0.005 ± 0.006 (CI [-0.007, 0.017]; median 0.003 [IQR -0.015, 0.025]; range -0.055..0.076; t=0.79, p=0.44; Wilcoxon p=0.54; 15/30 > 0)
+mean signed tracking error err_mean (paddle - hmean, + = counter-clockwise ahead), per subject sorted: -3.1 -2.5 -1.5 -1.5 -0.7 -0.7 -0.3 -0.2 -0.2 -0.1 0.1 0.2 0.3 0.4 0.5 0.7 0.8 0.8 0.8 0.9 1.0 1.2 1.2 1.3 1.3 1.4 2.2 2.4 2.7 3.0
+P(within ±1 deg of a cardinal): paddle 0.0258, hmean 0.0380, chance 0.0333; paddle - hmean: -0.012 ± 0.002 (CI [-0.015, -0.009]; median -0.013 [IQR -0.019, -0.009]; range -0.028..0.017; t=-7.38, p=4e-08; Wilcoxon p=1.8e-05; 3/30 > 0)
+P(within ±3 deg of a cardinal): paddle 0.0800, hmean 0.0835, chance 0.0778; paddle - hmean: -0.003 ± 0.003 (CI [-0.009, 0.002]; median -0.003 [IQR -0.015, 0.005]; range -0.026..0.040; t=-1.26, p=0.22; Wilcoxon p=0.16; 11/30 > 0)
+P(within ±5 deg of a cardinal): paddle 0.1294, hmean 0.1292, chance 0.1222; paddle - hmean: 0.000 ± 0.004 (CI [-0.007, 0.007]; median -0.002 [IQR -0.010, 0.010]; range -0.043..0.039; t=0.06, p=0.95; Wilcoxon p=0.82; 13/30 > 0)
+excluding trial 0: paddle-hmean within ±1 of cardinal: -0.015 ± 0.002 (CI [-0.018, -0.012]; median -0.017 [IQR -0.020, -0.011]; range -0.030..0.014; t=-9.28, p=3.5e-10; Wilcoxon p=6.3e-06; 2/30 > 0)
+[human] slope of err_mean on offset-from-cardinal (|offset|<=30; negative = attraction): slope: -0.011 ± 0.014 (CI [-0.039, 0.016]; median -0.013 [IQR -0.047, 0.054]; range -0.206..0.106; t=-0.77, p=0.45; Wilcoxon p=0.67; 12/30 > 0)
+[kalman] slope of err_mean on offset-from-cardinal (|offset|<=30; negative = attraction): slope: 0.000 ± 0.009 (CI [-0.017, 0.018]; median 0.009 [IQR -0.031, 0.031]; range -0.142..0.080; t=0.05, p=0.96; Wilcoxon p=0.73; 17/30 > 0)
+[human-kalman] slope diff: -0.011 ± 0.009 (CI [-0.029, 0.006]; median -0.013 [IQR -0.048, 0.016]; range -0.136..0.111; t=-1.25, p=0.22; Wilcoxon p=0.13; 11/30 > 0)
+Performance by ring sector (hmean // 30):
+        hit           aerr       
+       mean    sem    mean    sem
+ring                             
+0     0.765  0.019  21.962  0.608
+1     0.783  0.017  21.860  0.606
+2     0.780  0.014  21.549  0.618
+3     0.769  0.018  22.514  0.550
+4     0.747  0.018  22.969  0.498
+5     0.776  0.015  23.147  0.571
+6     0.753  0.016  22.430  0.528
+7     0.771  0.014  22.809  0.661
+8     0.769  0.015  22.488  0.660
+9     0.762  0.016  22.586  0.614
+10    0.782  0.013  21.456  0.459
+11    0.781  0.016  20.324  0.676
+SD across sectors of mean |err_mean|: 0.792; permutation null 95th pct 0.463, p=0.000
+paddle within ±15 of 0/360 vs mean of 90/180/270 zones, hit: 0.772 vs 0.771; diff: 0.001 ± 0.009 (CI [-0.017, 0.017]; median -0.004 [IQR -0.020, 0.039]; range -0.122..0.070; t=0.06, p=0.95; Wilcoxon p=0.63; 13/30 > 0)
+paddle within ±15 of 0/360 vs mean of 90/180/270 zones, aerr: 23.629 vs 21.525; diff: 2.104 ± 0.695 (CI [0.808, 3.449]; median 1.090 [IQR -0.843, 4.395]; range -3.468..11.237; t=3.03, p=0.0051; Wilcoxon p=0.011; 20/30 > 0)
+paddle within ±15 of 0/360 vs mean of 90/180/270 zones, gain: 0.552 vs 0.529; diff: 0.023 ± 0.017 (CI [-0.011, 0.056]; median 0.034 [IQR -0.037, 0.075]; range -0.228..0.283; t=1.33, p=0.19; Wilcoxon p=0.1; 20/30 > 0)
+paddle within ±15 of 0/360 vs mean of 90/180/270 zones, nomove: 0.311 vs 0.303; diff: 0.008 ± 0.012 (CI [-0.015, 0.033]; median 0.001 [IQR -0.034, 0.053]; range -0.121..0.182; t=0.65, p=0.52; Wilcoxon p=0.69; 16/30 > 0)
+raw-vs-circular update mismatch (|upd-upd_c|>0.5): 236 of 44550 updates; values are ±360 multiples: [-1.  1.]
+betloc_raw range: -356.0..358.5 (consistent with JS signed modulo, i.e. raw in (-360,360))

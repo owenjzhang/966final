@@ -1,0 +1,92 @@
+/Users/owenjz/Workspace/Docs/966/final/scratch/claude/sec05_performance/a02_errors.py:89: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  r = T.dropna(subset=['astep']).groupby('sub').apply(lambda g: stats.spearmanr(g.astep, g.aerr)[0])
+r=100: prior SD of mean 17.32, predictive SD beam 20.00, gain 0.750
+   Gaussian ideal hit P(|x|<30)=0.866, P(|x|<60)=0.997
+r=900: prior SD of mean 24.01, predictive SD beam 38.42, gain 0.390
+   Gaussian ideal hit P(|x|<30)=0.565, P(|x|<60)=0.882
+
+=== generative noise check ===
+     mean    std  <lambda_0>
+hsd                         
+10   0.08  10.12       10.12
+30   0.38  30.38       30.38
+
+=== |pe| and err_mean by regime: per participant then averaged ===
+regime                   low          high
+ape_mean        20.96 ± 0.36  35.25 ± 0.44
+ape_median      16.85 ± 0.30  29.13 ± 0.33
+pe_rms          27.87 ± 0.58  44.85 ± 0.60
+err_rms         25.98 ± 0.63  32.93 ± 0.70
+err_bias         0.49 ± 0.29   0.40 ± 0.38
+err_mad_median  15.33 ± 0.30  20.16 ± 0.37
+noise_rms       10.12 ± 0.03  30.38 ± 0.13
+err_gt30         0.20 ± 0.01   0.31 ± 0.01
+err_gt60         0.02 ± 0.00   0.06 ± 0.00
+err_gt90         0.01 ± 0.00   0.02 ± 0.00
+err_kurt         4.27 ± 0.40   2.38 ± 0.20
+overall per-sub err rms 29.60 ± 0.60  pe rms 37.18 ± 0.52
+overall per-sub mean signed err (bias) 0.48 ± 0.25 TtestResult(statistic=np.float64(1.8857730750105097), pvalue=np.float64(0.06937850603850229), df=np.int64(29))
+pooled err quantiles [ 17.4  45.5  57.   94.  170. ] max 180.0
+pooled |pe| quantiles low [16.732164   42.83507745 85.83034057] high [ 29.00991625  72.76165076 124.28224989]
+max |pe - (noise - err)| circ 1.4210854715202004e-13
+hi=0: var pe 785  var noise 102  var err 685  cov(noise,err) -0.4
+hi=1: var pe 2020  var noise 923  var err 1097  cov(noise,err) -11.6
+
+=== misses: near vs gross ===
+fraction of misses within 5 deg of edge: per-sub 0.21 ± 0.01 pooled 0.208
+fraction of misses within 10 deg of edge: per-sub 0.37 ± 0.01 pooled 0.363
+fraction of misses within 20 deg of edge: per-sub 0.61 ± 0.01 pooled 0.599
+hi=0 large=0: n misses 2972, median excess 9.3, within 10 deg 0.526, excess>60 0.038
+hi=0 large=1: n misses 397, median excess 11.6, within 10 deg 0.453, excess>60 0.098
+hi=1 large=0: n misses 4864, median excess 21.1, within 10 deg 0.271, excess>60 0.095
+hi=1 large=1: n misses 2079, median excess 16.3, within 10 deg 0.332, excess>60 0.067
+small-paddle misses that the large paddle would have caught: 0.7413221031138336
+hi=0: misses where |noise|<half-width (i.e. paddle centred on mean would have caught): 0.995;  misses with |err_mean|>half-width: 0.619
+hi=1: misses where |noise|<half-width (i.e. paddle centred on mean would have caught): 0.615;  misses with |err_mean|>half-width: 0.389
+gross misses |pe|>90 as frac of all trials pooled 0.02677777777777778  per-sub 0.03 ± 0.00
+
+=== hit rate vs |noise| and vs |d_hmean| (per width) ===
+                      mean  size
+large nbin                      
+0     (-0.001, 5.0]  0.801  6570
+      (5.0, 10.0]    0.776  5519
+      (10.0, 15.0]   0.733  3733
+      (15.0, 20.0]   0.649  2454
+      (20.0, 25.0]   0.577  1511
+      (25.0, 30.0]   0.542  1074
+      (30.0, 40.0]   0.397  1332
+      (40.0, 50.0]   0.269   968
+      (50.0, 60.0]   0.191   470
+      (60.0, 80.0]   0.100   340
+      (80.0, 180.0]  0.018   110
+1     (-0.001, 5.0]  0.956  4756
+      (5.0, 10.0]    0.950  4437
+      (10.0, 15.0]   0.937  3018
+      (15.0, 20.0]   0.911  2217
+      (20.0, 25.0]   0.882  1525
+      (25.0, 30.0]   0.856  1157
+      (30.0, 40.0]   0.789  1546
+      (40.0, 50.0]   0.658  1146
+      (50.0, 60.0]   0.620   550
+      (60.0, 80.0]   0.375   437
+      (80.0, 180.0]  0.138   130
+                    hit    aerr     n
+hi sbin                              
+0  (-0.001, 5.0]  0.927  13.921  6408
+   (5.0, 10.0]    0.909  15.212  5347
+   (10.0, 15.0]   0.876  17.594  4045
+   (15.0, 20.0]   0.824  21.562  3106
+   (20.0, 30.0]   0.725  27.749  2805
+   (30.0, 45.0]   0.573  34.827   966
+   (45.0, 90.0]   0.333  55.140    54
+1  (-0.001, 5.0]  0.705  21.384  6122
+   (5.0, 10.0]    0.709  21.777  5160
+   (10.0, 15.0]   0.716  23.386  4117
+   (15.0, 20.0]   0.685  25.855  2739
+   (20.0, 30.0]   0.619  30.513  2687
+   (30.0, 45.0]   0.594  37.487   955
+   (45.0, 90.0]   0.564  36.415    39
+random-walk step SD (d_hmean) 15.000937636048997  mean |step| 11.961616161616162
+small {'Intercept': 2.3733, 'anoise': -0.0609, 'astep': -0.0533} p {'Intercept': 0.0, 'anoise': 0.0, 'astep': 0.0}
+large {'Intercept': 3.9426, 'anoise': -0.0594, 'astep': -0.0366} p {'Intercept': 0.0, 'anoise': 0.0, 'astep': 0.0}
+per-sub spearman(|step|, |err_mean|) 0.26 ± 0.01

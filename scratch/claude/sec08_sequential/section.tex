@@ -1,0 +1,262 @@
+\section{Sequential structure and couplings: what the first-order story misses}\label{sec:s08}
+
+The first-order story says the paddle moves by a learning rate times the current prediction error
+and the width follows inferred variance (Sections~\ref{sec:s06} and~\ref{sec:s07}). This section looks at
+the second-order structure such a story could miss: coupling between the two responses, dependence on
+earlier trials, effects of the outcome itself, the timing of response noise, and biases on the ring.
+Most candidates are absent or small. Two are large, and a model of this data has to produce both.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item The chosen width predicts the learning rate more strongly than the true regime does. Holding the
+  regime and $|\pe|$ fixed, the median learning rate is $0.164\pm0.027$ lower on trials where the large paddle was
+  held (negative in 27/29 participants). By the through-origin OLS slope of Sections~\ref{sec:s06} and~\ref{sec:syn} the gap is $-0.13$ (27/30); the ideal observer shows $-0.16$ and $-0.13$ under the two estimators. Holding the width fixed, the true regime changes it by only $0.041\pm0.010$.
+  \item Signed prediction errors are autocorrelated, in opposite directions in the two regimes. The lag-1
+  autocorrelation is $+0.30\pm0.03$ in the low-variance regime and $-0.07\pm0.02$ in the high-variance regime; a
+  Kalman filter that knows the regime gives $\approx 0$, while the ideal observer that must infer the regime gives $+0.18$ / $-0.07$,
+  so part of the pattern is normative. Across participants, each one's learning rate explains it almost entirely (Spearman $\rho=-0.92$).
+  \item Whether the beam was caught produces no jump in behaviour beyond the size of the error. At the
+  small-paddle edge ($|\pe|=30\deg$), a miss vs a hit shows no discontinuity in the next learning rate,
+  P(move) or P(switch to large) (jumps $-0.05$, $+0.03$, $-0.003$, all n.s.). The slope of P(switch to large)
+  against $|\pe|$ does steepen beyond the edge.
+  \item There is no momentum. Holding $\pe_t$ fixed, $\pe_{t-1}$ adds a small positive weight: $+0.017\pm0.006$ on its own,
+  or $+0.034\pm0.009$ with the previous update also in the model. That pattern looks like averaging over recent beams, not extrapolation. The paddle lags the drifting mean by
+  $15.4\deg$, the same as an optimal filter.
+  \item Response noise is not Gaussian around (learning rate)$\times\pe$. When $|\pe|\le5\deg$, a third of
+  the moves go \emph{away} from the beam. When $|\pe|>60\deg$, 13\% of updates overshoot the beam, against
+  2\% for a noise-matched null. No-move trials cluster over about 5 trials beyond what $|\pe|$ explains.
+  \item The first update of each block is too small: learning rate $0.74\pm0.05$, where a flat prior implies
+  $\approx 1$. Nothing (location or width) carries over between blocks. There are no clockwise or
+  counter-clockwise biases, no attraction to cardinal angles, and no effect of ring position.
+\end{itemize}
+\end{keybox}
+
+\subsection{Approach: two null agents}
+
+Each candidate effect is computed per participant and compared against two simulated agents. Both run on
+each participant's own beam sequences and start from that participant's trial-0 paddle. Each lacks
+the effect in question by construction, so it shows what the statistic looks like when the effect is absent.
+\begin{itemize}
+  \item The \textbf{Kalman agent} knows the current regime and uses $q=15^2$, $r=10^2$ or $30^2$, with a flat
+  prior at each block start. It is the normative benchmark.
+  \item The \textbf{own-gain delta rule} uses each participant's own regime-specific learning rate (through-origin
+  OLS slope of \code{upd\_c} on PE, $|\pe|<90\deg$: mean 0.53 low, 0.54 high). It adds Gaussian execution
+  noise with SD equal to the participant's robust residual SD (mean $10.5\deg$) and a no-move threshold matched to the
+  participant's no-move rate (30\%). It is the first-order story with human-like noise.
+\end{itemize}
+These learning-rate values differ slightly from those in Section~\ref{sec:s06} ($0.54\pm0.03$ vs
+$0.56\pm0.02$). Elsewhere I also use per-participant \emph{median} ratios within $|\pe|$ windows, which come out
+lower than OLS slopes because no-move trials pull the median down. The differences come from the estimator,
+not the data. Throughout, ``no move'' means $|\code{upd\_c}|<0.01\deg$, and statistics are mean $\pm$ s.e.m.\ over
+the 30 participants.
+
+\subsection{Width and learning rate are coupled}
+
+Do people update differently depending on the width they are holding? To answer this, I compared the median
+learning rate between small- and large-paddle trials within the same regime and $|\pe|$ bin
+(Figure~\ref{fig:s08-fig1_gain_by_width}). The bins are $|\pe|$ edges $5,10,20,30,45,60,90\deg$. A bin counts when it has
+$\ge5$ trials in each condition, the per-bin differences of medians are averaged weighted by cell size, and
+$|\pe|<5\deg$ is excluded. The difference is large. For OLS slopes, a participant is included when they have $>20$ trials in each width $\times$ regime cell
+(n = 25 in the low-variance regime, 29 in the high-variance regime). In the low-variance regime, the through-origin OLS learning rate
+is $0.594\pm0.028$ with the small paddle and $0.465\pm0.033$ with the large one. In the high-variance regime it is
+$0.639\pm0.027$ vs $0.454\pm0.027$. In matched bins the gap is $-0.164\pm0.027$, four times the effect of
+the true regime at fixed width ($-0.041\pm0.010$). Other reasonable binnings give $-0.17$ to $-0.19$ and $-0.05$, so
+treat these values as $\pm0.02$. This is the same effect as Section~\ref{sec:s06}'s 0.13 lower
+learning rate after a large paddle, now matched on regime and error size. Section~\ref{sec:s06} agrees that a small
+regime effect remains at matched $|\pe|$ and width. It survives controlling for
+$|\pe_{t-1}|$ and $|\pe_{t-2}|$. Updates made together with a large paddle are also noisier: the median absolute
+residual is $+2.4\deg$ (low) and $+3.4\deg$ (high). They are also skipped more often: no-move is $+7.7$ and $+7.2$
+percentage points higher. When the width changes on a trial, the same-trial move is $3.0\pm1.0\deg$ larger at matched
+$|\pe|$, but P(move) does not change.
+
+There are two complementary readings. If width reflects the participant's believed variance, a Kalman-like
+learner should lower its learning rate exactly when that belief is high. This is quantitatively what the ideal
+observer does (Section~\ref{sec:syn}). Run through the same estimators on each participant's own sequences, its
+through-origin learning rate is 0.13 lower when it chooses the large paddle (0.55 vs 0.42), and participants show the same
+$-0.13$. At matched $|\pe|$, the ideal observer's learning rate is about 0.13 lower in the high-variance regime. Participants
+show only about a third of that ($-0.04$ to $-0.05$). Their width carries the believed-variance signal into the learning rate, but their
+beliefs follow the true regime only weakly. Alternatively, ``the
+large paddle is forgiving'' fits the extra no-move trials and the noisier updates. Either way, width and location
+look like readouts of one shared uncertainty state. Width is chosen by the participant, so this is a
+correlation through that state, not a causal effect of the paddle.
+
+\fig{sec08_sequential/figs/fig1_gain_by_width.pdf}{fig:s08-fig1_gain_by_width}{\textbf{Learning rate depends on the
+chosen width.} (a,~b) Median learning rate (\code{upd\_c}/PE) per participant, averaged over 30 participants
+($\pm$ s.e.m.), by $|\pe|$ bin and by the width held on trial $t$ (green small, magenta large). Dashed line: steady-state
+Kalman learning rate. (c) Per-participant difference in median learning rate, matched on regime $\times$ $|\pe|$ bin
+($5$--$90\deg$): large minus small within regime, and high minus low regime within width. Black: mean $\pm$ 95\% CI.}
+
+\subsection{Prediction errors are autocorrelated}
+
+A tracker with the optimal learning rate produces white prediction errors. Positive autocorrelation means it
+under-updates, so errors persist; negative means it over-updates, so errors alternate. I computed the
+autocorrelation from pairs of trials in the same block and the same regime run, using all trials 0--99.
+The closing section, which uses trials 3--99, gets $-0.08$ in the high-variance regime
+(Figure~\ref{fig:s08-fig2_pe_autocorrelation}). Errors persist in the low-variance regime (lag 1: $+0.30\pm0.03$,
+29/30 positive, gone by lag 5) and alternate in the high-variance regime ($-0.07\pm0.02$, 23/30 negative).
+The Kalman agent, which knows the regime, gives $-0.01$ in both. The ideal observer, which has to infer the regime, gives $+0.18$ (low)
+and $-0.07$ (high) (Section~\ref{sec:syn}). So part of the human pattern is normative, and participants add roughly $+0.12$ of
+persistence in the low-variance regime. Across participants the lag-1 value tracks the learning rate almost
+perfectly ($\rho=-0.92$). The own-gain delta rule reproduces it, and humans are even slightly whiter in the
+low regime (by $0.08$). This is the sequential face of a single, regime-independent learning rate
+(Section~\ref{sec:s06}), not a separate lag mechanism. The wiggle at lags 9--10 in panel~b also appears for the
+Kalman agent. It is a property of the 100 shared sequences: beam noise in the sequences is white within
+chance, and because the sequences are reused, participant-level s.e.m.s understate the uncertainty of any
+stimulus-driven quantity (Sections~\ref{sec:s01} and~\ref{sec:s11}).
+
+\fig{sec08_sequential/figs/fig2_pe_autocorrelation.pdf}{fig:s08-fig2_pe_autocorrelation}{\textbf{Prediction-error
+autocorrelation.} (a,~b) Autocorrelation of signed PE at lags 1--10, from pairs in the same block and regime run.
+Participants: black. Own-gain delta rule: violet dashed. Kalman agent: aqua. Mean $\pm$ s.e.m., n = 30. (c) Lag-1
+autocorrelation vs each participant's OLS learning rate, one dot per participant and regime. Dotted lines: Kalman
+learning rates (0.75 low, 0.39 high).}
+
+\subsection{No jump at the paddle edge}
+
+A hit or a miss is a deterministic function of $|\pe|$ and the width. This makes it possible to ask whether the
+outcome \emph{per se} matters, with a regression-discontinuity comparison of trials just inside vs just
+outside the paddle edge. The fit is per participant: a local linear trend in $|\pe|$ plus a jump term, in a $\pm10\deg$
+window (Figure~\ref{fig:s08-fig3_outcome_discontinuity}). At the small-paddle edge (median 221 trials per participant)
+the jumps are all null:
+\begin{itemize}
+  \item learning rate: $-0.05\pm0.03$, 95\% CI $[-0.12, 0.01]$;
+  \item P(move): $+0.03\pm0.03$;
+  \item P(switch to large): $-0.003\pm0.013$, 95\% CI $[-0.03, 0.02]$.
+\end{itemize}
+The large-paddle edge ($60\deg$) is also null. This qualifies the outcome-based description of width switching in
+Section~\ref{sec:s07} (P(switch) 0.06 after a small-paddle hit, 0.33 after a $30$--$60\deg$ miss, 0.72 after a
+$>60\deg$ miss). Switching rises with $|\pe|$ with no jump at the hit/miss boundary. The slope does steepen beyond the edge,
+from about 0.004 to 0.011 per degree (panel~c). The data cannot tell whether that kink reflects the outcome or a nonlinear
+response to $|\pe|$, but there is no discrete win-stay/lose-shift step. The two sections describe the same behaviour on
+different axes. In the same way, no-move trials occur almost only after hits
+(Section~\ref{sec:s09}) because hits have small $|\pe|$, not because of the hit. P(move) rises steeply with
+$|\pe|$ inside the paddle and saturates near 0.94 outside it, and that curvature is the visible step in panel~b. Nor is
+there ``complacency'': the no-move rate does not depend on the length of the current hit streak
+($-0.001\pm0.005$ per doubling).
+
+\fig{sec08_sequential/figs/fig3_outcome_discontinuity.pdf}{fig:s08-fig3_outcome_discontinuity}{\textbf{No jump at
+the paddle edge.} Small-paddle trials binned in $2.5\deg$ steps of $|\pe|-30\deg$ (left of the dashed line: hit, filled black; right:
+miss, open grey). Panels: (a) learning rate, (b) P(paddle moves), (c) P(switch to the large paddle). Values are participant
+means $\pm$ s.e.m. Inset: the regression-discontinuity jump (local linear fit within $\pm10\deg$, common slope;
+mean $\pm$ s.e.m., n = 29). None of the outcomes jumps at the edge, but the slope in (c) steepens beyond it.}
+
+\subsection{No momentum or trend extrapolation}
+
+The random walk has no momentum, so the optimal update depends only on the current belief and the new beam.
+Do participants extrapolate anyway? I tested this three ways (Figure~\ref{fig:s08-fig4_momentum}).
+\begin{itemize}
+  \item \textbf{Regression on the previous trial.} With the current PE (by regime) in the regression, the previous PE gets a
+  small positive weight. Alone it is $+0.017\pm0.006$ (19/30 positive). With the previous update also in the model it is $+0.034\pm0.009$, while the previous update gets
+  $-0.025\pm0.014$; the two regressors are collinear. The null agents give $0.00$. A positive weight on the second-to-last
+  beam is more like averaging over recent beams than extrapolating a trend.
+  \item \textbf{Runs of same-sign errors.} The learning rate does not grow along such runs (run of 1: 0.36; run of 4+: 0.40; difference n.s.).
+  \item \textbf{Lead vs lag.} Projected onto the recent drift direction, the paddle trails the generative mean by $15.4\pm0.5\deg$,
+  the same as the Kalman agent ($15.2\deg$). It never leads.
+\end{itemize}
+This agrees with Section~\ref{sec:s06}'s exponential integration kernel without a momentum term.
+
+\fig{sec08_sequential/figs/fig4_momentum.pdf}{fig:s08-fig4_momentum}{\textbf{Little momentum.} (a) Per-participant OLS
+weight on $\pe_{t-1}$ in $\mathrm{upd}_t \sim \pe_t{\cdot}\mathrm{low} + \pe_t{\cdot}\mathrm{high} + \mathrm{high} +
+\mathrm{upd}_{t-1} + \pe_{t-1}$ ($|\pe|<90\deg$), for participants and the two null agents (mean $\pm$ 95\% CI).
+(b) Median learning rate by the number of consecutive same-sign PEs ending at $t$ ($|\pe|$ $5$--$90\deg$; mean $\pm$
+s.e.m.). (c) Paddle minus generative mean, projected onto the drift over the previous 3 trials ($|\mathrm{drift}|\ge10\deg$);
+negative = lag.}
+
+\subsection{The shape of response noise}
+
+Overshoots (moving past the beam) make up 13.1\% of all updates (range 0.7--32\%; null 9\%). Wrong-way updates
+(moving $\ge1\deg$ away from the beam) make up 5.3\% (null 6\%). The excess sits at the two ends of the $|\pe|$ range
+(Figure~\ref{fig:s08-fig5_overshoot_wrongway}).
+\begin{itemize}
+  \item \textbf{Tiny errors} ($|\pe|\le5\deg$): 18\% of trials overshoot (null 7\%) and 13\% go the wrong way (null 7\%).
+  A third of the moves participants make here go away from the beam, so these moves are repositioning jitter, not corrections.
+  \item \textbf{Very large errors} ($>60\deg$): 13\% of updates overshoot (null 2\%).
+\end{itemize}
+Mouse users overshoot more than keyboard users (17\% vs 9\%; Section~\ref{sec:s10}). Wrong-way moves are not a
+continuation of the previous move. There is also no ``lose-shift'' jump onto the beam: after a miss, the learning-rate
+distribution is a single broad bump (median 0.58), and only 8.3\% of updates land within 10\% of the beam (null 5.9\%).
+The learning rate is slightly higher after $\ge2$ consecutive misses than after one ($+0.03\pm0.015$, matched).
+Finally, no-move trials cluster in time. After removing the effects of regime and $|\pe|$, their lag-1 autocorrelation
+exceeds a within-block permutation null by $+0.16\pm0.015$ (29/30). The excess fades by lag 5, and there is no
+trend across blocks.
+
+\fig{sec08_sequential/figs/fig5_overshoot_wrongway.pdf}{fig:s08-fig5_overshoot_wrongway}{\textbf{Overshoots and
+wrong-way moves.} (a) Fraction of trials whose update passes the beam (same sign as PE, $|\mathrm{upd}|>|\pe|+0.5\deg$)
+and (b) fraction moving $\ge1\deg$ away from the beam, by $|\pe|$. Participants: black. Own-gain delta rule with matched
+noise: violet dashed. Mean $\pm$ s.e.m., n = 30. (c) Pooled distribution of \code{upd\_c}/PE for $|\pe|$ $15$--$90\deg$
+after misses (black) vs hits (grey), clipped to $[-0.5,2]$. The spike at 0 is no-move trials.}
+
+\subsection{Block starts, circular biases and nulls}
+
+The paddle starts each block at $0\deg$, which 29\% of trial-0 paddles are left at (see Section~\ref{sec:s10} for the
+encoding of \code{betloc\_raw} and Section~\ref{sec:s01} for the block structure). Nothing carries over from the
+previous block's last paddle position or width. The first beam carries all the information about a uniformly
+random mean, yet the first update is only $0.74\pm0.05$ of the PE (Kalman agent 0.95). Only 28\% of first updates land on the beam, and this
+first-update learning rate declines across blocks ($\rho=-0.14\pm0.04$). P(large) is raised on trials 0--1 (0.54--0.57 vs
+0.46 later) (Figure~\ref{fig:s08-fig6_block_start}).
+
+\fig{sec08_sequential/figs/fig6_block_start.pdf}{fig:s08-fig6_block_start}{\textbf{Block starts.} (a) Trial-0 paddle
+positions relative to $0\deg$ (450 blocks). (b) Median learning rate on trials 0--9 ($|\pe|>5\deg$), participants vs a
+Kalman agent with a flat prior. (c) P(large paddle) on trials 0--9; the dashed line is the mean over trials
+10--99. Values in (b,~c) are mean $\pm$ s.e.m., n = 30.}
+
+The circular checks are all null:
+\begin{itemize}
+  \item \textbf{Direction.} There is no clockwise or counter-clockwise bias (P(update $>0$ | moved) $=0.507\pm0.003$), and the learning rate is the same for positive and negative PEs.
+  \item \textbf{Cardinal angles.} The paddle is not attracted to $0/90/180/270\deg$ (slope $-0.01\pm0.01$; Kalman 0.00).
+  \item \textbf{Ring position.} Performance does not depend on where on the ring the mean is, or on the $0/360\deg$ seam, once each participant is compared with the Kalman agent on the same sequences (Friedman $p=0.31$).
+\end{itemize}
+Table~\ref{tab:s08-ranking} ranks all the effects.
+
+\begin{table}[H]\centering\footnotesize
+\caption{\textbf{Second-order effects ranked by size and robustness.} Participant-level mean $\pm$ s.e.m.\ (n = 30
+unless stated). ``Null'' is the own-gain delta rule. LR = learning rate.}\label{tab:s08-ranking}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{2.4cm}}
+\toprule
+Effect & Humans & Null / reference & Verdict \\
+\midrule
+LR lower with large paddle (matched regime, $|\pe|$) & $-0.164\pm0.027$ (27/29; median ratio); $-0.13$ by OLS slope (27/30) & ideal observer $-0.16$ / $-0.13$ (same estimators); regime effect $-0.041\pm0.010$ (ideal $-0.13$) & \textbf{real, large} (normative in size) \\
+Lag-1 PE autocorrelation, low / high regime & $+0.30\pm0.03$ / $-0.07\pm0.02$ & known-regime Kalman $-0.01$ / $-0.01$; ideal observer $+0.18$ / $-0.07$; null $+0.38$ / $-0.05$ & \textbf{real, large} (partly normative; set by the LR) \\
+No-move clustering (lag-1 excess) & $+0.16\pm0.015$ (29/30) & within-block permutation & real, moderate \\
+Overshoot at $|\pe|\le5\deg$ / $>60\deg$ & 18\% / 13\% & 7\% / 2\% & real, moderate \\
+Wrong-way at $|\pe|\le5\deg$ & 13\% (a third of moves) & 7\% & real, moderate \\
+First-update LR at block start & $0.74\pm0.05$ & Kalman 0.95 & real, moderate \\
+Larger move when width changes & $+3.0\pm1.0\deg$ (n = 21) & 0 & real, small \\
+Weight on $\pe_{t-1}$ given $\pe_t$ & $+0.017\pm0.006$ alone; $+0.034\pm0.009$ with $\mathrm{upd}_{t-1}$ & null 0.00 & real, small (averaging) \\
+LR after $\ge2$ vs 1 misses & $+0.032\pm0.015$ & 0 & real, small \\
+Jump onto beam after miss & 8.3\% & 5.9\% & real, small \\
+Jump at paddle edge (LR / move / width) & $-0.05$ / $+0.03$ / $-0.003$ & 0 & absent (width slope steepens) \\
+LR growth over same-sign runs & $+0.035\pm0.030$ & null $+0.011$ & absent \\
+Paddle leads the drift & lags $15.4\deg$ & Kalman lags $15.2\deg$ & absent \\
+Complacency after hit streaks & $-0.001\pm0.005$ & 0 & absent \\
+Direction, cardinal, ring-position, seam biases & all n.s. & Kalman & absent \\
+Carry-over between blocks & none & independence & absent \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{modelbox}
+\begin{itemize}
+  \item Drive both responses from one latent uncertainty state. A model with a regime-appropriate learning rate and an
+  independently chosen width misses a 0.16 learning-rate gap. A model whose learning rate falls with inferred variance
+  gets the direction right automatically.
+  \item A single, roughly regime-independent learning rate, together with imperfect regime inference, already produces the regime-specific PE autocorrelation. Do not add
+  momentum terms; the small positive weight on the previous error (about 0.02--0.03) is averaging, not extrapolation.
+  \item Do not add discrete outcome terms (win-stay/lose-shift, post-miss jumps). There is no jump at the paddle edge in location or width,
+  although width switching does grow faster with $|\pe|$ beyond the edge.
+  \item Give the response model three things a constant-SD Gaussian around (learning rate)$\times\pe$ lacks:
+  temporally clustered no-move lapses, error-independent jitter at small $|\pe|$, and occasional overshoots at large $|\pe|$.
+  \item Reset beliefs at each block start and treat the first few trials of each block separately. Compare models by simulating them on
+  the same 100 sequences.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+\begin{itemize}
+  \item \textbf{Width coupling.} I checked it three ways: medians in matched bins, OLS slopes, and a regression with $|\pe_{t-1}|$ and $|\pe_{t-2}|$ controls. One participant with few large-paddle trials has an extreme OLS coefficient, so the median- and Wilcoxon-based results are the ones to trust ($p<10^{-5}$).
+  \item \textbf{Momentum.} It also shows up as a binned-residual continuation of $+1.4\deg$ in the direction of the previous move.
+  \item \textbf{Regression discontinuity.} A version with separate slopes on each side gives the same result. The large-paddle edge has fewer trials (median 82 per participant, n = 25).
+  \item \textbf{Overshoot definitions.} The tolerances of $0.5\deg$ and $1\deg$ interact with the $1.5\deg$ keyboard step at tiny $|\pe|$. ``Excess over null'' means beyond Gaussian noise of the same scale.
+  \item \textbf{Ring position.} An apparent ring-position effect (significant against a within-participant permutation) and a $+2\deg$ effect near the seam both disappear against the Kalman agent on the same sequences and when trial 0 is excluded. They came from sequence content and from paddles left at $0\deg$.
+  \item \textbf{Updates.} Updates are circular differences (\code{upd\_c}), never differences of \code{betloc\_raw} (Section~\ref{sec:s10}).
+  \item \textbf{Code.} All numbers come from scripts in \code{sec08\_sequential/}, regenerated by \code{sec08\_sequential/run\_all.sh}, with outputs in \code{sec08\_sequential/tables/}.
+\end{itemize}

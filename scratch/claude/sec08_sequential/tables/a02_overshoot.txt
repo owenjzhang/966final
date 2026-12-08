@@ -1,0 +1,66 @@
+[human] p_over: 0.131 ± 0.015 (CI [0.103, 0.161]; median 0.117 [IQR 0.063, 0.173]; range 0.007..0.324; t=8.72, p=1.3e-09; Wilcoxon p=1.7e-06; 30/30 > 0)
+[human] p_wrong: 0.053 ± 0.010 (CI [0.035, 0.074]; median 0.035 [IQR 0.009, 0.073]; range 0.001..0.242; t=5.08, p=2e-05; Wilcoxon p=1.7e-06; 30/30 > 0)
+[human] p_onto: 0.063 ± 0.005 (CI [0.053, 0.074]; median 0.063 [IQR 0.043, 0.081]; range 0.017..0.130; t=11.81, p=1.3e-12; Wilcoxon p=1.7e-06; 30/30 > 0)
+[human] p_over_mv: 0.179 ± 0.016 (CI [0.148, 0.211]; median 0.175 [IQR 0.115, 0.220]; range 0.019..0.390; t=10.87, p=9.7e-12; Wilcoxon p=1.9e-09; 30/30 > 0)
+[human] p_wrong_mv: 0.067 ± 0.012 (CI [0.047, 0.091]; median 0.047 [IQR 0.023, 0.081]; range 0.003..0.249; t=5.74, p=3.3e-06; Wilcoxon p=1.9e-09; 30/30 > 0)
+[human] p_nomove: 0.303 ± 0.037 (CI [0.233, 0.372]; median 0.293 [IQR 0.180, 0.440]; range 0.003..0.701; t=8.24, p=4.3e-09; Wilcoxon p=1.9e-09; 30/30 > 0)
+[human] p_over_bigpe: 0.101 ± 0.017 (CI [0.070, 0.136]; median 0.071 [IQR 0.030, 0.132]; range 0.002..0.358; t=5.86, p=2.3e-06; Wilcoxon p=1.9e-09; 30/30 > 0)
+[human] p_over_smallpe: 0.190 ± 0.028 (CI [0.137, 0.246]; median 0.124 [IQR 0.067, 0.336]; range 0.006..0.493; t=6.71, p=2.3e-07; Wilcoxon p=1.9e-09; 30/30 > 0)
+[human] p_wrong_smallpe: 0.109 ± 0.021 (CI [0.071, 0.152]; median 0.068 [IQR 0.021, 0.163]; range 0.003..0.461; t=5.10, p=1.9e-05; Wilcoxon p=1.9e-09; 30/30 > 0)
+[human] p_wrong_bigpe: 0.025 ± 0.007 (CI [0.014, 0.039]; median 0.014 [IQR 0.004, 0.024]; range 0.002..0.169; t=3.77, p=0.00074; Wilcoxon p=1.7e-06; 30/30 > 0)
+[kalman] p_over: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_wrong: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_onto: 0.010 ± 0.000 (CI [0.010, 0.010]; median 0.010 [IQR 0.009, 0.010]; range 0.009..0.010; t=130.34, p=1.1e-41; Wilcoxon p=5.8e-07; 30/30 > 0)
+[kalman] p_over_mv: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_wrong_mv: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_nomove: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.001]; range 0.000..0.001; t=3.34, p=0.0023; Wilcoxon p=0.0039; 9/30 > 0)
+[kalman] p_over_bigpe: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_over_smallpe: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_wrong_smallpe: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[kalman] p_wrong_bigpe: 0.000 ± 0.000 (CI [0.000, 0.000]; median 0.000 [IQR 0.000, 0.000]; range 0.000..0.000; t=nan, p=nan; Wilcoxon p=nan; 0/30 > 0)
+[delta] p_over: 0.092 ± 0.016 (CI [0.064, 0.123]; median 0.056 [IQR 0.030, 0.156]; range 0.000..0.307; t=5.85, p=2.4e-06; Wilcoxon p=2.6e-06; 29/30 > 0)
+[delta] p_wrong: 0.060 ± 0.010 (CI [0.042, 0.081]; median 0.045 [IQR 0.022, 0.080]; range 0.001..0.237; t=6.03, p=1.5e-06; Wilcoxon p=1.7e-06; 30/30 > 0)
+[delta] p_onto: 0.050 ± 0.006 (CI [0.038, 0.062]; median 0.043 [IQR 0.027, 0.063]; range 0.000..0.129; t=7.95, p=9e-09; Wilcoxon p=2.6e-06; 29/30 > 0)
+[delta] p_over_mv: 0.117 ± 0.017 (CI [0.086, 0.152]; median 0.078 [IQR 0.051, 0.182]; range 0.000..0.327; t=6.89, p=1.4e-07; Wilcoxon p=2.6e-06; 29/30 > 0)
+[delta] p_wrong_mv: 0.078 ± 0.010 (CI [0.060, 0.098]; median 0.063 [IQR 0.039, 0.112]; range 0.003..0.244; t=7.76, p=1.5e-08; Wilcoxon p=1.9e-09; 30/30 > 0)
+[delta] p_nomove: 0.305 ± 0.036 (CI [0.235, 0.374]; median 0.291 [IQR 0.183, 0.446]; range 0.001..0.688; t=8.35, p=3.4e-09; Wilcoxon p=1.9e-09; 30/30 > 0)
+[delta] p_over_bigpe: 0.051 ± 0.012 (CI [0.029, 0.078]; median 0.016 [IQR 0.004, 0.062]; range 0.000..0.254; t=4.11, p=0.00029; Wilcoxon p=1.2e-05; 25/30 > 0)
+[delta] p_over_smallpe: 0.093 ± 0.027 (CI [0.045, 0.149]; median 0.001 [IQR 0.000, 0.110]; range 0.000..0.436; t=3.47, p=0.0017; Wilcoxon p=0.00065; 15/30 > 0)
+[delta] p_wrong_smallpe: 0.078 ± 0.023 (CI [0.037, 0.125]; median 0.001 [IQR 0.000, 0.076]; range 0.000..0.370; t=3.37, p=0.0021; Wilcoxon p=0.00065; 15/30 > 0)
+[delta] p_wrong_bigpe: 0.022 ± 0.006 (CI [0.011, 0.035]; median 0.006 [IQR 0.002, 0.026]; range 0.000..0.145; t=3.43, p=0.0018; Wilcoxon p=8.3e-06; 26/30 > 0)
+
+Wrong-way updates: P(same direction as previous update) wrong-way cont: 0.418 ± 0.034 (CI [0.354, 0.486]; median 0.445 [IQR 0.250, 0.568]; range 0.000..0.693; t=12.26, p=5.3e-13; Wilcoxon p=2.6e-06; 29/30 > 0)
+All moved trials (|upd|>=1): P(same direction as previous update) baseline cont: 0.489 ± 0.009 (CI [0.471, 0.507]; median 0.489 [IQR 0.454, 0.529]; range 0.377..0.581; t=52.82, p=2.2e-30; Wilcoxon p=1.9e-09; 30/30 > 0)
+difference wrong cont - baseline: -0.071 ± 0.034 (CI [-0.137, -0.005]; median -0.029 [IQR -0.232, 0.058]; range -0.440..0.239; t=-2.08, p=0.046; Wilcoxon p=0.13; 12/30 > 0)
+wrong-way in direction of previous pe: wrong toward prev pe: 0.495 ± 0.027 (CI [0.440, 0.543]; median 0.505 [IQR 0.444, 0.602]; range 0.000..0.714; t=18.19, p=2.1e-17; Wilcoxon p=2.5e-06; 29/30 > 0)
+
+P(wrong), P(over) by |pe| bin (mean over subjects ± sem):
+           wrong          over       
+            mean    sem   mean    sem
+pebin                                
+(0, 2]     0.149  0.029  0.166  0.029
+(2, 5]     0.121  0.024  0.189  0.032
+(5, 10]    0.083  0.018  0.200  0.027
+(10, 20]   0.048  0.013  0.135  0.019
+(20, 30]   0.037  0.011  0.097  0.017
+(30, 60]   0.023  0.007  0.089  0.015
+(60, 180]  0.027  0.007  0.122  0.023
+
+by regime x hit:
+        wrong          over       
+         mean    sem   mean    sem
+hi hit                            
+0  0    0.019  0.007  0.100  0.018
+   1    0.058  0.012  0.144  0.019
+1  0    0.024  0.006  0.113  0.020
+   1    0.061  0.012  0.119  0.016
+
+wrong-way rate kbd 0.0480±0.0160 (n=15), mouse 0.0572±0.0137; MWU p=0.35
+overshoot rate kbd 0.0923±0.0159, mouse 0.1689±0.0221; MWU p=0.0238
+per-subject wrong-way rates sorted: 0.001 0.006 0.006 0.006 0.008 0.008 0.008 0.009 0.010 0.012 0.018 0.018 0.025 0.029 0.031 0.038 0.038 0.043 0.052 0.063 0.064 0.071 0.073 0.079 0.082 0.095 0.114 0.150 0.178 0.241
+per-subject overshoot rates sorted: 0.007 0.015 0.034 0.038 0.054 0.054 0.058 0.061 0.067 0.073 0.073 0.087 0.113 0.116 0.116 0.118 0.119 0.161 0.161 0.164 0.165 0.171 0.174 0.182 0.196 0.198 0.257 0.264 0.299 0.322
+
+Paddle relative to generative mean, projected on drift direction over last 3 steps (|drift3|>=10 deg):
+[human] mean signed lead (deg): -15.406 ± 0.452 (CI [-16.248, -14.522]; median -15.224 [IQR -17.147, -13.785]; range -19.868..-9.785; t=-34.11, p=5.9e-25; Wilcoxon p=1.9e-09; 0/30 > 0) | P(lead): 0.229 ± 0.008 (CI [0.214, 0.245]; median 0.226 [IQR 0.197, 0.253]; range 0.148..0.340; t=28.22, p=1.2e-22; Wilcoxon p=1.9e-09; 30/30 > 0)
+[kalman] mean signed lead (deg): -15.223 ± 0.101 (CI [-15.402, -15.019]; median -15.331 [IQR -15.574, -14.920]; range -16.275..-13.697; t=-151.34, p=1.4e-43; Wilcoxon p=1.9e-09; 0/30 > 0) | P(lead): 0.179 ± 0.002 (CI [0.175, 0.184]; median 0.179 [IQR 0.171, 0.186]; range 0.153..0.208; t=82.46, p=5.9e-36; Wilcoxon p=1.9e-09; 30/30 > 0)
+[delta] mean signed lead (deg): -16.016 ± 0.454 (CI [-16.881, -15.137]; median -15.973 [IQR -17.996, -14.313]; range -21.455..-11.474; t=-35.25, p=2.3e-25; Wilcoxon p=1.9e-09; 0/30 > 0) | P(lead): 0.211 ± 0.008 (CI [0.195, 0.228]; median 0.210 [IQR 0.185, 0.228]; range 0.125..0.311; t=24.95, p=3.8e-21; Wilcoxon p=1.9e-09; 30/30 > 0)

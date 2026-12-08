@@ -1,0 +1,50 @@
+=== Paper summary reproduction (mean ± sem over 30 participants) ===
+hit rate % 77.084 ± 1.427
+small % 53.513 ± 4.758  large % 46.487 ± 4.758
+score/block incl 110 start 446.767 ± 11.212
+points earned in trials/block (excl 110) 336.767 ± 11.212
+block score min/max -70 690  n blocks with score<110: 4
+median, IQR of per-sub score 450.83333333333337 [422.75       482.41666667]
+totalScore == sum block scores? True [0. 0.]
+pounds per point check [0.0005 0.0005]
+
+=== 2x2 outcome table ===
+  regime  width  n_pooled  share_pooled  hit_pooled  ppt_pooled  pts_pooled_per_block  share_sub  share_sub_sem  hit_sub  hit_sub_sem  n_sub_used  ppt_sub  contrib_sub  contrib_sub_sem  misslosspb_sub
+0    low  small     13994         0.311       0.788       5.752               178.889      0.311          0.024    0.790        0.007          30    5.793      178.889           13.022          66.044
+1    low  large      8954         0.199       0.956       4.335                86.256      0.199          0.023    0.938        0.016          30    4.073       86.256           10.328           8.822
+2   high  small     10087         0.224       0.518       0.356                 7.978      0.224          0.025    0.523        0.008          30    0.453        7.978            3.495         108.089
+3   high  large     11965         0.266       0.826       2.394                63.644      0.266          0.025    0.827        0.008          29    2.400       63.644            6.736          46.200
+regime share pooled 0.49004444444444445  P(large|low), P(large|high) pooled [0.39018651 0.54258117]
+per-sub P(large|low) 0.393 ± 0.047 P(large|high) 0.542 ± 0.050 diff 0.149 ± 0.021 WilcoxonResult(statistic=np.float64(18.0), pvalue=np.float64(4.7124922275543213e-07))
+per-sub hit low 0.853 ± 0.011 hit high 0.685 ± 0.018
+per-sub pts/trial low 5.192 ± 0.103  high 1.457 ± 0.166
+hit small 0.678 ± 0.010 hit large 0.865 ± 0.014
+pooled points lost to misses per block by cell:
+hi  large
+0   0         66.04
+    1          8.82
+1   0        108.09
+    1         46.20
+dtype: float64
+pooled points gained (hits) per block by cell:
+hi  large
+0   0        244.93
+    1         95.08
+1   0        116.07
+    1        109.84
+Name: points, dtype: float64
+
+=== counterfactual width policies, participants own paddle locations ===
+                    mean     sem      min      max  n_sub_beats_actual  diff_vs_actual  diff_sem  p_wilcoxon
+actual           446.767  11.212  282.333  541.000                   0             NaN       NaN         NaN
+always_small     390.267  10.628  266.000  502.000                   0         -56.500     6.149       0.000
+always_large     459.900   5.079  400.000  495.000                  17          13.133     7.689       0.258
+regime_rule      495.033   9.498  399.667  575.667                  28          48.267     7.018       0.000
+regime_rule_rev  355.133   6.524  263.667  421.333                   0         -91.633     6.457       0.000
+shuffled_width   425.067   9.843  273.333  519.667                   5         -21.700     3.425       0.000
+oracle_width     779.967   7.476  695.000  843.000                  30         333.200     6.245       0.000
+    actual  always_small  always_large  regime_rule  regime_rule_rev  shuffled_width  oracle_width
+hi                                                                                                
+0    5.199         5.230         4.541        5.230            4.541           4.970         8.349
+1    1.462         0.277         2.415        2.415            0.277           1.257         4.984
+best single-width per participant: n with always_small > always_large 1

@@ -1,0 +1,56 @@
+\section*{The data at a glance}\addcontentsline{toc}{section}{The data at a glance}
+
+This page and the next two are the whole document in miniature. Each item points to the section that establishes it.
+
+\begin{table}[H]\centering\small
+\begin{tabularx}{\linewidth}{@{}Xr@{\hspace{1.5em}}Xr@{}}\toprule
+\multicolumn{2}{@{}l}{\textbf{Design}} & \multicolumn{2}{l}{\textbf{Behaviour} (mean $\pm$ s.e.m., $n=30$)} \\ \midrule
+participants $\times$ blocks $\times$ trials & $30 \times 15 \times 100$ & beams caught & $77.1 \pm 1.4\%$ \\
+distinct stimulus sequences & 100 (reused) & large paddle chosen & $46.5 \pm 4.8\%$ \\
+random-walk step SD of the mean & $15\deg$ & score per block (incl.\ 110 bank) & $446.8 \pm 11.2$ \\
+beam SD, low / high regime & $10\deg$ / $30\deg$ & \quad range over participants & 282--541 \\
+share of high-variance trials & 49\% & learning rate, low / high regime & 0.54 / 0.56 \\
+regime switches per block & $5.1 \pm 1.5$ & updates that are exactly zero & 30\% (0.3--70\%) \\
+keyboard / mouse users & 15 / 15 & P(large) in low / high regime & 0.39 / 0.54 \\
+median pace & 1.46 s per trial & RMS tracking error, low / high & $24\deg$ / $31\deg$ \\ \bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection*{The fifteen things most worth knowing}
+
+\newcommand{\gl}[1]{\textbf{#1}}
+\begin{enumerate}[leftmargin=1.6em,itemsep=4pt]
+\item \gl{The files are clean and the scoring is exact.} All 45{,}000 trials are present. The rule ``hit if $|\pe| \le$ half-width'' reproduces every one of the 450 block scores, and no trial is a borderline call. The paddle on trial $t$ is the prediction for beam $t$, and \code{hmean}$[t]$, \code{hsd}$[t]$ are that beam's own parameters, so no index shift is needed. (Section~\ref{sec:s01})
+
+\item \gl{Only 100 stimulus sequences exist; the 450 blocks reuse them.} Each participant received 15 of the 100 at random, so each sequence was seen by 1--10 people (mean 4.5), as exact replays. This is the most useful structural fact in the dataset and the paper does not mention it. It lets you compare people on identical input, it gives noise ceilings for models (a single stimulus-only prediction can explain at most about 0.4 of the variance of trial-wise updates), and it means blocks are not independent draws of the stimulus. (Sections~\ref{sec:s01}, \ref{sec:s11})
+
+\item \gl{Which sequences a participant drew matters more for a block's score than who the participant is.} Sequence explains about 35\% of block-score variance, participant 26\%. Difficulty is set mostly by the share of high-variance trials, which runs from 17\% to 74\% across sequences. Always simulate a model on the sequences the participant saw. (Sections~\ref{sec:s11}, \ref{sec:s03}, \ref{sec:s05})
+
+\item \gl{Participants score about what ``put the paddle on the last beam'' scores.} That heuristic earns 451--459 points per block; participants earn 447. An ideal Bayesian observer earns about 573 and an oracle that knows the hidden mean and regime 830. Participants collect about three quarters of the ideal observer's points. (Section~\ref{sec:s04})
+
+\item \gl{Most of the shortfall is paddle location, the rest is width.} Between 60\% and 80\% of the gap to the ideal observer comes from where the paddle is, depending on how the two are separated, and the rest from which width was chosen. Tracking error is about 1.3 times the ideal observer's and has heavy tails. With participants' own paddle locations, always choosing the large paddle would have scored as well as the widths they actually chose. (Sections~\ref{sec:s04}, \ref{sec:s05})
+
+\item \gl{The location update is a plain delta rule with a learning rate near 0.55 that barely registers the variance regime.} The learning rate is 0.54 in low and 0.56 in high variance. A Kalman filter told the regime would use 0.75 and 0.39; the ideal observer, measured the same way, shows 0.60 and 0.44. At matched error size participants do update a little less in high variance (by about 0.05), a third of the ideal observer's difference. Weights on past beams decay exponentially and there is no momentum. (Sections~\ref{sec:s06}, \ref{sec:syn})
+
+\item \gl{About a third of updates are exactly zero, and a skipped update is lost.} The share of no-move trials ranges from 0.3\% to 70\% across participants. The probability of moving rises smoothly with the size of the prediction error (50\% at about $10\deg$). When participants do move, they take a partial step, not a jump onto the beam. After a no-move trial the skipped beam has no influence on later moves, which argues against a hidden belief that keeps updating while the paddle rests (at most about a fifth of no-move trials could hide one). (Section~\ref{sec:s06})
+
+\item \gl{For width, there are two kinds of participant.} Twelve ``rare switchers'' change width at most 2.3 times per block and their width carries no information about the regime; five of them essentially always use the small paddle and two the large. Eighteen ``regular switchers'' change it 6--29 times per block and do track the regime, loosely: P(large) rises from 0.39 to 0.54 between regimes overall, and width matches the normative choice on only 58\% of trials. (Section~\ref{sec:s07})
+
+\item \gl{Width reacts to the last one or two errors, on top of strong stickiness.} Increases in variance are picked up faster (about 2.7 beams) than decreases (3.8). Participants treat their own tracking error as evidence of variance: width follows the prediction error they see, not the hidden noise. (Section~\ref{sec:s07})
+
+\item \gl{Location and width are coupled, and the coupling matches the ideal observer's.} With the large paddle chosen, the next location update is 0.13 smaller as a fraction of the error, in 27 of 30 participants. The chosen width predicts the learning rate better than the true regime does. The ideal observer shows the same coupling with the same size ($-0.13$), as expected if both responses read out one believed-variance state. (Sections~\ref{sec:s06}, \ref{sec:s08}, \ref{sec:syn})
+
+\item \gl{Behaviour is driven by error size, not by reward.} At the paddle's edge there is no jump: a miss instead of a hit at the same error size changes neither the next update nor the next width detectably. There is no momentum. Prediction errors are positively autocorrelated in low variance ($+0.30$) and negatively in high ($-0.07$ to $-0.08$ depending on the trials used), which is what one regime-blind learning rate produces. (Section~\ref{sec:s08})
+
+\item \gl{Individual differences are large, stable, and mostly continuous.} Nearly every per-participant metric has split-half reliability above 0.86. Score follows tracking precision ($\rho = -0.81$), which follows the scatter of a participant's updates around their own rule; it does not follow the learning rate. Only width policy comes in discrete types. Fit per participant. (Section~\ref{sec:s09})
+
+\item \gl{The response channel leaves marks.} Half the participants used the keyboard (paddle on a $1.5\deg$ grid) and half a mouse or touchpad. Keyboard users almost never make small corrections; mouse users produce most of the wild one-trial excursions. The stored paddle angle lies in $(-360\deg, 360\deg)$ and must be wrapped; raw differences are wrong by $360\deg$ on 0.5\% of steps. (Section~\ref{sec:s10})
+
+\item \gl{Block starts are special.} The paddle begins every block at $0\deg$ and in 29\% of blocks is confirmed there untouched, so trial 0 is not a prediction. The mean is found within about two trials. Block 0 is a warm-up: slower (2.2 vs 1.5 s per trial) and about 55 points worse. Learning after that is slight. (Sections~\ref{sec:s01}, \ref{sec:s05}, \ref{sec:s10}, \ref{sec:s02})
+
+\item \gl{Gross errors are rare but heavy, and nobody needs excluding.} The paddle is more than $90\deg$ from the mean on 0.55\% of mid-block trials, which an optimal tracker never is; six participants account for 61\% of the trials in such episodes. No participant is near chance. A uniform lapse component and a likelihood that starts at trial 1 handle them. (Section~\ref{sec:s12})
+\end{enumerate}
+
+\subsection*{How to read the rest}
+
+Section~\ref{sec:s01} documents the files and Section~\ref{sec:s13} shows about forty raw blocks; together they are the ground footing, and the annotated trace in Figure~\ref{fig:s13-anatomy_block} is the single most useful picture. Sections~\ref{sec:s03}--\ref{sec:s04} cover the stimulus, the scoreboard and what is achievable. Sections~\ref{sec:s06}--\ref{sec:s08} are the behavioural core: location, width, and how they interact. Sections~\ref{sec:s09}--\ref{sec:s11} cover differences between people, the input device, and what the shared sequences reveal. Sections~\ref{sec:s02} and \ref{sec:s12} cover session timing and anomalies. Section~\ref{sec:syn} puts participants next to the ideal observer on identical statistics and collects the modelling advice into one checklist. Each section opens with a blue box of key findings, so the document can be skimmed box by box.

@@ -1,0 +1,5 @@
+48 s
+exact: noise SD only (same grid)                 5  3.4295 ± 0.1081 | vs paper: -0.0559 ± 0.0074 (29/1, p=0.000) | vs position: +0.0000 ± 0.0000 (15/15, p=0.543)
+exact: + slope (level fixed at 0)        3.4279  vs noise SD only: -0.0016 ± 0.0008 (17/10, p=0.170); chosen slope below/zero/above 0 in 39/34/77 folds; participants' median slope below/zero/above 0: 8/7/15
+exact: + level and slope                 3.4284  vs noise SD only: -0.0011 ± 0.0010 (18/10, p=0.264); chosen slope below/zero/above 0 in 40/33/77 folds; participants' median slope below/zero/above 0: 9/6/15
+python3 -m lab.ideas.confidence_exact  94.82s user 0.36s system 194% cpu 49.035 total

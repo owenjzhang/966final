@@ -1,0 +1,112 @@
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:3383: RuntimeWarning: divide by zero encountered in matmul
+  return _core_matmul(x1, x2)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:3383: RuntimeWarning: overflow encountered in matmul
+  return _core_matmul(x1, x2)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/linalg/_linalg.py:3383: RuntimeWarning: invalid value encountered in matmul
+  return _core_matmul(x1, x2)
+                  count     mean     std  ...      50%      75%      max
+score              30.0  446.767  61.412  ...  450.833  482.417  541.000
+hit                30.0    0.771   0.078  ...    0.793    0.820    0.889
+large              30.0    0.465   0.261  ...    0.476    0.619    0.966
+err_rms            30.0   27.310   3.218  ...   26.503   29.086   35.078
+approp             30.0    0.149   0.116  ...    0.178    0.249    0.316
+large_share_hits   30.0    0.507   0.268  ...    0.540    0.673    0.978
+
+[6 rows x 8 columns]
+best participant 11 {'score': 541.0, 'hit': 0.7933333333333333, 'large': 0.3586666666666667, 'err_rms': 23.462953462537197, 'approp': 0.2803517659818323, 'large_share_hits': 0.39243697478991596, 'kbd': True}
+worst participant 21 {'score': 282.33333333333337, 'hit': 0.596, 'large': 0.04733333333333333, 'err_rms': 35.07818779896215, 'approp': 0.024872080088987766, 'large_share_hits': 0.06599552572706935, 'kbd': True}
+n keyboard 15
+correlations across participants (spearman):
+         score   hit  large  err_rms  approp
+score     1.00  0.60   0.34    -0.82    0.53
+hit       0.60  1.00   0.91    -0.38    0.03
+large     0.34  0.91   1.00    -0.10   -0.03
+err_rms  -0.82 -0.38  -0.10     1.00   -0.40
+approp    0.53  0.03  -0.03    -0.40    1.00
+identity check max err 2.220446049250313e-15
+score ~ hit                         R2=0.586  betas {'hit': 0.766} p {'hit': 0.0}
+score ~ large                       R2=0.243  betas {'large': 0.493} p {'large': 0.0056}
+score ~ hit + large                 R2=0.991  betas {'hit': 2.462, 'large': -1.812} p {'hit': 0.0, 'large': 0.0}
+score ~ err_rms                     R2=0.765  betas {'err_rms': -0.875} p {'err_rms': 0.0}
+score ~ err_rms + large             R2=0.847  betas {'err_rms': -0.802, 'large': 0.294} p {'err_rms': 0.0, 'large': 0.0008}
+score ~ err_rms + large + approp    R2=0.910  betas {'err_rms': -0.681, 'large': 0.288, 'approp': 0.28} p {'err_rms': 0.0, 'large': 0.0001, 'approp': 0.0002}
+hit ~ err_rms + large               R2=0.980  betas {'err_rms': -0.331, 'large': 0.854} p {'err_rms': 0.0, 'large': 0.0}
+block-level score~hit+large R2 0.988 {'Intercept': -817.47, 'hit': 1893.49, 'large': -420.23}
+
+=== variance decomposition (crossed random effects: participant, sequence) ===
+    metric   var_sub   var_seq  var_resid  frac_sub  frac_seq  frac_resid  sd_sub  sd_seq  sd_resid
+0    score  3304.775  4454.621   4825.864     0.263     0.354       0.383  57.487  66.743    69.468
+1      hit     0.006     0.001      0.004     0.593     0.054       0.353   0.077   0.023     0.059
+2    large     0.065     0.000      0.040     0.616     0.003       0.381   0.255   0.018     0.201
+3  err_rms     9.045     5.124     10.245     0.370     0.210       0.420   3.008   2.264     3.201
+4   approp     0.011     0.003      0.025     0.290     0.069       0.641   0.106   0.052     0.158
+             sum_sq     df     F  PR(>F)
+subf      1353962.3   29.0   9.7     0.0
+seqf      2299995.9   99.0   4.8     0.0
+block       50376.8    1.0  10.5     0.0
+Residual  1536671.9  320.0   NaN     NaN
+raw block-score SD 111.12925618977101  between-sub SD of means 61.41156617258768  mean within-sub SD 92.42704066499321
+sequence-level (n=100) Spearman with participant-residualised score:
+  frac_hi: rho=-0.549 p=0.0000
+  step_sd: rho=-0.198 p=0.0481
+  n_switch: rho=0.012 p=0.9095
+  noise_abs: rho=-0.703 p=0.0000
+block-level OLS: score ~ subf + frac_hi + step_sd
+{'frac_hi': -336.4, 'step_sd': -14.8, 'n_switch': -4.09, 'block': 2.22} {'frac_hi': 0.0, 'step_sd': 0.0, 'n_switch': 0.1364, 'block': 0.0162}
+frac_hi range over seq 0.17 0.74 sd 0.1305068209061515
+
+=== split-half reliability (odd vs even blocks) ===
+    metric  r_odd_even  spearman  spearman_brown
+0    score       0.760     0.688           0.863
+1      hit       0.965     0.935           0.982
+2    large       0.970     0.950           0.985
+3  err_rms       0.860     0.884           0.925
+4   approp       0.701     0.664           0.825
+
+=== streaks ===
+hit runs: mean length emp 4.985 shuffle 4.413 regime-width null 4.718; max emp 62 ; P(len>=3) emp 0.574 shuf 0.559 null2 0.545; P(len>=5) emp 0.3625 shuf 0.3291 null2 0.3355
+miss runs: mean length emp 1.490 shuffle 1.354 regime-width null 1.454; max emp 13 ; P(len>=3) emp 0.105 shuf 0.070 null2 0.099; P(len>=5) emp 0.0181 shuf 0.0077 null2 0.0157
+P(hit | prev miss) 0.696 ± 0.019  P(hit | prev hit) 0.802 ± 0.012 WilcoxonResult(statistic=np.float64(1.0), pvalue=np.float64(3.725290298461914e-09))
+ regime 0: P(hit|prev miss) 0.786 ± 0.018  P(hit|prev hit) 0.874 ± 0.009  p=2.552e-07
+ regime 1: P(hit|prev miss) 0.650 ± 0.021  P(hit|prev hit) 0.708 ± 0.017  p=0.001038
+ regime 0 large 0: P(hit|prev miss) 0.732 ± 0.016  P(hit|prev hit) 0.808 ± 0.007  p=1.824e-05 n=30
+ regime 0 large 1: P(hit|prev miss) 0.885 ± 0.023  P(hit|prev hit) 0.952 ± 0.017  p=0.001324 n=30
+ regime 1 large 0: P(hit|prev miss) 0.493 ± 0.013  P(hit|prev hit) 0.544 ± 0.008  p=0.005107 n=30
+ regime 1 large 1: P(hit|prev miss) 0.786 ± 0.019  P(hit|prev hit) 0.847 ± 0.006  p=0.006452 n=29
+lag-1 autocorr of |err_mean| per sub 0.279 ± 0.016

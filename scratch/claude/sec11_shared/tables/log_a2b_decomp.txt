@@ -1,0 +1,16 @@
+                              0        1         2           3
+var                       large    upd_c  err_mean  |err_mean|
+total                     0.249  681.245   790.136     333.069
+participant               0.264      0.0     0.002       0.014
+block_within_participant  0.159    0.004     0.025       0.028
+block_mean_shared_by_seq   -0.0    0.003     0.011        0.01
+within_block              0.577    0.995     0.972       0.958
+within_stim_locked        0.087    0.416      0.58       0.379
+within_idiosyncratic       0.49    0.579     0.392       0.579
+icc_within                0.151    0.418     0.597       0.395
+icc_within_geometric      0.239    0.476     0.617       0.418
+icc_blockmean            -0.003    0.635     0.446       0.361
+within-block AUC consensus vs regime (per-sub mean ± sem, n=30): 0.6405539646519632 0.02099915758765349 0.588794556076061 0.017516576130869065
+TtestResult(statistic=np.float64(2.631593679319613), pvalue=np.float64(0.013472409801365432), df=np.int64(29))
+fraction of blocks with a single width throughout: 0.29777777777777775
+regime-discrimination AUC: crowd fraction large vs individual (seqs n>=4): 0.6793233491030508 0.6015149173488359 66

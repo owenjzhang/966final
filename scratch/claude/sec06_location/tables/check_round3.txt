@@ -1,0 +1,20 @@
+|pe| (0,15] large=0: LR lo-hi 0.031+-0.026 n=29 p_w=0.198
+|pe| (0,15] large=1: LR lo-hi 0.089+-0.026 n=26 p_w=0.00871
+|pe| (15,30] large=0: LR lo-hi 0.018+-0.012 n=29 p_w=0.156
+|pe| (15,30] large=1: LR lo-hi 0.055+-0.020 n=25 p_w=0.00613
+|pe| (30,60] large=0: LR lo-hi 0.011+-0.019 n=28 p_w=0.831
+|pe| (30,60] large=1: LR lo-hi 0.047+-0.015 n=25 p_w=0.00378
+['pe', 'pe_hi']: pe x hi 0.021+-0.016
+['pe', 'pe_hi', 'pe_apos']: pe x hi -0.008+-0.014
+['pe', 'pe_hi', 'pe_large']: pe x hi 0.028+-0.017
+['pe', 'pe_hi', 'pe_apos', 'pe_large']: pe x hi -0.002+-0.015
+>60 width effect, cells >= 5 trials: 0.104+-0.027 n=28
+>60 width effect, cells >= 10 trials: 0.083+-0.027 n=25
+spearman(ols0, P(move)) = 0.228
+spearman(ratio_sums, P(move)) = 0.510
+spearman(med_ratio10, P(move)) = 0.684
+spearman(huber, P(move)) = 0.348
+device t-test p 0.05512287217358998
+width effect band (0,30], cells>=10: 0.156+-0.029 n=29 n>0 24
+width effect band (30,60], cells>=10: 0.197+-0.027 n=28 n>0 25
+width effect band (60,180], cells>=10: 0.083+-0.027 n=25 n>0 18

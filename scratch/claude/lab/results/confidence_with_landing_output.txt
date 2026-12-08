@@ -1,0 +1,6 @@
+A_L6_noise_refit                                10  3.3577 ± 0.1074 | vs paper: -0.1277 ± 0.0125 (30/0, p=0.000) | vs position_refit: -0.0718 ± 0.0098 (29/1, p=0.000)
+    moved responses 4.1825, stays 1.4550; 17 s
+B_L6_evidence_by_z                              11  3.3556 ± 0.1075 | vs paper: -0.1298 ± 0.0127 (30/0, p=0.000) | vs position_refit: -0.0739 ± 0.0100 (29/1, p=0.000)
+    moved responses 4.1794, stays 1.4549; 51 s
+evidence rule on top of the L6 landing rule: -0.0021 ± 0.0018 (16/14, p=0.465); slope median +0.098, participants below/above 0: 10/20
+python3 -m lab.ideas.confidence_with_landing  135.02s user 0.41s system 196% cpu 1:09.03 total

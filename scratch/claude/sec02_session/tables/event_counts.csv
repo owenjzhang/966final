@@ -1,0 +1,8 @@
+event,min,median,max,sum
+didAcceptConsent,1.0,1.0,1.0,30.0
+finishBlock,15.0,15.0,15.0,450.0
+startBlock,15.0,15.0,15.0,450.0
+startConsent,1.0,1.0,1.0,30.0
+startInstructions,1.0,1.0,1.0,30.0
+submitQuizAnswers,1.0,2.0,13.0,64.0
+viewInstruction,16.0,38.0,256.0,1320.0

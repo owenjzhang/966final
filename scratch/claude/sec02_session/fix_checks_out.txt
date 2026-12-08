@@ -1,0 +1,5 @@
+blocks1-14 slope -0.86%/block CI -1.24..-0.52 n neg 26
+in-block share median 0.718; span share median 0.778
+P2 block0 min 6.79
+Q1 first-attempt wrong answers {'C': 9, 'B': 4, 'A': 1}
+median-block s/trial kbd/mouse {0: 1.57, 1: 1.35}

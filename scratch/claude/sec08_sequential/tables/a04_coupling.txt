@@ -1,0 +1,17 @@
+P(move | width changed on this trial) vs P(move | width kept): 0.723±0.043 vs 0.694±0.038
+d_move_wch: -0.020 ± 0.039 (CI [-0.097, 0.051]; median -0.000 [IQR -0.123, 0.062]; range -0.522..0.341; t=-0.51, p=0.62; Wilcoxon p=0.68; 10/21 > 0)
+d_gain_wch: 0.070 ± 0.026 (CI [0.018, 0.119]; median 0.107 [IQR -0.000, 0.151]; range -0.184..0.223; t=2.70, p=0.014; Wilcoxon p=0.019; 15/21 > 0)
+d_absupd_wch: 3.003 ± 0.996 (CI [1.077, 4.829]; median 3.712 [IQR 0.836, 5.827]; range -6.384..11.615; t=3.01, p=0.0069; Wilcoxon p=0.008; 17/21 > 0)
+b_pe_x_large: -0.122 ± 0.048 (CI [-0.197, -0.014]; median -0.148 [IQR -0.243, -0.063]; range -0.377..1.135; t=-2.53, p=0.017; Wilcoxon p=1.4e-05; 2/30 > 0)
+b_pe_x_nextlarge: -0.190 ± 0.026 (CI [-0.242, -0.145]; median -0.165 [IQR -0.274, -0.095]; range -0.640..0.027; t=-7.46, p=3.2e-08; Wilcoxon p=9.3e-09; 1/30 > 0)
+d_err_large_matched: 2.641 ± 1.127 (CI [0.870, 5.201]; median 1.689 [IQR 0.722, 2.701]; range -5.679..31.867; t=2.34, p=0.026; Wilcoxon p=0.00067; 25/30 > 0)
+frac_wch: 0.091 ± 0.017 (CI [0.060, 0.125]; median 0.076 [IQR 0.008, 0.136]; range 0.001..0.293; t=5.45, p=7.3e-06; Wilcoxon p=1.7e-06; 30/30 > 0)
+regime hi=0: gain small 0.594±0.028, large 0.465±0.033; large-small gain: -0.129 ± 0.024 (CI [-0.177, -0.085]; median -0.112 [IQR -0.236, -0.031]; range -0.404..0.018; t=-5.44, p=1.4e-05; Wilcoxon p=6e-07; 2/25 > 0)
+regime hi=0: |err_mean| small 17.30±0.49, large 21.66±0.45; large-small |err|: 4.362 ± 0.527 (CI [3.367, 5.361]; median 4.869 [IQR 2.448, 6.281]; range -1.241..8.808; t=8.28, p=1.7e-08; Wilcoxon p=3e-07; 24/25 > 0)
+regime hi=1: gain small 0.639±0.027, large 0.454±0.027; large-small gain: -0.185 ± 0.024 (CI [-0.232, -0.139]; median -0.194 [IQR -0.264, -0.094]; range -0.411..0.124; t=-7.73, p=2e-08; Wilcoxon p=2e-07; 1/29 > 0)
+regime hi=1: |err_mean| small 24.01±0.68, large 26.15±0.85; large-small |err|: 2.149 ± 0.930 (CI [0.349, 3.919]; median 2.471 [IQR -1.375, 5.537]; range -7.992..13.940; t=2.31, p=0.028; Wilcoxon p=0.031; 18/29 > 0)
+d_move_wch kbd -0.028±0.058, mouse -0.007±0.043
+regime hi=0 mad of update by next width: small 4.933, large 7.286; mad large-small: 2.354 ± 0.459 (CI [1.353, 3.087]; median 2.444 [IQR 1.758, 3.269]; range -7.420..6.134; t=5.13, p=2.7e-05; Wilcoxon p=3.2e-05; 25/26 > 0)
+regime hi=0 nomove of update by next width: small 0.312, large 0.388; nomove large-small: 0.077 ± 0.027 (CI [0.026, 0.130]; median 0.071 [IQR 0.007, 0.142]; range -0.196..0.368; t=2.84, p=0.0088; Wilcoxon p=0.0043; 22/26 > 0)
+regime hi=1 mad of update by next width: small 6.016, large 9.371; mad large-small: 3.355 ± 0.512 (CI [2.385, 4.381]; median 3.188 [IQR 1.650, 5.040]; range -1.817..9.116; t=6.55, p=4.2e-07; Wilcoxon p=6.3e-07; 26/29 > 0)
+regime hi=1 nomove of update by next width: small 0.244, large 0.316; nomove large-small: 0.072 ± 0.022 (CI [0.030, 0.117]; median 0.080 [IQR -0.009, 0.121]; range -0.170..0.457; t=3.20, p=0.0034; Wilcoxon p=0.0022; 20/29 > 0)

@@ -1,0 +1,79 @@
+normative steady-state gains: low 0.750, high 0.390
+per-participant learning-rate estimators (mean, sem, median, min, max):
+  ols0         0.554 +- 0.022  median 0.517  range [0.382, 0.808]
+  ols_slope    0.554 +- 0.022  median 0.517  range [0.382, 0.808]
+  ols_int      0.128 +- 0.107  median 0.176  range [-1.108, 1.073]
+  huber        0.537 +- 0.026  median 0.549  range [0.299, 0.857]
+  ols0_pe90    0.538 +- 0.024  median 0.523  range [0.300, 0.840]
+  ratio_sums   0.512 +- 0.024  median 0.486  range [0.286, 0.789]
+  med_ratio10  0.426 +- 0.040  median 0.465  range [0.000, 0.770]
+  ols0_moves   0.616 +- 0.022  median 0.588  range [0.405, 0.849]
+spearman between estimators:
+              ols0  ols_slope  huber  ...  ratio_sums  med_ratio10  ols0_moves
+ols0         1.00       1.00   0.88  ...        0.88         0.65        0.90
+ols_slope    1.00       1.00   0.88  ...        0.88         0.65        0.90
+huber        0.88       0.88   1.00  ...        0.94         0.73        0.74
+ols0_pe90    0.90       0.90   0.98  ...        0.94         0.68        0.76
+ratio_sums   0.88       0.88   0.94  ...        1.00         0.85        0.69
+med_ratio10  0.65       0.65   0.73  ...        0.85         1.00        0.43
+ols0_moves   0.90       0.90   0.74  ...        0.69         0.43        1.00
+
+[7 rows x 7 columns]
+|intercept| median 0.4 deg; max 1.11
+kbd vs mouse ols0: 0.512 0.596 MWU p 0.135
+LR (ols0) low vs high regime: n=30, mean_a=0.5398, sem_a=0.0257, mean_b=0.5607, sem_b=0.02201, mean_diff=-0.02093, sem_diff=0.01613, ci=[-0.0509435  0.010101 ], t=-1.298, p_t=0.2046, p_w=0.271, n_a_gt_b=15
+   ratio hi/lo: mean 1.065, median 1.009; normative ratio 0.521; n with hi<lo: 15/30
+   spearman(lo, hi) across participants: SignificanceResult(statistic=np.float64(0.7419354838709676), pvalue=np.float64(2.701531542492891e-06))
+LR (ratio of sums) low vs high: n=30, mean_a=0.5, sem_a=0.02876, mean_b=0.519, sem_b=0.02271, mean_diff=-0.01902, sem_diff=0.01666, ci=[-0.05015651  0.01260808], t=-1.142, p_t=0.2629, p_w=0.2894, n_a_gt_b=12
+LR (ols0, moves only) low vs high: n=30, mean_a=0.6264, sem_a=0.02471, mean_b=0.6133, sem_b=0.02241, mean_diff=0.01316, sem_diff=0.01411, ci=[-0.01286144  0.03931383], t=0.9328, p_t=0.3586, p_w=0.3707, n_a_gt_b=18
+LR (ols0, |pe|<=90) low vs high: n=30, mean_a=0.5285, sem_a=0.02533, mean_b=0.542, sem_b=0.0244, mean_diff=-0.01347, sem_diff=0.01325, ci=[-0.03933708  0.01178835], t=-1.017, p_t=0.3177, p_w=0.4645, n_a_gt_b=13
+  |pe| in (0,15]: LR low 0.419 vs high 0.341; diff 0.079 +- 0.021, n hi<lo 22/30, p_w=0.00046
+  |pe| in (15,30]: LR low 0.461 vs high 0.408; diff 0.053 +- 0.014, n hi<lo 23/30, p_w=0.000608
+  |pe| in (30,60]: LR low 0.539 vs high 0.504; diff 0.035 +- 0.012, n hi<lo 23/30, p_w=0.00814
+  |pe| in (60,180]: LR low 0.628 vs high 0.609; diff 0.019 +- 0.022, n hi<lo 17/30, p_w=0.36
+mean |pe| low/high (per-subj mean): 20.98 35.24
+
+width / outcome:
+LR small vs large paddle (all trials): n=30, mean_a=0.6191, sem_a=0.02144, mean_b=0.4913, sem_b=0.0259, mean_diff=0.1278, sem_diff=0.02002, ci=[0.08818272 0.16627176], t=6.383, p_t=5.607e-07, p_w=1.419e-06, n_a_gt_b=27
+LR hit vs miss (all trials): n=30, mean_a=0.4237, sem_a=0.03319, mean_b=0.6036, sem_b=0.02349, mean_diff=-0.1799, sem_diff=0.03148, ci=[-0.23974056 -0.12270273], t=-5.716, p_t=3.485e-06, p_w=1.419e-06, n_a_gt_b=3
+  |pe| in (0,30] [both hit]: LR small 0.508 vs large 0.361: n=29, mean_a=0.5175, sem_a=0.04173, mean_b=0.3614, sem_b=0.03547, mean_diff=0.1561, sem_diff=0.02872, ci=[0.10338555 0.21604127], t=5.435, p_t=8.456e-06, p_w=1.997e-06, n_a_gt_b=24
+      regime hi=0: small 0.518 large 0.390 diff 0.139+-0.032 n=29
+      regime hi=1: small 0.494 large 0.340 diff 0.161+-0.028 n=29
+  |pe| in (30,60] [small=miss, large=hit]: LR small 0.606 vs large 0.422: n=29, mean_a=0.6091, sem_a=0.02388, mean_b=0.4217, sem_b=0.03575, mean_diff=0.1875, sem_diff=0.02811, ci=[0.13285061 0.24136598], t=6.669, p_t=3.088e-07, p_w=7.711e-07, n_a_gt_b=25
+      regime hi=0: small 0.608 large 0.451 diff 0.166+-0.035 n=27
+      regime hi=1: small 0.610 large 0.394 diff 0.211+-0.028 n=28
+  |pe| in (60,180] [both miss]: LR small 0.658 vs large 0.565: n=28, mean_a=0.6686, sem_a=0.02931, mean_b=0.565, sem_b=0.02916, mean_diff=0.1036, sem_diff=0.02711, ci=[0.05194864 0.15594804], t=3.822, p_t=0.0007072, p_w=0.001417, n_a_gt_b=21
+      regime hi=0: small 0.616 large 0.614 diff -0.006+-0.087 n=13
+      regime hi=1: small 0.662 large 0.559 diff 0.113+-0.029 n=28
+fine-bin width effect (small - large LR), mean over subj of per-bin diffs:
+       mean    sem  count
+bin                     
+0    0.127  0.042     28
+10   0.119  0.033     28
+20   0.168  0.030     29
+30   0.187  0.030     26
+40   0.207  0.036     25
+50   0.225  0.035     24
+60   0.178  0.028     23
+70   0.172  0.049     18
+80  -0.022  0.079      8
+  |pe| in (30,45]: LR small(miss) 0.561 vs large(hit) 0.397; diff 0.167+-0.030
+  |pe| in (45,60]: LR small(miss) 0.651 vs large(hit) 0.423; diff 0.232+-0.029
+  30-60, moves only: small(miss) 0.642 large(hit) 0.53 p_w 4.830211400985718e-05
+LR (ratio of folded sums) vs |pe| bin, mean over participants:
+ which      all  moves    all  moves
+hi           0      0      1      1
+bin                                
+0-5      0.314  1.020  0.266  0.852
+5-10     0.407  0.780  0.291  0.665
+10-15    0.428  0.723  0.369  0.631
+15-20    0.437  0.665  0.373  0.601
+20-30    0.464  0.619  0.414  0.589
+30-40    0.503  0.577  0.455  0.554
+40-50    0.549  0.619  0.507  0.583
+50-60    0.581  0.628  0.530  0.572
+60-80    0.584  0.619  0.587  0.609
+80-100   0.611  0.649  0.643  0.670
+100-180  0.586  0.626  0.637  0.663
+hi=0: ols0 |pe|<=30 0.454+-0.038; 30-90 0.556+-0.024; >90 0.476+-0.095 (n=8)
+hi=1: ols0 |pe|<=30 0.399+-0.035; 30-90 0.558+-0.025; >90 0.629+-0.031 (n=30)

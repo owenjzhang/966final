@@ -1,0 +1,4 @@
+P(high) by trial: min 0.35 (trial 36) max 0.62 (trial 96), SD 0.062
+sim range median 0.21 95% [0.14, 0.30]; SD median 0.047
+p(sim SD >= obs) 0.078
+450-block P(high) by trial: min 0.34 max 0.64

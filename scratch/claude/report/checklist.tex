@@ -1,0 +1,83 @@
+\section{Putting it together}\label{sec:syn}
+
+This closing section does two things. It places participants next to the ideal observer on identical statistics, which shows at a glance which features of behaviour a normative model already produces and which it does not. Then it gathers the modelling advice scattered through the orange boxes into one checklist.
+
+\subsection{Participants and the ideal observer on the same statistics}
+
+The ideal observer of Section~\ref{sec:s04} was run on the 100 sequences. Here its paddle is treated exactly like a participant's: for each participant, the ideal observer's responses on that participant's own 15 sequences are passed through the same code that computes the human statistic. Table~\ref{tab:syn-io} gives the result, and Figure~\ref{fig:syn-lr} shows the learning rate in more detail. Learning rates are through-origin slopes of update on $\pe$ and, like the tracking errors and autocorrelations, use trials 3--99 of each block.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Participants vs the ideal observer, same statistics, same sequences.} Mean $\pm$ s.e.m.\ over the 30 participants; for the ideal observer the spread is across the 30 sequence sets only, hence small. The right column says whether a normative observer already produces the human pattern.}\label{tab:syn-io}
+\begin{tabular}{@{}lrrl@{}}\toprule
+statistic & participants & ideal observer & human pattern is \\ \midrule
+score (points per block, incl.\ 110) & $447 \pm 11$ & $569 \pm 4$ & 73\% of earned points \\
+hit rate & $0.771 \pm 0.014$ & $0.835 \pm 0.002$ & lower \\
+P(large) & $0.465 \pm 0.048$ & $0.471 \pm 0.004$ & same on average \\
+P(large $|$ low) & $0.393 \pm 0.047$ & $0.251 \pm 0.004$ & too high \\
+P(large $|$ high) & $0.542 \pm 0.050$ & $0.700 \pm 0.004$ & too low \\
+width sensitivity (high $-$ low) & $0.149 \pm 0.021$ & $0.449 \pm 0.007$ & one third of ideal \\
+width switches per block & $9.0 \pm 1.7$ & $12.7 \pm 0.2$ & bimodal in humans \\
+RMS tracking error, low (deg) & $23.9 \pm 0.6$ & $18.7 \pm 0.1$ & 1.3 $\times$ ideal \\
+RMS tracking error, high (deg) & $30.9 \pm 0.8$ & $23.7 \pm 0.1$ & 1.3 $\times$ ideal \\
+learning rate, low regime & $0.527 \pm 0.027$ & $0.600 \pm 0.002$ & \\
+learning rate, high regime & $0.548 \pm 0.023$ & $0.436 \pm 0.001$ & \\
+learning rate, high $-$ low & $+0.021 \pm 0.018$ & $-0.164 \pm 0.003$ & \textbf{absent in humans} \\
+learning rate, small paddle chosen & $0.610 \pm 0.022$ & $0.551 \pm 0.002$ & \\
+learning rate, large paddle chosen & $0.478 \pm 0.026$ & $0.424 \pm 0.001$ & \\
+learning rate, large $-$ small & $-0.133 \pm 0.018$ & $-0.127 \pm 0.002$ & \textbf{same as ideal} \\
+lag-1 PE autocorrelation, low & $+0.301 \pm 0.027$ & $+0.176 \pm 0.008$ & same sign, larger \\
+lag-1 PE autocorrelation, high & $-0.083 \pm 0.021$ & $-0.065 \pm 0.006$ & same as ideal \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\fig{report/synth/io_vs_human_lr.pdf}{fig:syn-lr}{\textbf{Learning rate of participants and of the ideal observer, measured the same way.} (a, b) Through-origin slope of update on PE within bins of $|\pe|$, by true regime, for participants (a) and for the ideal observer on the same sequences (b). Mean $\pm$ s.e.m.\ over 30 participants (bins with $\ge 15$ trials per participant; shown when $\ge 10$ participants contribute). Dotted lines: half-widths of the small and large paddle. (c) The same slope split by true regime and by the paddle chosen on that trial.}
+
+Four things stand out.
+
+\textbf{The ideal observer's learning rates are 0.60 and 0.44, not 0.75 and 0.39.} The textbook Kalman gains assume the regime is known. The ideal observer has to infer it, hedges between the two, and ends up with a smaller regime difference. This is the fair normative reference for human learning rates, and it makes the human result (no difference at all, $+0.02 \pm 0.02$) a smaller departure than the Kalman gains suggest. It is still a clear departure.
+
+\textbf{The dependence on error size has the opposite sign.} The ideal observer's learning rate falls with $|\pe|$: a large error is evidence for the high-variance regime, so it is discounted. Participants' learning rate rises with $|\pe|$, from about 0.25--0.3 for errors under $5\deg$ to 0.6 for errors above $60\deg$ (Figure~\ref{fig:syn-lr}a,b). Most of the human rise at small errors is the no-move behaviour of Section~\ref{sec:s06}: small errors often produce no update at all. At matched $|\pe|$ participants do update slightly less in the high-variance regime, as the source paper reports (Sections~\ref{sec:s06}, \ref{sec:s08}), but the gap is small (about 0.05) next to the ideal observer's (0.13). In the average over all trials it is cancelled, because errors are larger in high variance and the human learning rate rises with error size.
+
+\textbf{The coupling between width and learning rate matches the ideal observer's.} With the large paddle chosen, both participants and the ideal observer update 0.13 less per unit error (Figure~\ref{fig:syn-lr}c). For the ideal observer this happens because a large paddle signals a belief in high variance, and that belief lowers the gain. Participants show the same relation between their two responses even though neither response follows the true regime well. The natural reading is that their location update does depend on believed variance; what is weak is the link between believed variance and the true regime. Seen this way, the missing regime effect in the learning rate and the weak regime effect in the width (sensitivity one third of ideal) are the same deficit. The evidence is a correlation between two responses, so other readings, such as less careful placement while the forgiving large paddle is up, are not excluded. With regime and error size matched as in Section~\ref{sec:s08}, the coupling is $-0.16$ for participants and for the ideal observer alike.
+
+\textbf{Part of the error autocorrelation is normative too.} Section~\ref{sec:s08} compares the human values ($+0.30$ and $-0.07$ on its trial set; $+0.30$ and $-0.08$ on trials 3--99 here) with a Kalman filter that knows the regime, for which they are zero. The ideal observer, which does not know the regime, shows $+0.18$ and $-0.07$: it under-updates in low variance and over-updates in high variance for the same reason participants do, just less.
+
+\subsection{A checklist for modelling this data}
+
+\subsubsection{Handling the data}
+\begin{itemize}
+\item Wrap the stored paddle angle (\code{betloc} modulo 360) and take all differences circularly. Never difference the raw values. (Sections~\ref{sec:s01}, \ref{sec:s10})
+\item Round \code{betwid} (stored as 59.999\ldots and 119.999\ldots). The hit rule $|\pe| \le$ width/2 is exact.
+\item Remember that \code{score} includes the 110-point bank; 337 points per block are earned.
+\item Treat the paddle on trial $t$ as the prediction of beam $t$. Trial 0 is made before any beam and from a default position of $0\deg$: start the likelihood at trial 1. (Sections~\ref{sec:s01}, \ref{sec:s12})
+\item Carry a device label per participant (Table in Section~\ref{sec:s10}). ``No move'' means an exactly zero update in most of this document (30.2\% of updates; 30.3\% below $0.01\deg$); use $|$update$| < 1.5\deg$ (32.6\%) when the definition has to be comparable across devices.
+\item Flag \sub{21}'s blocks 0--2 (wrong-direction moves), \sub{14} (frequent slips, and three blocks with long pauses), \sub{8} (mixed device), and the three participants who change width policy between blocks (\sub{10}, \sub{13}, \sub{15}). None needs excluding. (Sections~\ref{sec:s12}, \ref{sec:s07}, \ref{sec:s09})
+\end{itemize}
+
+\subsubsection{Building the model}
+\begin{itemize}
+\item \textbf{Location.} A delta rule with one learning rate per participant (about 0.4--0.8) captures the mean update and the weights on past beams. Add a separate ``move or not'' stage whose probability rises with $|\pe|$, and noise around the step when a move is made. A model in which the hidden belief keeps updating during no-move trials predicts catch-up moves that the data do not show. (Section~\ref{sec:s06})
+\item \textbf{Width.} Per-participant bias first (the largest systematic share of the variance), then strong persistence of the previous width, then a short-memory response to recent $|\pe|$. The ideal observer switches width about as often as the regular switchers do; what a pure posterior readout gets wrong is the stickiness and the weak regime sensitivity, and it does not fit the twelve rare switchers at all. The ideal observer's inferred probability of high variance predicts participants' width better than the true regime does (AUC 0.73 vs 0.59, Section~\ref{sec:s11}), so it is a natural regressor. (Sections~\ref{sec:s07}, \ref{sec:s11})
+\item \textbf{Coupling.} Let one believed-variance state drive both width and learning rate. This is what the ideal observer does and what the data show. Feed the model the participant's own prediction errors, because their own tracking error counts as variance evidence. (Sections~\ref{sec:s07}, \ref{sec:s08}, Table~\ref{tab:syn-io})
+\item \textbf{What to leave out.} Reward or outcome terms (no jump at the paddle edge; any pure outcome effect on the learning rate is below about 0.05), momentum, and a non-flat hazard for the variance switches add little or nothing. (Sections~\ref{sec:s08}, \ref{sec:s03}, \ref{sec:s04})
+\item \textbf{Noise and lapses.} Response noise is not Gaussian around gain times error: there is a spike at zero, extra scatter at tiny errors, and occasional large excursions, mostly from mouse users. Include a uniform lapse component (0--5\% by participant). (Sections~\ref{sec:s08}, \ref{sec:s12})
+\item \textbf{Per participant.} Traits are reliable and very different between people; pooled fits average over behaviours that no individual shows. Parameters can be shared across blocks, with block 0 treated as warm-up. (Sections~\ref{sec:s09}, \ref{sec:s05})
+\end{itemize}
+
+\subsubsection{Evaluating the model}
+\begin{itemize}
+\item Simulate on the same sequences the participant saw, and compare scores as a fraction of the ideal observer's score on those sequences. (Sections~\ref{sec:s04}, \ref{sec:s11})
+\item Initialise with care: the first update of a block has a learning rate of 0.74, not the 1 that a flat prior implies, and regular switchers favour the large paddle on trials 0--2 (Sections~\ref{sec:s08}, \ref{sec:s07}).
+\item Judge fits against the noise ceilings, not against 1: a single prediction that depends only on the stimulus can explain at most about 0.4 of the variance of trial-wise updates (about 0.5 if each participant's updates may be rescaled by their own gain). A model with participant-specific parameters, run on the participant's own history, can exceed that: a per-participant delta rule on the participant's own prediction errors reaches $R^2 = 0.62$. (Section~\ref{sec:s11})
+\item Compare model and data through the same estimator. The average learning rate ranges from 0.43 to 0.62 depending on the estimator alone. (Section~\ref{sec:s06})
+\item Standard errors over participants understate uncertainty for anything driven by the stimulus, because participants share sequences. (Sections~\ref{sec:s08}, \ref{sec:s11})
+\item For model comparison, hold out whole blocks. Because sequences are shared, holding out a sequence (every participant's block on it) tests generalisation to new stimuli, and holding out participants tests generalisation to new people; the consensus of the other viewers of a sequence is the benchmark to beat for the latter (Section~\ref{sec:s11}).
+\item Use Table~\ref{tab:syn-io} as a target list: a good model of a participant should reproduce their row, not the ideal observer's.
+\end{itemize}
+
+\subsubsection{Questions the data raise}
+\begin{itemize}
+\item Why does believed variance track the true regime so weakly, at a third of the ideal observer's width sensitivity and a third of its matched-error regime effect on the learning rate (Table~\ref{tab:syn-io})? Candidates the data cannot yet separate: treating one's own tracking error as noise, strong response persistence, or a prior that variance changes rarely.
+\item Is the no-move behaviour a decision threshold on the error, a cost of moving, or an attentional state? It clusters over about five trials beyond what error size explains (Section~\ref{sec:s08}), which a pure threshold does not predict.
+\item Tracking error is 1.3 times the ideal observer's even though a single learning rate near 0.55 costs only about $1\deg$. The excess comes from scatter in the updates (Sections~\ref{sec:s06}, \ref{sec:s09}). What generates that scatter is the largest unexplained component of performance.
+\end{itemize}

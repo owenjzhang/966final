@@ -1,0 +1,133 @@
+\section{Input device and motor signatures}\label{sec:s10}
+
+Participants chose their own input device: arrow keys, or the mouse/touchpad. The public data do not record which one they used, but the paddle coordinates carry a clear fingerprint of the device. This section sets out who used which device, how the stored paddle coordinate \code{betloc\_raw} actually works, and whether the device changes behaviour. All three matter to a modeller. They decide how updates must be computed, what counts as ``no update'', and whether device belongs in the model as a nuisance covariate.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item The device can be read off the data with no ambiguity: 15 keyboard users and 15 mouse users. For keyboard users, every non-zero update is an exact multiple of $1.5\deg$; for mouse users, essentially none is. The one mixed user (\sub{8}) is a keyboard user who used the mouse briefly in 3 blocks (blocks 1, 5, 7).
+  \item \code{betloc\_raw} is a running sum of paddle rotations. It is reset to 0 at every block start and folded back by $360\deg$, keeping its sign, whenever it passes $\pm360\deg$. The raw difference \code{upd} therefore differs from the shortest-path \code{upd\_c} in 236 of 44,550 updates: 73 fold artefacts and 163 net movements the long way round.
+  \item Every block starts with the paddle at $0\deg$. In 130 of 450 blocks (29\%; keyboard 40\%, mouse 17\%), trial 0 was confirmed without moving the paddle at all.
+  \item Keyboard users rarely make small corrections: 5.8\% of their non-zero updates are below $6\deg$, against 20.0\% for mouse users (Mann--Whitney U test, MWU, $p = 3\times10^{-5}$). For mouse users, nothing separates motor jitter from intended small moves.
+  \item At matched $|\pe|$, the two devices update alike. Keyboard users nonetheless track the generative mean more closely ($21.0$ vs $23.1\deg$, $p = 0.008$), are faster, score somewhat more, and make far fewer small moves. The device was self-selected, so these differences may reflect who chose which device.
+\end{itemize}
+\end{keybox}
+
+\subsection{Classifying the device}
+
+A key press rotates the paddle by a fixed step, so every update a keyboard user makes should be an exact multiple of that step. For each participant I computed the fraction of non-zero updates \code{upd} that are multiples of $1.5\deg$ (tolerance $10^{-6}{}\deg$; a continuous value meets this by chance with probability $\approx 10^{-6}$). The result is all-or-none (Figure~\ref{fig:s10-fig1_device_classification}). The fraction is 1.000 for 14 participants, $\le 0.003$ for 15, and 0.962 for \sub{8}.
+
+\sub{8} is a keyboard user who picked up the mouse late in blocks 1, 5 and 7 (from trials 82, 46 and 80). After each episode they returned to the keys, but from an off-grid starting point. Their \emph{positions} are therefore only 94\% on-grid, while their \emph{steps} stay on the $1.5\deg$ grid. Device should therefore be classified from updates, not positions.
+
+Two further checks confirm the grid size and explain the mouse users' on-grid values:
+\begin{itemize}
+  \item The grid is exactly $1.5\deg$. Half of all keyboard updates (50.4\%) are an odd number of steps, which rules out $3\deg$. No keyboard position lies on the $0.75\deg$ grid without also lying on the $1.5\deg$ grid, which rules out $0.75\deg$.
+  \item The few on-grid positions among mouse users (0.32\% pooled, 73 of 22,500; at most 1.5\% for any participant) are not keyboard use. 70 of the 73 are exactly 0, the untouched block-start position. One is $-90.000\deg$ (\sub{17}). The other two are \sub{22}'s first two moves of the session.
+\end{itemize}
+Mouse and touchpad cannot be told apart. The obvious proxy, the rate of exactly-zero updates, ranges from 0.3\% to 69\% among mouse users, which overlaps the keyboard range (3--62\%). No exact multiples of $90$, $45$, $15$ or $1\deg$ turn up among mouse positions apart from the zeros and the three cases above, so the screen-pixel geometry cannot be recovered either.
+
+\fig{sec10_motor/figs/fig1_device_classification.pdf}{fig:s10-fig1_device_classification}{\textbf{Device classification.} (a) Per participant (sorted), the fraction of paddle positions \code{betloc\_raw} (filled) and of non-zero updates \code{upd} (open) that are multiples of $1.5\deg$ (tolerance $10^{-6}{}\deg$); colour = inferred device (violet keyboard, yellow mouse), n = 30. (b) \sub{8}, block 5: \code{betloc\_raw} per trial. Violet = on-grid position, yellow = off-grid; the shaded stretch is mouse movement, followed by key steps from an off-grid base. (c) Per participant and block, the fraction of non-zero updates on the grid. Keyboard users on top.}
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Device classes.} Rule per block: a block counts as keyboard if at least 95\% of its non-zero updates are on the $1.5\deg$ grid, and as mouse if at most 5\% are. Full per-participant table: \code{sec10\_motor/tables/participants\_device.csv}.}\label{tab:s10-device}
+\begin{tabular}{lrl}\toprule
+class & n & participants\\\midrule
+keyboard (all 15 blocks) & 14 & P0, P1, P5, P7, P9, P11, P16, P18, P19, P21, P23, P25, P28, P29\\
+mixed (mouse in 3 blocks) & 1 & P8 (counted as keyboard in comparisons)\\
+mouse (all 15 blocks) & 15 & P2, P3, P4, P6, P10, P12, P13, P14, P15, P17, P20, P22, P24, P26, P27\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Update sizes: a comb versus a continuum}
+
+The device changes what small updates look like (Figure~\ref{fig:s10-fig2_update_sizes}). Keyboard $|$updates$|$ form a comb at multiples of $1.5\deg$. Measured on the shortest path (\code{upd\_c}, as in Figure~\ref{fig:s10-fig2_update_sizes}a), the median move is 10 presses ($15\deg$), the 90th percentile 27 presses and the maximum 120 presses. On the raw net path (\code{upd}) the largest move is 271 presses ($406.5\deg$, \sub{21}). Mouse $|$updates$|$ form a continuum down to $0.003\deg$, with a mild excess below $1\deg$ (765 updates per degree, against 529 per degree in the $1$--$5\deg$ range).
+
+The real asymmetry is at the small end. Keyboard users almost never make a 1--3 press correction: only 5.8 $\pm$ 1.0\% of their non-zero updates are below $6\deg$, against 20.0 $\pm$ 2.3\% for mouse users. Single presses are 1.5\% of keyboard moves.
+
+For mouse users I looked for a threshold separating motor jitter from intended moves, and found none:
+\begin{itemize}
+  \item The histogram of log $|$update$|$ has no dip.
+  \item Even sub-$1\deg$ moves go toward the beam more often than chance (61\%; for $1$--$3\deg$ moves, 75\%).
+\end{itemize}
+In practice, P(no move) does not depend on the threshold for keyboard users (0.341 both for ``exactly 0'' and for ``$<1.5\deg$''). For mouse users it rises from 0.264 (exactly 0) to 0.298 ($<1\deg$) and 0.310 ($<1.5\deg$). A $1.5\deg$ threshold, the keyboard's minimum step, puts both devices on the same footing.
+
+\fig{sec10_motor/figs/fig2_update_sizes.pdf}{fig:s10-fig2_update_sizes}{\textbf{Update sizes by device.} (a) Keyboard users: pooled counts of non-zero $|$\code{upd\_c}$|$ at each key-step count. (b) Mouse users: pooled histogram of non-zero $|$\code{upd\_c}$|$, $0.125\deg$ bins. Exact zeros are excluded from (a) and (b); their share is printed. (c) Mouse users: histogram of $\log_{10}|$\code{upd\_c}$|$ (non-zero), with the $1.5\deg$ keyboard step marked. (d) Per participant: P(update exactly 0) against P($0<|$update$|<1\deg$), n = 30.}
+
+\subsection{The stored coordinate}
+
+\code{betloc\_raw} is not an atan2 angle in a fixed range. It behaves like a running sum of paddle rotations that starts at 0 in each block (Section~\ref{sec:s01} gives a short summary). The sum crosses zero smoothly: among updates where the raw and shortest-path steps agree, there are 1,889 sign changes (2,004 over all updates), with a median $|$raw$|$ of $13.5\deg$ at the crossing. It is folded back by $360\deg$, keeping its sign, only when it passes $\pm360\deg$. This explains why its range is $(-360, 360)$ for every participant and both devices; the maximum is $358.5\deg$ (Figure~\ref{fig:s10-fig4_raw_coordinate}a,b).
+
+The consequence is that the raw difference \code{upd} is the \emph{net signed path} the paddle travelled between two confirmations. It agrees with the shortest-path \code{upd\_c} in 99.47\% of updates. The 236 disagreements fall into two kinds (Table~\ref{tab:s10-upd}, Figure~\ref{fig:s10-fig4_raw_coordinate}c):
+\begin{itemize}
+  \item 73 are fold artefacts, exactly $\pm360\deg$ off. Every one satisfies $\mathrm{fmod}(\text{raw}+\code{upd\_c}, 360) = $ next raw.
+  \item 163 are genuine long-way net movements. Keyboard users made 17 of them, 10 by \sub{21}, who sometimes went the long way round with up to 271 presses. Mouse users made 146, 25 of which exceed a full turn, plausibly the cursor circling the ring's centre (the 26th move beyond a full turn is \sub{21}'s $-406.5\deg$ keyboard move).
+\end{itemize}
+Without the within-trial mouse logs (not public), the two explanations for long-way moves cannot be told apart. The fix is simple: anything built on \code{upd}, or on differences of \code{betloc\_raw}, should use \code{cdiff} instead. Otherwise a handful of $\pm360$-sized outliers bias regressions. The mean per-participant slope of update on PE, for example, falls from 0.554 (\code{upd\_c}) to 0.504 (\code{upd}).
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Raw versus shortest-path updates} (44,550 updates; the last trial of each block has none).}\label{tab:s10-upd}
+\begin{tabular}{lrrr}\toprule
+device & identical & fold at $\pm360\deg$ & long-way net path\\\midrule
+keyboard & 22,238 & 20 & 17\\
+mouse & 22,076 & 53 & 146\\\bottomrule
+\end{tabular}\end{table}
+
+\fig{sec10_motor/figs/fig4_raw_coordinate.pdf}{fig:s10-fig4_raw_coordinate}{\textbf{The unwrapped paddle coordinate.} (a, b) \code{betloc\_raw} over all 1,500 trials for a keyboard user (\sub{0}) and a mouse user (\sub{10}). Grey vertical lines are block boundaries, where the coordinate restarts at 0; dashed lines mark $\pm360\deg$. (c) The 236 updates where \code{upd} differs from \code{upd\_c}: $\times$ = folds at $\pm360\deg$ (73), dots = long-way net movements (163); colour = device. Dashed lines show \code{upd} = \code{upd\_c} $\pm 360$.}
+
+\subsection{Block starts}
+
+Because the coordinate resets, the paddle sits at $0\deg$ at the start of every block. A non-zero trial-0 position equals the previous block's final position in only 0.3\% of blocks. In 130 of 450 blocks (29\%; zero up to float rounding, $|$\code{betloc\_raw}$| < 10^{-9}$, which adds one block of \sub{29} stored as $-4\times10^{-16}$), the participant confirmed trial 0 without moving at all (Figure~\ref{fig:s10-fig5_block_start}a,b). This happened in 40\% of keyboard blocks and 17\% of mouse blocks. Per participant the rates are 0.40 $\pm$ 0.09 and 0.17 $\pm$ 0.05 (MWU $p = 0.09$), with individual rates ranging from 0 to 100\% (\sub{29}: 15 of 15). Usually only trial 0 is left at 0: in 106 of the 130 blocks the paddle moved on the next trial.
+
+Trial 0 is a guess made before any beam has been seen (Section~\ref{sec:s12} covers trial-0 anomalies). The paddle width at block start, unlike its position, is not a fixed default. P(large on trial 0) is 0.71 when the previous block ended with the large paddle, against 0.37 when it ended small (Figure~\ref{fig:s10-fig5_block_start}c). The data cannot tell whether the interface carried the width over or participants chose it again.
+
+\fig{sec10_motor/figs/fig5_block_start.pdf}{fig:s10-fig5_block_start}{\textbf{Block starts.} (a) Histogram of \code{betloc\_raw} on trial 0 for all 450 blocks ($15\deg$ bins), by device. (b) Per participant, the fraction of blocks whose trial-0 position is 0 ($|$\code{betloc\_raw}$| < 10^{-9}$); dots = participants, black = mean $\pm$ s.e.m. (c) P(large paddle on trial 0) by width on the last trial of the previous block, blocks 1--14, by device; error bars = binomial s.e. (pooled over blocks).}
+
+\subsection{Does the device change behaviour?}
+
+\paragraph{Updating at matched PE.} A difference between device groups could simply reflect different prediction errors, so I first compared updating within $|\pe|$ bins. Neither the probability of not moving nor the median fraction of the error corrected differs significantly in any of the 11 bins (Figure~\ref{fig:s10-fig3_update_vs_pe}a,b). Keyboard users trend toward more no-move trials at small errors (0.71 vs 0.57 for $|\pe| \le 2.5\deg$). There is no clear keyboard under-reach for large errors: for $|\pe| > 90\deg$, the median fraction corrected is 0.65 for keyboard users and 0.77 for mouse users (n.s.). Neither group snaps exactly onto the beam (Figure~\ref{fig:s10-fig3_update_vs_pe}c).
+
+\fig{sec10_motor/figs/fig3_update_vs_pe.pdf}{fig:s10-fig3_update_vs_pe}{\textbf{Updating at matched prediction error.} (a) Within-participant median of \code{upd\_c}$\cdot\mathrm{sign}(\pe)/|\pe|$, the fraction of the error corrected, and (b) P(\code{upd\_c} exactly 0), each against $|\pe|$ bin (bin centres, log axis). Thin lines = participants; thick = group mean $\pm$ s.e.m. (15 per group). Medians in (a) are 0 wherever most updates in a bin are zero. (c) Pooled distribution of $|$next paddle $-$ beam$|$, $0.125\deg$ bins.}
+
+\paragraph{Overall outcomes.} I then compared the two groups on the ten per-participant metrics of Figure~\ref{fig:s10-fig6_group_comparison}, plus the share of non-zero moves below $6\deg$ from the previous subsection (Table~\ref{tab:s10-groups} lists all eleven). Four of them differ: the small-move share (5.8 vs 20.0\%, MWU $p = 3\times10^{-5}$) and these three:
+\begin{itemize}
+  \item Tracking error: keyboard users keep the paddle closer to the generative mean (21.0 vs $23.1\deg$, Welch $p = 0.008$).
+  \item Pace: keyboard users are faster. Here pace is the median over each participant's blocks of block duration divided by 100, giving 1.35 vs 1.57\,s/trial ($p = 0.003$). Section~\ref{sec:s02} reports the mean over blocks instead (1.40 vs 1.70\,s/trial); the two estimators agree on the direction and the size of the gap.
+  \item Score: keyboard users score more (468 vs 425 points/block, MWU $p = 0.016$, Welch $p = 0.053$).
+\end{itemize}
+The tracking-error gap survives controlling for the learning-rate slope (device effect $-2.25\deg$, $p = 0.007$, OLS over participants). Two readings fit. Mouse positioning may add a little placement noise that discrete key steps avoid. Or the people who chose the keyboard may simply differ from those who chose the mouse. With 15 per group and a self-selected device, these cannot be separated (Section~\ref{sec:s09} covers individual differences). Width use does not differ between the groups, nor does P(no move).
+
+\fig{sec10_motor/figs/fig6_group_comparison.pdf}{fig:s10-fig6_group_comparison}{\textbf{Keyboard versus mouse users} (15 vs 15). Dots = participants; black = mean $\pm$ s.e.m. Welch and Mann--Whitney $p$ values are in Table~\ref{tab:s10-groups}. Tracking error is mean $|$\code{betloc} $-$ \code{hmean}$|$; slope is the OLS slope of \code{upd\_c} on PE; pace is the median over blocks of block duration / 100.}
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Group comparison} (mean $\pm$ s.e.m. over participants, 15 vs 15; $p$ uncorrected). Pace is the median over blocks; see Section~\ref{sec:s02} for the mean over blocks.}\label{tab:s10-groups}
+\begin{tabular}{lrrrr}\toprule
+metric & keyboard & mouse & Welch $p$ & MWU $p$\\\midrule
+score (points/block) & 468 $\pm$ 16 & 425 $\pm$ 14 & 0.053 & 0.016\\
+hit rate & 0.784 $\pm$ 0.018 & 0.758 $\pm$ 0.022 & 0.38 & 0.32\\
+tracking error $|$betloc $-$ hmean$|$ ($\deg$) & 21.0 $\pm$ 0.6 & 23.1 $\pm$ 0.4 & 0.008 & 0.003\\
+slope of \code{upd\_c} on PE & 0.51 $\pm$ 0.02 & 0.60 $\pm$ 0.04 & 0.058 & 0.14\\
+P(\code{upd\_c} exactly 0) & 0.34 $\pm$ 0.05 & 0.26 $\pm$ 0.06 & 0.30 & 0.26\\
+P(land $<3\deg$ from beam) & 0.149 $\pm$ 0.012 & 0.146 $\pm$ 0.010 & 0.88 & 0.76\\
+non-zero updates $<6\deg$ & 0.058 $\pm$ 0.010 & 0.200 $\pm$ 0.023 & -- & $3\times10^{-5}$\\
+P(large) & 0.47 $\pm$ 0.06 & 0.46 $\pm$ 0.08 & 0.93 & 0.90\\
+P(width switch) & 0.10 $\pm$ 0.02 & 0.08 $\pm$ 0.02 & 0.46 & 0.21\\
+P(large$|$high) $-$ P(large$|$low) & 0.17 $\pm$ 0.03 & 0.13 $\pm$ 0.03 & 0.30 & 0.36\\
+pace (s/trial, median block) & 1.35 $\pm$ 0.05 & 1.57 $\pm$ 0.05 & 0.003 & 0.003\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{modelbox}
+\begin{itemize}
+  \item Use \code{upd\_c} (or \code{cdiff} on \code{betloc}), never \code{upd} or raw differences of \code{betloc\_raw}: 236 updates are off by about $\pm360\deg$.
+  \item Treat trial 0 of each block separately. The paddle starts at $0\deg$ and 29\% of trial-0 responses are the untouched default, so the first update starts from an arbitrary point. Section~\ref{sec:syn} collects these recommendations with those of the other sections.
+  \item Define ``no update'' the same way for both devices. Exact zero works for keyboard users; for mouse users, $|$\code{upd\_c}$|<1.5\deg$ adds about 4.6 percentage points of no-move trials and makes the groups comparable. No natural jitter threshold exists.
+  \item Keyboard responses are quantised at $1.5\deg$ and small corrections are rare. A model with continuous updates and Gaussian response noise will misfit the small-update region for keyboard users. If that region matters, add a quantisation or per-press motor-cost term, or use a coarser no-update criterion.
+  \item Treat device as a candidate nuisance covariate, not a demonstrated cause. Include it as a participant-level covariate, or at least check that fitted parameters do not split by device. Flag \sub{8} (mixed devices) and \sub{21} (frequent long-way keyboard moves).
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+\begin{itemize}
+  \item \textbf{Precision.} \code{betloc\_raw} in the shared table matches the raw JSON files to $3\times10^{-14}$. Keyboard positions carry floating-point residues up to $3\times10^{-12}$, consistent with a running sum, hence the $10^{-6}$ tolerance.
+  \item \textbf{The fold.} The running-sum-with-fold model was checked directly: no $|$raw$| \ge 360$ exists anywhere, and trial-0 $|$raw$| \le 180\deg$ in 99.6\% of keyboard blocks.
+  \item \textbf{Cross-checks of the group differences.} Tracking error measured as a median instead of a mean gives 16.6 vs $18.2\deg$ (MWU $p = 0.004$). Pace measured as the time from the start of block 0 to the end of block 14 divided by 1,500 trials, breaks included, gives 1.56 vs 1.84\,s/trial ($p = 0.014$).
+  \item \textbf{Multiple comparisons.} The $p$ values are uncorrected across the 11 metrics of Table~\ref{tab:s10-groups}. Three survive a Bonferroni correction ($p < 0.0045$): the share of non-zero moves below $6\deg$, pace, and tracking error (by MWU; its Welch $p = 0.008$ does not).
+  \item \textbf{Nulls.} Paddle positions show no attraction to cardinal directions ($p = 0.33$). Keyboard step counts show no heaping, so key auto-repeat cannot be detected from them. The devices do not differ in hit rate, in width use, or in P(landing within $3\deg$ of the beam).
+\end{itemize}

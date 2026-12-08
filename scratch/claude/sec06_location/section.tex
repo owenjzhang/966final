@@ -1,0 +1,380 @@
+\section{Paddle location: the update rule as the data show it}\label{sec:s06}
+
+This section describes how participants move the paddle after each beam. The quantity studied is the
+update (the change of paddle centre from trial $t$ to $t+1$, \code{upd\_c}) as a function of the
+prediction error on trial $t$. Any learning model of these data is fitted to this update. So the
+features below are what a model has to reproduce:
+\begin{itemize}
+  \item frequent zero updates;
+  \item partial steps;
+  \item a learning rate that ignores the variance regime;
+  \item a coupling with paddle width;
+  \item a memory that is exactly one delta-rule step deep.
+\end{itemize}
+Throughout, a ``move'' is $|\text{update}|\ge 1.5\deg$ (one keyboard step; see Section~\ref{sec:s10}).
+Unless stated otherwise, ``learning rate'' (LR) is the per-participant OLS slope of the update on $\pe$
+through the origin. There are 44{,}550 updates in total; the last trial of each block has none.
+
+\begin{keybox}[Key findings]
+\begin{itemize}
+  \item \textbf{No overall regime effect on the LR.} Averaged over all trials, the LR is the same in the
+    low- and high-variance regimes: $0.54\pm0.03$ vs $0.56\pm0.02$ ($p=0.20$). The LR also does not
+    change around variance switches. At matched $|\pe|$, however, the LR is $0.04$--$0.08$ lower in high
+    variance, and part of that gap travels with the chosen paddle width. The overall average hides this
+    gap for two reasons: errors are larger in high variance, and the human LR rises with $|\pe|$. This is
+    the source paper's two-opposing-effects account. The fair normative reference is the ideal observer
+    of Section~\ref{sec:syn} (LR 0.60 vs 0.44), not the Kalman gains 0.75 and 0.39.
+  \item \textbf{A third of updates are zero.} $30.2\%$ of updates (pooled) are exactly zero; per
+    participant, the share below $1.5\deg$ ranges from $3\%$ to $71\%$. P(move) rises smoothly with
+    $|\pe|$, from 0.34 at $|\pe|<5\deg$ to 0.96 at $|\pe|>60\deg$, and crosses 0.5 at about $10\deg$
+    for the median participant.
+  \item \textbf{Moves are partial steps.} When participants move, the step is a partial update whose
+    size has a single peak, at update/$\pe\approx0.54$ (median participant). It is not all-or-none.
+    Only 2/30 participants have their most common ratio near 1. For the OLS slope, which is dominated by
+    large errors, differences in LR between participants follow step size ($\rho=0.90$) more than how
+    often they move ($\rho=0.23$; it is 0.51 and 0.68 for the ratio-of-sums and median estimators).
+  \item \textbf{Large paddle, smaller next update.} After choosing the large paddle on trial $t$, the
+    next update is $0.13\pm0.02$ smaller as a fraction of $\pe$ (27/30 participants). This holds at
+    matched $|\pe|$, and whether that trial was a hit or a miss. The ideal observer shows the same
+    coupling ($-0.13$).
+  \item \textbf{A plain delta rule.} Weights on past beams follow a delta rule with $\alpha=0.545$ in
+    both regimes. The previous error carries a small extra weight (about 0.02--0.03), and there is no
+    momentum. A skipped update is lost: after a no-move, the skipped beam
+    gets weight $0.02\pm0.01$, against 0.23 predicted by a model whose hidden belief keeps updating.
+  \item \textbf{The estimator matters.} The same data give an average LR anywhere from 0.43 to 0.62
+    depending on the estimator. Participants rank almost identically under the estimators used in this
+    report.
+\end{itemize}
+\end{keybox}
+
+\subsection{How often the paddle does not move}
+
+The first thing to know about the updates is that many of them are zero. Pooled over all trials:
+\begin{itemize}
+  \item $30.2\%$ of updates are exactly $0\deg$;
+  \item $31.2\%$ are below $0.5\deg$;
+  \item $32.6\%$ are below $1.5\deg$.
+\end{itemize}
+Participants differ enormously. The fraction below $1.5\deg$ is $0.33\pm0.04$, with a range of 0.03
+(\sub{3}) to 0.71 (\sub{4}) (Figure~\ref{fig:s06-f1_moves}a). This is not a device artefact. Keyboard
+users (0.34) and mouse users (0.31) do not differ ($p=0.65$), and mouse users rarely make tiny jitter
+moves (4.7\% of their trials are between $0$ and $1.5\deg$).
+
+Whether the paddle moves depends on the size of the error. Panel~b of Figure~\ref{fig:s06-f1_moves}
+shows that P(move) rises smoothly with $|\pe|$; there is no sharp threshold. The $|\pe|$ at which a
+logistic fit reaches 0.5 has a median of $10\deg$ (IQR $1$--$18\deg$, range $0$--$41\deg$). Other
+factors also reduce P(move):
+\begin{itemize}
+  \item hits, which have small $|\pe|$: 0.58 after a hit vs 0.95 after a miss. Section~\ref{sec:s08}
+    finds no hit effect beyond the one carried by $|\pe|$;
+  \item having just not moved: with $\log|\pe|$ controlled, the logit coefficient for ``moved on the
+    previous trial'' is $+1.09\pm0.09$ (29/30 participants positive);
+  \item the large paddle: at $|\pe|\le30\deg$, where both paddle sizes hit, P(move) is 0.09 lower after
+    the large paddle.
+\end{itemize}
+At matched $|\pe|$, the regime barely changes P(move) (the high regime is at most 0.05 lower). How
+streaky the no-moves are, and how hits affect them, is covered in Section~\ref{sec:s08}.
+
+\fig{sec06_location/figs/f1_moves.pdf}{fig:s06-f1_moves}{\textbf{No-move trials.}
+(a)~Fraction of updates with $|\text{update}|<1.5\deg$ per participant, sorted (violet bars: keyboard
+users; yellow: mouse users). Black dots: fraction exactly zero.
+(b)~P(move $\ge1.5\deg$ after trial $t$) against $|\pe|$ on $t$, for the low-variance (blue) and
+high-variance (orange) regimes. Thin lines: the 30 participants (bins with $\ge5$ trials). Thick lines:
+mean $\pm$ s.e.m. The axis is linear below $10\deg$ and logarithmic above.
+(c)~Pooled distribution of $|\text{update}|$ on moved trials, by device.}
+
+\subsection{Update against prediction error, and which learning rate to use}
+
+Figure~\ref{fig:s06-f2_update_vs_pe}a,b shows the distribution of the update at each value of $\pe$.
+It has two parts:
+\begin{itemize}
+  \item a horizontal band at zero, which is the no-moves;
+  \item a diagonal ridge between ``no update'' and ``full update''.
+\end{itemize}
+The mean update is close to linear in $\pe$ and does not saturate up to about $100\deg$. Its slope is
+shallower than 0.75 in the low-variance regime and steeper than 0.39 in the high-variance regime.
+
+Panel~c plots the learning rate against $|\pe|$. Over all trials it rises from about 0.3 at
+$|\pe|<5\deg$ to about 0.6 at $|\pe|>60\deg$. The rise is entirely the dead zone: on moved trials
+only, the LR is flat at about 0.6 for every $|\pe|$ above $30\deg$.
+
+\fig{sec06_location/figs/f2_update_vs_pe.pdf}{fig:s06-f2_update_vs_pe}{\textbf{Update against
+prediction error.} (a,b)~Pooled distribution of the update given $\pe$, for the low- and high-variance
+regimes. Each $4\deg$ $\pe$ column is normalised; columns with fewer than 40 trials are hidden.
+Black: mean over participants of each participant's binned mean update ($10\deg$ bins). Aqua: the
+Kalman-gain line. Dashed: full update.
+(c)~Learning rate per $|\pe|$ bin, $\sum(\text{update}\cdot\mathrm{sign}\,\pe)/\sum|\pe|$, as mean
+$\pm$ s.e.m.\ over 30 participants. Solid: all trials. Dotted: moved trials only.}
+
+A single ``learning rate'' can be computed in several ways, and the choice changes the number
+(Table~\ref{tab:s06-estimators}).
+\begin{itemize}
+  \item The median of single-trial ratios update/$\pe$ is pulled toward zero by the no-move spike.
+  \item The slope on moved trials only ignores that spike.
+  \item The ratio of sums weights trials by $|\pe|$ rather than by $\pe^2$.
+\end{itemize}
+I recommend the OLS slope through the origin, $\sum u\,\pe/\sum\pe^2$, for three reasons:
+\begin{itemize}
+  \item it equals the gain for a delta-rule or Kalman learner;
+  \item it is not inflated by trials where $|\pe|$ is tiny;
+  \item intercepts are negligible (median $|\text{intercept}|=0.4\deg$), so dropping the intercept
+    costs nothing.
+\end{itemize}
+When comparing with a model, apply the same estimator to simulated data.
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Five learning-rate estimators} applied to the same 30 participants (all trials).
+$\rho$ is the Spearman correlation across participants with the recommended estimator.}
+\label{tab:s06-estimators}
+\begin{tabular}{lccc}\toprule
+estimator & mean $\pm$ s.e.m. & range over participants & $\rho$ with OLS\\\midrule
+OLS slope through origin (recommended) & $0.554\pm0.022$ & 0.38--0.81 & 1\\
+Huber robust slope & $0.537\pm0.026$ & 0.30--0.86 & 0.88\\
+ratio of sums $\sum u\,\mathrm{sign}\,\pe/\sum|\pe|$ & $0.512\pm0.024$ & 0.29--0.79 & 0.88\\
+median of $u/\pe$ ($|\pe|>10\deg$) & $0.426\pm0.040$ & 0.00--0.77 & 0.65\\
+OLS slope, moved trials only & $0.616\pm0.022$ & 0.41--0.85 & 0.90\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{What a single update looks like}
+
+This analysis matters for model choice. Suppose participants made all-or-none updates: on each trial
+they either stay put or jump onto the beam. Then the ratio update/$\pe$ would pile up at 0 and 1, and an
+average learning rate of about 0.55 would describe no individual trial. A Kalman-like learner with
+motor noise predicts something different: a single peak near its gain.
+
+Figure~\ref{fig:s06-f4_ratio_mixture} shows the data look like the second case, plus a spike at zero.
+For trials with $|\pe|>10\deg$, participants on average:
+\begin{itemize}
+  \item make no move on $23\%$;
+  \item make a partial step (ratio 0.25--0.75) on $41\%$;
+  \item move roughly onto the beam (0.75--1.25) on $20\%$;
+  \item make a tiny step (below 0.25) on $7\%$;
+  \item overshoot (above 1.25) on $5\%$;
+  \item move away from the beam on $3\%$.
+\end{itemize}
+
+Among moved trials, the ratio has a median of 0.59 (IQR 0.38--0.85). The most common ratio for the
+median participant is 0.54 (IQR 0.44--0.62), and only 2/30 participants have it near 1. Only $8\%$ of
+updates land within $3\deg$ of the last beam. Every participant shows the same two-part shape (a
+30-panel version is \code{sec06\_location/figs/f5\_ratio\_per\_participant.pdf}). What differs is the
+weight on the zero spike. For \sub{4}, \sub{17}, \sub{19} and \sub{29} it dominates; \sub{0}, \sub{3}
+and \sub{5} almost always move.
+
+For the OLS slope, which is dominated by large errors where nearly everyone moves, the overall LR
+across participants tracks the LR on moved trials ($\rho=0.90$) but hardly tracks P(move) ($\rho=0.23$).
+This depends on the estimator. For the ratio of sums the correlation with P(move) is 0.51, and for the
+median of ratios it is 0.68. So for the large-error updates that dominate tracking, people differ mainly
+in how far they step.
+Individual differences are treated further in Section~\ref{sec:s09}.
+
+\fig{sec06_location/figs/f4_ratio_mixture.pdf}{fig:s06-f4_ratio_mixture}{\textbf{Single-trial
+learning rate.} (a)~Pooled histogram of update/$\pe$ for $|\pe|>10\deg$, by regime. Values are clipped
+to $[-0.5,1.8]$, so the bin at 0 holds the no-moves. Dashed: mean OLS LR.
+(b)~For each participant (sorted by LR), the fraction of $|\pe|>10\deg$ trials in each update
+category. Black line: the participant's LR.}
+
+\subsection{Learning rate by variance regime and by paddle width}
+
+A learner that knows the regime would roughly halve its learning rate in the high-variance regime: the
+steady-state Kalman gains are 0.75 and 0.39. Participants do not
+(Figure~\ref{fig:s06-f3_lr_per_participant}a). Their overall LR is $0.54\pm0.03$ in the low-variance
+regime and $0.56\pm0.02$ in the high-variance regime (paired $p=0.20$). The median high/low ratio is
+1.01. The two regimes' LRs correlate strongly across participants ($\rho=0.74$). Per participant, the
+regime difference is not a reliable trait (uncorrected odd/even-block split-half $r=0.24$), whereas the LR
+itself is (split-half $r=0.90$). Section~\ref{sec:s09} reports the Spearman--Brown-corrected values,
+0.36 and 0.95.
+
+The overall null holds:
+\begin{itemize}
+  \item for every estimator in Table~\ref{tab:s06-estimators};
+  \item on trials at least 5 trials after a switch (0.52 vs 0.54);
+  \item locked to switches, from 5 trials before to 15 after;
+  \item across the 15 blocks.
+\end{itemize}
+
+The Kalman gains overstate the regime difference a participant could be expected to show. A regime
+must be inferred, not known. Section~\ref{sec:syn} runs the ideal observer of Section~\ref{sec:s04}
+through the same OLS estimator on the same sequences (trials 3--99). Its LR is 0.60 in low and 0.44 in
+high variance, a difference of $-0.16$ (participants: $+0.02$). At matched $|\pe|$ its regime gap is
+about 0.13 (participants: about 0.05). Its LR falls with $|\pe|$ (from 0.69 to 0.46 in low variance),
+whereas the participants' LR rises.
+
+\fig{sec06_location/figs/f3_lr_per_participant.pdf}{fig:s06-f3_lr_per_participant}{\textbf{Learning
+rate per participant.} (a)~OLS LR in the low- vs high-variance regime. Lines join participants; black
+squares show mean $\pm$ s.e.m.; aqua stars mark the Kalman gains.
+(b)~LR after a small (green) vs large (magenta) paddle on trial $t$, within three $|\pe|$ bands. Below
+$30\deg$ both sizes hit; at $30$--$60\deg$ the small paddle misses and the large one hits; above
+$60\deg$ both miss. Lines join participants ($n=28$--$29$ per band).
+(c)~The five estimators of Table~\ref{tab:s06-estimators} (the last uses moved trials only); dots are
+coloured by device.}
+
+The source paper defines the same trial-wise ``apparent learning rate'' (update/$\pe$). For its
+normative models, it argues that variance has two opposing effects:
+\begin{itemize}
+  \item at a fixed prediction error, higher variance lowers the learning rate;
+  \item higher variance also produces larger errors, and larger errors raise the learning rate (through
+    the response stage at small errors).
+\end{itemize}
+In the random-walk environment these effects roughly cancel. The paper also reports that human
+learning rates in Experiment~2 are fairly stable across error sizes once errors are no longer very
+small.
+
+The data fit this account.
+\begin{itemize}
+  \item \textbf{The small-error part.} On moved trials the LR is flat beyond about $30\deg$. Over all
+    trials it rises with $|\pe|$ because of the dead zone.
+  \item \textbf{The matched-error part.} At matched $|\pe|$ the high-variance LR is lower, by 0.08,
+    0.05 and 0.04 in the $\le15$, $15$--$30$ and $30$--$60\deg$ bands.
+  \item \textbf{Cancellation.} Errors are larger in high variance (mean $|\pe|$ $35\deg$ vs $21\deg$),
+    and the LR rises with $|\pe|$, which cancels that matched-$|\pe|$ gap in the overall average.
+\end{itemize}
+The matched-$|\pe|$ effect is about a third of the ideal observer's.
+
+Part of the gap goes with paddle width. Measured separately for each paddle size (cells with
+$\ge10$ trials), the low-minus-high gap is:
+\begin{itemize}
+  \item after the large paddle: 0.09, 0.055 and 0.047 in the three bands (all $p<0.01$);
+  \item after the small paddle: 0.03, 0.018 and 0.011 (n.s.).
+\end{itemize}
+Section~\ref{sec:s08} finds $-0.041\pm0.010$ at fixed width and $|\pe|$. Note that a regression with a
+linear $\pe\times|\pe|$ term absorbs the gap ($\pe\times$high $=-0.008\pm0.014$). The binned comparison
+is the more faithful description.
+
+Width itself carries a strong effect (panel~b). After choosing the large paddle, participants update by
+$0.13\pm0.02$ less of the error ($0.62$ vs $0.49$; 27/30). This holds at matched $|\pe|$
+(Table~\ref{tab:s06-width}):
+
+\begin{table}[H]\centering\small
+\caption{\textbf{Width effect at matched $|\pe|$:} LR after the small minus LR after the large paddle,
+mean $\pm$ s.e.m.\ over participants; a participant enters a band only if they have $\ge10$ trials
+with each paddle size in that band.}
+\label{tab:s06-width}
+\begin{tabular}{lll}\toprule
+$|\pe|$ band & outcome & small $-$ large LR\\\midrule
+$\le30\deg$ & both paddles hit & $0.16\pm0.03$ ($n=29$)\\
+$30$--$60\deg$ & small misses, large hits & $0.20\pm0.03$ ($n=28$)\\
+$>60\deg$ & both paddles miss & $0.08\pm0.03$ ($n=25$)\\\bottomrule
+\end{tabular}\end{table}
+
+The large paddle tends to be chosen in the high-variance regime and when participants feel uncertain
+(Section~\ref{sec:s07}). So the coupling of width and location is not an anomaly. The ideal observer
+of Section~\ref{sec:syn} shows the same thing: its LR is 0.13 lower when it would choose the large
+paddle, matching the participants' $-0.13$. Width and location behave like two readouts of one
+believed-variance state. The raw difference between hits and misses (LR 0.42 vs 0.60) is mostly this
+width effect plus $|\pe|$. Any additional effect of reward is at most about 0.03--0.08
+(Section~\ref{sec:s08}).
+
+\subsection{Memory: a plain delta rule, and skipped updates are lost}
+
+Does anything older than the current error matter? I regressed the paddle position on trial $t+1$,
+measured relative to the paddle on trial $t-7$, on the last 8 beams. This gives the weight each past
+beam carries in the paddle position. A delta rule with rate $\alpha$ predicts weights
+$\alpha(1-\alpha)^k$ for the beam $k$ trials back.
+
+The free weights are 0.54, 0.24, 0.10, 0.05, 0.03, $\ldots$
+(Figure~\ref{fig:s06-f6_kernel}a). That is almost exactly an exponential with $\alpha=0.545$: $R^2$ is
+0.889 for the exponential vs 0.891 for the free fit. The weights are identical in the two regimes
+($\alpha=0.544$ in each). Adding the previous update to the one-step regression gives no momentum
+($0.001\pm0.009$). The previous error carries a small positive weight, about 0.02--0.03 depending on
+which other terms are in the model ($0.008\pm0.006$ here; $+0.017\pm0.006$ alone and $+0.034$ with
+the previous update, Section~\ref{sec:s08}). There is no trend extrapolation.
+
+The next test is subtle but important for model design. It asks what happens on a no-move trial.
+There are two possibilities:
+\begin{itemize}
+  \item \textbf{Hidden belief.} The participant updates an internal estimate on every trial, and only
+    the response sometimes fails to happen. This is how the source paper's response-probability model
+    works: ``beliefs continue to be updated''.
+  \item \textbf{Paddle = belief.} The skipped beam is simply not incorporated.
+\end{itemize}
+These two predict different things for the trial after a no-move. Under the hidden-belief account,
+the belief has already absorbed beam $t-1$ but the paddle has not. When the paddle next moves, it
+should catch up, so beam $t-1$, measured relative to the current paddle, gets extra weight on top of
+the current $\pe$. Under paddle = belief, beam $t-1$ gets no extra weight.
+
+I fitted update$_t$ = $a\,\pe_t + b\,(\text{beam}_{t-1}-\text{paddle}_t)$ separately after moved and
+unmoved trials. To calibrate $b$, I simulated both accounts on the participants' own beams, with
+$\alpha=0.55$ and each participant's own P(move) curve:
+\begin{itemize}
+  \item hidden belief predicts $b=0.23$ after a no-move;
+  \item paddle = belief predicts $b=0.00$.
+\end{itemize}
+The data give $b=0.018\pm0.013$ after a no-move (Figure~\ref{fig:s06-f6_kernel}b). The skipped
+update is lost. An independent re-simulation gives the same picture: the hidden-belief model predicts
+$b=0.22$ when the move decision depends on the intended move and 0.17 when it depends on $|\pe|$.
+
+Two qualifications apply.
+\begin{itemize}
+  \item The 95\% upper bound in the data (about 0.045) still allows up to roughly 20\% of no-moves to
+    be response lapses over a belief that did update.
+  \item After a move, the weight is small but significant ($0.030\pm0.010$). Neither model explains
+    it, and it is the same quantity as the previous-error weight of Section~\ref{sec:s08}.
+\end{itemize}
+
+\fig{sec06_location/figs/f6_kernel.pdf}{fig:s06-f6_kernel}{\textbf{Memory of the update rule.}
+(a)~Weight of each of the last 8 beams in the paddle on trial $t+1$, fitted per participant on windows
+within one regime. Thin lines: participants. Thick lines: mean $\pm$ s.e.m.\ (blue low, orange high
+variance). Dotted: best-fitting delta rule, $\alpha=0.54$. Aqua: delta rules with the Kalman gains.
+(b)~Weight on (beam$_{t-1}-$paddle$_t$) after a moved vs unmoved trial $t-1$, for each participant
+(red: mean $\pm$ s.e.m.). Markers show the same regression on simulated dead-zone models: a hidden
+belief that keeps updating (aqua diamond) vs paddle = belief (grey triangle).}
+
+How well this tracks the mean: the RMS tracking error is $23.8\pm0.5\deg$ in the low-variance regime
+and $30.8\pm0.8\deg$ in the high-variance regime. That is 5--6$\deg$ worse than a noiseless delta rule
+with $\alpha=0.55$ run on the same beams ($18.6$ and $24.4\deg$). Using one $\alpha$ for both regimes
+costs only about $1\deg$ compared with the best fixed $\alpha$ per regime (0.70 and 0.40). Most of the
+excess error is therefore trial-to-trial variability in the updates, not the wrong gain. The paddle lags
+the mean exactly as a delta rule would (Section~\ref{sec:s04}).
+
+\begin{modelbox}
+\begin{itemize}
+  \item \textbf{Inference stage.} A fixed-$\alpha$ delta rule with $\alpha\approx0.55$, the same in
+    both regimes, reproduces the mean update, the kernel over past beams, the lag and the absence of
+    momentum. A regime-inferring learner, measured fairly, predicts an LR of 0.60 vs 0.44 and a
+    matched-$|\pe|$ gap of about 0.13. Participants show about a third of the matched-$|\pe|$ gap and
+    none of the overall difference. They also show an LR that rises, rather than falls, with $|\pe|$.
+  \item \textbf{Response stage.} Model ``move or not'' separately from step size. P(move) increases
+    smoothly with $|\pe|$ (50\% at about $10\deg$, with large individual differences), clusters in time,
+    and is lower after the large paddle.
+  \item \textbf{No-move trials.} Treat a no-move as a lost update, allowing for at most about 20\%
+    lapses. A response-probability stage layered on a belief that keeps updating, as in the source
+    paper, predicts catch-up moves the data do not show.
+  \item \textbf{Step size given a move.} Use a noisy partial step around $\alpha\,\pe$ plus a
+    zero-inflation component. A 0/1 mixture is wrong.
+  \item \textbf{Width and location.} Allow paddle width on trial $t$ to modulate the next location
+    update (about $-0.13$ in LR). Width and location behave like two readouts of one believed-variance
+    state; the ideal observer shows the same coupling (Sections~\ref{sec:s08} and~\ref{sec:syn}).
+  \item \textbf{Fitting.} Fit per-participant parameters: LR ranges from 0.38 to 0.81 with uncorrected split-half
+    $r=0.90$. Compare data and models through the same LR estimator.
+\end{itemize}
+\end{modelbox}
+
+\subsubsection{Checks and caveats}
+
+\textbf{Regime results.} The overall regime null was checked with five estimators, on trials well
+inside a regime, and locked to switches. The matched-$|\pe|$ gap is robust in binned comparisons. Linear
+interaction regressions are sensitive to which terms are included: $\pe\times$high is $+0.021\pm0.016$
+alone and $-0.008\pm0.014$ with $\pe\times|\pe|$. The normative
+values were re-derived: gains 0.750 and 0.390, one-step predictive SD $20.0\deg$ and $38.4\deg$.
+``Regime'' means the true generative SD on trial $t$, which participants never see.
+
+\textbf{Outcome vs width.} A hit is fully determined by $|\pe|$ and paddle width, so outcome and width
+can only be separated within the $30$--$60\deg$ band. The reward effect above is therefore an
+estimate, not a clean test.
+
+\textbf{Movement threshold and unwrapping.} Results hardly change between ``exactly zero'' and
+``below $1.5\deg$'' as the no-move criterion. The raw unwrapped update and the circular update differ
+on $0.5\%$ of trials, because the raw value records rotations the long way round. All analyses use the
+circular update \code{upd\_c}.
+
+\textbf{Start of a block.} The first updates of a block are large because of the initial paddle
+placement: the median $|\text{update}|$ is $22\deg$ after trials 0--2 vs $9\deg$ later. Tracking-error
+numbers exclude trials 0--4.
+
+\textbf{Simulations.} All reference simulations use the participants' actual beams and starting
+paddles. They are reference lines, not fitted models.
+
+\textbf{Null results.} There is no momentum. The LR and P(move) do
+not change across blocks (LR slope $-0.003\pm0.002$ per block) or within blocks. Mouse users' LR is 0.09 higher (0.60 vs 0.51), which is not significant with $n=15$ per group
+(Mann--Whitney $p=0.14$, $t$-test $p=0.06$; Section~\ref{sec:s10}). There is no constant directional
+bias in tracking (mean signed tracking error $+0.6\deg$).
