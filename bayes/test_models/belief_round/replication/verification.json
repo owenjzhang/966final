@@ -1,0 +1,38 @@
+{
+  "random-walk-env": {
+    "dense_mean_immediate_total_errors": [
+      2.7910118660656735e-11,
+      1.8528094614111978e-09,
+      1.8300547743876905e-09
+    ],
+    "first_person_first_fold_independent_optimizer_max_logp_error": [
+      4.768777950303615e-07,
+      1.224930157306403e-07
+    ],
+    "all_heldout_dimensions": [
+      30,
+      15,
+      99,
+      2
+    ],
+    "participant_averages_verified": true
+  },
+  "change-point-env": {
+    "dense_mean_immediate_total_errors": [
+      4.2521541843143495e-14,
+      4.246116791506438e-10,
+      1.4301049233722551e-09
+    ],
+    "first_person_first_fold_independent_optimizer_max_logp_error": [
+      3.5134288367544286e-08,
+      3.1949943135600734e-08
+    ],
+    "all_heldout_dimensions": [
+      30,
+      15,
+      99,
+      2
+    ],
+    "participant_averages_verified": true
+  }
+}

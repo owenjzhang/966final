@@ -1,0 +1,24 @@
+{
+  "filter_path_enumeration_error": 5.551115123125783e-17,
+  "gaussian_grid_error_deg": 1.7763568394002505e-14,
+  "synthetic": {
+    "durable_shift": [
+      0.0,
+      0.0,
+      3.0570802759207254,
+      0.21654937295730292,
+      0.0,
+      0.021167608313987785
+    ],
+    "transient_shift": [
+      0.0,
+      0.0,
+      3.0570802759207254,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "verified_folds": 150,
+  "location_count": 44550
+}

@@ -1,0 +1,71 @@
+{
+ "max_trial_logdensity_error": 1.7963408538435033e-13,
+ "max_fold_train_nll_error": 2.220446049250313e-15,
+ "max_gradient_error": 5.726276362805205e-10,
+ "max_density_integral_error": 5.706546346573305e-14,
+ "max_weight_sum_error": 2.220446049250313e-16,
+ "max_feature_alignment_error": 0.0,
+ "future_perturbation_error": 0.0,
+ "minimum_training_gain_over_nested": 0.0,
+ "synthetic": {
+  "beam_delta": [
+   40.0,
+   50.0,
+   70.0
+  ],
+  "halfwidth30_target": [
+   29.5,
+   39.5,
+   59.5
+  ],
+  "halfwidth60_target": [
+   26.0,
+   32.5,
+   49.0
+  ]
+ },
+ "coefficients": {
+  "beam_actual": {
+   "n_folds": 149,
+   "positive_b": 93,
+   "gain_quartiles": [
+    0.6210876053188488,
+    0.7789792917438635,
+    0.9426331739693499
+   ],
+   "repair_quartiles": [
+    -0.09743750579760715,
+    0.04412433164793446,
+    0.1772161807585849
+   ]
+  },
+  "ordinary_actual": {
+   "n_folds": 150,
+   "positive_b": 67,
+   "gain_quartiles": [
+    0.9974427233329181,
+    1.0011496688219124,
+    1.008366635828675
+   ],
+   "repair_quartiles": [
+    -0.021583523106690858,
+    -0.00324261346647905,
+    0.010781561352273913
+   ]
+  },
+  "ideal_actual": {
+   "n_folds": 149,
+   "positive_b": 91,
+   "gain_quartiles": [
+    0.6644036764268694,
+    0.829976366726611,
+    1.0222879901590025
+   ],
+   "repair_quartiles": [
+    -0.10763134712120127,
+    0.073208550356738,
+    0.1528016693645547
+   ]
+  }
+ }
+}

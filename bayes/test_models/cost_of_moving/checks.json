@@ -1,0 +1,32 @@
+{
+ "heldout_perturbation_training_fit_exact": true,
+ "oracle_center_policy_comparisons": 336,
+ "maximum_reward_regret": 0.0,
+ "suffix_block_and_paddle_independence": true,
+ "matched_displacement_cost_005": [
+  {
+   "noise_sd": 4.0,
+   "desired": 30.0,
+   "curvature": 0.020155605074137384,
+   "intended": 27.5
+  },
+  {
+   "noise_sd": 12.0,
+   "desired": 30.0,
+   "curvature": 0.018057848223391737,
+   "intended": 27.19999999999999
+  },
+  {
+   "noise_sd": 24.0,
+   "desired": 30.0,
+   "curvature": 0.00381244954361204,
+   "intended": 17.0
+  },
+  {
+   "noise_sd": 40.0,
+   "desired": 30.0,
+   "curvature": 0.0029544663163549867,
+   "intended": 12.5
+  }
+ ]
+}

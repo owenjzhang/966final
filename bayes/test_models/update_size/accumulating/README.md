@@ -1,0 +1,41 @@
+# Do several overshoots or undershoots alter learning?
+
+The model predicts that after moving too far, a participant gives subsequent beams more weight, and after moving too little, less weight. Remembering this directional distinction gained **0.00053 nats per location** over a model that remembered the same history of qualified and other misses without distinguishing their sign. The participant-paired 95% interval was **−0.00014 to +0.00120**, with eight participants improving, nine worsening and thirteen tying. The comparison included all 44,550 responses. The evidence for accumulating signed error is weak.
+
+| Model | Held-out location loss | Gain of the proposed model over this model, paired 95% interval |
+| --- | ---: | ---: |
+| Accumulated signed observations stored in belief, proposed direction | 3.485212 | Reference |
+| Accumulated unsigned outcomes, sign-blind primary rival | 3.485742 | +0.000530 [−0.000142, +0.001202] |
+| Same model with the direction reversed | 3.487119 | +0.001908 [+0.000952, +0.002863] |
+| Either direction, selected in training | 3.486603 | +0.001391 [+0.000653, +0.002129] |
+| Ordinary Bayesian observer, original authors' response | 3.485384 | +0.000172 [−0.001339, +0.001684] |
+| Most recent sign and unsigned outcomes only | 3.485677 | +0.000466 [−0.000732, +0.001663] |
+| Accumulated signed outcomes affect the current report only | 3.484964 | −0.000247 [−0.001052, +0.000558] |
+
+The reversed model scored worse than the sign-blind model by 0.001378 nats (0.000642 to 0.002114). The proposed model's advantage over the reversed model therefore provides weaker evidence than the same comparison might suggest by itself. The one-trial signed model gained 0.000170 (−0.000253 to +0.000593) over its own one-trial sign-blind rival, which scored 3.485847.
+
+## Two different ways to remember
+
+Suppose the paddle was at 350°, the participant moved it clockwise to 20°, and a narrow paddle missed the next beam at 10°. The movement went 30° toward a beam only 20° away along that arc. This produces an overshoot cue once the beam is revealed. It can first affect how the *following* beam is weighted. A miss when the movement and eventual beam lay on opposite sides of the old paddle gives no directional cue. The scorer keeps those reports, as well as stays, catches, ties and block openings.
+
+At each beam, the model adds +1 for a preceding overshoot, −1 for an undershoot, or zero otherwise to a fraction of the earlier signed sum. It also tracks unsigned sums of all classified errors and all other misses with the same decay. The sign-blind rival retains both unsigned histories. All three sums start at zero in each new block. Each outcome's three contributions set a log-base-two multiplier on the new beam's evidence, bounded between −3 and +3. Thus, at signed coefficient 1, an isolated overshoot doubles the evidence weight relative to the same unsigned event, and an undershoot halves it. A participant may also react to all classified misses in one direction through the unsigned coefficient. [Frozen design and peer review](../../../../comms/update_size_accumulating.md)
+
+The candidate uses the adapted observation for the current prediction and retains the resulting spatial posterior for future beams. The equally persistent reporting rival keeps the same error-history features and applies them to the current report, but passes only the unsigned spatial update to the next trial. Both select their signed and unsigned weights and trace decay on training blocks. At exactly the candidate's fitted parameters, storing the signed update gained −0.000010 nats (−0.000163 to +0.000144) over the reporting version. Keeping the current signed pulse but dropping its earlier trace, with both unsigned traces left intact, cost 0.000320 (−0.000189 to +0.000830). Replacing the signed adaptation altogether by the candidate's unsigned weights cost 0.000471 (−0.000277 to +0.001220).
+
+The proposed-direction model fitted a nonzero signed coefficient in 57 of 150 folds. In 45 of those folds the signed trace lasted beyond one cue. Across all 150 folds, the isolated overshoot had median exponent 1.414 and the isolated undershoot 1.000. The over exponent exceeded one in 118 folds, and the under exponent fell below one in 36. Both conditions held in 21 folds. The free-sign model fitted the proposed direction in 53 folds, the reverse in 62 and neither in 35. These overlapping training fits do not constitute independent replications.
+
+## Where the temporal predictions differ
+
+There were 750 immediately preceding overshoots and 2,857 undershoots. On their respective next forecasts, the proposed model's participant-average gain over the sign-blind model was −0.01752 (−0.04531 to +0.01027) and +0.00065 (−0.00340 to +0.00470). These conditional gains give participants equal weight within each subset.
+
+On 4,851 forecasts, the two latest input slots lacked directional cues, but a cue occurred in one of the preceding two slots. The accumulated model beat the separately trained one-trial model here by **0.00378** (0.00056 to 0.00701). This comparison changes both unsigned and signed histories along with their fitted weights. Retaining only the older signed trace at otherwise identical settings gained **0.00042** (−0.00153 to +0.00237). Storing the signed spatial update at otherwise identical settings gained **−0.00015** (−0.00180 to +0.00149). The corresponding target separations averaged 0.240° for removing older signed cues and 0.211° for discarding the signed spatial update. An unclassified cue can still be a missed beam and drive the unsigned response.
+
+On the 563 reports where a new classified cue opposed the most recent classified cue in the previous five input slots, the accumulated model gained −0.00595 (−0.03130 to +0.01940) over the separately trained one-trial model. Erasing only the older signed cue at fixed parameters gained the accumulated model −0.00453 (−0.01554 to +0.00649). All 30 participants contributed to both temporal diagnostics. These checks give little reason to attribute later changes to a stored signed judgment about movement size.
+
+## Computation
+
+The five within-person folds score three of the 15 blocks and fit settings on the other twelve. We fixed the original observer SD and one-width response parameters at the published-model reimplementation's fit from each fold's training blocks. The circular filter computes a new ideal aim after each weighted beam. The original normalized circular stay/move mixture predicts the next paddle location from that aim. The prior is uniform at every block reset. Older within-block actions and beams are available at prediction time. Search grids used decay 0, .5 or .8, unsigned coefficients −.5, 0 or .5 and signed coefficient magnitudes 0, .5, 1 or 2. We screened all 189 joint settings with a Gaussian filter and compared the exact circular training likelihoods of a pooled shortlist containing each arm's top two settings plus the neutral model. Every reported trial uses the exact filter. The Gaussian screen's first choice matched the final exact choice in 146 of the 150 proposed-model fits. The largest angular deviation between the approximate and exact target of a selected proposed model was 0.050°.
+
+An independent SciPy likelihood reproduced all reported proposed-model scores to within 10⁻¹² nats. The exact neutral reproduced every archived fold to within 1.6×10⁻¹⁴ nats per location. Wrapped synthetic trials verified the first eligible forecast and the decay of its cue through two quiet trials. A single changed observation produced the same immediate target in both the durable and reporting models, followed by target differences after later evidence. The verification script independently reconstructs every label from the three circular locations, checks fold scores and exhaustively searches the exact grid on one fold of every participant. This exhaustive audit returned identical training optima and held-out losses for all eight arms in each of the 30 checked folds. [Checks](checks.json)
+
+Run `python3 -B evaluate.py` followed by `python3 -B verify.py` from this directory. [All fitted settings and participant-paired contrasts](results.json) · [Per-response log densities, exponents, signed labels and targets](heldout.npz)

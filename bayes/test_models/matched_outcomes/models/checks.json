@@ -1,0 +1,50 @@
+{
+  "random-walk-env": {
+    "max_dense_error_deg": 1.0658141036401503e-14,
+    "neutral_replication_deg": 1.4516388091578847e-11,
+    "zero_perturbation_deg": 0.0,
+    "independent_logp_discrepancy": 1.1457501614131615e-13,
+    "centers_replayed_deg": 0.0,
+    "nuisance_replayed": 7.105427357601002e-15,
+    "probability_integral_error": 1.994659992732295e-11,
+    "probability_bins_error": 1.3322676295501878e-15,
+    "matching_and_disjoint_sequence_splits": true,
+    "future_and_reset_checks": true
+  },
+  "change-point-env": {
+    "max_dense_error_deg": 1.0658141036401503e-14,
+    "neutral_replication_deg": 3.8267999880048365e-14,
+    "zero_perturbation_deg": 0.0,
+    "independent_logp_discrepancy": 1.4876988529977098e-13,
+    "centers_replayed_deg": 0.0,
+    "nuisance_replayed": 7.105427357601002e-15,
+    "probability_integral_error": 1.994659992732295e-11,
+    "probability_bins_error": 1.3322676295501878e-15,
+    "matching_and_disjoint_sequence_splits": true,
+    "future_and_reset_checks": true
+  },
+  "random-walk-env-high-noise": {
+    "max_dense_error_deg": 5.329070518200751e-15,
+    "neutral_replication_deg": 6.039613253960852e-13,
+    "zero_perturbation_deg": 0.0,
+    "independent_logp_discrepancy": 1.4566126083082054e-13,
+    "centers_replayed_deg": 0.0,
+    "nuisance_replayed": 7.105427357601002e-15,
+    "probability_integral_error": 1.994659992732295e-11,
+    "probability_bins_error": 1.3322676295501878e-15,
+    "matching_and_disjoint_sequence_splits": true,
+    "future_and_reset_checks": true
+  },
+  "change-point-env-high-noise": {
+    "max_dense_error_deg": 7.105427357601002e-15,
+    "neutral_replication_deg": 3.774758283725532e-14,
+    "zero_perturbation_deg": 0.0,
+    "independent_logp_discrepancy": 1.0524914273446484e-13,
+    "centers_replayed_deg": 0.0,
+    "nuisance_replayed": 1.0658141036401503e-14,
+    "probability_integral_error": 1.994659992732295e-11,
+    "probability_bins_error": 1.3322676295501878e-15,
+    "matching_and_disjoint_sequence_splits": true,
+    "future_and_reset_checks": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+ "random-walk-env/primary": {
+  "pairs": 1266,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 3.999999999999982,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "random-walk-env/tight": {
+  "pairs": 373,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 3.9999999999999956,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "random-walk-env/inner_placebo": {
+  "pairs": 2123,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 4.000000000000014,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "random-walk-env/outer_placebo": {
+  "pairs": 531,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 3.99999999999999,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "change-point-env/primary": {
+  "pairs": 1153,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 3.9999999999999947,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "change-point-env/tight": {
+  "pairs": 346,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 4.000000000000091,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "change-point-env/inner_placebo": {
+  "pairs": 4210,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 4.0000000000000115,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ },
+ "change-point-env/outer_placebo": {
+  "pairs": 490,
+  "outcome_replay_max_abs_error": 0.0,
+  "injected_effect": 4.0,
+  "recovered_injected_effect": 3.999999999999999,
+  "verified_shared_full_beams": true,
+  "verified_actual_outcomes": true
+ }
+}

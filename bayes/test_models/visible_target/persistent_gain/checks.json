@@ -1,0 +1,111 @@
+{
+ "max_six_trial_enumeration_error": 3.552713678800501e-15,
+ "calibration": {
+  "moving": {
+   "scaled_beam_iid_split": {
+    "responses": 44550,
+    "events": 28809,
+    "observed_rate": 0.6466666666666666,
+    "predicted_rate": 0.6356025687175831,
+    "by_person_prediction_minus_observed": {
+     "mean": -0.011064097949083567,
+     "ci95": [
+      -0.014281102814523274,
+      -0.00784709308364386
+     ],
+     "better": 2,
+     "equal": 0,
+     "worse": 28,
+     "people": 30
+    }
+   },
+   "scaled_beam_persistent_split": {
+    "responses": 44550,
+    "events": 28809,
+    "observed_rate": 0.6466666666666666,
+    "predicted_rate": 0.6342243792649863,
+    "by_person_prediction_minus_observed": {
+     "mean": -0.012442287401680211,
+     "ci95": [
+      -0.015855925654177268,
+      -0.009028649149183155
+     ],
+     "better": 2,
+     "equal": 0,
+     "worse": 28,
+     "people": 30
+    }
+   },
+   "analog_iid_split": {
+    "responses": 44550,
+    "events": 28809,
+    "observed_rate": 0.6466666666666666,
+    "predicted_rate": 0.6346373073300463,
+    "by_person_prediction_minus_observed": {
+     "mean": -0.012029359336620178,
+     "ci95": [
+      -0.015556652085079718,
+      -0.008502066588160637
+     ],
+     "better": 2,
+     "equal": 0,
+     "worse": 28,
+     "people": 30
+    }
+   },
+   "analog_persistent_split": {
+    "responses": 44550,
+    "events": 28809,
+    "observed_rate": 0.6466666666666666,
+    "predicted_rate": 0.6344192507682507,
+    "by_person_prediction_minus_observed": {
+     "mean": -0.012247415898416032,
+     "ci95": [
+      -0.015964807919844285,
+      -0.008530023876987779
+     ],
+     "better": 3,
+     "equal": 0,
+     "worse": 27,
+     "people": 30
+    }
+   }
+  },
+  "near_gain_target_separated": {
+   "scaled_beam_iid_split": {
+    "responses": 12576,
+    "events": 804,
+    "observed_rate": 0.06393129770992366,
+    "predicted_rate": 0.0667235505485291,
+    "by_person_prediction_minus_observed": {
+     "mean": 0.0022582736348045447,
+     "ci95": [
+      -0.008622084973261768,
+      0.01313863224287086
+     ],
+     "better": 19,
+     "equal": 0,
+     "worse": 11,
+     "people": 30
+    }
+   },
+   "scaled_beam_persistent_split": {
+    "responses": 12576,
+    "events": 804,
+    "observed_rate": 0.06393129770992366,
+    "predicted_rate": 0.06621267232658488,
+    "by_person_prediction_minus_observed": {
+     "mean": 0.0013500102973014424,
+     "ci95": [
+      -0.009222456425674118,
+      0.011922477020277003
+     ],
+     "better": 18,
+     "equal": 0,
+     "worse": 12,
+     "people": 30
+    }
+   }
+  }
+ }
+}

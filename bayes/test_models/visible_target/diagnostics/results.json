@@ -1,0 +1,42 @@
+{
+  "max_replay_error": 4.04121180963557e-14,
+  "complete_reset_gain_after_near_copy": {
+    "responses": 949,
+    "people": 30,
+    "mean": 0.0022886796950859225,
+    "ci95": [
+      -0.0007091383350211152,
+      0.005286497725192961
+    ]
+  },
+  "next_aim_separation_degrees": {
+    "responses": 949,
+    "people": 30,
+    "mean": 0.19306226010776564,
+    "ci95": [
+      0.09853364708848376,
+      0.2875908731270475
+    ]
+  },
+  "overall_reset_diagnostic_n_with_aims_over_1_degree_apart": 33,
+  "copy_gain_over_A2_by_actual_source_spread": {
+    "10.0": {
+      "responses": 22736,
+      "people": 30,
+      "mean": 0.010125750758615352,
+      "ci95": [
+        0.004808356592872078,
+        0.015443144924358627
+      ]
+    },
+    "30.0": {
+      "responses": 21814,
+      "people": 30,
+      "mean": 0.006678679890896664,
+      "ci95": [
+        0.0007302046475098026,
+        0.012627155134283525
+      ]
+    }
+  }
+}

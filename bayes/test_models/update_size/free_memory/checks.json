@@ -1,0 +1,8 @@
+{
+ "individual_folds": 150,
+ "verified_likelihoods": 222750,
+ "max_log_density_discrepancy": 2.3803181647963356e-13,
+ "max_exponent_discrepancy": 1.0658141036401503e-13,
+ "max_null_archive_fold_error": 1.3766765505351941e-14,
+ "worst_nested_train_nll_excess": 0.0
+}

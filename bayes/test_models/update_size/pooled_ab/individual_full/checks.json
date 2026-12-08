@@ -1,0 +1,88 @@
+{
+  "independent_core_score_max_error": 2.7284841053187847e-12,
+  "minimum_nested_gain": 0.0,
+  "total_locations": 44550,
+  "independent_CSV_rows_replayed": 30,
+  "highest_reported_profile_ll_minus_point_ll": 0.0031306604250858072,
+  "max_abs_drop_error_on_checked_closed_endpoints": 0.07911800163985383,
+  "checked_six_people": [
+    {
+      "subject": "570157c6917228000d8d4b6a",
+      "fuller_endpoint_profile_drops": {
+        "A": [
+          1.8670923745003165,
+          1.925830361879889
+        ],
+        "B": [
+          1.9519119945434795,
+          1.8791768726096052
+        ]
+      }
+    },
+    {
+      "subject": "5d0c90dc3382180015624ad9",
+      "fuller_endpoint_profile_drops": {
+        "A": [
+          1.9123930102368831,
+          1.9011305306557915
+        ],
+        "B": [
+          1.9692599581676404,
+          1.9570140807718417
+        ]
+      }
+    },
+    {
+      "subject": "5d12ce9596919a0019367dd4",
+      "fuller_endpoint_profile_drops": {
+        "A": [
+          1.9100543866279622,
+          1.9208680023657507
+        ],
+        "B": [
+          1.913238021899815,
+          1.8712271120530204
+        ]
+      }
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "fuller_endpoint_profile_drops": {
+        "A": [
+          1.8968207319512658,
+          0.12210216833227605
+        ],
+        "B": [
+          1.9322927765588247,
+          1.8830078489490916
+        ]
+      }
+    },
+    {
+      "subject": "66ed3470848a6d95128ef46e",
+      "fuller_endpoint_profile_drops": {
+        "A": [
+          1.8637967558520359,
+          1.840881998360146
+        ],
+        "B": [
+          1.9142097771850786,
+          1.9269212232634345
+        ]
+      }
+    },
+    {
+      "subject": "67e2a624e55987ea03570bc1",
+      "fuller_endpoint_profile_drops": {
+        "A": [
+          0.1237725623359438,
+          0.538196519111807
+        ],
+        "B": [
+          1.9737948757428967,
+          1.9822878476552432
+        ]
+      }
+    }
+  ]
+}

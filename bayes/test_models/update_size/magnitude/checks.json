@@ -1,0 +1,90 @@
+{
+ "replay_max_error": 0.0,
+ "independent_core_ll_max_error": 1.1652900866465643e-12,
+ "common_arc_vs_final_error_max": 1.4210854715202004e-13,
+ "normalized_integral": 0.9999999999999982,
+ "wrap_example": {
+  "old_paddle": 350.0,
+  "beam": 60.0,
+  "new_paddles": [
+   120.0,
+   0.0
+  ],
+  "next_beam": 120.0,
+  "sign": [
+   1,
+   -1
+  ],
+  "size": [
+   30.0,
+   30.0
+  ],
+  "exponent": [
+   2.0,
+   0.5
+  ],
+  "ordinary_aim": [
+   84.60000000000001,
+   84.60000000000001
+  ],
+  "updated_aim": [
+   97.4,
+   70.5
+  ],
+  "following_aim": [
+   88.5,
+   76.2
+  ],
+  "following_transient_aim": [
+   82.0,
+   82.0
+  ],
+  "following_exponent": [
+   1.0,
+   1.0
+  ]
+ },
+ "future_inputs_leave_label_unchanged": true,
+ "synthetic_recovery": [
+  {
+   "truth": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "fit": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "blind_fit": [
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "heldout_gain_free_over_blind": 0.0011338456460388002,
+   "n_training": 5940,
+   "n_heldout": 2970
+  },
+  {
+   "truth": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blind_fit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "heldout_gain_free_over_blind": 0.0,
+   "n_training": 5940,
+   "n_heldout": 2970
+  }
+ ]
+}

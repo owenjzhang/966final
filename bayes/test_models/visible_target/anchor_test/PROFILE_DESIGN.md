@@ -1,0 +1,3 @@
+# Refit observation noise in the anchor comparison
+
+After the fixed-observer direct comparison, compare the action and previous-estimate anchors while selecting each observer’s noise SD by training likelihood. Use the same archive-seeded 2, 3, 5, 8, 12, 17, 25, 40, 60° grid and multi-start response optimization as the parallel author_gain/observer.py follow-up. All other observer settings and the paper stay gate remain fixed. Use each arm’s own fixed-observer solution for the free-gain start at each candidate SD. The unit-gain endpoints coincide for both anchors and share the same initial fit. Replay and use the original action-arm profiles already fitted with that exact budget. The fixed-observer comparison remains the primary test.

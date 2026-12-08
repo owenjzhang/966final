@@ -1,0 +1,6 @@
+{
+ "baseline_max_error": 1.199040866595169e-14,
+ "causal_future_perturbation_max_error": 0.0,
+ "prefixes_verified": 1350,
+ "all_score_replay_max_error": 0.0
+}

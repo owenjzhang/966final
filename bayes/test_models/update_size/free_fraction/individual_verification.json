@@ -1,0 +1,8 @@
+{
+ "individual_fit_count": 150,
+ "individual_model_training_scores_replayed": 900,
+ "heldout_forecasts_replayed": 311850,
+ "maximum_replay_error": 0.0,
+ "maximum_independent_response_density_error": 1.1652900866465643e-12,
+ "max_neutral_archive_fold_difference": 1.509903313490213e-14
+}

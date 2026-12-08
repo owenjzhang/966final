@@ -1,0 +1,32 @@
+{
+ "log_scores_checked": 267300,
+ "max_abs_training_sum_error": 1.7280399333685637e-11,
+ "max_abs_trial_score_error": 3.197442310920451e-14,
+ "max_abs_fold_loss_error": 9.325873406851315e-15,
+ "worst_nested_train_ll_deficit": 0.0,
+ "max_author_core_error": 1.1723955140041653e-12,
+ "synthetic": {
+  "generating_gains": [
+   0.28,
+   1.18
+  ],
+  "generating_shares": [
+   0.6,
+   0.4
+  ],
+  "recovered_components": [
+   {
+    "gain": 0.28002361806841897,
+    "extra_scale_deg": 4.013342060546306,
+    "move_share": 0.6006574402271835
+   },
+   {
+    "gain": 1.1765154337100772,
+    "extra_scale_deg": 3.7896760255793343,
+    "move_share": 0.3993425597728165
+   }
+  ],
+  "max_abs_gradient_error": 4.5327169573283754e-08,
+  "integrated_density": 0.9999999999997705
+ }
+}

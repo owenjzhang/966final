@@ -1,0 +1,17 @@
+{
+ "max_trial_replay": 0.0,
+ "max_ordinary_archive_difference": 1.509903313490213e-14,
+ "max_nested_train_violation": 0.0,
+ "max_shared_prior_reconstruction_error": 0.0,
+ "rotation_and_future_blinding": true,
+ "all_catch_zero": true,
+ "exact_retroactive_counterfactual_comparable": 9486,
+ "exact_counterfactual_sign_agreement": 1.0,
+ "half_step_first_subject_common_nonzero": 268,
+ "half_step_first_subject_sign_agreement": 1.0,
+ "previous_misses": 10124,
+ "clipped": 1899,
+ "signed_cue_nonzero": 9486,
+ "over_would_benefit_from_less": 678,
+ "under_would_benefit_from_more": 2422
+}

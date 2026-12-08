@@ -1,0 +1,8 @@
+{
+ "max_direct_observer_degrees": 1.8678747437661514e-10,
+ "maximum_independent_log_density_error": {
+  "block_start": 1.3322676295501878e-14,
+  "transient": 1.3766765505351941e-14,
+  "refined": 1.4210854715202004e-14
+ }
+}

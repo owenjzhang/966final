@@ -1,0 +1,141 @@
+{
+ "loss": {
+  "beam_persistent": 3.1876839068555247,
+  "a2": 3.2058848439337955,
+  "paper": 3.485383736993601,
+  "paddle_static": 3.19180908673175,
+  "paddle_persistent": 3.1879467983469145,
+  "previous_estimate_static": 3.2005156110747914,
+  "previous_estimate_persistent": 3.1951719713877873
+ },
+ "participants": 30,
+ "responses": 44550,
+ "max_static_replay_error": 3.552713678800501e-15,
+ "gains": {
+  "paddle_persistent_over_previous_estimate_persistent": {
+   "mean": 0.007225173040873086,
+   "ci95": [
+    0.002219189219042592,
+    0.012231156862703579
+   ],
+   "better": 18,
+   "equal": 0,
+   "worse": 12,
+   "people": 30
+  },
+  "paddle_static_over_previous_estimate_static": {
+   "mean": 0.008706524343041373,
+   "ci95": [
+    0.002489610441384432,
+    0.014923438244698314
+   ],
+   "better": 19,
+   "equal": 0,
+   "worse": 11,
+   "people": 30
+  },
+  "paddle_persistent_over_paddle_static": {
+   "mean": 0.0038622883848355815,
+   "ci95": [
+    0.0018944394659131131,
+    0.00583013730375805
+   ],
+   "better": 24,
+   "equal": 0,
+   "worse": 6,
+   "people": 30
+  },
+  "paddle_persistent_over_beam_persistent": {
+   "mean": -0.00026289149138975036,
+   "ci95": [
+    -0.0012249038179828796,
+    0.000699120835203379
+   ],
+   "better": 13,
+   "equal": 0,
+   "worse": 17,
+   "people": 30
+  },
+  "paddle_persistent_over_a2": {
+   "mean": 0.0179380455868817,
+   "ci95": [
+    0.011413677110131769,
+    0.02446241406363163
+   ],
+   "better": 27,
+   "equal": 0,
+   "worse": 3,
+   "people": 30
+  },
+  "paddle_persistent_over_paper": {
+   "mean": 0.29743693864668636,
+   "ci95": [
+    0.2616308317087958,
+    0.3332430455845769
+   ],
+   "better": 30,
+   "equal": 0,
+   "worse": 0,
+   "people": 30
+  },
+  "previous_estimate_persistent_over_previous_estimate_static": {
+   "mean": 0.005343639687003869,
+   "ci95": [
+    0.0026638817933688106,
+    0.008023397580638927
+   ],
+   "better": 24,
+   "equal": 0,
+   "worse": 6,
+   "people": 30
+  },
+  "previous_estimate_persistent_over_beam_persistent": {
+   "mean": -0.007488064532262838,
+   "ci95": [
+    -0.01284260556576639,
+    -0.0021335234987592856
+   ],
+   "better": 10,
+   "equal": 0,
+   "worse": 20,
+   "people": 30
+  },
+  "previous_estimate_persistent_over_a2": {
+   "mean": 0.010712872546008617,
+   "ci95": [
+    0.0024052381014663064,
+    0.019020506990550926
+   ],
+   "better": 20,
+   "equal": 0,
+   "worse": 10,
+   "people": 30
+  },
+  "previous_estimate_persistent_over_paper": {
+   "mean": 0.2902117656058133,
+   "ci95": [
+    0.2547282882736381,
+    0.3256952429379885
+   ],
+   "better": 30,
+   "equal": 0,
+   "worse": 0,
+   "people": 30
+  }
+ },
+ "anchor_separation_gt15": {
+  "n_responses": 15934,
+  "comparison": "paddle minus prior estimate log density",
+  "gain": {
+   "mean": 0.014564706765519096,
+   "ci95": [
+    0.004991181396600831,
+    0.02413823213443736
+   ],
+   "better": 18,
+   "equal": 0,
+   "worse": 12,
+   "people": 30
+  }
+ }
+}

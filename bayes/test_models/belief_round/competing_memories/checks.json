@@ -1,0 +1,33 @@
+{
+ "brute_force_hidden_path_max_error": 4.440892098500626e-16,
+ "scipy_emission_replay_max_error": 1.4210854715202004e-13,
+ "dormant_pulse_degrees": [
+  0.0,
+  0.0,
+  -10.707692307692298,
+  -3.838940981798146,
+  -1.9009900990099595,
+  -1.0696427078897273,
+  -0.6326303410410219
+ ],
+ "transient_pulse_degrees": [
+  0.0,
+  0.0,
+  -10.707692307692298,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "motor_single_state_test": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   10.0
+  ]
+ ],
+ "reflection_prefix_block_reset_and_future_action_checks": true,
+ "training_nesting_checked_in_150_folds": true,
+ "n_holdout": 44550
+}

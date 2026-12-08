@@ -1,0 +1,3 @@
+# Which target receives the free gain?
+
+This follow-up was motivated by the primary freely scaled latest-beam result. The sole additional response model moves a fitted fraction of the way from the paddle to the current A2 Bayesian target, with the same weight, width, gain bounds and starts as the freely scaled beam. Refit the A2 continuous nuisance parameters from the training-fold null and keep the identical archived learner setting. Score against scaled latest beam and A2 across all trials and participants; also compare with the unscaled posterior branch to isolate the gain parameter. Report the prespecified >10° beam–posterior separation subset descriptively, retaining all responses. The previously fitted arms and the primary score remain fixed.

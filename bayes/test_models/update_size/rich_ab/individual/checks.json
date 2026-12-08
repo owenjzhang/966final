@@ -1,0 +1,9 @@
+{
+ "subjects": 30,
+ "distinct_folds": 150,
+ "forecasts_per_arm": 44550,
+ "independent_max_density_error": 1.794120407794253e-13,
+ "maximum_training_log_likelihood_error": 0.0,
+ "checked_prefixes": 744,
+ "maximum_prefix_target_degrees": 0.0
+}

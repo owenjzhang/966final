@@ -1,0 +1,49 @@
+{
+  "subjects": 30,
+  "folds": 150,
+  "responses": 44550,
+  "neutral_loss": 3.485383736993601,
+  "max_core_target_degrees": 0.0,
+  "max_core_score_nats": 1.5702994460298214e-12,
+  "max_archive_trial_nats": 1.1510792319313623e-12,
+  "max_archive_training_nats": 2.7284841053187847e-12,
+  "geometry": {
+    "cases": 10,
+    "catch_agrees_with_archive": true,
+    "projected_vs_circular_on_eligible_degrees": 1.4210854715202004e-13,
+    "counts": {
+      "miss": 10124,
+      "eligible": 3607,
+      "over": 750,
+      "under": 2857
+    }
+  },
+  "observer": {
+    "direct_max_degrees": 0.0,
+    "pulse_durable_degrees": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      16.19999999999999,
+      8.099999999999994,
+      2.5,
+      1.0
+    ],
+    "pulse_current_degrees": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      16.19999999999999,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "candidate_broadcast_passed": true,
+  "seconds_per_15x99": {
+    "trajectory": 0.0022240166500523627,
+    "kalman_trajectory": 4.997812502551824e-05
+  }
+}

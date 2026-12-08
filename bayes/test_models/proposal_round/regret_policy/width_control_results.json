@@ -1,0 +1,3207 @@
+{
+ "summary": {
+  "control_loss": 3.4316564917306907,
+  "repair_over_control": {
+   "gain": 0.01863900209213155,
+   "se": 0.00505026972009239,
+   "ci": [
+    0.008310040759833364,
+    0.028967963424429737
+   ],
+   "improved": 23
+  },
+  "absolute_error_20_to_80_count": 21885,
+  "absolute_error_20_to_80": {
+   "gain": 0.018572505533822607,
+   "se": 0.007297009248757204,
+   "ci": [
+    0.0036484459193478827,
+    0.03349656514829733
+   ],
+   "improved": 23
+  },
+  "max_core_reconstruction_error": 1.8189894035458565e-12
+ },
+ "subjects": [
+  {
+   "subject": "570157c6917228000d8d4b6a",
+   "loss": 3.4519813818388307,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 10.783207001635901,
+     "sigma_resp": 4.678706428467745,
+     "p_stay_lapse": 0.047486490505681184,
+     "move_sd_deg": 8.658998835263514,
+     "bayes_narrow": 0.17348997892928375,
+     "beam_narrow": 0.5175911849979772,
+     "bayes_wide": 0.6945918196889317,
+     "beam_wide": 0.0,
+     "train_ll": -4090.051465362909,
+     "heldout_loss": 3.3802911256176484,
+     "training_narrow": 631,
+     "training_wide": 557
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 17.62835350477,
+     "sigma_resp": 4.49352078858939,
+     "p_stay_lapse": 0.09271531847512343,
+     "move_sd_deg": 8.597951314440476,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.626293252108582,
+     "bayes_wide": 0.6668993341418848,
+     "beam_wide": 0.09525898995157824,
+     "train_ll": -4079.226701834293,
+     "heldout_loss": 3.3718685977585223,
+     "training_narrow": 609,
+     "training_wide": 579
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 17.988880605656,
+     "sigma_resp": 5.070974966837674,
+     "p_stay_lapse": 0.08566704841630537,
+     "move_sd_deg": 8.32517890174525,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6239384036747719,
+     "bayes_wide": 0.7397077584186584,
+     "beam_wide": 0.03704257733511754,
+     "train_ll": -4002.434152561528,
+     "heldout_loss": 3.6470918663752623,
+     "training_narrow": 654,
+     "training_wide": 534
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 11.4584297781005,
+     "sigma_resp": 5.118722207623043,
+     "p_stay_lapse": 0.10204738815947645,
+     "move_sd_deg": 8.84608244608688,
+     "bayes_narrow": 0.2800272958781634,
+     "beam_narrow": 0.41838133590056154,
+     "bayes_wide": 0.7022031115920393,
+     "beam_wide": 0.0,
+     "train_ll": -4056.7078062200458,
+     "heldout_loss": 3.4549389283079983,
+     "training_narrow": 629,
+     "training_wide": 559
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 17.450808659941,
+     "sigma_resp": 4.500552720873466,
+     "p_stay_lapse": 0.09309113215986572,
+     "move_sd_deg": 8.571517812508803,
+     "bayes_narrow": 0.011115886016057112,
+     "beam_narrow": 0.6279801681854411,
+     "bayes_wide": 0.6807887346736646,
+     "beam_wide": 0.07546551955377007,
+     "train_ll": -4068.930201623616,
+     "heldout_loss": 3.4057163911347224,
+     "training_narrow": 653,
+     "training_wide": 535
+    }
+   ]
+  },
+  {
+   "subject": "5bd2a0799afb5b00015be460",
+   "loss": 3.351989684956576,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 16.00293040359195,
+     "sigma_resp": 35.17883405798956,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 28.062280000075866,
+     "bayes_narrow": 0.30528090428148047,
+     "beam_narrow": 0.2885918009914811,
+     "bayes_wide": 0.10462086977095304,
+     "beam_wide": 0.14437102755242176,
+     "train_ll": -3819.1685222665246,
+     "heldout_loss": 3.7552979528445363,
+     "training_narrow": 1119,
+     "training_wide": 69
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 16.00293040359195,
+     "sigma_resp": 31.904894453857576,
+     "p_stay_lapse": 0.011091933479240859,
+     "move_sd_deg": 27.761592554639307,
+     "bayes_narrow": 0.05178157240201967,
+     "beam_narrow": 0.5013421261135769,
+     "bayes_wide": 0.0900081579123057,
+     "beam_wide": 0.15361889246301444,
+     "train_ll": -3944.3418770069197,
+     "heldout_loss": 3.34217481653908,
+     "training_narrow": 1119,
+     "training_wide": 69
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 16.6641932494531,
+     "sigma_resp": 31.668883135260025,
+     "p_stay_lapse": 0.003475888313396114,
+     "move_sd_deg": 30.460067550485004,
+     "bayes_narrow": 0.20792523556171202,
+     "beam_narrow": 0.3138121750576535,
+     "bayes_wide": 0.0,
+     "beam_wide": 0.5682275709563844,
+     "train_ll": -4033.903944675921,
+     "heldout_loss": 3.0563897149018526,
+     "training_narrow": 1163,
+     "training_wide": 25
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 35.008016534830084,
+     "p_stay_lapse": 0.007753552167122723,
+     "move_sd_deg": 30.958187476206326,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.4861909117702776,
+     "bayes_wide": 0.08611952514704188,
+     "beam_wide": 0.16932041948361948,
+     "train_ll": -3908.3898457154373,
+     "heldout_loss": 3.4534958666799063,
+     "training_narrow": 1119,
+     "training_wide": 69
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 29.540487333452,
+     "sigma_resp": 32.06553523804742,
+     "p_stay_lapse": 0.0060651475294739,
+     "move_sd_deg": 30.76958073737476,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.4622762448570069,
+     "bayes_wide": 0.20855480334916368,
+     "beam_wide": 0.0,
+     "train_ll": -3997.837524515445,
+     "heldout_loss": 3.1525900738175046,
+     "training_narrow": 1144,
+     "training_wide": 44
+    }
+   ]
+  },
+  {
+   "subject": "5c437f6a4fe4f800016e3d52",
+   "loss": 4.210240324475674,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.419563438597,
+     "sigma_resp": 2.371785186084461,
+     "p_stay_lapse": 0.05655474493285676,
+     "move_sd_deg": 17.411056551134568,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.812511103944749,
+     "bayes_wide": 0.9378547232426843,
+     "beam_wide": 0.0,
+     "train_ll": -4996.408531836056,
+     "heldout_loss": 4.165225352784109,
+     "training_narrow": 697,
+     "training_wide": 491
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 2.1980434723151183,
+     "p_stay_lapse": 0.046808437437273615,
+     "move_sd_deg": 16.39663883280217,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.813822804128282,
+     "bayes_wide": 0.9191090761747972,
+     "beam_wide": 0.0,
+     "train_ll": -4952.251469805987,
+     "heldout_loss": 4.307652083046468,
+     "training_narrow": 739,
+     "training_wide": 449
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.2477700718332858,
+     "p_stay_lapse": 0.0494609395488807,
+     "move_sd_deg": 16.977439846261547,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.811912614932441,
+     "bayes_wide": 0.9176355549387303,
+     "beam_wide": 0.0,
+     "train_ll": -5005.871435580829,
+     "heldout_loss": 4.130878802186451,
+     "training_narrow": 728,
+     "training_wide": 460
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 8.419563438597,
+     "sigma_resp": 1.9765362372001622,
+     "p_stay_lapse": 0.05452516568118078,
+     "move_sd_deg": 16.689884928686233,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.8386771244078848,
+     "bayes_wide": 0.8837230937763454,
+     "beam_wide": 0.0,
+     "train_ll": -4965.484872124315,
+     "heldout_loss": 4.267529040144781,
+     "training_narrow": 728,
+     "training_wide": 460
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 7.923415090898,
+     "sigma_resp": 1.554574422231498,
+     "p_stay_lapse": 0.04019971005358137,
+     "move_sd_deg": 16.700936415023424,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.8300353889469748,
+     "bayes_wide": 0.9183037508485055,
+     "beam_wide": 0.0,
+     "train_ll": -4990.990448925685,
+     "heldout_loss": 4.179916344216556,
+     "training_narrow": 712,
+     "training_wide": 476
+    }
+   ]
+  },
+  {
+   "subject": "5c702ac4bc6ab00001d7a47c",
+   "loss": 2.3474941040264246,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 59.999999999999986,
+     "p_stay_lapse": 0.03770643256882206,
+     "move_sd_deg": 19.86310692061571,
+     "bayes_narrow": 0.32794919510835535,
+     "beam_narrow": 0.5735132681636351,
+     "bayes_wide": 0.400386978319046,
+     "beam_wide": 0.4631431521189706,
+     "train_ll": -2776.1385765239374,
+     "heldout_loss": 2.353165268765207,
+     "training_narrow": 502,
+     "training_wide": 686
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 59.999999999999986,
+     "p_stay_lapse": 0.049668989464342346,
+     "move_sd_deg": 19.993806902701362,
+     "bayes_narrow": 0.36564949874989117,
+     "beam_narrow": 0.5568105989589567,
+     "bayes_wide": 0.19184038947637425,
+     "beam_wide": 0.6372863185885084,
+     "train_ll": -2821.0035636200737,
+     "heldout_loss": 2.2008268971707,
+     "training_narrow": 510,
+     "training_wide": 678
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 59.999999999999986,
+     "p_stay_lapse": 0.08040963979577456,
+     "move_sd_deg": 19.62492346710736,
+     "bayes_narrow": 0.0763148331218793,
+     "beam_narrow": 0.6905438617456645,
+     "bayes_wide": 0.28228861505051583,
+     "beam_wide": 0.568935661047355,
+     "train_ll": -2748.066004724765,
+     "heldout_loss": 2.4487880148158614,
+     "training_narrow": 471,
+     "training_wide": 717
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 22.9486050130125,
+     "sigma_resp": 59.999999999999986,
+     "p_stay_lapse": 0.09648130512059407,
+     "move_sd_deg": 20.237887991579797,
+     "bayes_narrow": 0.482061746044605,
+     "beam_narrow": 0.42917022062374005,
+     "bayes_wide": 0.3957060817747092,
+     "beam_wide": 0.45845789183263114,
+     "train_ll": -2756.416588010614,
+     "heldout_loss": 2.4187838058763953,
+     "training_narrow": 453,
+     "training_wide": 735
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 59.999999999999986,
+     "p_stay_lapse": 0.037889585151690434,
+     "move_sd_deg": 20.127486355438513,
+     "bayes_narrow": 0.2897498324784913,
+     "beam_narrow": 0.6139788868986198,
+     "bayes_wide": 0.26959165981814043,
+     "beam_wide": 0.5868854153074341,
+     "train_ll": -2786.0869079787485,
+     "heldout_loss": 2.3159065335039584,
+     "training_narrow": 528,
+     "training_wide": 660
+    }
+   ]
+  },
+  {
+   "subject": "5d0c90dc3382180015624ad9",
+   "loss": 3.04787835535612,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 14.029719616978651,
+     "sigma_resp": 19.416295168992715,
+     "p_stay_lapse": 0.20879778367429017,
+     "move_sd_deg": 13.44531174797416,
+     "bayes_narrow": 0.5981575019047894,
+     "beam_narrow": 0.11825965448054798,
+     "bayes_wide": 0.5981575019047894,
+     "beam_wide": 0.11825965448054798,
+     "train_ll": -3555.638436095259,
+     "heldout_loss": 3.216346610676763,
+     "training_narrow": 1188,
+     "training_wide": 0
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 19.338161729119587,
+     "p_stay_lapse": 0.21672698481197872,
+     "move_sd_deg": 13.528756826179052,
+     "bayes_narrow": 0.40176856468379857,
+     "beam_narrow": 0.32549551540479904,
+     "bayes_wide": 0.0,
+     "beam_wide": 0.41575542105872276,
+     "train_ll": -3575.51627478206,
+     "heldout_loss": 3.1405356509334617,
+     "training_narrow": 1148,
+     "training_wide": 40
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 14.1724582396371,
+     "sigma_resp": 18.591454555061382,
+     "p_stay_lapse": 0.19381794296755278,
+     "move_sd_deg": 12.817204824620662,
+     "bayes_narrow": 0.4833856787374441,
+     "beam_narrow": 0.20882438064012515,
+     "bayes_wide": 0.0,
+     "beam_wide": 0.414895979486301,
+     "train_ll": -3597.223087046023,
+     "heldout_loss": 3.0680509537227842,
+     "training_narrow": 1148,
+     "training_wide": 40
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 12.679059785236001,
+     "sigma_resp": 19.3656132503462,
+     "p_stay_lapse": 0.16802760360713392,
+     "move_sd_deg": 13.24793857042568,
+     "bayes_narrow": 0.5299554341603554,
+     "beam_narrow": 0.19261112382489476,
+     "bayes_wide": 0.0,
+     "beam_wide": 0.41456258570779664,
+     "train_ll": -3626.4624376213155,
+     "heldout_loss": 2.972716282841609,
+     "training_narrow": 1148,
+     "training_wide": 40
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 13.337303092971002,
+     "sigma_resp": 18.08162608921893,
+     "p_stay_lapse": 0.20316971900412742,
+     "move_sd_deg": 13.096121731770754,
+     "bayes_narrow": 0.5930017428206369,
+     "beam_narrow": 0.14532650742056613,
+     "bayes_wide": 0.0,
+     "beam_wide": 0.41493294709364453,
+     "train_ll": -3663.4591852944127,
+     "heldout_loss": 2.8417422786059814,
+     "training_narrow": 1148,
+     "training_wide": 40
+    }
+   ]
+  },
+  {
+   "subject": "5d12ce9596919a0019367dd4",
+   "loss": 3.5684163959867643,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 32.032232594248,
+     "sigma_resp": 11.423546969217966,
+     "p_stay_lapse": 0.08093207412949871,
+     "move_sd_deg": 12.178887567712682,
+     "bayes_narrow": 0.21894909371950824,
+     "beam_narrow": 0.3853635707183303,
+     "bayes_wide": 0.4227440492306079,
+     "beam_wide": 0.18069433914540559,
+     "train_ll": -4215.810150781845,
+     "heldout_loss": 3.568557355723756,
+     "training_narrow": 411,
+     "training_wide": 777
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 32.032232594248,
+     "sigma_resp": 9.475085866889188,
+     "p_stay_lapse": 0.1317087074897007,
+     "move_sd_deg": 12.042417807306004,
+     "bayes_narrow": 0.3205129207390792,
+     "beam_narrow": 0.333713896765493,
+     "bayes_wide": 0.5046692848530359,
+     "beam_wide": 0.1363237614059541,
+     "train_ll": -4196.322974840551,
+     "heldout_loss": 3.6224246800695954,
+     "training_narrow": 439,
+     "training_wide": 749
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 32.032232594248,
+     "sigma_resp": 9.952396959422055,
+     "p_stay_lapse": 0.13399105791988028,
+     "move_sd_deg": 12.553832055903452,
+     "bayes_narrow": 0.33078198089989597,
+     "beam_narrow": 0.3582168569344907,
+     "bayes_wide": 0.46785768948205325,
+     "beam_wide": 0.15964773596290566,
+     "train_ll": -4247.524781733477,
+     "heldout_loss": 3.449382020369711,
+     "training_narrow": 414,
+     "training_wide": 774
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 29.540487333452,
+     "sigma_resp": 9.704159046573162,
+     "p_stay_lapse": 0.13733245510390024,
+     "move_sd_deg": 12.715012740755537,
+     "bayes_narrow": 0.383340173646375,
+     "beam_narrow": 0.31562818961541256,
+     "bayes_wide": 0.5468709238128349,
+     "beam_wide": 0.1194841958178524,
+     "train_ll": -4220.3598892130485,
+     "heldout_loss": 3.542638686383837,
+     "training_narrow": 498,
+     "training_wide": 690
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 28.948446811835,
+     "sigma_resp": 9.618188317861106,
+     "p_stay_lapse": 0.11252886761303736,
+     "move_sd_deg": 11.756359664234799,
+     "bayes_narrow": 0.3772729867250045,
+     "beam_narrow": 0.32397146011929684,
+     "bayes_wide": 0.5098032920055721,
+     "beam_wide": 0.15352813806800936,
+     "train_ll": -4187.8834447904155,
+     "heldout_loss": 3.659079237386924,
+     "training_narrow": 482,
+     "training_wide": 706
+    }
+   ]
+  },
+  {
+   "subject": "5d8a29c082fec30001d9c24a",
+   "loss": 2.4096879858070483,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 32.032232594248,
+     "sigma_resp": 45.18954959523161,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.091443076062141,
+     "bayes_narrow": 0.46267201907689093,
+     "beam_narrow": 0.3557676684492221,
+     "bayes_wide": 0.8400360552077125,
+     "beam_wide": 0.0,
+     "train_ll": -2860.098969544504,
+     "heldout_loss": 2.3484405414231544,
+     "training_narrow": 387,
+     "training_wide": 801
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 31.074104843254,
+     "sigma_resp": 45.95353104249115,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.343528179029484,
+     "bayes_narrow": 0.555816092551919,
+     "beam_narrow": 0.307496251963908,
+     "bayes_wide": 0.8516175826401756,
+     "beam_wide": 0.0,
+     "train_ll": -2830.3349468911297,
+     "heldout_loss": 2.4485760373241057,
+     "training_narrow": 359,
+     "training_wide": 829
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 32.032232594248,
+     "sigma_resp": 45.499810542284784,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.289310307333757,
+     "bayes_narrow": 0.5288746605234043,
+     "beam_narrow": 0.3131643105410548,
+     "bayes_wide": 0.7571662249840555,
+     "beam_wide": 0.03497359624735659,
+     "train_ll": -2856.458506189677,
+     "heldout_loss": 2.375686052038703,
+     "training_narrow": 385,
+     "training_wide": 803
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 29.841032789081,
+     "sigma_resp": 44.943317013450645,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.366957886332845,
+     "bayes_narrow": 0.5841446389166063,
+     "beam_narrow": 0.2870308341773011,
+     "bayes_wide": 0.8298928337376579,
+     "beam_wide": 0.0,
+     "train_ll": -2848.968432873754,
+     "heldout_loss": 2.3861762686346157,
+     "training_narrow": 379,
+     "training_wide": 809
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 29.540487333452,
+     "sigma_resp": 43.82664395377508,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.071705903581442,
+     "bayes_narrow": 0.360138430541116,
+     "beam_narrow": 0.38320298467485703,
+     "bayes_wide": 0.853712735400194,
+     "beam_wide": 0.0,
+     "train_ll": -2824.2420440267215,
+     "heldout_loss": 2.4895610296146633,
+     "training_narrow": 410,
+     "training_wide": 778
+    }
+   ]
+  },
+  {
+   "subject": "5dd3fd76b48da33ea5a00fb4",
+   "loss": 3.4575667279062015,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 6.060439283420386,
+     "p_stay_lapse": 0.11114614660731854,
+     "move_sd_deg": 9.3804682267795,
+     "bayes_narrow": 0.9347701239474071,
+     "beam_narrow": 0.005803667097055963,
+     "bayes_wide": 0.15044793880710192,
+     "beam_wide": 0.44786005616738767,
+     "train_ll": -4089.150705268117,
+     "heldout_loss": 3.459189530637691,
+     "training_narrow": 343,
+     "training_wide": 845
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 6.2619006878581756,
+     "p_stay_lapse": 0.11224653776539284,
+     "move_sd_deg": 9.804879756811356,
+     "bayes_narrow": 0.9240171487148509,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.22169561750552216,
+     "beam_wide": 0.3748140278025668,
+     "train_ll": -4083.0156184121215,
+     "heldout_loss": 3.4700702481620134,
+     "training_narrow": 377,
+     "training_wide": 811
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 10.6746033924933,
+     "sigma_resp": 6.718011831980077,
+     "p_stay_lapse": 0.10558974180858692,
+     "move_sd_deg": 9.98614866134683,
+     "bayes_narrow": 0.7473755651737798,
+     "beam_narrow": 0.21019702586236869,
+     "bayes_wide": 0.21316702020866513,
+     "beam_wide": 0.40094970549580006,
+     "train_ll": -4101.416906314969,
+     "heldout_loss": 3.409002627931923,
+     "training_narrow": 385,
+     "training_wide": 803
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 7.452488564846487,
+     "p_stay_lapse": 0.11055439762133212,
+     "move_sd_deg": 10.224115924594583,
+     "bayes_narrow": 0.9271974423113515,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.3401755908706581,
+     "beam_wide": 0.28589240046785924,
+     "train_ll": -4100.848918315343,
+     "heldout_loss": 3.413232042744926,
+     "training_narrow": 385,
+     "training_wide": 803
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 6.640957812799008,
+     "p_stay_lapse": 0.13573463852705359,
+     "move_sd_deg": 9.988483708393272,
+     "bayes_narrow": 0.9457912488270842,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.30002075167438463,
+     "beam_wide": 0.3335690115194829,
+     "train_ll": -4064.880755190428,
+     "heldout_loss": 3.536339190054454,
+     "training_narrow": 402,
+     "training_wide": 786
+    }
+   ]
+  },
+  {
+   "subject": "5ef877bb6b0ed15b3f6ae106",
+   "loss": 3.515447590063347,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 20.11263294367618,
+     "p_stay_lapse": 0.0455886542105328,
+     "move_sd_deg": 16.47766891407412,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.9485360144807063,
+     "bayes_wide": 0.44142264728033365,
+     "beam_wide": 0.3411115557048923,
+     "train_ll": -3955.976264951845,
+     "heldout_loss": 4.152953949170517,
+     "training_narrow": 400,
+     "training_wide": 788
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 15.000859181142001,
+     "sigma_resp": 19.63034862705352,
+     "p_stay_lapse": 0.04666005751337373,
+     "move_sd_deg": 19.32179030845009,
+     "bayes_narrow": 0.04923566848427708,
+     "beam_narrow": 0.9347108049748253,
+     "bayes_wide": 0.32497122187829464,
+     "beam_wide": 0.40730877278857336,
+     "train_ll": -4176.3831256748235,
+     "heldout_loss": 3.3364612938962783,
+     "training_narrow": 482,
+     "training_wide": 706
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 5.75683657980535,
+     "sigma_resp": 19.001526323054172,
+     "p_stay_lapse": 0.04503538616475112,
+     "move_sd_deg": 19.728464529721844,
+     "bayes_narrow": 0.20913329862255498,
+     "beam_narrow": 0.80400607778414,
+     "bayes_wide": 0.7445674401576283,
+     "beam_wide": 0.0,
+     "train_ll": -4150.580022062069,
+     "heldout_loss": 3.436640776965969,
+     "training_narrow": 486,
+     "training_wide": 702
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 19.796754320766688,
+     "p_stay_lapse": 0.03940803610960079,
+     "move_sd_deg": 19.92883401104149,
+     "bayes_narrow": 0.011810135617632946,
+     "beam_narrow": 0.9583209699848775,
+     "bayes_wide": 0.11018538517476739,
+     "beam_wide": 0.6050801080077636,
+     "train_ll": -4223.062100980437,
+     "heldout_loss": 3.186145184439915,
+     "training_narrow": 486,
+     "training_wide": 702
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 18.834385858689906,
+     "p_stay_lapse": 0.0590635718118305,
+     "move_sd_deg": 19.207294414493333,
+     "bayes_narrow": 0.05534609094295816,
+     "beam_narrow": 0.9366482282103724,
+     "bayes_wide": 0.3911097589272614,
+     "beam_wide": 0.3790459051376839,
+     "train_ll": -4139.039986187673,
+     "heldout_loss": 3.4650367458440563,
+     "training_narrow": 486,
+     "training_wide": 702
+    }
+   ]
+  },
+  {
+   "subject": "5f06eefaf3fc742667b4e79d",
+   "loss": 2.863799008952419,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 12.551361999873452,
+     "sigma_resp": 24.16112233589997,
+     "p_stay_lapse": 0.13939878715017928,
+     "move_sd_deg": 10.6393279855992,
+     "bayes_narrow": 0.8756804975169057,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.4895215338941343,
+     "beam_wide": 0.15823077283147768,
+     "train_ll": -3351.3132036022503,
+     "heldout_loss": 2.9520389898802932,
+     "training_narrow": 653,
+     "training_wide": 535
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 13.472997057315249,
+     "sigma_resp": 23.257651909204686,
+     "p_stay_lapse": 0.1709468082629942,
+     "move_sd_deg": 10.6364725332686,
+     "bayes_narrow": 0.9079178824893901,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.6317390489315196,
+     "beam_wide": 0.0064097702357691294,
+     "train_ll": -3346.135410861516,
+     "heldout_loss": 2.975340528609048,
+     "training_narrow": 649,
+     "training_wide": 539
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 13.7485406903611,
+     "sigma_resp": 21.421393646795124,
+     "p_stay_lapse": 0.18471303978857126,
+     "move_sd_deg": 10.864992438225537,
+     "bayes_narrow": 0.8591563670096501,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.5157651417818019,
+     "beam_wide": 0.13465093579122756,
+     "train_ll": -3404.9835574209546,
+     "heldout_loss": 2.775377404791309,
+     "training_narrow": 616,
+     "training_wide": 572
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 13.472997057315249,
+     "sigma_resp": 24.016610556794323,
+     "p_stay_lapse": 0.15293849431167192,
+     "move_sd_deg": 10.985667547794202,
+     "bayes_narrow": 0.8952648832504586,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.47768207853488664,
+     "beam_wide": 0.12595583990112647,
+     "train_ll": -3379.2947574555164,
+     "heldout_loss": 2.8548563642697955,
+     "training_narrow": 632,
+     "training_wide": 556
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 12.551361999873452,
+     "sigma_resp": 27.008366394679207,
+     "p_stay_lapse": 0.09719468172652874,
+     "move_sd_deg": 11.160261896024839,
+     "bayes_narrow": 0.8934007949037559,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.3362087363570108,
+     "beam_wide": 0.263190741350858,
+     "train_ll": -3408.7010186112584,
+     "heldout_loss": 2.761381757211649,
+     "training_narrow": 650,
+     "training_wide": 538
+    }
+   ]
+  },
+  {
+   "subject": "5f4538b6ffe9f50c3cbe3ae1",
+   "loss": 3.494802922717582,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 12.283556057489335,
+     "p_stay_lapse": 0.02435373279988169,
+     "move_sd_deg": 11.70184255327708,
+     "bayes_narrow": 0.08450386620348849,
+     "beam_narrow": 0.6317916904207295,
+     "bayes_wide": 0.3277561478626991,
+     "beam_wide": 0.34338297746374036,
+     "train_ll": -4013.1528362671806,
+     "heldout_loss": 3.8539755285108934,
+     "training_narrow": 405,
+     "training_wide": 783
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 20.7393121809525,
+     "sigma_resp": 11.26576311859777,
+     "p_stay_lapse": 0.028980237639179396,
+     "move_sd_deg": 13.269870482450136,
+     "bayes_narrow": 0.02666756465610949,
+     "beam_narrow": 0.6988425453048802,
+     "bayes_wide": 0.17169838566822337,
+     "beam_wide": 0.544505241239756,
+     "train_ll": -4157.204904892052,
+     "heldout_loss": 3.3195756354320345,
+     "training_narrow": 370,
+     "training_wide": 818
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 12.27302065374331,
+     "p_stay_lapse": 0.029775437987780894,
+     "move_sd_deg": 13.28069453412908,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.7061930279744083,
+     "bayes_wide": 0.5649852267237063,
+     "beam_wide": 0.1653132550714918,
+     "train_ll": -4114.724862591976,
+     "heldout_loss": 3.461796869019311,
+     "training_narrow": 377,
+     "training_wide": 811
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 11.757375928400036,
+     "p_stay_lapse": 0.02818131336186858,
+     "move_sd_deg": 13.331595771239902,
+     "bayes_narrow": 0.7822706616259808,
+     "beam_narrow": 0.03404202678404982,
+     "bayes_wide": 0.4868782408714634,
+     "beam_wide": 0.25862300378798264,
+     "train_ll": -4157.938003833409,
+     "heldout_loss": 3.3224083960082402,
+     "training_narrow": 379,
+     "training_wide": 809
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 13.277561234917,
+     "sigma_resp": 11.991893667866737,
+     "p_stay_lapse": 0.014132960196068097,
+     "move_sd_deg": 12.907797360932868,
+     "bayes_narrow": 0.04601869915747962,
+     "beam_narrow": 0.6901519981791061,
+     "bayes_wide": 0.38687472875372275,
+     "beam_wide": 0.386662653282204,
+     "train_ll": -4100.681142009716,
+     "heldout_loss": 3.516258184617429,
+     "training_narrow": 413,
+     "training_wide": 775
+    }
+   ]
+  },
+  {
+   "subject": "60f43127b2b2e32120869426",
+   "loss": 3.029534216716109,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 19.70470272337,
+     "sigma_resp": 14.519035290905153,
+     "p_stay_lapse": 0.07326211573891216,
+     "move_sd_deg": 7.94031118581276,
+     "bayes_narrow": 0.4612222166062447,
+     "beam_narrow": 0.3228747878761974,
+     "bayes_wide": 0.4164991403411616,
+     "beam_wide": 0.2781175660593437,
+     "train_ll": -3577.0919265552134,
+     "heldout_loss": 3.0391114938024346,
+     "training_narrow": 740,
+     "training_wide": 448
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 19.70470272337,
+     "sigma_resp": 14.347562086561538,
+     "p_stay_lapse": 0.09403088592842343,
+     "move_sd_deg": 8.028935098947443,
+     "bayes_narrow": 0.49703775128864214,
+     "beam_narrow": 0.30373069235669065,
+     "bayes_wide": 0.5417730457371547,
+     "beam_wide": 0.1953615624915785,
+     "train_ll": -3565.8098250004277,
+     "heldout_loss": 3.0739194347303127,
+     "training_narrow": 815,
+     "training_wide": 373
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 19.70470272337,
+     "sigma_resp": 13.81150062199123,
+     "p_stay_lapse": 0.07272859257713069,
+     "move_sd_deg": 8.091559127276295,
+     "bayes_narrow": 0.4767943606158772,
+     "beam_narrow": 0.31765945828784803,
+     "bayes_wide": 0.5842134984502416,
+     "beam_wide": 0.17066307982396414,
+     "train_ll": -3602.5832837479684,
+     "heldout_loss": 2.9521155040861453,
+     "training_narrow": 815,
+     "training_wide": 373
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 19.70470272337,
+     "sigma_resp": 13.53646824683115,
+     "p_stay_lapse": 0.09431646737867307,
+     "move_sd_deg": 7.858782376494086,
+     "bayes_narrow": 0.5969213891733965,
+     "beam_narrow": 0.24601749916290733,
+     "bayes_wide": 0.5066123299114375,
+     "beam_wide": 0.22805281194490157,
+     "train_ll": -3595.394168346913,
+     "heldout_loss": 2.976191709162375,
+     "training_narrow": 743,
+     "training_wide": 445
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 19.70470272337,
+     "sigma_resp": 15.692751213064449,
+     "p_stay_lapse": 0.05644604447157731,
+     "move_sd_deg": 8.14904138382737,
+     "bayes_narrow": 0.6096366548223513,
+     "beam_narrow": 0.2444647238343761,
+     "bayes_wide": 0.4851415736173206,
+     "beam_wide": 0.23854949342968376,
+     "train_ll": -3558.0673075244104,
+     "heldout_loss": 3.106332941799277,
+     "training_narrow": 763,
+     "training_wide": 425
+    }
+   ]
+  },
+  {
+   "subject": "6575c7da000442e5a54f5e24",
+   "loss": 3.3304307958850385,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 12.175933649399651,
+     "sigma_resp": 9.083249504383101,
+     "p_stay_lapse": 0.06468030817430233,
+     "move_sd_deg": 8.366535190759782,
+     "bayes_narrow": 0.0401553238192876,
+     "beam_narrow": 0.5208823343535266,
+     "bayes_wide": 0.7180535042304789,
+     "beam_wide": 0.030254936680927012,
+     "train_ll": -3907.6128923479846,
+     "heldout_loss": 3.3755474713146927,
+     "training_narrow": 468,
+     "training_wide": 720
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 12.053303124101202,
+     "sigma_resp": 8.695406240862024,
+     "p_stay_lapse": 0.06578105542770003,
+     "move_sd_deg": 8.657406954411982,
+     "bayes_narrow": 0.7587916406000194,
+     "beam_narrow": 0.03946474412596623,
+     "bayes_wide": 0.4952274342474182,
+     "beam_wide": 0.1690932854345951,
+     "train_ll": -3920.035269331167,
+     "heldout_loss": 3.316454724309457,
+     "training_narrow": 471,
+     "training_wide": 717
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 12.175933649399651,
+     "sigma_resp": 9.825419029381523,
+     "p_stay_lapse": 0.06008736302548481,
+     "move_sd_deg": 9.157341496254356,
+     "bayes_narrow": 0.6468232956620253,
+     "beam_narrow": 0.11758769284053976,
+     "bayes_wide": 0.6724768292463231,
+     "beam_wide": 0.0570097914171274,
+     "train_ll": -3958.2541912831275,
+     "heldout_loss": 3.1803915671309815,
+     "training_narrow": 440,
+     "training_wide": 748
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 12.053303124101202,
+     "sigma_resp": 9.373732685023308,
+     "p_stay_lapse": 0.07236696757381882,
+     "move_sd_deg": 8.903182487805203,
+     "bayes_narrow": 0.6884966016449836,
+     "beam_narrow": 0.08936280728460656,
+     "bayes_wide": 0.5314794439855866,
+     "beam_wide": 0.15783610409258267,
+     "train_ll": -3939.579071640437,
+     "heldout_loss": 3.2406549587498557,
+     "training_narrow": 427,
+     "training_wide": 761
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 11.57500805115265,
+     "sigma_resp": 8.907225137241824,
+     "p_stay_lapse": 0.07280956065265003,
+     "move_sd_deg": 8.252906686248469,
+     "bayes_narrow": 0.7247775113144107,
+     "beam_narrow": 0.06691071890651086,
+     "bayes_wide": 0.7594453117641828,
+     "beam_wide": 0.0,
+     "train_ll": -3854.749027650014,
+     "heldout_loss": 3.5391052579202085,
+     "training_narrow": 450,
+     "training_wide": 738
+    }
+   ]
+  },
+  {
+   "subject": "65f9ad9041f0b16004a4e76d",
+   "loss": 4.051823785978965,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.005298099816902462,
+     "move_sd_deg": 13.332832285761345,
+     "bayes_narrow": 0.11143107591117062,
+     "beam_narrow": 0.6862279860024307,
+     "bayes_wide": 0.1576246376053837,
+     "beam_wide": 0.5809740462717264,
+     "train_ll": -4758.909622245036,
+     "heldout_loss": 4.149332709137281,
+     "training_narrow": 630,
+     "training_wide": 558
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.004853038443507638,
+     "move_sd_deg": 14.022835101953337,
+     "bayes_narrow": 0.19899607467437233,
+     "beam_narrow": 0.6939457507603947,
+     "bayes_wide": 0.19920683990474378,
+     "beam_wide": 0.6018257821254842,
+     "train_ll": -4821.430689936486,
+     "heldout_loss": 3.9084595072848867,
+     "training_narrow": 592,
+     "training_wide": 596
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.00394483141644214,
+     "move_sd_deg": 13.596255716006551,
+     "bayes_narrow": 0.14146144699270263,
+     "beam_narrow": 0.728243098244648,
+     "bayes_wide": 0.2609155835410821,
+     "beam_wide": 0.5765293999032206,
+     "train_ll": -4779.29951166028,
+     "heldout_loss": 4.049451141794279,
+     "training_narrow": 596,
+     "training_wide": 592
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0016061460403171517,
+     "move_sd_deg": 13.473306940497904,
+     "bayes_narrow": 0.12347973005828318,
+     "beam_narrow": 0.7326601733118271,
+     "bayes_wide": 0.2135302268499107,
+     "beam_wide": 0.6161325054928172,
+     "train_ll": -4759.041961490851,
+     "heldout_loss": 4.125575801973611,
+     "training_narrow": 644,
+     "training_wide": 544
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.005983123268931932,
+     "move_sd_deg": 13.613596638555746,
+     "bayes_narrow": 0.18409838746309717,
+     "beam_narrow": 0.7054734554045747,
+     "bayes_wide": 0.26496153238734477,
+     "beam_wide": 0.5394428361407683,
+     "train_ll": -4786.721771299288,
+     "heldout_loss": 4.02629976970477,
+     "training_narrow": 638,
+     "training_wide": 550
+    }
+   ]
+  },
+  {
+   "subject": "6614435124bf16e7a24f9662",
+   "loss": 3.70066167643016,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 15.77079602021,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.11033587133605778,
+     "move_sd_deg": 9.249451616820108,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6785059001047228,
+     "bayes_wide": 0.6339323440644062,
+     "beam_wide": 0.08140436939061017,
+     "train_ll": -4241.11422496617,
+     "heldout_loss": 4.1120299833834935,
+     "training_narrow": 754,
+     "training_wide": 434
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 15.299070008675,
+     "sigma_resp": 1.5361771277765617,
+     "p_stay_lapse": 0.09599144915793247,
+     "move_sd_deg": 10.602684919613873,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6851258406251944,
+     "bayes_wide": 0.7929553065536321,
+     "beam_wide": 0.0,
+     "train_ll": -4385.877937005236,
+     "heldout_loss": 3.537608497158631,
+     "training_narrow": 743,
+     "training_wide": 445
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 14.841453965317,
+     "sigma_resp": 1.9231802779973375,
+     "p_stay_lapse": 0.10391249934808294,
+     "move_sd_deg": 10.604720799815897,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6840932069418754,
+     "bayes_wide": 0.7421593758478491,
+     "beam_wide": 0.02043242124389576,
+     "train_ll": -4356.0066803762775,
+     "heldout_loss": 3.632686329748824,
+     "training_narrow": 778,
+     "training_wide": 410
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 15.299070008675,
+     "sigma_resp": 2.399023257067609,
+     "p_stay_lapse": 0.10067250247318406,
+     "move_sd_deg": 11.006699348756985,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6828209530987033,
+     "bayes_wide": 0.7959248081871985,
+     "beam_wide": 0.0,
+     "train_ll": -4384.047775144038,
+     "heldout_loss": 3.5494773361587684,
+     "training_narrow": 772,
+     "training_wide": 416
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 15.299070008675,
+     "sigma_resp": 2.4776238216784123,
+     "p_stay_lapse": 0.10248678059790269,
+     "move_sd_deg": 10.702779036822227,
+     "bayes_narrow": 0.010825054135939639,
+     "beam_narrow": 0.6691820360936129,
+     "bayes_wide": 0.753575131718558,
+     "beam_wide": 0.03131592388378313,
+     "train_ll": -4345.885808296228,
+     "heldout_loss": 3.6715062357010853,
+     "training_narrow": 765,
+     "training_wide": 423
+    }
+   ]
+  },
+  {
+   "subject": "665af670c32544bf63236164",
+   "loss": 3.4142031872277854,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 18.171899804252,
+     "sigma_resp": 20.091658722603558,
+     "p_stay_lapse": 0.07476412511573166,
+     "move_sd_deg": 17.96523608936176,
+     "bayes_narrow": 0.37916184917784745,
+     "beam_narrow": 0.3921420296155175,
+     "bayes_wide": 0.8452148639213937,
+     "beam_wide": 0.0,
+     "train_ll": -4028.060637135507,
+     "heldout_loss": 3.450977873776055,
+     "training_narrow": 699,
+     "training_wide": 489
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 17.988880605656,
+     "sigma_resp": 19.207799002764812,
+     "p_stay_lapse": 0.08420702408923714,
+     "move_sd_deg": 18.91882568432964,
+     "bayes_narrow": 0.43717049430926436,
+     "beam_narrow": 0.3646403720073746,
+     "bayes_wide": 0.8508757974632644,
+     "beam_wide": 0.0,
+     "train_ll": -4092.474744625275,
+     "heldout_loss": 3.241566985993733,
+     "training_narrow": 695,
+     "training_wide": 493
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 17.988880605656,
+     "sigma_resp": 20.396231688961983,
+     "p_stay_lapse": 0.05591378626320363,
+     "move_sd_deg": 18.08651322140197,
+     "bayes_narrow": 0.4453361465600129,
+     "beam_narrow": 0.3485729469382996,
+     "bayes_wide": 0.8438187414927804,
+     "beam_wide": 0.0,
+     "train_ll": -4056.745860077395,
+     "heldout_loss": 3.3555375058893553,
+     "training_narrow": 715,
+     "training_wide": 473
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 18.732205614461,
+     "sigma_resp": 21.561763577966357,
+     "p_stay_lapse": 0.05764431067954564,
+     "move_sd_deg": 17.647835876671582,
+     "bayes_narrow": 0.49553563544264506,
+     "beam_narrow": 0.322662376740821,
+     "bayes_wide": 0.8579539601759102,
+     "beam_wide": 0.0,
+     "train_ll": -4002.3148875662955,
+     "heldout_loss": 3.5433509743904175,
+     "training_narrow": 695,
+     "training_wide": 493
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 19.491562219114236,
+     "p_stay_lapse": 0.08628493932255467,
+     "move_sd_deg": 17.391580975312625,
+     "bayes_narrow": 0.39451544379038805,
+     "beam_narrow": 0.3443201908158944,
+     "bayes_wide": 0.8842480891895903,
+     "beam_wide": 0.0,
+     "train_ll": -4025.013638695894,
+     "heldout_loss": 3.479582596089368,
+     "training_narrow": 692,
+     "training_wide": 496
+    }
+   ]
+  },
+  {
+   "subject": "6672ee650699d871b742ca6b",
+   "loss": 3.7151803703883046,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.05816281687578956,
+     "move_sd_deg": 10.019480007860329,
+     "bayes_narrow": 0.1626398945591594,
+     "beam_narrow": 0.5221594130741515,
+     "bayes_wide": 0.7356830588460371,
+     "beam_wide": 0.06487537729961515,
+     "train_ll": -4440.084346628709,
+     "heldout_loss": 3.5437609181604657,
+     "training_narrow": 784,
+     "training_wide": 404
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 17.807704694081,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.06591689601928154,
+     "move_sd_deg": 9.663024121904245,
+     "bayes_narrow": 0.22713357778349377,
+     "beam_narrow": 0.4968739626765789,
+     "bayes_wide": 0.7082528427135426,
+     "beam_wide": 0.06728614764096312,
+     "train_ll": -4388.365172644852,
+     "heldout_loss": 3.7092085909607735,
+     "training_narrow": 761,
+     "training_wide": 427
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 17.807704694081,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0640508610821489,
+     "move_sd_deg": 9.683556447022061,
+     "bayes_narrow": 0.24033284413066602,
+     "beam_narrow": 0.48323120211935483,
+     "bayes_wide": 0.718522232622794,
+     "beam_wide": 0.056565347008716835,
+     "train_ll": -4403.674422071406,
+     "heldout_loss": 3.6558645509131367,
+     "training_narrow": 765,
+     "training_wide": 423
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 17.807704694081,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0560595444008156,
+     "move_sd_deg": 9.231022338732107,
+     "bayes_narrow": 0.12306717669864153,
+     "beam_narrow": 0.5671182903293827,
+     "bayes_wide": 0.7785529087339883,
+     "beam_wide": 0.017922179782263077,
+     "train_ll": -4350.187582292145,
+     "heldout_loss": 3.845621611304285,
+     "training_narrow": 758,
+     "training_wide": 430
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 18.171899804252,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.03577853192208151,
+     "move_sd_deg": 9.336242329552695,
+     "bayes_narrow": 0.22599330279485536,
+     "beam_narrow": 0.4827896632237074,
+     "bayes_wide": 0.7671538735388109,
+     "beam_wide": 0.008953872050211337,
+     "train_ll": -4360.23359475497,
+     "heldout_loss": 3.8214461806028637,
+     "training_narrow": 816,
+     "training_wide": 372
+    }
+   ]
+  },
+  {
+   "subject": "66b0d065329001a04e5ae671",
+   "loss": 3.5431343580001675,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 5.319980375782992,
+     "p_stay_lapse": 0.050228160259876024,
+     "move_sd_deg": 8.38594304433516,
+     "bayes_narrow": 0.0755650187207222,
+     "beam_narrow": 0.48885586125845626,
+     "bayes_wide": 0.553230609077405,
+     "beam_wide": 0.0,
+     "train_ll": -4081.9462257186606,
+     "heldout_loss": 3.8802385351006703,
+     "training_narrow": 563,
+     "training_wide": 625
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 7.036645881623216,
+     "p_stay_lapse": 0.03459673430430974,
+     "move_sd_deg": 9.402082226686456,
+     "bayes_narrow": 0.5403330793564602,
+     "beam_narrow": 0.07813848423375633,
+     "bayes_wide": 0.5638574517395601,
+     "beam_wide": 0.0,
+     "train_ll": -4176.559885041956,
+     "heldout_loss": 3.526450110427097,
+     "training_narrow": 494,
+     "training_wide": 694
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 5.1967406746416716,
+     "p_stay_lapse": 0.05271164912354732,
+     "move_sd_deg": 9.56163866892703,
+     "bayes_narrow": 0.4046219896023985,
+     "beam_narrow": 0.21753225190076692,
+     "bayes_wide": 0.5755821179094797,
+     "beam_wide": 0.0,
+     "train_ll": -4227.261114295461,
+     "heldout_loss": 3.3503661117648544,
+     "training_narrow": 526,
+     "training_wide": 662
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 5.116186941425647,
+     "p_stay_lapse": 0.057785274131804676,
+     "move_sd_deg": 9.53530181502293,
+     "bayes_narrow": 0.4982636862170303,
+     "beam_narrow": 0.13753791491171785,
+     "bayes_wide": 0.5082013277081198,
+     "beam_wide": 0.05693296087728901,
+     "train_ll": -4199.2748766628065,
+     "heldout_loss": 3.445420996860797,
+     "training_narrow": 527,
+     "training_wide": 661
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 5.165772483506625,
+     "p_stay_lapse": 0.04894206517853301,
+     "move_sd_deg": 9.187955811605429,
+     "bayes_narrow": 0.4374889143298938,
+     "beam_narrow": 0.18086439414363906,
+     "bayes_wide": 0.5562079242294828,
+     "beam_wide": 0.0,
+     "train_ll": -4177.127970005411,
+     "heldout_loss": 3.513196035847419,
+     "training_narrow": 590,
+     "training_wide": 598
+    }
+   ]
+  },
+  {
+   "subject": "66b78226fb506441beb1f81c",
+   "loss": 3.0070137575954368,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 17.735685174049166,
+     "p_stay_lapse": 0.1534977539647461,
+     "move_sd_deg": 7.977861874880363,
+     "bayes_narrow": 0.23409679093917027,
+     "beam_narrow": 0.40259580991324595,
+     "bayes_wide": 0.32561693231699806,
+     "beam_wide": 0.2086215519439664,
+     "train_ll": -3345.0825275204943,
+     "heldout_loss": 3.571174902945067,
+     "training_narrow": 668,
+     "training_wide": 520
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 13.7485406903611,
+     "sigma_resp": 18.23561873693934,
+     "p_stay_lapse": 0.17884329085681155,
+     "move_sd_deg": 10.246799747023587,
+     "bayes_narrow": 0.6516878789197754,
+     "beam_narrow": 0.14295881958947246,
+     "bayes_wide": 0.15443724377007295,
+     "beam_wide": 0.3778432799777284,
+     "train_ll": -3455.332756792926,
+     "heldout_loss": 3.061260355476742,
+     "training_narrow": 542,
+     "training_wide": 646
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 19.50624582344,
+     "sigma_resp": 18.159996020749603,
+     "p_stay_lapse": 0.1440772082004844,
+     "move_sd_deg": 9.531668302281858,
+     "bayes_narrow": 0.40029034907663363,
+     "beam_narrow": 0.3804093542610433,
+     "bayes_wide": 0.19901843569580946,
+     "beam_wide": 0.3639436368673372,
+     "train_ll": -3453.09896235402,
+     "heldout_loss": 3.0471804166925947,
+     "training_narrow": 681,
+     "training_wide": 507
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 18.356781043504,
+     "sigma_resp": 17.303190665231565,
+     "p_stay_lapse": 0.11297163403595732,
+     "move_sd_deg": 9.853504904833553,
+     "bayes_narrow": 0.395810464285852,
+     "beam_narrow": 0.3736200619333263,
+     "bayes_wide": 0.20374765889495627,
+     "beam_wide": 0.37438458174094497,
+     "train_ll": -3540.3647195724907,
+     "heldout_loss": 2.7703588828522454,
+     "training_narrow": 760,
+     "training_wide": 428
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 13.07000134567725,
+     "sigma_resp": 15.68274808063053,
+     "p_stay_lapse": 0.1824830503798335,
+     "move_sd_deg": 10.006077465787223,
+     "bayes_narrow": 0.6051210403013173,
+     "beam_narrow": 0.18135622895427392,
+     "bayes_wide": 0.21959855637808615,
+     "beam_wide": 0.3302475314411193,
+     "train_ll": -3592.1715319827376,
+     "heldout_loss": 2.585094230010533,
+     "training_narrow": 541,
+     "training_wide": 647
+    }
+   ]
+  },
+  {
+   "subject": "66ed3470848a6d95128ef46e",
+   "loss": 2.3387171283729247,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 38.976014377324894,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 8.667294386951065,
+     "bayes_narrow": 0.20047904652418896,
+     "beam_narrow": 0.5900606786063279,
+     "bayes_wide": 0.0,
+     "beam_wide": 0.5513282530947154,
+     "train_ll": -2746.493150151806,
+     "heldout_loss": 2.3958799385834553,
+     "training_narrow": 1159,
+     "training_wide": 29
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 37.24052978951901,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 8.774938902347051,
+     "bayes_narrow": 0.18092228376350725,
+     "beam_narrow": 0.5857536841623032,
+     "bayes_wide": 0.3598219876525912,
+     "beam_wide": 0.23194800080883818,
+     "train_ll": -2766.5033074464122,
+     "heldout_loss": 2.321196452458743,
+     "training_narrow": 1133,
+     "training_wide": 55
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 39.69372952711992,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.142696808928495,
+     "bayes_narrow": 0.11246042733600115,
+     "beam_narrow": 0.6281641572262378,
+     "bayes_wide": 0.1474203331576726,
+     "beam_wide": 0.39686898893864303,
+     "train_ll": -2759.322697410685,
+     "heldout_loss": 2.3418227453739613,
+     "training_narrow": 1117,
+     "training_wide": 71
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 38.9578967599844,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 8.584738190715475,
+     "bayes_narrow": 0.030603840995153966,
+     "beam_narrow": 0.6834123414900946,
+     "bayes_wide": 0.14829433153462987,
+     "beam_wide": 0.42639307531047443,
+     "train_ll": -2740.9324919740307,
+     "heldout_loss": 2.4092311612009616,
+     "training_narrow": 1130,
+     "training_wide": 58
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 38.88305127499498,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 9.049326101285393,
+     "bayes_narrow": 0.0828551623773411,
+     "beam_narrow": 0.6674347818687891,
+     "bayes_wide": 0.10344622073021943,
+     "beam_wide": 0.4455625502628024,
+     "train_ll": -2793.4548620043274,
+     "heldout_loss": 2.2254553442475014,
+     "training_narrow": 1117,
+     "training_wide": 71
+    }
+   ]
+  },
+  {
+   "subject": "672f246d1d67d71960402ef8",
+   "loss": 3.579717446574433,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 3.092500918932,
+     "sigma_resp": 20.088529489195913,
+     "p_stay_lapse": 0.03180137078994175,
+     "move_sd_deg": 20.668034618321602,
+     "bayes_narrow": 0.9660258807670579,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.010993790483022216,
+     "beam_wide": 1.0,
+     "train_ll": -4242.819987264056,
+     "heldout_loss": 3.527921082138609,
+     "training_narrow": 465,
+     "training_wide": 723
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 5.3420054248695,
+     "sigma_resp": 20.949573158563453,
+     "p_stay_lapse": 0.012622867332530182,
+     "move_sd_deg": 21.244430576171276,
+     "bayes_narrow": 0.9970966006808085,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.423994273086845,
+     "beam_wide": 0.5876614448859606,
+     "train_ll": -4270.4108043314045,
+     "heldout_loss": 3.428502131960149,
+     "training_narrow": 469,
+     "training_wide": 719
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 5.234942747043,
+     "sigma_resp": 20.798140117760074,
+     "p_stay_lapse": 0.02204502163822223,
+     "move_sd_deg": 20.92774861089846,
+     "bayes_narrow": 1.0,
+     "beam_narrow": 0.0064426746683694126,
+     "bayes_wide": 0.427655203725697,
+     "beam_wide": 0.5852762089269362,
+     "train_ll": -4215.456713145089,
+     "heldout_loss": 3.6106001489347532,
+     "training_narrow": 451,
+     "training_wide": 737
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 5.3420054248695,
+     "sigma_resp": 21.946088063738042,
+     "p_stay_lapse": 0.021039168387777547,
+     "move_sd_deg": 22.465464980782784,
+     "bayes_narrow": 0.9855647391629686,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.1891530236916214,
+     "beam_wide": 0.8072202390536691,
+     "train_ll": -4222.770534093777,
+     "heldout_loss": 3.5992972484930243,
+     "training_narrow": 440,
+     "training_wide": 748
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 5.024393774416,
+     "sigma_resp": 20.56320745861614,
+     "p_stay_lapse": 0.03482723425775442,
+     "move_sd_deg": 19.64632903028485,
+     "bayes_narrow": 0.9640089512932328,
+     "beam_narrow": 0.0,
+     "bayes_wide": 1.0,
+     "beam_wide": 0.014483204327527473,
+     "train_ll": -4186.58190079765,
+     "heldout_loss": 3.732266621345629,
+     "training_narrow": 451,
+     "training_wide": 737
+    }
+   ]
+  },
+  {
+   "subject": "6773d45db883cc03734799cc",
+   "loss": 2.914697978643694,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 10.308926844988,
+     "sigma_resp": 27.68275340302691,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 11.564756217947073,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.8041340074373756,
+     "bayes_wide": 0.9479806403605421,
+     "beam_wide": 0.0,
+     "train_ll": -3434.924180642282,
+     "heldout_loss": 2.95637860984869,
+     "training_narrow": 539,
+     "training_wide": 649
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 10.102318796931,
+     "sigma_resp": 27.41281418538885,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 11.987708480356911,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.8030935233637502,
+     "bayes_wide": 0.9672142765780725,
+     "beam_wide": 0.0,
+     "train_ll": -3496.6372360777277,
+     "heldout_loss": 2.7477871994145175,
+     "training_narrow": 515,
+     "training_wide": 673
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 10.734905720817,
+     "sigma_resp": 29.089278920422256,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 12.08277813159307,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.7749943044033001,
+     "bayes_wide": 0.9115989159976048,
+     "beam_wide": 0.03875575849616379,
+     "train_ll": -3443.7053910914306,
+     "heldout_loss": 2.921977900217289,
+     "training_narrow": 508,
+     "training_wide": 680
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 11.292216749362,
+     "sigma_resp": 28.10493769144913,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 11.87430413208776,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.7424339934210691,
+     "bayes_wide": 0.9736992568336692,
+     "beam_wide": 0.0,
+     "train_ll": -3414.3746235019503,
+     "heldout_loss": 3.0283798134235,
+     "training_narrow": 544,
+     "training_wide": 644
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 10.519760347259,
+     "sigma_resp": 29.38862142402555,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 12.418304976010518,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.791483476257513,
+     "bayes_wide": 0.9574514462183517,
+     "beam_wide": 0.0,
+     "train_ll": -3445.1920350295486,
+     "heldout_loss": 2.9189663703144726,
+     "training_narrow": 546,
+     "training_wide": 642
+    }
+   ]
+  },
+  {
+   "subject": "67856abfd996dd759b990859",
+   "loss": 4.228252346688466,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.050930092221593254,
+     "move_sd_deg": 16.908421526510338,
+     "bayes_narrow": 0.7266432799614544,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.2377602432072403,
+     "beam_wide": 0.2912801726878798,
+     "train_ll": -5000.1897784427865,
+     "heldout_loss": 4.257836227383742,
+     "training_narrow": 7,
+     "training_wide": 1181
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 31.0915316707275,
+     "sigma_resp": 1.6390446463682116,
+     "p_stay_lapse": 0.05684134319827975,
+     "move_sd_deg": 16.940748114932852,
+     "bayes_narrow": 0.3428151164645522,
+     "beam_narrow": 0.583167643557835,
+     "bayes_wide": 0.10715826120932621,
+     "beam_wide": 0.4497684666700665,
+     "train_ll": -4980.814027042974,
+     "heldout_loss": 4.313501991324306,
+     "training_narrow": 47,
+     "training_wide": 1141
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.04756409429116579,
+     "move_sd_deg": 16.972053163568606,
+     "bayes_narrow": 0.32706328298750525,
+     "beam_narrow": 0.6123984842021148,
+     "bayes_wide": 0.08815842862032855,
+     "beam_wide": 0.44391300077342793,
+     "train_ll": -5003.699328542536,
+     "heldout_loss": 4.234054334245951,
+     "training_narrow": 49,
+     "training_wide": 1139
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.06088553081130423,
+     "move_sd_deg": 17.54334699952613,
+     "bayes_narrow": 0.3287006533376579,
+     "beam_narrow": 0.605824297811932,
+     "bayes_wide": 0.04095138948158878,
+     "beam_wide": 0.48223590452690185,
+     "train_ll": -5036.9650139245405,
+     "heldout_loss": 4.119302292970485,
+     "training_narrow": 50,
+     "training_wide": 1138
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 1.7593890875817422,
+     "p_stay_lapse": 0.05365122362033038,
+     "move_sd_deg": 17.520409153376523,
+     "bayes_narrow": 0.3366163288373541,
+     "beam_narrow": 0.5978304580257617,
+     "bayes_wide": 0.06619647584738224,
+     "beam_wide": 0.4786987603620527,
+     "train_ll": -5009.689502654035,
+     "heldout_loss": 4.216566887517847,
+     "training_narrow": 51,
+     "training_wide": 1137
+    }
+   ]
+  },
+  {
+   "subject": "67c87f2536b2f02f785e029e",
+   "loss": 2.8001811847264877,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 48.48418963201058,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 20.379469450818817,
+     "bayes_narrow": 0.12852266486342387,
+     "beam_narrow": 0.7698466294969512,
+     "bayes_wide": 0.10569003562184487,
+     "beam_wide": 0.8314237729840029,
+     "train_ll": -3190.75489595302,
+     "heldout_loss": 3.2140924099586132,
+     "training_narrow": 535,
+     "training_wide": 653
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 48.191049961840505,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 22.9019264736027,
+     "bayes_narrow": 0.12606052222336173,
+     "beam_narrow": 0.7885951768424451,
+     "bayes_wide": 0.1577470902783279,
+     "beam_wide": 0.8401183637162765,
+     "train_ll": -3253.581145696858,
+     "heldout_loss": 2.9913022969948524,
+     "training_narrow": 566,
+     "training_wide": 622
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 47.240461329106864,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 22.832249064682085,
+     "bayes_narrow": 0.23031409002290276,
+     "beam_narrow": 0.7568479047132931,
+     "bayes_wide": 0.16592710416303041,
+     "beam_wide": 0.8090555852606229,
+     "train_ll": -3361.481349826783,
+     "heldout_loss": 2.6260284870033916,
+     "training_narrow": 569,
+     "training_wide": 619
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 47.01341974588281,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 21.183250593535885,
+     "bayes_narrow": 0.19345881368733153,
+     "beam_narrow": 0.7588854147149865,
+     "bayes_wide": 0.22006090069416812,
+     "beam_wide": 0.7931687017934609,
+     "train_ll": -3380.100920870713,
+     "heldout_loss": 2.5635775433240524,
+     "training_narrow": 563,
+     "training_wide": 625
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 40.0,
+     "sigma_resp": 46.274695689322165,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 21.98295433165991,
+     "bayes_narrow": 0.2655228895844332,
+     "beam_narrow": 0.7641396505261558,
+     "bayes_wide": 0.21466099717756854,
+     "beam_wide": 0.7940094869971253,
+     "train_ll": -3367.6967137208644,
+     "heldout_loss": 2.6059051863515315,
+     "training_narrow": 567,
+     "training_wide": 621
+    }
+   ]
+  },
+  {
+   "subject": "67cdc3c7ea7918dcd6f2ab2d",
+   "loss": 4.318287746723781,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.022077474551060818,
+     "move_sd_deg": 16.1197883525314,
+     "bayes_narrow": 0.6470978593822012,
+     "beam_narrow": 0.0867897450725415,
+     "bayes_wide": 0.44298594555415627,
+     "beam_wide": 0.026478204859739757,
+     "train_ll": -4972.977359968566,
+     "heldout_loss": 4.708612263578384,
+     "training_narrow": 152,
+     "training_wide": 1036
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 27.519738080363,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.01502440907987859,
+     "move_sd_deg": 17.304262599525266,
+     "bayes_narrow": 0.31807300203363226,
+     "beam_narrow": 0.48539039772416864,
+     "bayes_wide": 0.2623785467526347,
+     "beam_wide": 0.26983116933391615,
+     "train_ll": -5068.41958231614,
+     "heldout_loss": 4.344415620828913,
+     "training_narrow": 153,
+     "training_wide": 1035
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.02601980984990366,
+     "move_sd_deg": 17.878779880440945,
+     "bayes_narrow": 0.6937563476801515,
+     "beam_narrow": 0.14206126624381823,
+     "bayes_wide": 0.4449731306831008,
+     "beam_wide": 0.03969234852157676,
+     "train_ll": -5093.152438044348,
+     "heldout_loss": 4.258366185283689,
+     "training_narrow": 199,
+     "training_wide": 989
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 24.619892928603,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0014615715991443212,
+     "move_sd_deg": 18.664376353203,
+     "bayes_narrow": 0.18861431609921345,
+     "beam_narrow": 0.5784570084240288,
+     "bayes_wide": 0.3033016942601253,
+     "beam_wide": 0.2411097146971898,
+     "train_ll": -5155.0048653188815,
+     "heldout_loss": 4.069800542407084,
+     "training_narrow": 252,
+     "training_wide": 936
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 20.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.02404981591289189,
+     "move_sd_deg": 18.228529019234443,
+     "bayes_narrow": 0.24657084608674576,
+     "beam_narrow": 0.5313859205497353,
+     "bayes_wide": 0.2806822395044029,
+     "beam_wide": 0.2170385749146493,
+     "train_ll": -5107.224563494921,
+     "heldout_loss": 4.210244121520833,
+     "training_narrow": 252,
+     "training_wide": 936
+    }
+   ]
+  },
+  {
+   "subject": "67d01f812bf82a710cd2193f",
+   "loss": 4.2242763186118095,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 5.5283957496416996,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 14.60063165617848,
+     "bayes_narrow": 0.44741194976906884,
+     "beam_narrow": 0.38696586201521477,
+     "bayes_wide": 0.6504108170342382,
+     "beam_wide": 0.0,
+     "train_ll": -4898.241394391499,
+     "heldout_loss": 4.546544071295792,
+     "training_narrow": 1170,
+     "training_wide": 18
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 5.0470008341291495,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.001323654801270819,
+     "move_sd_deg": 16.19529487409048,
+     "bayes_narrow": 0.7411923457103722,
+     "beam_narrow": 0.14108365250205016,
+     "bayes_wide": 0.6659703245817771,
+     "beam_wide": 0.0,
+     "train_ll": -5030.108162922362,
+     "heldout_loss": 4.065588626368969,
+     "training_narrow": 1151,
+     "training_wide": 37
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 5.0470008341291495,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0011099320223534905,
+     "move_sd_deg": 16.332041926714705,
+     "bayes_narrow": 0.8907862944663321,
+     "beam_narrow": 0.006165885952054984,
+     "bayes_wide": 0.22093506415251107,
+     "beam_wide": 0.44613763859305317,
+     "train_ll": -5038.485935731317,
+     "heldout_loss": 4.042077165668893,
+     "training_narrow": 1169,
+     "training_wide": 19
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 5.2026182391313,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0013708444699695916,
+     "move_sd_deg": 15.118969112156165,
+     "bayes_narrow": 0.5132360443391593,
+     "beam_narrow": 0.34532210011388126,
+     "bayes_wide": 0.6672789800094794,
+     "beam_wide": 0.0,
+     "train_ll": -4944.415395595509,
+     "heldout_loss": 4.357478949701115,
+     "training_narrow": 1151,
+     "training_wide": 37
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 5.41759749955255,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0013185917766361903,
+     "move_sd_deg": 16.22347748298984,
+     "bayes_narrow": 0.8447387351755093,
+     "beam_narrow": 0.04016872887144144,
+     "bayes_wide": 0.6684318843651529,
+     "beam_wide": 0.0007856703563976678,
+     "train_ll": -5017.347211381184,
+     "heldout_loss": 4.109692780024281,
+     "training_narrow": 1151,
+     "training_wide": 37
+    }
+   ]
+  },
+  {
+   "subject": "67d18c20050ecfd766de3af3",
+   "loss": 3.5789093965573064,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 6.6333149819209005,
+     "sigma_resp": 31.819286387237874,
+     "p_stay_lapse": 0.06846048267974768,
+     "move_sd_deg": 34.4595697757997,
+     "bayes_narrow": 0.9127531035608885,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.28377543040524444,
+     "beam_wide": 1.0,
+     "train_ll": -3999.71698265161,
+     "heldout_loss": 4.343400994926562,
+     "training_narrow": 1182,
+     "training_wide": 6
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 17.110655952054,
+     "sigma_resp": 28.98353952233502,
+     "p_stay_lapse": 0.056272497267559826,
+     "move_sd_deg": 33.643021101704115,
+     "bayes_narrow": 0.6645010241842212,
+     "beam_narrow": 0.3289602185111434,
+     "bayes_wide": 0.6645010241842221,
+     "beam_wide": 0.32896021851114254,
+     "train_ll": -4148.942415431856,
+     "heldout_loss": 3.85461686998855,
+     "training_narrow": 1188,
+     "training_wide": 0
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 12.622266400197,
+     "sigma_resp": 27.10595870917659,
+     "p_stay_lapse": 0.058835204645380744,
+     "move_sd_deg": 35.384784288152616,
+     "bayes_narrow": 0.9845155377579323,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.28046452211554157,
+     "beam_wide": 1.0,
+     "train_ll": -4391.1107976868125,
+     "heldout_loss": 3.0068343839487426,
+     "training_narrow": 1182,
+     "training_wide": 6
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 12.880411275192,
+     "sigma_resp": 27.353926134209146,
+     "p_stay_lapse": 0.058304186068124514,
+     "move_sd_deg": 33.69691773572555,
+     "bayes_narrow": 1.0,
+     "beam_narrow": 0.004608019745549642,
+     "bayes_wide": 0.2805268122361161,
+     "beam_wide": 1.0,
+     "train_ll": -4283.9912859406195,
+     "heldout_loss": 3.3645294748266656,
+     "training_narrow": 1182,
+     "training_wide": 6
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 10.205099972186,
+     "sigma_resp": 27.58663203205581,
+     "p_stay_lapse": 0.060346096738883484,
+     "move_sd_deg": 33.88138148017885,
+     "bayes_narrow": 0.9890794285326469,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.2814899820171579,
+     "beam_wide": 1.0,
+     "train_ll": -4295.072061672668,
+     "heldout_loss": 3.3251652590960106,
+     "training_narrow": 1182,
+     "training_wide": 6
+    }
+   ]
+  },
+  {
+   "subject": "67d3f4de57bfcf3e3f5c45d0",
+   "loss": 3.8913867172247443,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 11.999312694454,
+     "sigma_resp": 20.106882539722545,
+     "p_stay_lapse": 0.008506695618227547,
+     "move_sd_deg": 24.60723370147769,
+     "bayes_narrow": 0.8513092060425113,
+     "beam_narrow": 0.15838164537403476,
+     "bayes_wide": 0.2830362157880423,
+     "beam_wide": 0.2713598130522148,
+     "train_ll": -4559.149997629085,
+     "heldout_loss": 4.040608735490822,
+     "training_narrow": 985,
+     "training_wide": 203
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 12.750685568218,
+     "sigma_resp": 20.51601998876958,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 24.98624332240754,
+     "bayes_narrow": 0.806180590444805,
+     "beam_narrow": 0.1743435081160914,
+     "bayes_wide": 0.26668933816093365,
+     "beam_wide": 0.28750543479585805,
+     "train_ll": -4575.907142498039,
+     "heldout_loss": 3.991926647432436,
+     "training_narrow": 982,
+     "training_wide": 206
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 11.178486623063,
+     "sigma_resp": 18.733889846732833,
+     "p_stay_lapse": 0.012272745562416688,
+     "move_sd_deg": 24.506089308627644,
+     "bayes_narrow": 0.7859485737592921,
+     "beam_narrow": 0.20969835772456133,
+     "bayes_wide": 0.29281997222979866,
+     "beam_wide": 0.25175438339632605,
+     "train_ll": -4625.433096182423,
+     "heldout_loss": 3.815966521804993,
+     "training_narrow": 987,
+     "training_wide": 201
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 10.308926844988,
+     "sigma_resp": 18.14967967512451,
+     "p_stay_lapse": 0.003719511113813346,
+     "move_sd_deg": 25.429156153772208,
+     "bayes_narrow": 0.8058506483939507,
+     "beam_narrow": 0.1723159601484393,
+     "bayes_wide": 0.3868200359192871,
+     "beam_wide": 0.24635807081889768,
+     "train_ll": -4663.647718535489,
+     "heldout_loss": 3.6944505444869358,
+     "training_narrow": 1081,
+     "training_wide": 107
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 10.000572787428,
+     "sigma_resp": 18.644427863712522,
+     "p_stay_lapse": 0.00515523094352922,
+     "move_sd_deg": 25.516153353182563,
+     "bayes_narrow": 0.9074111949727733,
+     "beam_narrow": 0.1017556450934453,
+     "bayes_wide": 0.25121164113161865,
+     "beam_wide": 0.20209316622979684,
+     "train_ll": -4598.231532831854,
+     "heldout_loss": 3.913981136908536,
+     "training_narrow": 1081,
+     "training_wide": 107
+    }
+   ]
+  },
+  {
+   "subject": "67d95e6c11829c52f8c6dbf9",
+   "loss": 3.316829263615017,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 14.992451188005,
+     "sigma_resp": 14.115610068062972,
+     "p_stay_lapse": 0.13796402471447933,
+     "move_sd_deg": 12.358495493190516,
+     "bayes_narrow": 0.23066814670983987,
+     "beam_narrow": 0.5130874908346212,
+     "bayes_wide": 0.9071539124591317,
+     "beam_wide": 0.020878354302715483,
+     "train_ll": -3858.0331040286874,
+     "heldout_loss": 3.4580210466143777,
+     "training_narrow": 625,
+     "training_wide": 563
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 10.1477737780757,
+     "sigma_resp": 14.606722404589842,
+     "p_stay_lapse": 0.1488623193893399,
+     "move_sd_deg": 13.286797976525193,
+     "bayes_narrow": 0.7358794149718292,
+     "beam_narrow": 0.10281466252388063,
+     "bayes_wide": 0.7967856984274291,
+     "beam_wide": 0.0,
+     "train_ll": -3912.5636471308485,
+     "heldout_loss": 3.246336671154173,
+     "training_narrow": 627,
+     "training_wide": 561
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 9.94439550563875,
+     "sigma_resp": 14.833848875538875,
+     "p_stay_lapse": 0.14405459280632057,
+     "move_sd_deg": 12.507980821788063,
+     "bayes_narrow": 0.9035188018512729,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.7722944747644598,
+     "beam_wide": 0.0,
+     "train_ll": -3863.8933472192944,
+     "heldout_loss": 3.41528433445201,
+     "training_narrow": 643,
+     "training_wide": 545
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 9.5497853871654,
+     "sigma_resp": 13.45510748425576,
+     "p_stay_lapse": 0.12950418565958666,
+     "move_sd_deg": 12.770528280688588,
+     "bayes_narrow": 0.8730669268117337,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.6213352338615528,
+     "beam_wide": 0.14350163615264977,
+     "train_ll": -3967.5460882531474,
+     "heldout_loss": 3.100040832517597,
+     "training_narrow": 595,
+     "training_wide": 593
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 13.204797088380985,
+     "p_stay_lapse": 0.14710180186301888,
+     "move_sd_deg": 12.419827161251837,
+     "bayes_narrow": 0.8210845104471505,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.7527763868217796,
+     "beam_wide": 0.0,
+     "train_ll": -3876.5042023177784,
+     "heldout_loss": 3.364463433336927,
+     "training_narrow": 650,
+     "training_wide": 538
+    }
+   ]
+  },
+  {
+   "subject": "67e2a624e55987ea03570bc1",
+   "loss": 4.247152593873095,
+   "folds": [
+    {
+     "fold": 0,
+     "test_blocks": [
+      0,
+      5,
+      10
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 16.19586661946981,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.5651655686673893,
+     "bayes_wide": 0.5237627469360014,
+     "beam_wide": 0.0,
+     "train_ll": -5018.78543040271,
+     "heldout_loss": 4.304539719454727,
+     "training_narrow": 76,
+     "training_wide": 1112
+    },
+    {
+     "fold": 1,
+     "test_blocks": [
+      1,
+      6,
+      11
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 16.596114517080153,
+     "bayes_narrow": 0.6887378663777092,
+     "beam_narrow": 0.0,
+     "bayes_wide": 0.5289438659738578,
+     "beam_wide": 0.0,
+     "train_ll": -5055.515586174312,
+     "heldout_loss": 4.189545521109578,
+     "training_narrow": 63,
+     "training_wide": 1125
+    },
+    {
+     "fold": 2,
+     "test_blocks": [
+      2,
+      7,
+      12
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 16.96434045836548,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6028858409201728,
+     "bayes_wide": 0.5259290378143685,
+     "beam_wide": 0.0,
+     "train_ll": -5073.865814297064,
+     "heldout_loss": 4.121992948604067,
+     "training_narrow": 95,
+     "training_wide": 1093
+    },
+    {
+     "fold": 3,
+     "test_blocks": [
+      3,
+      8,
+      13
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 16.183240880483414,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6317462783555494,
+     "bayes_wide": 0.5318154484818315,
+     "beam_wide": 0.0,
+     "train_ll": -5019.114505812289,
+     "heldout_loss": 4.30329094306585,
+     "training_narrow": 59,
+     "training_wide": 1129
+    },
+    {
+     "fold": 4,
+     "test_blocks": [
+      4,
+      9,
+      14
+     ],
+     "noise_sd": 8.0,
+     "sigma_resp": 1.0,
+     "p_stay_lapse": 0.0001,
+     "move_sd_deg": 16.095936710639318,
+     "bayes_narrow": 0.0,
+     "beam_narrow": 0.6142905339506443,
+     "bayes_wide": 0.5191893800685512,
+     "beam_wide": 0.0,
+     "train_ll": -5015.340653221458,
+     "heldout_loss": 4.316393837131257,
+     "training_narrow": 87,
+     "training_wide": 1101
+    }
+   ]
+  }
+ ]
+}

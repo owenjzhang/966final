@@ -1,0 +1,15 @@
+{
+ "max_gain_error_against_dense_success_interval": 0.00010493814814793723,
+ "conditional_synthetic_final_draws": 2000,
+ "synthetic_true_k": 1.0,
+ "synthetic_scores": {
+  "0.0": -3.351010548146708,
+  "-0.5": -3.734765273482483,
+  "0.5": -3.1024544946610053,
+  "-1.0": -4.279953315975256,
+  "1.0": -3.02642870916604
+ },
+ "density_integral_per_degree": 0.9999999999999997,
+ "reconstructed_trial_scores": 400950,
+ "maximum_error_vs_independent_core_density": 1.2150280781497713e-12
+}

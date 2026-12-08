@@ -1,0 +1,52 @@
+{
+ "step_probe_max_error": 0.0,
+ "joint_rotations_max_target_grid_error": 5.684341886080802e-14,
+ "neutral_joint_rotation_score_error": 3.552713678800501e-14,
+ "scipy_density_error": 6.217248937900877e-14,
+ "isolated_durable": [
+  0.0,
+  0.0,
+  -2.6999999999999886,
+  -1.5999999999999943,
+  -0.9000000000000057,
+  -0.5999999999999943,
+  -0.30000000000001137
+ ],
+ "isolated_immediate": [
+  0.0,
+  0.0,
+  -2.6999999999999886,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "durable_synthetic": {
+  "fits": {
+   "True": {
+    "amplitude": 8.0,
+    "held_ll": -2.267716587756703
+   },
+   "False": {
+    "amplitude": 8.0,
+    "held_ll": -2.453995599121526
+   }
+  },
+  "durable_over_immediate": 0.18627901136482317,
+  "max_gradient_error": 2.9216539587650914e-07
+ },
+ "immediate_synthetic": {
+  "fits": {
+   "True": {
+    "amplitude": 4.0,
+    "held_ll": -2.457711088237081
+   },
+   "False": {
+    "amplitude": 8.0,
+    "held_ll": -2.2832444637026086
+   }
+  },
+  "durable_over_immediate": -0.17446662453447237,
+  "max_gradient_error": 2.1989853848936036e-07
+ }
+}

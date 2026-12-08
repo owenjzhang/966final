@@ -1,0 +1,23 @@
+{
+  "learner": {
+    "null_max_degree_error": 0.0,
+    "null_trials": 27000,
+    "independent_trials": 352,
+    "max_reward_or_benefit_error": 8.919354144154568e-11,
+    "max_aim_error_deg": 0.0,
+    "exact_same_first_aim_across_storage": true,
+    "future_perturbation_preserves_prefix": true,
+    "acute_surprise_benefit_narrow": 19.012560653402495,
+    "acute_surprise_benefit_wide": 14.998729678549479,
+    "zero_benefit_first_update_keeps_paddle_center": true
+  },
+  "scores": {
+    "independently_rescored": 267300,
+    "max_trialwise_log_density_error": {
+      "paper": 1.7692514120426495e-12,
+      "A2": 1.7896795156957523e-13
+    },
+    "max_fold_summary_error": 0.0,
+    "subgroup_count": 12889
+  }
+}

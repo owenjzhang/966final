@@ -1,0 +1,89 @@
+{
+ "verified_folds": 150,
+ "predictive_terms_per_model": 44550,
+ "max_scipy_error": 8.171241461241152e-13,
+ "synthetic": {
+  "cues": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "trace": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.5,
+   0.25
+  ],
+  "durable_target": [
+   350.0,
+   350.0,
+   1.7000000000000002,
+   37.1,
+   25.3,
+   22.3
+  ],
+  "policy_target": [
+   350.0,
+   350.0,
+   1.7000000000000002,
+   37.1,
+   21.200000000000003,
+   20.5
+  ]
+ },
+ "exhaustive_fold_zero": {
+  "candidate": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "rival": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "reverse": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "free": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "neutral": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "one": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "one_rival": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  },
+  "policy": {
+   "folds": 30,
+   "training_improvements": 0,
+   "max_training_gain": 0.0,
+   "max_abs_test_change": 0.0
+  }
+ }
+}

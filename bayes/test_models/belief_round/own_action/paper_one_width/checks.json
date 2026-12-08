@@ -1,0 +1,20 @@
+{
+ "responses_per_model": 44550,
+ "models": 10,
+ "max_independent_score_error": 1.8141044222375058e-13,
+ "max_archive_train_replay_error": 3.183231456205249e-12,
+ "separation": {
+  "fixed_paddle_vs_fixed_transient": {
+   "mean": 0.04913416850098037,
+   "median": 0.02875178463824568,
+   "p90": 0.06840110890743176,
+   "over1": 31
+  },
+  "profiled_paddle_vs_profiled_motor": {
+   "mean": 1.2314144366161817,
+   "median": 0.6427573614584787,
+   "p90": 2.888896064071346,
+   "over1": 15874
+  }
+ }
+}

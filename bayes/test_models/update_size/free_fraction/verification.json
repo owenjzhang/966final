@@ -1,0 +1,83 @@
+{
+ "checked_trial_predictions": 311850,
+ "max_score_target_beta_replay_err": 0.0,
+ "max_archived_compiled_response_density_error": 1.1510792319313623e-12,
+ "support": {
+  "over": {
+   "n": 750,
+   "fraction_quantiles": [
+    0.00015691685211155382,
+    0.03255279708829255,
+    0.19465572020091948,
+    0.48455358427022693,
+    0.8152156923308687
+   ],
+   "saturated_fraction_quantiles": [
+    0.00015689223307621875,
+    0.03152652050832629,
+    0.16293870496750304,
+    0.3263967955421454,
+    0.44910128078722844
+   ]
+  },
+  "under": {
+   "n": 2857,
+   "fraction_quantiles": [
+    0.0006063042841459425,
+    0.11774877999634928,
+    0.9383022862851161,
+    5.78988792188594,
+    2317.34881940663
+   ],
+   "saturated_fraction_quantiles": [
+    0.0006059369020063338,
+    0.10534444069653937,
+    0.48408459966450035,
+    0.852722154600536,
+    0.9995686585247099
+   ]
+  }
+ },
+ "examples": [
+  {
+   "label": "over",
+   "move_deg": 50.0,
+   "excess_deg": 10.0,
+   "realized_beam_distance": 10.0,
+   "closest_successful_move_deg": 40.0,
+   "exponent": 1.2436792934489067,
+   "observations_within_5deg_both": 45,
+   "participants_within_5deg_both": 19
+  },
+  {
+   "label": "over",
+   "move_deg": 100.0,
+   "excess_deg": 10.0,
+   "realized_beam_distance": 60.0,
+   "closest_successful_move_deg": 90.0,
+   "exponent": 1.1263130841527356,
+   "observations_within_5deg_both": 9,
+   "participants_within_5deg_both": 5
+  },
+  {
+   "label": "under",
+   "move_deg": 10.0,
+   "excess_deg": 10.0,
+   "realized_beam_distance": 50.0,
+   "closest_successful_move_deg": 20.0,
+   "exponent": 1.0379415648840122,
+   "observations_within_5deg_both": 363,
+   "participants_within_5deg_both": 30
+  },
+  {
+   "label": "under",
+   "move_deg": 40.0,
+   "excess_deg": 10.0,
+   "realized_beam_distance": 80.0,
+   "closest_successful_move_deg": 50.0,
+   "exponent": 1.0150072901832226,
+   "observations_within_5deg_both": 44,
+   "participants_within_5deg_both": 23
+  }
+ ]
+}

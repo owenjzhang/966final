@@ -1,0 +1,8 @@
+{
+ "responses": 44550,
+ "models": 10,
+ "max_target_degrees": 0.0,
+ "max_scoring_nats": 1.7918999617450027e-13,
+ "max_first_row_nats": 1.3011813848606835e-13,
+ "maximum_archive_error": 7.061018436615996e-14
+}

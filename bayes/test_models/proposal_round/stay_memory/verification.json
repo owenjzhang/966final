@@ -1,0 +1,6 @@
+{
+ "independent_trial_scores": 178200,
+ "max_trial_log_error": 9.308109838457312e-13,
+ "max_fold_mean_error": 5.950795411990839e-14,
+ "max_train_total_log_error": 6.912159733474255e-11
+}

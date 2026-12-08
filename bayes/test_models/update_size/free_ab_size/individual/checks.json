@@ -1,0 +1,37 @@
+{
+ "max_trial_replay_error": 1.2150280781497713e-12,
+ "smallest_exact_nested_train_gain": 0.0,
+ "heldout_trials": 44550,
+ "weak_class_default": [
+  {
+   "subject": "5d8a29c082fec30001d9c24a",
+   "fold": 3,
+   "group": "over",
+   "distinct_severities": 1
+  },
+  {
+   "subject": "6575c7da000442e5a54f5e24",
+   "fold": 0,
+   "group": "over",
+   "distinct_severities": 0
+  },
+  {
+   "subject": "67e2a624e55987ea03570bc1",
+   "fold": 0,
+   "group": "over",
+   "distinct_severities": 1
+  },
+  {
+   "subject": "67e2a624e55987ea03570bc1",
+   "fold": 1,
+   "group": "over",
+   "distinct_severities": 1
+  }
+ ],
+ "multistart_gain_quantiles_0_50_90_100": [
+  0.0,
+  0.0014795926572332974,
+  0.015035076656204183,
+  0.04339975087077619
+ ]
+}

@@ -1,0 +1,4893 @@
+{
+  "n": 44550,
+  "loss": {
+    "archive": 3.1879467983469145,
+    "momentum": 3.1863933722618407,
+    "motor": 3.186633820780828,
+    "belief": 3.186592586756289,
+    "sample": 3.1863654834908806
+  },
+  "comparisons": {
+    "belief_over_motor": {
+      "mean": 4.123402453864367e-05,
+      "se": 0.00028764428659399055,
+      "ci95": [
+        -0.0005470645967935004,
+        0.0006295326458707878
+      ],
+      "p": 0.8870046285914477,
+      "n": 30,
+      "better": 14,
+      "tied": 4,
+      "worse": 12
+    },
+    "belief_over_archive": {
+      "mean": 0.0013542115906253192,
+      "se": 0.0007186011986455916,
+      "ci95": [
+        -0.00011549288171673589,
+        0.0028239160629673745
+      ],
+      "p": 0.06955485195215126,
+      "n": 30,
+      "better": 20,
+      "tied": 0,
+      "worse": 10
+    },
+    "motor_over_archive": {
+      "mean": 0.0013129775660866753,
+      "se": 0.0006855653841858427,
+      "ci95": [
+        -8.916107927030509e-05,
+        0.0027151162114436556
+      ],
+      "p": 0.06537947412959652,
+      "n": 30,
+      "better": 16,
+      "tied": 0,
+      "worse": 14
+    },
+    "momentum_over_archive": {
+      "mean": 0.001553426085073741,
+      "se": 0.0006604108841758593,
+      "ci95": [
+        0.00020273416877020591,
+        0.0029041180013772757
+      ],
+      "p": 0.025662617846428523,
+      "n": 30,
+      "better": 18,
+      "tied": 0,
+      "worse": 12
+    },
+    "belief_over_momentum": {
+      "mean": -0.00019921449444842203,
+      "se": 0.0002728576616913274,
+      "ci95": [
+        -0.0007572710722225418,
+        0.00035884208332569764
+      ],
+      "p": 0.4711836952249182,
+      "n": 30,
+      "better": 10,
+      "tied": 5,
+      "worse": 15
+    },
+    "motor_over_momentum": {
+      "mean": -0.00024044851898706577,
+      "se": 0.00017176073228679042,
+      "ci95": [
+        -0.0005917386600144293,
+        0.00011084162204029767
+      ],
+      "p": 0.17214967815113918,
+      "n": 30,
+      "better": 9,
+      "tied": 9,
+      "worse": 12
+    },
+    "sample_over_belief": {
+      "mean": 0.00022710326540843005,
+      "se": 0.00023527940836763934,
+      "ci95": [
+        -0.00025409715476851116,
+        0.0007083036855853712
+      ],
+      "p": 0.3424009057142873,
+      "n": 30,
+      "better": 16,
+      "tied": 5,
+      "worse": 9
+    },
+    "sample_over_motor": {
+      "mean": 0.0002683372899470737,
+      "se": 0.00020595194796396783,
+      "ci95": [
+        -0.00015288173888380538,
+        0.0006895563187779527
+      ],
+      "p": 0.20285603428734414,
+      "n": 30,
+      "better": 18,
+      "tied": 4,
+      "worse": 8
+    },
+    "sample_over_archive": {
+      "mean": 0.001581314856033749,
+      "se": 0.0007170981523326753,
+      "ci95": [
+        0.00011468445856436865,
+        0.0030479452535031293
+      ],
+      "p": 0.035525870249479126,
+      "n": 30,
+      "better": 20,
+      "tied": 0,
+      "worse": 10
+    }
+  },
+  "matched_score": {
+    "mean": 0.00031739368158832697,
+    "se": 0.00021322349232820166,
+    "ci95": [
+      -0.00011869732532036615,
+      0.00075348468849702
+    ],
+    "p": 0.1474010190148044,
+    "n": 30,
+    "better": 15,
+    "tied": 5,
+    "worse": 10
+  },
+  "checks": {
+    "archive_replay": 3.108624468950438e-14,
+    "archive_packed_replay": 3.552713678800501e-15,
+    "identical_readout": 5.968558980384842e-13,
+    "first_trial": 0.0,
+    "maximum_weight_error": 3.6637359812630166e-15,
+    "intervention_prefix": 0.0
+  },
+  "folds": [
+    {
+      "subject": "570157c6917228000d8d4b6a",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.04005893030762381,
+      "arms": {
+        "motor": {
+          "training_nll": 3.238613612031865,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.04747500557284463
+        },
+        "belief": {
+          "training_nll": 3.2386324809294913,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.04777788842548242
+        },
+        "sample": {
+          "training_nll": 3.237856107594438,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.04588347500823116
+        }
+      }
+    },
+    {
+      "subject": "570157c6917228000d8d4b6a",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.019016445384142627,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1997167343853183,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.024053593581492946
+        },
+        "belief": {
+          "training_nll": 3.198087454288011,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.03182867973803629
+        },
+        "sample": {
+          "training_nll": 3.1971894233963343,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.03168973621903549
+        }
+      }
+    },
+    {
+      "subject": "570157c6917228000d8d4b6a",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.031407558972883866,
+      "arms": {
+        "motor": {
+          "training_nll": 3.129019560085987,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.04508123351914407
+        },
+        "belief": {
+          "training_nll": 3.129425785907078,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.031407558972883866
+        },
+        "sample": {
+          "training_nll": 3.1293946744802907,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.03647800851956118
+        }
+      }
+    },
+    {
+      "subject": "570157c6917228000d8d4b6a",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.03320933430398314,
+      "arms": {
+        "motor": {
+          "training_nll": 3.2083802683918248,
+          "alpha": 0.25,
+          "scale": 1.0,
+          "momentum": 0.03907567737736261
+        },
+        "belief": {
+          "training_nll": 3.2082854406539996,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.03975696529252062
+        },
+        "sample": {
+          "training_nll": 3.2081773009010197,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.03798575792689681
+        }
+      }
+    },
+    {
+      "subject": "570157c6917228000d8d4b6a",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.03597743066232465,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1869589941465164,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03597743066232465
+        },
+        "belief": {
+          "training_nll": 3.1869589941465164,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03597743066232465
+        },
+        "sample": {
+          "training_nll": 3.1869589941465164,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03597743066232465
+        }
+      }
+    },
+    {
+      "subject": "5bd2a0799afb5b00015be460",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.002924823850731119,
+      "arms": {
+        "motor": {
+          "training_nll": 2.916128557490519,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.007234689529589176
+        },
+        "belief": {
+          "training_nll": 2.916030697579464,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.007645809835133059
+        },
+        "sample": {
+          "training_nll": 2.9107686957377727,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.005670834673316013
+        }
+      }
+    },
+    {
+      "subject": "5bd2a0799afb5b00015be460",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.01406497947370466,
+      "arms": {
+        "motor": {
+          "training_nll": 2.9869332317538753,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01406497947370466
+        },
+        "belief": {
+          "training_nll": 2.9869332317538753,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01406497947370466
+        },
+        "sample": {
+          "training_nll": 2.9869332317538753,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01406497947370466
+        }
+      }
+    },
+    {
+      "subject": "5bd2a0799afb5b00015be460",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.008067301948723378,
+      "arms": {
+        "motor": {
+          "training_nll": 3.097701882251985,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.008067301948723378
+        },
+        "belief": {
+          "training_nll": 3.097510372721285,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": 0.014388789947392653
+        },
+        "sample": {
+          "training_nll": 3.097503649908686,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": 0.01484665461012477
+        }
+      }
+    },
+    {
+      "subject": "5bd2a0799afb5b00015be460",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.0232454038965957,
+      "arms": {
+        "motor": {
+          "training_nll": 2.9841259741755084,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0232454038965957
+        },
+        "belief": {
+          "training_nll": 2.9841259741755084,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0232454038965957
+        },
+        "sample": {
+          "training_nll": 2.9841259741755084,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0232454038965957
+        }
+      }
+    },
+    {
+      "subject": "5bd2a0799afb5b00015be460",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.001548135692379426,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0470602959258613,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.001548135692379426
+        },
+        "belief": {
+          "training_nll": 3.046964709148992,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.008360580737481225
+        },
+        "sample": {
+          "training_nll": 3.0464672964978905,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.028549170686267937
+        }
+      }
+    },
+    {
+      "subject": "5c437f6a4fe4f800016e3d52",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.06682063513160684,
+      "arms": {
+        "motor": {
+          "training_nll": 4.021843359608555,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06682063513160684
+        },
+        "belief": {
+          "training_nll": 4.021843359608555,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06682063513160684
+        },
+        "sample": {
+          "training_nll": 4.021694461618566,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.06785484995413575
+        }
+      }
+    },
+    {
+      "subject": "5c437f6a4fe4f800016e3d52",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.06281618696487423,
+      "arms": {
+        "motor": {
+          "training_nll": 3.9947243867817814,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06281618696487423
+        },
+        "belief": {
+          "training_nll": 3.9947236667344295,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.06326848041894675
+        },
+        "sample": {
+          "training_nll": 3.9943325766837408,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.06349030089764908
+        }
+      }
+    },
+    {
+      "subject": "5c437f6a4fe4f800016e3d52",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.07273296608604637,
+      "arms": {
+        "motor": {
+          "training_nll": 4.023609069460468,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.07273296608604637
+        },
+        "belief": {
+          "training_nll": 4.023609069460468,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.07273296608604637
+        },
+        "sample": {
+          "training_nll": 4.023603862345938,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.07431375777611555
+        }
+      }
+    },
+    {
+      "subject": "5c437f6a4fe4f800016e3d52",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.0768314217113555,
+      "arms": {
+        "motor": {
+          "training_nll": 4.016984639061537,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0768314217113555
+        },
+        "belief": {
+          "training_nll": 4.016881823853786,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.07824025723024013
+        },
+        "sample": {
+          "training_nll": 4.01685520281485,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.07831135394897532
+        }
+      }
+    },
+    {
+      "subject": "5c437f6a4fe4f800016e3d52",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.08618649560540921,
+      "arms": {
+        "motor": {
+          "training_nll": 4.033254084875678,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.08618649560540921
+        },
+        "belief": {
+          "training_nll": 4.0331816941171805,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.08812905606761845
+        },
+        "sample": {
+          "training_nll": 4.03301595957877,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.08765136292099404
+        }
+      }
+    },
+    {
+      "subject": "5c702ac4bc6ab00001d7a47c",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": -0.01103691094732099,
+      "arms": {
+        "motor": {
+          "training_nll": 2.1780028056723992,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": -0.005049089418803165
+        },
+        "belief": {
+          "training_nll": 2.1776412504843625,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": -0.003449878634132713
+        },
+        "sample": {
+          "training_nll": 2.177562764819749,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": -0.003510931967743545
+        }
+      }
+    },
+    {
+      "subject": "5c702ac4bc6ab00001d7a47c",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": -0.014058569812091607,
+      "arms": {
+        "motor": {
+          "training_nll": 2.224451389363114,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": -0.007740683170967418
+        },
+        "belief": {
+          "training_nll": 2.2224575661551573,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": -0.0021173676096378205
+        },
+        "sample": {
+          "training_nll": 2.2229095949044737,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": -0.000718687415133469
+        }
+      }
+    },
+    {
+      "subject": "5c702ac4bc6ab00001d7a47c",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.010919729798868977,
+      "arms": {
+        "motor": {
+          "training_nll": 2.186414054027853,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.0007978943086749242
+        },
+        "belief": {
+          "training_nll": 2.1850163519352845,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.0076757100445728685
+        },
+        "sample": {
+          "training_nll": 2.1850341441670142,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.0076276874626090225
+        }
+      }
+    },
+    {
+      "subject": "5c702ac4bc6ab00001d7a47c",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.009122651150744105,
+      "arms": {
+        "motor": {
+          "training_nll": 2.167912452322608,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.015946021734686316
+        },
+        "belief": {
+          "training_nll": 2.1663621103906268,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.023015190578001936
+        },
+        "sample": {
+          "training_nll": 2.1666433683233417,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.019667185479358838
+        }
+      }
+    },
+    {
+      "subject": "5c702ac4bc6ab00001d7a47c",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.0046032853183503196,
+      "arms": {
+        "motor": {
+          "training_nll": 2.2096501113727522,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.009572419070048712
+        },
+        "belief": {
+          "training_nll": 2.208985701922327,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.012382098283566614
+        },
+        "sample": {
+          "training_nll": 2.208921990878368,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.013335656045032208
+        }
+      }
+    },
+    {
+      "subject": "5d0c90dc3382180015624ad9",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.01504312989832353,
+      "arms": {
+        "motor": {
+          "training_nll": 2.753050793958643,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.006912783933525493
+        },
+        "belief": {
+          "training_nll": 2.7536028630609293,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.007164208840969774
+        },
+        "sample": {
+          "training_nll": 2.7534017323488382,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": -0.009445340414840391
+        }
+      }
+    },
+    {
+      "subject": "5d0c90dc3382180015624ad9",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.01757222311244075,
+      "arms": {
+        "motor": {
+          "training_nll": 2.7501438700054646,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": -0.013202973815704264
+        },
+        "belief": {
+          "training_nll": 2.7504319442349083,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": -0.012377857601587498
+        },
+        "sample": {
+          "training_nll": 2.7506731590616273,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": -0.015395915168733263
+        }
+      }
+    },
+    {
+      "subject": "5d0c90dc3382180015624ad9",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.007824474278865309,
+      "arms": {
+        "motor": {
+          "training_nll": 2.798756810843395,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.023935644204779716
+        },
+        "belief": {
+          "training_nll": 2.7977747845602803,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.01957171384562111
+        },
+        "sample": {
+          "training_nll": 2.7983970605002257,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.021263604034491356
+        }
+      }
+    },
+    {
+      "subject": "5d0c90dc3382180015624ad9",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.013646816550256331,
+      "arms": {
+        "motor": {
+          "training_nll": 2.815037004952311,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": -0.005977295419600772
+        },
+        "belief": {
+          "training_nll": 2.8146249819616442,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.009181483115577965
+        },
+        "sample": {
+          "training_nll": 2.815099680499061,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.009013225230728207
+        }
+      }
+    },
+    {
+      "subject": "5d0c90dc3382180015624ad9",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.009528350969204019,
+      "arms": {
+        "motor": {
+          "training_nll": 2.8653949179258906,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": -0.0015450875891989174
+        },
+        "belief": {
+          "training_nll": 2.865090149774618,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.004276550445405675
+        },
+        "sample": {
+          "training_nll": 2.8653149222256205,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.004260676289859759
+        }
+      }
+    },
+    {
+      "subject": "5d12ce9596919a0019367dd4",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": -0.01272564767537254,
+      "arms": {
+        "motor": {
+          "training_nll": 3.262949284650555,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.01272564767537254
+        },
+        "belief": {
+          "training_nll": 3.262396000760967,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.01817932742004155
+        },
+        "sample": {
+          "training_nll": 3.2592441390558062,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": -0.00114374905240128
+        }
+      }
+    },
+    {
+      "subject": "5d12ce9596919a0019367dd4",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.006080783397675341,
+      "arms": {
+        "motor": {
+          "training_nll": 3.199482543750767,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006080783397675341
+        },
+        "belief": {
+          "training_nll": 3.1990528484135954,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.027740460792558548
+        },
+        "sample": {
+          "training_nll": 3.1950781650538986,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.01898833822053246
+        }
+      }
+    },
+    {
+      "subject": "5d12ce9596919a0019367dd4",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.005927671763920779,
+      "arms": {
+        "motor": {
+          "training_nll": 3.2806791108067386,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.005927671763920779
+        },
+        "belief": {
+          "training_nll": 3.2806791108067386,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.005927671763920779
+        },
+        "sample": {
+          "training_nll": 3.2779286294267878,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.028143075823736336
+        }
+      }
+    },
+    {
+      "subject": "5d12ce9596919a0019367dd4",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": -0.002167715046330099,
+      "arms": {
+        "motor": {
+          "training_nll": 3.2291541770073335,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.002167715046330099
+        },
+        "belief": {
+          "training_nll": 3.2291541770073335,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.002167715046330099
+        },
+        "sample": {
+          "training_nll": 3.2283869853827816,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.0018296102376514215
+        }
+      }
+    },
+    {
+      "subject": "5d12ce9596919a0019367dd4",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.004675869028958447,
+      "arms": {
+        "motor": {
+          "training_nll": 3.239368241418449,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.004675869028958447
+        },
+        "belief": {
+          "training_nll": 3.239368241418449,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.004675869028958447
+        },
+        "sample": {
+          "training_nll": 3.239207264301226,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.01975563012612163
+        }
+      }
+    },
+    {
+      "subject": "5d8a29c082fec30001d9c24a",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.015938091708699035,
+      "arms": {
+        "motor": {
+          "training_nll": 2.176085752829364,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.015938091708699035
+        },
+        "belief": {
+          "training_nll": 2.176085752829364,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.015938091708699035
+        },
+        "sample": {
+          "training_nll": 2.176085752829364,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.015938091708699035
+        }
+      }
+    },
+    {
+      "subject": "5d8a29c082fec30001d9c24a",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.020053362750205105,
+      "arms": {
+        "motor": {
+          "training_nll": 2.1715238232326395,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.020053362750205105
+        },
+        "belief": {
+          "training_nll": 2.1715238232326395,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.020053362750205105
+        },
+        "sample": {
+          "training_nll": 2.1715238232326395,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.020053362750205105
+        }
+      }
+    },
+    {
+      "subject": "5d8a29c082fec30001d9c24a",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.036815955046702584,
+      "arms": {
+        "motor": {
+          "training_nll": 2.1823211628858457,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.04353907910334119
+        },
+        "belief": {
+          "training_nll": 2.1827766776493496,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.036815955046702584
+        },
+        "sample": {
+          "training_nll": 2.1827766776493496,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.036815955046702584
+        }
+      }
+    },
+    {
+      "subject": "5d8a29c082fec30001d9c24a",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.02102970379025188,
+      "arms": {
+        "motor": {
+          "training_nll": 2.185054714156254,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02102970379025188
+        },
+        "belief": {
+          "training_nll": 2.185054714156254,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02102970379025188
+        },
+        "sample": {
+          "training_nll": 2.185054714156254,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02102970379025188
+        }
+      }
+    },
+    {
+      "subject": "5d8a29c082fec30001d9c24a",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.00575172961828548,
+      "arms": {
+        "motor": {
+          "training_nll": 2.1743048243980168,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.00575172961828548
+        },
+        "belief": {
+          "training_nll": 2.1743048243980168,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.00575172961828548
+        },
+        "sample": {
+          "training_nll": 2.1743048243980168,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.00575172961828548
+        }
+      }
+    },
+    {
+      "subject": "5dd3fd76b48da33ea5a00fb4",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.014989892814330786,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0868859462326066,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": -0.012750215374219167
+        },
+        "belief": {
+          "training_nll": 3.087210590159185,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": -0.012435157664472828
+        },
+        "sample": {
+          "training_nll": 3.0873926088263235,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": -0.012464499917156839
+        }
+      }
+    },
+    {
+      "subject": "5dd3fd76b48da33ea5a00fb4",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.0002529773455089289,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0894909736916696,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.0007693228817897462
+        },
+        "belief": {
+          "training_nll": 3.0895315731466275,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.0002529773455089289
+        },
+        "sample": {
+          "training_nll": 3.087771963056463,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.00843063152030157
+        }
+      }
+    },
+    {
+      "subject": "5dd3fd76b48da33ea5a00fb4",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.014097263551685914,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0994147979761437,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": -0.01039885250921976
+        },
+        "belief": {
+          "training_nll": 3.0998545337169743,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": -0.012637196597617209
+        },
+        "sample": {
+          "training_nll": 3.0964845937525576,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": -0.0032546608791768784
+        }
+      }
+    },
+    {
+      "subject": "5dd3fd76b48da33ea5a00fb4",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.008878988288125837,
+      "arms": {
+        "motor": {
+          "training_nll": 3.079292150817078,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.008878988288125837
+        },
+        "belief": {
+          "training_nll": 3.0780828311468733,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": -0.0069341234955827636
+        },
+        "sample": {
+          "training_nll": 3.0787550878733314,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": -0.007324650199977977
+        }
+      }
+    },
+    {
+      "subject": "5dd3fd76b48da33ea5a00fb4",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.006651277750182086,
+      "arms": {
+        "motor": {
+          "training_nll": 3.05301527229225,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.006651277750182086
+        },
+        "belief": {
+          "training_nll": 3.05301527229225,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.006651277750182086
+        },
+        "sample": {
+          "training_nll": 3.05301527229225,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.006651277750182086
+        }
+      }
+    },
+    {
+      "subject": "5ef877bb6b0ed15b3f6ae106",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.009394907385243246,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1076990402276343,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.01099574756676975
+        },
+        "belief": {
+          "training_nll": 3.1078248607002266,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.01092956683646249
+        },
+        "sample": {
+          "training_nll": 3.107826456042816,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.010930389204813314
+        }
+      }
+    },
+    {
+      "subject": "5ef877bb6b0ed15b3f6ae106",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.011937948581033893,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1752219681482634,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011937948581033893
+        },
+        "belief": {
+          "training_nll": 3.1752219681482634,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011937948581033893
+        },
+        "sample": {
+          "training_nll": 3.1752219681482634,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011937948581033893
+        }
+      }
+    },
+    {
+      "subject": "5ef877bb6b0ed15b3f6ae106",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.02209665788555533,
+      "arms": {
+        "motor": {
+          "training_nll": 3.227083142317143,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02209665788555533
+        },
+        "belief": {
+          "training_nll": 3.227083142317143,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02209665788555533
+        },
+        "sample": {
+          "training_nll": 3.227083142317143,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02209665788555533
+        }
+      }
+    },
+    {
+      "subject": "5ef877bb6b0ed15b3f6ae106",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.022965237861367956,
+      "arms": {
+        "motor": {
+          "training_nll": 3.2518276398458785,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.023810764314318448
+        },
+        "belief": {
+          "training_nll": 3.2518841275051065,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.024067118524795393
+        },
+        "sample": {
+          "training_nll": 3.2518848891849834,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.024066061562283834
+        }
+      }
+    },
+    {
+      "subject": "5ef877bb6b0ed15b3f6ae106",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.027702651230371522,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1566005486109407,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.028338013699203565
+        },
+        "belief": {
+          "training_nll": 3.1566407437311472,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.028573546775775577
+        },
+        "sample": {
+          "training_nll": 3.1566419523839833,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.028570298241620117
+        }
+      }
+    },
+    {
+      "subject": "5f06eefaf3fc742667b4e79d",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 12.0,
+      "momentum_only": 0.04246433446555356,
+      "arms": {
+        "motor": {
+          "training_nll": 2.635427830557381,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.047758731283951666
+        },
+        "belief": {
+          "training_nll": 2.6352256432912005,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.04654832796814477
+        },
+        "sample": {
+          "training_nll": 2.635994110800081,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.044555189886597825
+        }
+      }
+    },
+    {
+      "subject": "5f06eefaf3fc742667b4e79d",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 12.0,
+      "momentum_only": 0.04254666800626191,
+      "arms": {
+        "motor": {
+          "training_nll": 2.609373177967464,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": 0.04438639994426911
+        },
+        "belief": {
+          "training_nll": 2.609414177698466,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04254666800626191
+        },
+        "sample": {
+          "training_nll": 2.609414177698466,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04254666800626191
+        }
+      }
+    },
+    {
+      "subject": "5f06eefaf3fc742667b4e79d",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 12.0,
+      "momentum_only": 0.044750509937031294,
+      "arms": {
+        "motor": {
+          "training_nll": 2.6504546580987247,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.052473159406321836
+        },
+        "belief": {
+          "training_nll": 2.6498661622795323,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.05401992287615568
+        },
+        "sample": {
+          "training_nll": 2.650365865215962,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.048742559013453514
+        }
+      }
+    },
+    {
+      "subject": "5f06eefaf3fc742667b4e79d",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.019484292874309576,
+      "arms": {
+        "motor": {
+          "training_nll": 2.636018499806959,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.028259241008675377
+        },
+        "belief": {
+          "training_nll": 2.6362288886649092,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.037706106765364254
+        },
+        "sample": {
+          "training_nll": 2.6362721394426165,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.024884299552285338
+        }
+      }
+    },
+    {
+      "subject": "5f06eefaf3fc742667b4e79d",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.021335459688478088,
+      "arms": {
+        "motor": {
+          "training_nll": 2.6498457813001735,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.021335459688478088
+        },
+        "belief": {
+          "training_nll": 2.6498457813001735,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.021335459688478088
+        },
+        "sample": {
+          "training_nll": 2.6498457813001735,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.021335459688478088
+        }
+      }
+    },
+    {
+      "subject": "5f4538b6ffe9f50c3cbe3ae1",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.001531494401677555,
+      "arms": {
+        "motor": {
+          "training_nll": 3.248385185375938,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.007554830649550496
+        },
+        "belief": {
+          "training_nll": 3.248476815484403,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.006672537230238437
+        },
+        "sample": {
+          "training_nll": 3.2485657710644,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.0020406026110426547
+        }
+      }
+    },
+    {
+      "subject": "5f4538b6ffe9f50c3cbe3ae1",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.010607779475793973,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3167115839392785,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.002138840678002743
+        },
+        "belief": {
+          "training_nll": 3.316835947692484,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.0027793707799343035
+        },
+        "sample": {
+          "training_nll": 3.3170292761899653,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.007305294582230931
+        }
+      }
+    },
+    {
+      "subject": "5f4538b6ffe9f50c3cbe3ae1",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": -0.008089349968198543,
+      "arms": {
+        "motor": {
+          "training_nll": 3.271964539291044,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.0022338923961971926
+        },
+        "belief": {
+          "training_nll": 3.2719608788750505,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": -0.0032168739920396764
+        },
+        "sample": {
+          "training_nll": 3.2719829845213604,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.001755530048457181
+        }
+      }
+    },
+    {
+      "subject": "5f4538b6ffe9f50c3cbe3ae1",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": -0.011517806469718199,
+      "arms": {
+        "motor": {
+          "training_nll": 3.319162067276248,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": -0.008609167002608767
+        },
+        "belief": {
+          "training_nll": 3.3191489862584733,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": -0.0074839284144021636
+        },
+        "sample": {
+          "training_nll": 3.3191359316231663,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": -0.007476520643020595
+        }
+      }
+    },
+    {
+      "subject": "5f4538b6ffe9f50c3cbe3ae1",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": -0.009371912080526682,
+      "arms": {
+        "motor": {
+          "training_nll": 3.2630667447373365,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": -0.004356274238373618
+        },
+        "belief": {
+          "training_nll": 3.2631300572381057,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.003866777777070416
+        },
+        "sample": {
+          "training_nll": 3.263131320484981,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.0038759873022326066
+        }
+      }
+    },
+    {
+      "subject": "60f43127b2b2e32120869426",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.008969163596156718,
+      "arms": {
+        "motor": {
+          "training_nll": 2.7936984543211145,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.008969163596156718
+        },
+        "belief": {
+          "training_nll": 2.793636664977949,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.012790977127018191
+        },
+        "sample": {
+          "training_nll": 2.7936049624677013,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.012801876533809696
+        }
+      }
+    },
+    {
+      "subject": "60f43127b2b2e32120869426",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.007532574333366376,
+      "arms": {
+        "motor": {
+          "training_nll": 2.752051576666225,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.007532574333366376
+        },
+        "belief": {
+          "training_nll": 2.7515439673315063,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.02143757852498208
+        },
+        "sample": {
+          "training_nll": 2.7515339623106323,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.021520080479102272
+        }
+      }
+    },
+    {
+      "subject": "60f43127b2b2e32120869426",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.007894293252532368,
+      "arms": {
+        "motor": {
+          "training_nll": 2.7825801639106778,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.007894293252532368
+        },
+        "belief": {
+          "training_nll": 2.7825801639106778,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.007894293252532368
+        },
+        "sample": {
+          "training_nll": 2.7825801639106778,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.007894293252532368
+        }
+      }
+    },
+    {
+      "subject": "60f43127b2b2e32120869426",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.002938200082881011,
+      "arms": {
+        "motor": {
+          "training_nll": 2.7974317328884584,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.002938200082881011
+        },
+        "belief": {
+          "training_nll": 2.7974317328884584,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.002938200082881011
+        },
+        "sample": {
+          "training_nll": 2.7974317328884584,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.002938200082881011
+        }
+      }
+    },
+    {
+      "subject": "60f43127b2b2e32120869426",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.0042352200963268576,
+      "arms": {
+        "motor": {
+          "training_nll": 2.7464053577240546,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0042352200963268576
+        },
+        "belief": {
+          "training_nll": 2.7464053577240546,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0042352200963268576
+        },
+        "sample": {
+          "training_nll": 2.7464053577240546,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0042352200963268576
+        }
+      }
+    },
+    {
+      "subject": "6575c7da000442e5a54f5e24",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.055722402087616515,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0184429293902624,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.055722402087616515
+        },
+        "belief": {
+          "training_nll": 3.0184429293902624,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.055722402087616515
+        },
+        "sample": {
+          "training_nll": 3.0184429293902624,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.055722402087616515
+        }
+      }
+    },
+    {
+      "subject": "6575c7da000442e5a54f5e24",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.04854361311529507,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0409091327427813,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04854361311529507
+        },
+        "belief": {
+          "training_nll": 3.0409091327427813,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04854361311529507
+        },
+        "sample": {
+          "training_nll": 3.0409091327427813,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04854361311529507
+        }
+      }
+    },
+    {
+      "subject": "6575c7da000442e5a54f5e24",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.04915756219896449,
+      "arms": {
+        "motor": {
+          "training_nll": 3.073787167059092,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04915756219896449
+        },
+        "belief": {
+          "training_nll": 3.073787167059092,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04915756219896449
+        },
+        "sample": {
+          "training_nll": 3.073787167059092,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04915756219896449
+        }
+      }
+    },
+    {
+      "subject": "6575c7da000442e5a54f5e24",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.03410927662717737,
+      "arms": {
+        "motor": {
+          "training_nll": 3.067839406112697,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.03483285340087288
+        },
+        "belief": {
+          "training_nll": 3.067789777369373,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.036099319312914824
+        },
+        "sample": {
+          "training_nll": 3.067752363410633,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.03614836536848175
+        }
+      }
+    },
+    {
+      "subject": "6575c7da000442e5a54f5e24",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.03184015058954593,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0172155443193858,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03184015058954593
+        },
+        "belief": {
+          "training_nll": 3.0172155443193858,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03184015058954593
+        },
+        "sample": {
+          "training_nll": 3.0172155443193858,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03184015058954593
+        }
+      }
+    },
+    {
+      "subject": "65f9ad9041f0b16004a4e76d",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.02046869731415805,
+      "arms": {
+        "motor": {
+          "training_nll": 3.790334801043984,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.012317269916286112
+        },
+        "belief": {
+          "training_nll": 3.791836692624272,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": -0.014509267992488105
+        },
+        "sample": {
+          "training_nll": 3.7922705800779877,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.018065284425007065
+        }
+      }
+    },
+    {
+      "subject": "65f9ad9041f0b16004a4e76d",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.013367063800087828,
+      "arms": {
+        "motor": {
+          "training_nll": 3.8523319313037305,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.005292221439368933
+        },
+        "belief": {
+          "training_nll": 3.85191771014885,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": -0.005973937963352052
+        },
+        "sample": {
+          "training_nll": 3.8522897323322307,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": -0.0019567638952608037
+        }
+      }
+    },
+    {
+      "subject": "65f9ad9041f0b16004a4e76d",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.014341339636422023,
+      "arms": {
+        "motor": {
+          "training_nll": 3.8379372857520146,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.005576014591357261
+        },
+        "belief": {
+          "training_nll": 3.8388667726652654,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": -0.0031936997409817494
+        },
+        "sample": {
+          "training_nll": 3.8390905538058897,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": -0.003100634842990969
+        }
+      }
+    },
+    {
+      "subject": "65f9ad9041f0b16004a4e76d",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.008967732153761477,
+      "arms": {
+        "motor": {
+          "training_nll": 3.828332608518317,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": -0.005443851932865216
+        },
+        "belief": {
+          "training_nll": 3.8282527569436295,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.006972128877230235
+        },
+        "sample": {
+          "training_nll": 3.8282515867744307,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.0069733389831804025
+        }
+      }
+    },
+    {
+      "subject": "65f9ad9041f0b16004a4e76d",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": -0.03229354747035876,
+      "arms": {
+        "motor": {
+          "training_nll": 3.8504236584613993,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": -0.023089208769394524
+        },
+        "belief": {
+          "training_nll": 3.8516144165144652,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": -0.025446879895238132
+        },
+        "sample": {
+          "training_nll": 3.8516516558960077,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": -0.029877538259013764
+        }
+      }
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.04046177397530934,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3115235346626504,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04046177397530934
+        },
+        "belief": {
+          "training_nll": 3.3115235346626504,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04046177397530934
+        },
+        "sample": {
+          "training_nll": 3.3115235346626504,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04046177397530934
+        }
+      }
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.035746662489065766,
+      "arms": {
+        "motor": {
+          "training_nll": 3.351956621181166,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.035746662489065766
+        },
+        "belief": {
+          "training_nll": 3.351956621181166,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.035746662489065766
+        },
+        "sample": {
+          "training_nll": 3.351956621181166,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.035746662489065766
+        }
+      }
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.03981662072053378,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3029314257855242,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03981662072053378
+        },
+        "belief": {
+          "training_nll": 3.3029314257855242,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03981662072053378
+        },
+        "sample": {
+          "training_nll": 3.3029314257855242,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03981662072053378
+        }
+      }
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.039013026133237164,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3335666143636464,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.039013026133237164
+        },
+        "belief": {
+          "training_nll": 3.3335666143636464,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.039013026133237164
+        },
+        "sample": {
+          "training_nll": 3.3335666143636464,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.039013026133237164
+        }
+      }
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.024645693774577072,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3101683363575525,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024645693774577072
+        },
+        "belief": {
+          "training_nll": 3.3101683363575525,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024645693774577072
+        },
+        "sample": {
+          "training_nll": 3.3101683363575525,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024645693774577072
+        }
+      }
+    },
+    {
+      "subject": "665af670c32544bf63236164",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.05445505172863826,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1158543394252796,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.05445505172863826
+        },
+        "belief": {
+          "training_nll": 3.1158543394252796,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.05445505172863826
+        },
+        "sample": {
+          "training_nll": 3.1158543394252796,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.05445505172863826
+        }
+      }
+    },
+    {
+      "subject": "665af670c32544bf63236164",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.06750661436862043,
+      "arms": {
+        "motor": {
+          "training_nll": 3.14751103727163,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06750661436862043
+        },
+        "belief": {
+          "training_nll": 3.14751103727163,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06750661436862043
+        },
+        "sample": {
+          "training_nll": 3.14751103727163,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06750661436862043
+        }
+      }
+    },
+    {
+      "subject": "665af670c32544bf63236164",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.048493268456012456,
+      "arms": {
+        "motor": {
+          "training_nll": 3.11321410161504,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.048493268456012456
+        },
+        "belief": {
+          "training_nll": 3.11321410161504,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.048493268456012456
+        },
+        "sample": {
+          "training_nll": 3.11321410161504,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.048493268456012456
+        }
+      }
+    },
+    {
+      "subject": "665af670c32544bf63236164",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.058309202663202324,
+      "arms": {
+        "motor": {
+          "training_nll": 3.073951603485277,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.058309202663202324
+        },
+        "belief": {
+          "training_nll": 3.073951603485277,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.058309202663202324
+        },
+        "sample": {
+          "training_nll": 3.073951603485277,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.058309202663202324
+        }
+      }
+    },
+    {
+      "subject": "665af670c32544bf63236164",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.05931029573386376,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0764516371716275,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.05931029573386376
+        },
+        "belief": {
+          "training_nll": 3.0764516371716275,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.05931029573386376
+        },
+        "sample": {
+          "training_nll": 3.0764516371716275,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.05931029573386376
+        }
+      }
+    },
+    {
+      "subject": "6672ee650699d871b742ca6b",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.003191041962298647,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3325509545488052,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.003191041962298647
+        },
+        "belief": {
+          "training_nll": 3.3325509545488052,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.003191041962298647
+        },
+        "sample": {
+          "training_nll": 3.3325509545488052,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.003191041962298647
+        }
+      }
+    },
+    {
+      "subject": "6672ee650699d871b742ca6b",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.0021973890270668038,
+      "arms": {
+        "motor": {
+          "training_nll": 3.334672186766174,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0021973890270668038
+        },
+        "belief": {
+          "training_nll": 3.334672186766174,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0021973890270668038
+        },
+        "sample": {
+          "training_nll": 3.334672186766174,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0021973890270668038
+        }
+      }
+    },
+    {
+      "subject": "6672ee650699d871b742ca6b",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.006229508385946452,
+      "arms": {
+        "motor": {
+          "training_nll": 3.361960178209779,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006229508385946452
+        },
+        "belief": {
+          "training_nll": 3.361960178209779,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006229508385946452
+        },
+        "sample": {
+          "training_nll": 3.361960178209779,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006229508385946452
+        }
+      }
+    },
+    {
+      "subject": "6672ee650699d871b742ca6b",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.011373172232049185,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3229543395384464,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011373172232049185
+        },
+        "belief": {
+          "training_nll": 3.3229543395384464,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011373172232049185
+        },
+        "sample": {
+          "training_nll": 3.3229543395384464,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011373172232049185
+        }
+      }
+    },
+    {
+      "subject": "6672ee650699d871b742ca6b",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.010226014865109066,
+      "arms": {
+        "motor": {
+          "training_nll": 3.318252334498074,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.010226014865109066
+        },
+        "belief": {
+          "training_nll": 3.318252334498074,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.010226014865109066
+        },
+        "sample": {
+          "training_nll": 3.318252334498074,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.010226014865109066
+        }
+      }
+    },
+    {
+      "subject": "66b0d065329001a04e5ae671",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.012339406512707653,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1324856997001502,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.012339406512707653
+        },
+        "belief": {
+          "training_nll": 3.131909681904959,
+          "alpha": 0.25,
+          "scale": 1.0,
+          "momentum": 0.021640803103047543
+        },
+        "sample": {
+          "training_nll": 3.131033130866833,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.02000950025123917
+        }
+      }
+    },
+    {
+      "subject": "66b0d065329001a04e5ae671",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.009430926098318726,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1970411680352373,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.009430926098318726
+        },
+        "belief": {
+          "training_nll": 3.19407374153518,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.02445896989039796
+        },
+        "sample": {
+          "training_nll": 3.194380199500254,
+          "alpha": 0.25,
+          "scale": 1.0,
+          "momentum": 0.021666343906986418
+        }
+      }
+    },
+    {
+      "subject": "66b0d065329001a04e5ae671",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.01131162782312087,
+      "arms": {
+        "motor": {
+          "training_nll": 3.2587263540418814,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01131162782312087
+        },
+        "belief": {
+          "training_nll": 3.257515840366029,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.027484752763927218
+        },
+        "sample": {
+          "training_nll": 3.2584834320873606,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.016706129253591624
+        }
+      }
+    },
+    {
+      "subject": "66b0d065329001a04e5ae671",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.007388837895472599,
+      "arms": {
+        "motor": {
+          "training_nll": 3.232805109802016,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.007388837895472599
+        },
+        "belief": {
+          "training_nll": 3.2321891721230056,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.02160567310003581
+        },
+        "sample": {
+          "training_nll": 3.232487776991065,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.012172162898199234
+        }
+      }
+    },
+    {
+      "subject": "66b0d065329001a04e5ae671",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.016837534518890952,
+      "arms": {
+        "motor": {
+          "training_nll": 3.246155241139163,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.016837534518890952
+        },
+        "belief": {
+          "training_nll": 3.2430599761322036,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.029483019574862553
+        },
+        "sample": {
+          "training_nll": 3.244304309539519,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.02939473266836805
+        }
+      }
+    },
+    {
+      "subject": "66b78226fb506441beb1f81c",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.024483456511374242,
+      "arms": {
+        "motor": {
+          "training_nll": 2.600162969287585,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024483456511374242
+        },
+        "belief": {
+          "training_nll": 2.60016053807383,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.028937238542954716
+        },
+        "sample": {
+          "training_nll": 2.6001337589603266,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.028927213705692765
+        }
+      }
+    },
+    {
+      "subject": "66b78226fb506441beb1f81c",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.022287605076770124,
+      "arms": {
+        "motor": {
+          "training_nll": 2.597657809165943,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.022287605076770124
+        },
+        "belief": {
+          "training_nll": 2.597657809165943,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.022287605076770124
+        },
+        "sample": {
+          "training_nll": 2.597657809165943,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.022287605076770124
+        }
+      }
+    },
+    {
+      "subject": "66b78226fb506441beb1f81c",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.01254830304424619,
+      "arms": {
+        "motor": {
+          "training_nll": 2.5834342843739644,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01254830304424619
+        },
+        "belief": {
+          "training_nll": 2.583411906771796,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.016855291336497772
+        },
+        "sample": {
+          "training_nll": 2.5833924659707566,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.016120095407638327
+        }
+      }
+    },
+    {
+      "subject": "66b78226fb506441beb1f81c",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.011184316237631982,
+      "arms": {
+        "motor": {
+          "training_nll": 2.6700204235136544,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011184316237631982
+        },
+        "belief": {
+          "training_nll": 2.669914724151743,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.015125463554504422
+        },
+        "sample": {
+          "training_nll": 2.669912757736081,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.015124613650397363
+        }
+      }
+    },
+    {
+      "subject": "66b78226fb506441beb1f81c",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.021904728142908798,
+      "arms": {
+        "motor": {
+          "training_nll": 2.707772213504389,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.021904728142908798
+        },
+        "belief": {
+          "training_nll": 2.7077137482065083,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.026403596355854243
+        },
+        "sample": {
+          "training_nll": 2.7076961482007613,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.02638646143060957
+        }
+      }
+    },
+    {
+      "subject": "66ed3470848a6d95128ef46e",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.011306145687826346,
+      "arms": {
+        "motor": {
+          "training_nll": 1.9566927199690687,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.013058094452338995
+        },
+        "belief": {
+          "training_nll": 1.954703539380964,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.018297334988497293
+        },
+        "sample": {
+          "training_nll": 1.954685755198358,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.018258953597170266
+        }
+      }
+    },
+    {
+      "subject": "66ed3470848a6d95128ef46e",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.01382359520974227,
+      "arms": {
+        "motor": {
+          "training_nll": 1.9870646189868266,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.01582657157986578
+        },
+        "belief": {
+          "training_nll": 1.9845014830391805,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.024419978965020333
+        },
+        "sample": {
+          "training_nll": 1.9846876317773616,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.024299989900885707
+        }
+      }
+    },
+    {
+      "subject": "66ed3470848a6d95128ef46e",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.007195116247365985,
+      "arms": {
+        "motor": {
+          "training_nll": 1.971641824190287,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.013382912949961948
+        },
+        "belief": {
+          "training_nll": 1.9683037427593915,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.018102112087254933
+        },
+        "sample": {
+          "training_nll": 1.9682998267586378,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.018026176866678432
+        }
+      }
+    },
+    {
+      "subject": "66ed3470848a6d95128ef46e",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.019714880749522,
+      "arms": {
+        "motor": {
+          "training_nll": 1.9770039566582622,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.02933071024342119
+        },
+        "belief": {
+          "training_nll": 1.9760389829408875,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.025941068006301433
+        },
+        "sample": {
+          "training_nll": 1.9760499089789074,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.02587664193328546
+        }
+      }
+    },
+    {
+      "subject": "66ed3470848a6d95128ef46e",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.012407151640254343,
+      "arms": {
+        "motor": {
+          "training_nll": 2.036165303250836,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.016268811913788775
+        },
+        "belief": {
+          "training_nll": 2.0341767249407865,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.020055520257972304
+        },
+        "sample": {
+          "training_nll": 2.0341806475902033,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.020041946824519548
+        }
+      }
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.034952289736343324,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3725862004314857,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.036104738801935064
+        },
+        "belief": {
+          "training_nll": 3.3725488826676515,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.036169518724729545
+        },
+        "sample": {
+          "training_nll": 3.372545423643499,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.03617580388220105
+        }
+      }
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.03227937282328093,
+      "arms": {
+        "motor": {
+          "training_nll": 3.406034087210826,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.03344553240303324
+        },
+        "belief": {
+          "training_nll": 3.406002714438437,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.03261479487262174
+        },
+        "sample": {
+          "training_nll": 3.406001327897222,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.032614993618906934
+        }
+      }
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.027367006041736447,
+      "arms": {
+        "motor": {
+          "training_nll": 3.375066287026694,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.027367006041736447
+        },
+        "belief": {
+          "training_nll": 3.375066287026694,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.027367006041736447
+        },
+        "sample": {
+          "training_nll": 3.375066287026694,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.027367006041736447
+        }
+      }
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.046284003605727826,
+      "arms": {
+        "motor": {
+          "training_nll": 3.354256275045137,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.046284003605727826
+        },
+        "belief": {
+          "training_nll": 3.3542529719678265,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.046713360690863744
+        },
+        "sample": {
+          "training_nll": 3.354253517554629,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.046709846018899145
+        }
+      }
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.04244874135123738,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3437030964911467,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04244874135123738
+        },
+        "belief": {
+          "training_nll": 3.343702287752578,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.04262322822504102
+        },
+        "sample": {
+          "training_nll": 3.3437024857114697,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.042623749551949856
+        }
+      }
+    },
+    {
+      "subject": "6773d45db883cc03734799cc",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.03479185196574917,
+      "arms": {
+        "motor": {
+          "training_nll": 2.6556275943806744,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03479185196574917
+        },
+        "belief": {
+          "training_nll": 2.6556275943806744,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03479185196574917
+        },
+        "sample": {
+          "training_nll": 2.6556275943806744,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03479185196574917
+        }
+      }
+    },
+    {
+      "subject": "6773d45db883cc03734799cc",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.028803352173291642,
+      "arms": {
+        "motor": {
+          "training_nll": 2.7039873377654384,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.028803352173291642
+        },
+        "belief": {
+          "training_nll": 2.7039873377654384,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.028803352173291642
+        },
+        "sample": {
+          "training_nll": 2.7039873377654384,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.028803352173291642
+        }
+      }
+    },
+    {
+      "subject": "6773d45db883cc03734799cc",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.018921154051156953,
+      "arms": {
+        "motor": {
+          "training_nll": 2.6836339682162413,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.04554698446827244
+        },
+        "belief": {
+          "training_nll": 2.684386789568091,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.048922026186409964
+        },
+        "sample": {
+          "training_nll": 2.6849921004030253,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.05688309892529485
+        }
+      }
+    },
+    {
+      "subject": "6773d45db883cc03734799cc",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.028195477465020633,
+      "arms": {
+        "motor": {
+          "training_nll": 2.656078126941079,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.054454312728964775
+        },
+        "belief": {
+          "training_nll": 2.656056610859136,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.050930534612807
+        },
+        "sample": {
+          "training_nll": 2.656802536380276,
+          "alpha": 0.75,
+          "scale": 2.0,
+          "momentum": 0.05679059960781761
+        }
+      }
+    },
+    {
+      "subject": "6773d45db883cc03734799cc",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.032989679805551606,
+      "arms": {
+        "motor": {
+          "training_nll": 2.666487619587304,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": 0.0338010663941978
+        },
+        "belief": {
+          "training_nll": 2.666448549489918,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.03636836661475414
+        },
+        "sample": {
+          "training_nll": 2.666458943621738,
+          "alpha": 1.0,
+          "scale": 0.5,
+          "momentum": 0.036362972976098175
+        }
+      }
+    },
+    {
+      "subject": "67856abfd996dd759b990859",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.004995527247561064,
+      "arms": {
+        "motor": {
+          "training_nll": 4.0610828788899225,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.004995527247561064
+        },
+        "belief": {
+          "training_nll": 4.060315082088727,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.006744734074278523
+        },
+        "sample": {
+          "training_nll": 4.060537770710066,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.00672821842363304
+        }
+      }
+    },
+    {
+      "subject": "67856abfd996dd759b990859",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.004397851985904875,
+      "arms": {
+        "motor": {
+          "training_nll": 4.026370902049648,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.004663406105511171
+        },
+        "belief": {
+          "training_nll": 4.025343668053025,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.010816756055303047
+        },
+        "sample": {
+          "training_nll": 4.0261391349155975,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.010713076080443425
+        }
+      }
+    },
+    {
+      "subject": "67856abfd996dd759b990859",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.0014842507875160226,
+      "arms": {
+        "motor": {
+          "training_nll": 4.085193653933709,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.011604169276723425
+        },
+        "belief": {
+          "training_nll": 4.084365784293644,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.017616325365444985
+        },
+        "sample": {
+          "training_nll": 4.084851277954055,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.023961372804737126
+        }
+      }
+    },
+    {
+      "subject": "67856abfd996dd759b990859",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": -0.0054230730757632625,
+      "arms": {
+        "motor": {
+          "training_nll": 4.091135781440627,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.0034702664114381887
+        },
+        "belief": {
+          "training_nll": 4.091254429031315,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.0017656550853896674
+        },
+        "sample": {
+          "training_nll": 4.09143920877869,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.005031372621560424
+        }
+      }
+    },
+    {
+      "subject": "67856abfd996dd759b990859",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.011354455842410969,
+      "arms": {
+        "motor": {
+          "training_nll": 4.09038215898698,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": 0.012573727685873046
+        },
+        "belief": {
+          "training_nll": 4.090346002146442,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.015399691843770297
+        },
+        "sample": {
+          "training_nll": 4.090368879538583,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.016494616016487655
+        }
+      }
+    },
+    {
+      "subject": "67c87f2536b2f02f785e029e",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.01621215283296808,
+      "arms": {
+        "motor": {
+          "training_nll": 2.479523144770513,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.015340511229451194
+        },
+        "belief": {
+          "training_nll": 2.4788012049048005,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.0203293159888803
+        },
+        "sample": {
+          "training_nll": 2.478757846988577,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.020509848477624486
+        }
+      }
+    },
+    {
+      "subject": "67c87f2536b2f02f785e029e",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.011368988914751117,
+      "arms": {
+        "motor": {
+          "training_nll": 2.5218704844346505,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.011368988914751117
+        },
+        "belief": {
+          "training_nll": 2.5218704844346505,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.011368988914751117
+        },
+        "sample": {
+          "training_nll": 2.5218683147645806,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": -0.010656071515948395
+        }
+      }
+    },
+    {
+      "subject": "67c87f2536b2f02f785e029e",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.0007588791840533527,
+      "arms": {
+        "motor": {
+          "training_nll": 2.585819972925424,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": -0.004228248028381454
+        },
+        "belief": {
+          "training_nll": 2.5870995335382503,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 2.587188352911886e-05
+        },
+        "sample": {
+          "training_nll": 2.5872613978625,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.00017979719440411817
+        }
+      }
+    },
+    {
+      "subject": "67c87f2536b2f02f785e029e",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.005709170664839353,
+      "arms": {
+        "motor": {
+          "training_nll": 2.5854930948166257,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.004735585016452521
+        },
+        "belief": {
+          "training_nll": 2.585831237125901,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.007337494523483327
+        },
+        "sample": {
+          "training_nll": 2.5858799661043737,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.007383431522475573
+        }
+      }
+    },
+    {
+      "subject": "67c87f2536b2f02f785e029e",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 2.0,
+      "momentum_only": 0.0019371150020977019,
+      "arms": {
+        "motor": {
+          "training_nll": 2.572907588386437,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.0024806827028406118
+        },
+        "belief": {
+          "training_nll": 2.573045344263691,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.0030995449000581635
+        },
+        "sample": {
+          "training_nll": 2.5730478475839664,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.0030933329199160173
+        }
+      }
+    },
+    {
+      "subject": "67cdc3c7ea7918dcd6f2ab2d",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.024367111994037655,
+      "arms": {
+        "motor": {
+          "training_nll": 3.883968353462757,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024367111994037655
+        },
+        "belief": {
+          "training_nll": 3.883968353462757,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024367111994037655
+        },
+        "sample": {
+          "training_nll": 3.883968353462757,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.024367111994037655
+        }
+      }
+    },
+    {
+      "subject": "67cdc3c7ea7918dcd6f2ab2d",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.011513758006195206,
+      "arms": {
+        "motor": {
+          "training_nll": 3.9418357903706758,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011513758006195206
+        },
+        "belief": {
+          "training_nll": 3.9418357903706758,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011513758006195206
+        },
+        "sample": {
+          "training_nll": 3.9418357903706758,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.011513758006195206
+        }
+      }
+    },
+    {
+      "subject": "67cdc3c7ea7918dcd6f2ab2d",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.023060712160256184,
+      "arms": {
+        "motor": {
+          "training_nll": 3.9421850712436175,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.03168054194158386
+        },
+        "belief": {
+          "training_nll": 3.9423722266156833,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.023060712160256184
+        },
+        "sample": {
+          "training_nll": 3.9423722266156833,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.023060712160256184
+        }
+      }
+    },
+    {
+      "subject": "67cdc3c7ea7918dcd6f2ab2d",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.023962185037342293,
+      "arms": {
+        "motor": {
+          "training_nll": 3.9843802767868723,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.03026983587564821
+        },
+        "belief": {
+          "training_nll": 3.983477639546765,
+          "alpha": 0.25,
+          "scale": 1.0,
+          "momentum": 0.03515669317908457
+        },
+        "sample": {
+          "training_nll": 3.9838702754633277,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.03272422953918202
+        }
+      }
+    },
+    {
+      "subject": "67cdc3c7ea7918dcd6f2ab2d",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.020374523228778117,
+      "arms": {
+        "motor": {
+          "training_nll": 3.933980054634355,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.020374523228778117
+        },
+        "belief": {
+          "training_nll": 3.933980054634355,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.020374523228778117
+        },
+        "sample": {
+          "training_nll": 3.933980054634355,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.020374523228778117
+        }
+      }
+    },
+    {
+      "subject": "67d01f812bf82a710cd2193f",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.04156074766239388,
+      "arms": {
+        "motor": {
+          "training_nll": 3.911169060306692,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04156074766239388
+        },
+        "belief": {
+          "training_nll": 3.911169060306692,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04156074766239388
+        },
+        "sample": {
+          "training_nll": 3.9103956552636108,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.04692786878233387
+        }
+      }
+    },
+    {
+      "subject": "67d01f812bf82a710cd2193f",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.04038567913044296,
+      "arms": {
+        "motor": {
+          "training_nll": 3.994393332143677,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04038567913044296
+        },
+        "belief": {
+          "training_nll": 3.993898732676555,
+          "alpha": 1.0,
+          "scale": 2.0,
+          "momentum": 0.05679024299997242
+        },
+        "sample": {
+          "training_nll": 3.9935141143790633,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.05088007769630294
+        }
+      }
+    },
+    {
+      "subject": "67d01f812bf82a710cd2193f",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.04447122632044916,
+      "arms": {
+        "motor": {
+          "training_nll": 4.014615840652157,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.045836927299598526
+        },
+        "belief": {
+          "training_nll": 4.014722992477601,
+          "alpha": 0.5,
+          "scale": 0.5,
+          "momentum": 0.04610253205928789
+        },
+        "sample": {
+          "training_nll": 4.015113046898236,
+          "alpha": 0.25,
+          "scale": 0.5,
+          "momentum": 0.04523159489497458
+        }
+      }
+    },
+    {
+      "subject": "67d01f812bf82a710cd2193f",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.041966290483569736,
+      "arms": {
+        "motor": {
+          "training_nll": 3.98611795380689,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.041966290483569736
+        },
+        "belief": {
+          "training_nll": 3.98611795380689,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.041966290483569736
+        },
+        "sample": {
+          "training_nll": 3.9860531260489998,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.04764336627378753
+        }
+      }
+    },
+    {
+      "subject": "67d01f812bf82a710cd2193f",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.04689856056774509,
+      "arms": {
+        "motor": {
+          "training_nll": 3.9993625777396837,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.048726932042047554
+        },
+        "belief": {
+          "training_nll": 3.9990896362703316,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.04930405541504878
+        },
+        "sample": {
+          "training_nll": 3.998596430142013,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.05634126710302702
+        }
+      }
+    },
+    {
+      "subject": "67d18c20050ecfd766de3af3",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.010356277694576931,
+      "arms": {
+        "motor": {
+          "training_nll": 3.1602015492550586,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.010356277694576931
+        },
+        "belief": {
+          "training_nll": 3.1602015492550586,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.010356277694576931
+        },
+        "sample": {
+          "training_nll": 3.160054598862293,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.012023656811049043
+        }
+      }
+    },
+    {
+      "subject": "67d18c20050ecfd766de3af3",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.01332069280429754,
+      "arms": {
+        "motor": {
+          "training_nll": 3.270039586317737,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.01846859928693565
+        },
+        "belief": {
+          "training_nll": 3.269638266092544,
+          "alpha": 0.5,
+          "scale": 2.0,
+          "momentum": 0.022897432427593185
+        },
+        "sample": {
+          "training_nll": 3.2696606374339257,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.019689626280374746
+        }
+      }
+    },
+    {
+      "subject": "67d18c20050ecfd766de3af3",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.01305739990507601,
+      "arms": {
+        "motor": {
+          "training_nll": 3.4360513544856763,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.01948744127050595
+        },
+        "belief": {
+          "training_nll": 3.4360595613080593,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.020182300957644596
+        },
+        "sample": {
+          "training_nll": 3.4361500576929473,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.020231740499490294
+        }
+      }
+    },
+    {
+      "subject": "67d18c20050ecfd766de3af3",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.013314189792560587,
+      "arms": {
+        "motor": {
+          "training_nll": 3.373732526034565,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.01743489528366509
+        },
+        "belief": {
+          "training_nll": 3.3739651395187713,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.019007083931723946
+        },
+        "sample": {
+          "training_nll": 3.374422990527208,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.02050646622425979
+        }
+      }
+    },
+    {
+      "subject": "67d18c20050ecfd766de3af3",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.005000223308365318,
+      "arms": {
+        "motor": {
+          "training_nll": 3.3643796977466383,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.010147295536472414
+        },
+        "belief": {
+          "training_nll": 3.364869299746892,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.01081900051576608
+        },
+        "sample": {
+          "training_nll": 3.364983785388895,
+          "alpha": 1.0,
+          "scale": 1.0,
+          "momentum": 0.009755449946758409
+        }
+      }
+    },
+    {
+      "subject": "67d3f4de57bfcf3e3f5c45d0",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.01388013758148405,
+      "arms": {
+        "motor": {
+          "training_nll": 3.458991349023509,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01388013758148405
+        },
+        "belief": {
+          "training_nll": 3.458991349023509,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01388013758148405
+        },
+        "sample": {
+          "training_nll": 3.458991349023509,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.01388013758148405
+        }
+      }
+    },
+    {
+      "subject": "67d3f4de57bfcf3e3f5c45d0",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": -0.012042856122703177,
+      "arms": {
+        "motor": {
+          "training_nll": 3.530028564863951,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.012042856122703177
+        },
+        "belief": {
+          "training_nll": 3.530028564863951,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.012042856122703177
+        },
+        "sample": {
+          "training_nll": 3.530028564863951,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": -0.012042856122703177
+        }
+      }
+    },
+    {
+      "subject": "67d3f4de57bfcf3e3f5c45d0",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 3.0,
+      "momentum_only": 0.0036741151208747914,
+      "arms": {
+        "motor": {
+          "training_nll": 3.5597680491186146,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0036741151208747914
+        },
+        "belief": {
+          "training_nll": 3.5597680491186146,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0036741151208747914
+        },
+        "sample": {
+          "training_nll": 3.5597680491186146,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.0036741151208747914
+        }
+      }
+    },
+    {
+      "subject": "67d3f4de57bfcf3e3f5c45d0",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.02339354074569659,
+      "arms": {
+        "motor": {
+          "training_nll": 3.602313133785993,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02339354074569659
+        },
+        "belief": {
+          "training_nll": 3.602313133785993,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02339354074569659
+        },
+        "sample": {
+          "training_nll": 3.602313133785993,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.02339354074569659
+        }
+      }
+    },
+    {
+      "subject": "67d3f4de57bfcf3e3f5c45d0",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 5.0,
+      "momentum_only": 0.006364347016770317,
+      "arms": {
+        "motor": {
+          "training_nll": 3.547167304743422,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006364347016770317
+        },
+        "belief": {
+          "training_nll": 3.547167304743422,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006364347016770317
+        },
+        "sample": {
+          "training_nll": 3.547167304743422,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.006364347016770317
+        }
+      }
+    },
+    {
+      "subject": "67d95e6c11829c52f8c6dbf9",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.002095308640631343,
+      "arms": {
+        "motor": {
+          "training_nll": 3.053361880114235,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.007066003223586179
+        },
+        "belief": {
+          "training_nll": 3.0535943667886536,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.006980338965833849
+        },
+        "sample": {
+          "training_nll": 3.0530822985427224,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.007884138066923393
+        }
+      }
+    },
+    {
+      "subject": "67d95e6c11829c52f8c6dbf9",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.0114375812560307,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0472916656036872,
+          "alpha": 0.5,
+          "scale": 1.0,
+          "momentum": 0.022254513271293803
+        },
+        "belief": {
+          "training_nll": 3.0474257411794667,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.026744992755479757
+        },
+        "sample": {
+          "training_nll": 3.047427017550271,
+          "alpha": 0.75,
+          "scale": 1.0,
+          "momentum": 0.026487132765378302
+        }
+      }
+    },
+    {
+      "subject": "67d95e6c11829c52f8c6dbf9",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.008898999163264141,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0140526818805196,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.013411753006539505
+        },
+        "belief": {
+          "training_nll": 3.014383654902775,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.013474772042453396
+        },
+        "sample": {
+          "training_nll": 3.013932639736609,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.01958749874470162
+        }
+      }
+    },
+    {
+      "subject": "67d95e6c11829c52f8c6dbf9",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.0006679448754531071,
+      "arms": {
+        "motor": {
+          "training_nll": 3.077446554127032,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.005143738207030683
+        },
+        "belief": {
+          "training_nll": 3.0775827976000665,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.006296882559226616
+        },
+        "sample": {
+          "training_nll": 3.0763256055560366,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.009422538678638934
+        }
+      }
+    },
+    {
+      "subject": "67d95e6c11829c52f8c6dbf9",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.0025242624519372487,
+      "arms": {
+        "motor": {
+          "training_nll": 3.0306529220386054,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.007285165014343283
+        },
+        "belief": {
+          "training_nll": 3.030702638211107,
+          "alpha": 0.75,
+          "scale": 0.5,
+          "momentum": 0.006613497693485344
+        },
+        "sample": {
+          "training_nll": 3.02941242697003,
+          "alpha": 0.125,
+          "scale": 2.0,
+          "momentum": 0.0065794471758592755
+        }
+      }
+    },
+    {
+      "subject": "67e2a624e55987ea03570bc1",
+      "fold": 0,
+      "test_blocks": [
+        0,
+        5,
+        10
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.04408812064530483,
+      "arms": {
+        "motor": {
+          "training_nll": 4.131451261478369,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.04408812064530483
+        },
+        "belief": {
+          "training_nll": 4.1308487480456515,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.0573563219466498
+        },
+        "sample": {
+          "training_nll": 4.130578901366248,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.05770169399119756
+        }
+      }
+    },
+    {
+      "subject": "67e2a624e55987ea03570bc1",
+      "fold": 1,
+      "test_blocks": [
+        1,
+        6,
+        11
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.03412333927517441,
+      "arms": {
+        "motor": {
+          "training_nll": 4.148288241601983,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.03412333927517441
+        },
+        "belief": {
+          "training_nll": 4.1481113784825085,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.038769165148079425
+        },
+        "sample": {
+          "training_nll": 4.148171933860839,
+          "alpha": 0.125,
+          "scale": 0.5,
+          "momentum": 0.03876081876801595
+        }
+      }
+    },
+    {
+      "subject": "67e2a624e55987ea03570bc1",
+      "fold": 2,
+      "test_blocks": [
+        2,
+        7,
+        12
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.050595423702146834,
+      "arms": {
+        "motor": {
+          "training_nll": 4.1670564094489295,
+          "alpha": 0.25,
+          "scale": 2.0,
+          "momentum": 0.07511904080426608
+        },
+        "belief": {
+          "training_nll": 4.166869692876785,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.06155427082247641
+        },
+        "sample": {
+          "training_nll": 4.165519699445205,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.06553275846335277
+        }
+      }
+    },
+    {
+      "subject": "67e2a624e55987ea03570bc1",
+      "fold": 3,
+      "test_blocks": [
+        3,
+        8,
+        13
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.06507170596420347,
+      "arms": {
+        "motor": {
+          "training_nll": 4.1162245529375205,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06507170596420347
+        },
+        "belief": {
+          "training_nll": 4.115630209490012,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.07845830455579321
+        },
+        "sample": {
+          "training_nll": 4.115429278774048,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.078567689812983
+        }
+      }
+    },
+    {
+      "subject": "67e2a624e55987ea03570bc1",
+      "fold": 4,
+      "test_blocks": [
+        4,
+        9,
+        14
+      ],
+      "reference_sd": 8.0,
+      "momentum_only": 0.06617303859555833,
+      "arms": {
+        "motor": {
+          "training_nll": 4.102055504269671,
+          "alpha": 0.0,
+          "scale": 1.0,
+          "momentum": 0.06617303859555833
+        },
+        "belief": {
+          "training_nll": 4.100053358370519,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.08110087987620712
+        },
+        "sample": {
+          "training_nll": 4.099731215750466,
+          "alpha": 0.125,
+          "scale": 1.0,
+          "momentum": 0.08147676229521013
+        }
+      }
+    }
+  ],
+  "subsets": {
+    "diagnostic": {
+      "n": 3790,
+      "paired": {
+        "mean": 0.0012177938879496893,
+        "se": 0.0011146155789605791,
+        "ci95": [
+          -0.0010618509337233923,
+          0.0034974387096227706
+        ],
+        "p": 0.2835768080505755,
+        "n": 30,
+        "better": 15,
+        "tied": 4,
+        "worse": 11
+      },
+      "trial_weighted": 0.0008491727666533361,
+      "mean_matched_center_gap_deg": 0.35618091462815826,
+      "mean_selected_center_gap_deg": 0.40862687252454943,
+      "fraction_selected_gap_gt3": 0.021372031662269128
+    },
+    "ambiguous": {
+      "n": 40310,
+      "paired": {
+        "mean": -5.364235624663519e-05,
+        "se": 0.00031505362586101653,
+        "ci95": [
+          -0.0006979993707189727,
+          0.0005907146582257023
+        ],
+        "p": 0.8659846592681548,
+        "n": 30,
+        "better": 13,
+        "tied": 4,
+        "worse": 13
+      },
+      "trial_weighted": -3.4269138983368034e-05,
+      "mean_matched_center_gap_deg": 0.07556464758039329,
+      "mean_selected_center_gap_deg": 0.14625571209319618,
+      "fraction_selected_gap_gt3": 0.004738278342842967
+    },
+    "all": {
+      "n": 44550,
+      "paired": {
+        "mean": 4.123402453864367e-05,
+        "se": 0.00028764428659399055,
+        "ci95": [
+          -0.0005470645967935004,
+          0.0006295326458707878
+        ],
+        "p": 0.8870046285914477,
+        "n": 30,
+        "better": 14,
+        "tied": 4,
+        "worse": 12
+      },
+      "trial_weighted": 4.123402453864374e-05,
+      "mean_matched_center_gap_deg": 0.09867422245581084,
+      "mean_selected_center_gap_deg": 0.16709907073725663,
+      "fraction_selected_gap_gt3": 0.0061054994388327725
+    }
+  },
+  "selection": {
+    "motor": {
+      "nonzero": 69,
+      "median_alpha": 0.0,
+      "noise_scale_counts": {
+        "1.0": 96,
+        "0.5": 18,
+        "2.0": 36
+      }
+    },
+    "belief": {
+      "nonzero": 91,
+      "median_alpha": 0.125,
+      "noise_scale_counts": {
+        "1.0": 90,
+        "0.5": 26,
+        "2.0": 34
+      }
+    },
+    "sample": {
+      "nonzero": 102,
+      "median_alpha": 0.125,
+      "noise_scale_counts": {
+        "1.0": 85,
+        "0.5": 25,
+        "2.0": 40
+      }
+    }
+  }
+}

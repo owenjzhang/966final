@@ -1,0 +1,7 @@
+{
+ "training_candidate_fits_checked": 3000,
+ "heldout_scores_checked": 89100,
+ "max_training_sum_error": 1.7280399333685637e-11,
+ "max_abs_heldout_error": 1.199040866595169e-14,
+ "max_selected_vs_highest_training_ll_error": 1.7280399333685637e-11
+}

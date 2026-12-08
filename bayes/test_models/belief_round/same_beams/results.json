@@ -1,0 +1,938 @@
+{
+ "n_boot": 2500,
+ "seed": 346911,
+ "cohorts": {
+  "random-walk-env": {
+   "primary": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 9028,
+     "possible_same_history_pairs": 94381,
+     "possible_same_width_side_pairs": 41227,
+     "matched_person_trials": 1959,
+     "matched_strata": 746,
+     "matched_pairs": 1266,
+     "negative_extrapolation_weight": 0.7205760701744577,
+     "largest_abs_weight_per_pair": 0.011300754457842994,
+     "intercept_effective_pairs": 110.81950432732299,
+     "weighted_mean_center_gap": 6.617453128961484,
+     "min_gap": 0.3028079851476946,
+     "max_gap": 9.993830344619681,
+     "participants": 30,
+     "sequences": 93,
+     "narrow_pairs": 1071,
+     "wide_pairs": 195,
+     "distinct_sequence_trials": 746,
+     "max_pairs_per_stratum": 10
+    },
+    "effects": {
+     "delayed": {
+      "estimate": -2.1216820646481835,
+      "bootstrap_ci95": [
+       -7.513313754850426,
+       3.047522544272933
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.689738235352007,
+      "omit_one_person": [
+       -2.811372650633052,
+       -1.6196558841157958
+      ],
+      "omit_one_sequence": [
+       -2.6098831636743993,
+       -1.4737402222116591
+      ],
+      "raw_pair_difference": -0.9574165874618416
+     },
+     "immediate": {
+      "estimate": -1.6293411729259106,
+      "bootstrap_ci95": [
+       -6.83499127645885,
+       3.7206012188240947
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.6801444355219743,
+      "omit_one_person": [
+       -2.4684965113576642,
+       -0.8126086852386538
+      ],
+      "omit_one_sequence": [
+       -2.0176769309915503,
+       -1.273539691584817
+      ],
+      "raw_pair_difference": -3.1557465003995238
+     },
+     "prior_paddle": {
+      "estimate": -0.933329917364649,
+      "bootstrap_ci95": [
+       -5.842688723371299,
+       4.0074495800402055
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.528288519781771,
+      "omit_one_person": [
+       -1.7390893249654544,
+       -0.16499638539896555
+      ],
+      "omit_one_sequence": [
+       -1.4320134635879627,
+       -0.39663034612946957
+      ],
+      "raw_pair_difference": -2.6347275655412172
+     },
+     "prior_move": {
+      "estimate": 1.228181440348115,
+      "bootstrap_ci95": [
+       -4.555617804161643,
+       6.862469351818009
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.937658862719293,
+      "omit_one_person": [
+       0.4891157773449084,
+       1.952684362905976
+      ],
+      "omit_one_sequence": [
+       0.6328007751582296,
+       1.763589152914925
+      ],
+      "raw_pair_difference": -2.905106328893113
+     },
+     "delayed_given_first": {
+      "estimate": -1.532591143189732,
+      "bootstrap_ci95": [
+       -6.63872741898117,
+       2.975359992994997
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.482044576362686,
+      "omit_one_person": [
+       -2.130114937471488,
+       -0.9576540536185285
+      ],
+      "omit_one_sequence": [
+       -1.9709584191324034,
+       -0.9611373972683157
+      ]
+     }
+    },
+    "offset": 0,
+    "combined_band_deg": 10
+   },
+   "tight": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 4475,
+     "possible_same_history_pairs": 94381,
+     "possible_same_width_side_pairs": 41227,
+     "matched_person_trials": 639,
+     "matched_strata": 273,
+     "matched_pairs": 373,
+     "negative_extrapolation_weight": 0.8443082331191494,
+     "largest_abs_weight_per_pair": 0.030522364053269423,
+     "intercept_effective_pairs": 31.35973903626265,
+     "weighted_mean_center_gap": 3.4023213402064294,
+     "min_gap": 0.3028079851476946,
+     "max_gap": 4.976380179206473,
+     "participants": 30,
+     "sequences": 78,
+     "narrow_pairs": 314,
+     "wide_pairs": 59,
+     "distinct_sequence_trials": 273,
+     "max_pairs_per_stratum": 8
+    },
+    "effects": {
+     "delayed": {
+      "estimate": -1.4011176237771517,
+      "bootstrap_ci95": [
+       -15.039833881853557,
+       9.083705823084818
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 6.093490294821968,
+      "omit_one_person": [
+       -3.343940101661306,
+       0.15997413857318332
+      ],
+      "omit_one_sequence": [
+       -2.1373336212936604,
+       -0.5790862184235192
+      ],
+      "raw_pair_difference": -1.448621195663438
+     },
+     "immediate": {
+      "estimate": -1.7128974237117,
+      "bootstrap_ci95": [
+       -12.546132647827612,
+       8.36695508024508
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.212895109076001,
+      "omit_one_person": [
+       -3.9756118192038734,
+       -0.4647127678283625
+      ],
+      "omit_one_sequence": [
+       -2.688758970951892,
+       -1.1291102234165635
+      ],
+      "raw_pair_difference": -1.891248914602359
+     },
+     "prior_paddle": {
+      "estimate": -1.0595427564443447,
+      "bootstrap_ci95": [
+       -11.161510839304224,
+       7.615928960365641
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.743305636211939,
+      "omit_one_person": [
+       -2.6578164156772166,
+       -0.20262869170763798
+      ],
+      "omit_one_sequence": [
+       -2.0605564913375187,
+       -0.10167847989656531
+      ],
+      "raw_pair_difference": -2.162133505228623
+     },
+     "prior_move": {
+      "estimate": 2.0878473970873768,
+      "bootstrap_ci95": [
+       -7.919475832782956,
+       13.054616917439638
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.3831709282377505,
+      "omit_one_person": [
+       0.9754922018320504,
+       3.8397907008486545
+      ],
+      "omit_one_sequence": [
+       0.9375777166268779,
+       3.33807149890911
+      ],
+      "raw_pair_difference": -0.6109802534089679
+     },
+     "delayed_given_first": {
+      "estimate": -1.0086447925003328,
+      "bootstrap_ci95": [
+       -12.457806835960493,
+       8.290964647117304
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.3303188403281325,
+      "omit_one_person": [
+       -2.604897184312401,
+       0.19694361537054106
+      ],
+      "omit_one_sequence": [
+       -1.618199997944053,
+       -0.08883029270234144
+      ]
+     }
+    },
+    "offset": 0,
+    "combined_band_deg": 5
+   },
+   "inner_placebo": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 14558,
+     "possible_same_history_pairs": 94381,
+     "possible_same_width_side_pairs": 41227,
+     "matched_person_trials": 3281,
+     "matched_strata": 1251,
+     "matched_pairs": 2123,
+     "negative_extrapolation_weight": 0.69064664524408,
+     "largest_abs_weight_per_pair": 0.00739451216523611,
+     "intercept_effective_pairs": 193.54894747661885,
+     "weighted_mean_center_gap": 6.607585921964739,
+     "min_gap": 0.14120300452418633,
+     "max_gap": 9.996738583279324,
+     "participants": 30,
+     "sequences": 95,
+     "narrow_pairs": 1801,
+     "wide_pairs": 322,
+     "distinct_sequence_trials": 1240,
+     "max_pairs_per_stratum": 12
+    },
+    "effects": {
+     "delayed": {
+      "estimate": 1.1014891450892652,
+      "bootstrap_ci95": [
+       -3.2228501460692915,
+       5.006283960732839
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.105171078319046,
+      "omit_one_person": [
+       0.5461615441816599,
+       1.5083994885436391
+      ],
+      "omit_one_sequence": [
+       0.6631458321761743,
+       1.4406883745487618
+      ],
+      "raw_pair_difference": -1.7804330840348692
+     },
+     "immediate": {
+      "estimate": -0.9630512913501081,
+      "bootstrap_ci95": [
+       -3.74115448270483,
+       2.116362260807496
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 1.483602606186653,
+      "omit_one_person": [
+       -1.3606287639529315,
+       -0.5672915477059444
+      ],
+      "omit_one_sequence": [
+       -1.1848007589795624,
+       -0.6758577342324494
+      ],
+      "raw_pair_difference": -3.4584982622619718
+     },
+     "prior_paddle": {
+      "estimate": -0.8414397507289593,
+      "bootstrap_ci95": [
+       -4.983263391002878,
+       3.2986707040406062
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.036053137983779,
+      "omit_one_person": [
+       -1.315815298262422,
+       -0.2175373256894484
+      ],
+      "omit_one_sequence": [
+       -1.1744609868622118,
+       -0.2615634489585901
+      ],
+      "raw_pair_difference": -2.9915381676590007
+     },
+     "prior_move": {
+      "estimate": 0.6872799377007532,
+      "bootstrap_ci95": [
+       -3.857541051259539,
+       5.076230705601035
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.237057303584043,
+      "omit_one_person": [
+       -0.07133338363424047,
+       1.2789177464849386
+      ],
+      "omit_one_sequence": [
+       0.03376852795413399,
+       0.9560272056816355
+      ],
+      "raw_pair_difference": -2.8743936717555387
+     },
+     "delayed_given_first": {
+      "estimate": 1.3792381404970353,
+      "bootstrap_ci95": [
+       -2.8757945855224607,
+       5.093929181036368
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.0242308947529812,
+      "omit_one_person": [
+       0.7678558654240346,
+       1.7761661266405122
+      ],
+      "omit_one_sequence": [
+       0.9825491775953332,
+       1.671549128499014
+      ]
+     }
+    },
+    "offset": -15,
+    "combined_band_deg": 10
+   },
+   "outer_placebo": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 4692,
+     "possible_same_history_pairs": 94381,
+     "possible_same_width_side_pairs": 41227,
+     "matched_person_trials": 853,
+     "matched_strata": 337,
+     "matched_pairs": 531,
+     "negative_extrapolation_weight": 0.7543767260839642,
+     "largest_abs_weight_per_pair": 0.027929550034112027,
+     "intercept_effective_pairs": 45.35094502856958,
+     "weighted_mean_center_gap": 6.487122837014465,
+     "min_gap": 0.5879298062524754,
+     "max_gap": 9.982231312074788,
+     "participants": 30,
+     "sequences": 86,
+     "narrow_pairs": 456,
+     "wide_pairs": 75,
+     "distinct_sequence_trials": 336,
+     "max_pairs_per_stratum": 7
+    },
+    "effects": {
+     "delayed": {
+      "estimate": -0.7850901870101106,
+      "bootstrap_ci95": [
+       -11.5842822019322,
+       9.437085979782037
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.191047629939012,
+      "omit_one_person": [
+       -2.2231927106247213,
+       0.7150943743211218
+      ],
+      "omit_one_sequence": [
+       -1.778033586061433,
+       0.15536669150148463
+      ],
+      "raw_pair_difference": 0.8438610021344202
+     },
+     "immediate": {
+      "estimate": -1.2616386630958667,
+      "bootstrap_ci95": [
+       -17.393935177599623,
+       14.783344755634316
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 8.41188460921401,
+      "omit_one_person": [
+       -4.035745295747459,
+       1.0056171696069023
+      ],
+      "omit_one_sequence": [
+       -2.9595314654326756,
+       0.43243142727698225
+      ],
+      "raw_pair_difference": 1.5017978212838383
+     },
+     "prior_paddle": {
+      "estimate": -3.2847516483447423,
+      "bootstrap_ci95": [
+       -10.979920110513913,
+       4.392549653404252
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 3.8980257035639796,
+      "omit_one_person": [
+       -4.804008866925672,
+       -2.3059036756900295
+      ],
+      "omit_one_sequence": [
+       -4.41768489796782,
+       -2.2760676949435186
+      ],
+      "raw_pair_difference": -1.3955950979298486
+     },
+     "prior_move": {
+      "estimate": 2.176256503880235,
+      "bootstrap_ci95": [
+       -6.154876516376084,
+       11.448097461905233
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.3867239724839315,
+      "omit_one_person": [
+       0.8339560201471133,
+       3.9565961720559155
+      ],
+      "omit_one_sequence": [
+       1.4319748404418395,
+       3.5356416513914297
+      ],
+      "raw_pair_difference": -3.5770441100433046
+     },
+     "delayed_given_first": {
+      "estimate": -0.411911077437241,
+      "bootstrap_ci95": [
+       -9.745017818432924,
+       8.65104124027503
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.606409869165741,
+      "omit_one_person": [
+       -2.6312133086999223,
+       0.547804479824227
+      ],
+      "omit_one_sequence": [
+       -1.2019591132822982,
+       0.433268777346666
+      ]
+     }
+    },
+    "offset": 15,
+    "combined_band_deg": 10
+   }
+  },
+  "change-point-env": {
+   "primary": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 7138,
+     "possible_same_history_pairs": 95933,
+     "possible_same_width_side_pairs": 53351,
+     "matched_person_trials": 1584,
+     "matched_strata": 532,
+     "matched_pairs": 1153,
+     "negative_extrapolation_weight": 0.736857738954972,
+     "largest_abs_weight_per_pair": 0.016621013885310513,
+     "intercept_effective_pairs": 88.56699082382913,
+     "weighted_mean_center_gap": 6.622954873740787,
+     "min_gap": 0.6594897708301914,
+     "max_gap": 9.975262426805273,
+     "participants": 30,
+     "sequences": 84,
+     "narrow_pairs": 1012,
+     "wide_pairs": 141,
+     "distinct_sequence_trials": 528,
+     "max_pairs_per_stratum": 14
+    },
+    "effects": {
+     "delayed": {
+      "estimate": 1.7003669222695517,
+      "bootstrap_ci95": [
+       -3.181826360922104,
+       7.143216385219881
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.6472262994175715,
+      "omit_one_person": [
+       0.49011261524455824,
+       2.442882358454548
+      ],
+      "omit_one_sequence": [
+       1.13254818087649,
+       2.1826127736380703
+      ],
+      "raw_pair_difference": 0.04144090313705251
+     },
+     "immediate": {
+      "estimate": 1.8374832933939487,
+      "bootstrap_ci95": [
+       -3.400085214097859,
+       6.2270985309090365
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.4598091239679376,
+      "omit_one_person": [
+       0.8648434828712532,
+       2.506566433214462
+      ],
+      "omit_one_sequence": [
+       1.3272106687351346,
+       2.437069511984742
+      ],
+      "raw_pair_difference": -0.24533741426210479
+     },
+     "prior_paddle": {
+      "estimate": -0.14422275944422136,
+      "bootstrap_ci95": [
+       -4.256806197924629,
+       4.081854049402384
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.1053475360651697,
+      "omit_one_person": [
+       -0.8459224618593635,
+       0.6190584931626395
+      ],
+      "omit_one_sequence": [
+       -0.8731777843561357,
+       0.21477290216830802
+      ],
+      "raw_pair_difference": -3.7990849371356825
+     },
+     "prior_move": {
+      "estimate": 0.7190108985391366,
+      "bootstrap_ci95": [
+       -4.133072489215977,
+       5.873851999399085
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.544749685698741,
+      "omit_one_person": [
+       -0.2930419791727791,
+       1.6013884524029167
+      ],
+      "omit_one_sequence": [
+       0.06090800210346359,
+       1.453420626537486
+      ],
+      "raw_pair_difference": -1.4779257813576072
+     },
+     "delayed_given_first": {
+      "estimate": 1.0522313838190933,
+      "bootstrap_ci95": [
+       -3.2363978707387115,
+       6.519819077614147
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 2.508964015790153,
+      "omit_one_person": [
+       -0.14187261582526167,
+       1.677279632522665
+      ],
+      "omit_one_sequence": [
+       0.4676757413232488,
+       1.4510397682037395
+      ]
+     }
+    },
+    "offset": 0,
+    "combined_band_deg": 10
+   },
+   "tight": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 3271,
+     "possible_same_history_pairs": 95933,
+     "possible_same_width_side_pairs": 53351,
+     "matched_person_trials": 555,
+     "matched_strata": 219,
+     "matched_pairs": 346,
+     "negative_extrapolation_weight": 0.7979494970531954,
+     "largest_abs_weight_per_pair": 0.035904373759830584,
+     "intercept_effective_pairs": 27.01438670906783,
+     "weighted_mean_center_gap": 3.452456654021501,
+     "min_gap": 0.6594897708301914,
+     "max_gap": 4.9838346050103155,
+     "participants": 30,
+     "sequences": 70,
+     "narrow_pairs": 307,
+     "wide_pairs": 39,
+     "distinct_sequence_trials": 219,
+     "max_pairs_per_stratum": 7
+    },
+    "effects": {
+     "delayed": {
+      "estimate": 3.7304710346738728,
+      "bootstrap_ci95": [
+       -6.091862292580298,
+       12.616499476218907
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.623373397598471,
+      "omit_one_person": [
+       2.7559765865133046,
+       4.662749889944086
+      ],
+      "omit_one_sequence": [
+       2.27181911334202,
+       4.269552110978754
+      ],
+      "raw_pair_difference": 1.4565119541286098
+     },
+     "immediate": {
+      "estimate": 2.7850824919955564,
+      "bootstrap_ci95": [
+       -6.024635699123272,
+       11.349065380722973
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.347855763684461,
+      "omit_one_person": [
+       1.246891038954891,
+       3.7938990007737985
+      ],
+      "omit_one_sequence": [
+       2.0437614345164747,
+       3.8490494300023688
+      ],
+      "raw_pair_difference": 0.8161456972718245
+     },
+     "prior_paddle": {
+      "estimate": -1.238733961173013,
+      "bootstrap_ci95": [
+       -8.706813070183156,
+       4.586461938345879
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 3.4475461632129467,
+      "omit_one_person": [
+       -1.9327320259374474,
+       -0.09168180730696474
+      ],
+      "omit_one_sequence": [
+       -1.774167514464299,
+       -0.3693386454901879
+      ],
+      "raw_pair_difference": -1.9007424403379243
+     },
+     "prior_move": {
+      "estimate": 1.783019235298597,
+      "bootstrap_ci95": [
+       -5.491020995931586,
+       10.354830706384954
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.076575331618679,
+      "omit_one_person": [
+       0.25187397101190767,
+       2.558542986577558
+      ],
+      "omit_one_sequence": [
+       0.8263115998777132,
+       2.3878804340266453
+      ],
+      "raw_pair_difference": -0.9560660956937604
+     },
+     "delayed_given_first": {
+      "estimate": 2.802771788678479,
+      "bootstrap_ci95": [
+       -7.173061465313688,
+       12.07048679975934
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 4.844619885120912,
+      "omit_one_person": [
+       1.821384716350404,
+       3.620724650726476
+      ],
+      "omit_one_sequence": [
+       0.796689579298786,
+       3.542587020275996
+      ]
+     }
+    },
+    "offset": 0,
+    "combined_band_deg": 5
+   },
+   "inner_placebo": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 17591,
+     "possible_same_history_pairs": 95933,
+     "possible_same_width_side_pairs": 53351,
+     "matched_person_trials": 5458,
+     "matched_strata": 1700,
+     "matched_pairs": 4210,
+     "negative_extrapolation_weight": 0.6650259026793504,
+     "largest_abs_weight_per_pair": 0.004808608573879696,
+     "intercept_effective_pairs": 339.3906430096904,
+     "weighted_mean_center_gap": 6.476330503931222,
+     "min_gap": 0.08488705055981427,
+     "max_gap": 9.997229747043377,
+     "participants": 30,
+     "sequences": 93,
+     "narrow_pairs": 3961,
+     "wide_pairs": 249,
+     "distinct_sequence_trials": 1697,
+     "max_pairs_per_stratum": 18
+    },
+    "effects": {
+     "delayed": {
+      "estimate": -0.663060029870457,
+      "bootstrap_ci95": [
+       -2.8887555652538555,
+       1.7719685608534228
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 1.2106929307832648,
+      "omit_one_person": [
+       -1.025533737036953,
+       -0.21685779004977546
+      ],
+      "omit_one_sequence": [
+       -0.9037587266426919,
+       -0.47675914452113144
+      ],
+      "raw_pair_difference": -3.3161987582570345
+     },
+     "immediate": {
+      "estimate": -0.14580517119067338,
+      "bootstrap_ci95": [
+       -1.864557021250077,
+       1.4886297032391493
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 0.8651292975380637,
+      "omit_one_person": [
+       -0.5001991724029566,
+       0.18793060224918845
+      ],
+      "omit_one_sequence": [
+       -0.32420116730977355,
+       0.022852340077853306
+      ],
+      "raw_pair_difference": -4.564580149699228
+     },
+     "prior_paddle": {
+      "estimate": 0.34351194140882857,
+      "bootstrap_ci95": [
+       -1.9590897506858107,
+       2.0956327712941043
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 1.0300261643399606,
+      "omit_one_person": [
+       0.018502638641124225,
+       0.7654609708394973
+      ],
+      "omit_one_sequence": [
+       0.14107224141434171,
+       0.5240663911237031
+      ],
+      "raw_pair_difference": -4.512108368138055
+     },
+     "prior_move": {
+      "estimate": -0.5372435124874432,
+      "bootstrap_ci95": [
+       -2.263078351370014,
+       1.8399100494839953
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 1.055387091567307,
+      "omit_one_person": [
+       -0.9119470151829205,
+       -0.26040368597754415
+      ],
+      "omit_one_sequence": [
+       -0.7570741140953463,
+       -0.33442921237007295
+      ],
+      "raw_pair_difference": -1.427606956788118
+     },
+     "delayed_given_first": {
+      "estimate": -0.6043114780152778,
+      "bootstrap_ci95": [
+       -2.7534091141709807,
+       1.7527773569679586
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 1.1549463776090496,
+      "omit_one_person": [
+       -1.0059377238993772,
+       -0.20862085532250518
+      ],
+      "omit_one_sequence": [
+       -0.8258367186442597,
+       -0.43642669877917895
+      ]
+     }
+    },
+    "offset": -15,
+    "combined_band_deg": 10
+   },
+   "outer_placebo": {
+    "support": {
+     "eligible_person_trials": 43650,
+     "eligible_trials_within_band": 3102,
+     "possible_same_history_pairs": 95933,
+     "possible_same_width_side_pairs": 53351,
+     "matched_person_trials": 673,
+     "matched_strata": 232,
+     "matched_pairs": 490,
+     "negative_extrapolation_weight": 0.7366132985136857,
+     "largest_abs_weight_per_pair": 0.033043988703331584,
+     "intercept_effective_pairs": 36.983242627834514,
+     "weighted_mean_center_gap": 6.378695198816168,
+     "min_gap": 0.881873732693748,
+     "max_gap": 9.997899340405638,
+     "participants": 30,
+     "sequences": 79,
+     "narrow_pairs": 432,
+     "wide_pairs": 58,
+     "distinct_sequence_trials": 232,
+     "max_pairs_per_stratum": 15
+    },
+    "effects": {
+     "delayed": {
+      "estimate": -0.3635832229177147,
+      "bootstrap_ci95": [
+       -11.020073374154373,
+       11.462717350341755
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.586645284332601,
+      "omit_one_person": [
+       -1.7735856465426658,
+       0.5160299404367427
+      ],
+      "omit_one_sequence": [
+       -2.0081497954975864,
+       0.45492261747702945
+      ],
+      "raw_pair_difference": 0.3163692856796861
+     },
+     "immediate": {
+      "estimate": -1.960628050445373,
+      "bootstrap_ci95": [
+       -12.750560840950302,
+       10.884407978233122
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.867269179222295,
+      "omit_one_person": [
+       -3.8250439427647827,
+       0.12559355610426015
+      ],
+      "omit_one_sequence": [
+       -2.609309260043564,
+       -1.2130775248637469
+      ],
+      "raw_pair_difference": 0.8193182700570483
+     },
+     "prior_paddle": {
+      "estimate": 3.194272923158824,
+      "bootstrap_ci95": [
+       -2.000820634563885,
+       10.485840556078644
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 3.1577794313462615,
+      "omit_one_person": [
+       1.8459338406389234,
+       4.047080696970982
+      ],
+      "omit_one_sequence": [
+       1.5938072180824272,
+       3.667907344594451
+      ],
+      "raw_pair_difference": -1.673923913469646
+     },
+     "prior_move": {
+      "estimate": -2.670570320553187,
+      "bootstrap_ci95": [
+       -9.41690031095335,
+       3.33032281245726
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 3.1798489354348973,
+      "omit_one_person": [
+       -3.529048167352161,
+       -2.1183472486045787
+      ],
+      "omit_one_sequence": [
+       -3.3343590759028494,
+       -1.980144910546407
+      ],
+      "raw_pair_difference": -2.5305051882340504
+     },
+     "delayed_given_first": {
+      "estimate": -0.07278827022719958,
+      "bootstrap_ci95": [
+       -10.31195809848493,
+       11.214931498670717
+      ],
+      "successful_draws": 2500,
+      "bootstrap_se": 5.419879137209303,
+      "omit_one_person": [
+       -1.41511999442251,
+       1.0717797511494256
+      ],
+      "omit_one_sequence": [
+       -1.6580468106636908,
+       0.630573461349912
+      ]
+     }
+    },
+    "offset": 15,
+    "combined_band_deg": 10
+   }
+  }
+ }
+}

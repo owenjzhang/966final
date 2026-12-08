@@ -1,0 +1,20 @@
+{
+  "state_enumeration_abs_error": 0.0,
+  "max_gradient_error": 4.194463831819206e-09,
+  "surprise_vs_dense_abs_error": 2.6645352591003757e-15,
+  "normalization": 0.999999999999998,
+  "synthetic_tracking_difference": [
+    0.0,
+    0.0,
+    0.09251695963819317,
+    0.03452362512285467,
+    0.038939462662131163,
+    0.003906755685402941,
+    0.0012708032106857337
+  ],
+  "future_beam_and_paddle_perturbation_pass": true,
+  "heldout_count_per_arm": 44550,
+  "max_trial_score_difference": 4.503064587879635e-13,
+  "max_fold_null_error": 7.549516567451064e-15,
+  "max_core_target_difference_deg": 1.1368683772161603e-13
+}

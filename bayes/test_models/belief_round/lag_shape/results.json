@@ -1,0 +1,6075 @@
+{
+ "summary": {
+  "loss": {
+   "archive": 3.191761414441008,
+   "ordinary": 3.1903378669653573,
+   "monotone": 3.190568957746607,
+   "free": 3.190568957746607,
+   "readout": 3.190568957746607
+  },
+  "gain_free_over": {
+   "archive": {
+    "mean": 0.0011924566943999904,
+    "ci95": [
+     -0.00014321039675748446,
+     0.002528123785557465
+    ],
+    "wins": 16,
+    "ties": 0,
+    "n": 30,
+    "p_two_sided": 0.07817270049801034
+   },
+   "ordinary": {
+    "mean": -0.00023109078125009143,
+    "ci95": [
+     -0.0012185585794434876,
+     0.0007563770169433046
+    ],
+    "wins": 4,
+    "ties": 22,
+    "n": 30,
+    "p_two_sided": 0.6357894505382742
+   },
+   "monotone": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "wins": 0,
+    "ties": 30,
+    "n": 30,
+    "p_two_sided": 1.0
+   }
+  },
+  "activity": {
+   "previous_stay": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "wins": 0,
+    "ties": 30,
+    "n": 30,
+    "p_two_sided": 1.0,
+    "observations": 13336
+   },
+   "previous_move": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "wins": 0,
+    "ties": 30,
+    "n": 30,
+    "p_two_sided": 1.0,
+    "observations": 30764
+   }
+  },
+  "learned_filter_folds": 54,
+  "rising_folds": 0,
+  "median_weights_given_linear_fit": [
+   0.95,
+   0.04750000000000004
+  ],
+  "target_disagreement": {
+   "mean_deg": 0.0,
+   "gt5": 0
+  },
+  "pulse_check": {
+   "-1": [
+    -3.2000000000000006,
+    -5.44
+   ],
+   "1": [
+    3.2000000000000006,
+    5.44
+   ]
+  },
+  "max_readout_disagreement_nats": 3.552713678800501e-14,
+  "max_python_check": 4.707345624410664e-14
+ },
+ "people": [
+  {
+   "subject": "570157c6917228000d8d4b6a",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.002277527883642,
+       "momentum": 0.038587798572833704,
+       "weights": null,
+       "train_nll": 3.2558668941144937,
+       "heldout_nll": 3.0758899818889804
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.002277527883642,
+       "momentum": 0.038587798572833704,
+       "weights": null,
+       "train_nll": 3.2558668941144937,
+       "heldout_nll": 3.0758899818889804
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.002277527883642,
+       "momentum": 0.038587798572833704,
+       "weights": null,
+       "train_nll": 3.2558668941144937,
+       "heldout_nll": 3.0758899818889804
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.963924425866282,
+       "momentum": 0.023217233829063655,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.206774318476454,
+       "heldout_nll": 3.2357285171679977
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.963924425866282,
+       "momentum": 0.023217233829063655,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.206774318476454,
+       "heldout_nll": 3.2357285171679977
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.963924425866282,
+       "momentum": 0.023217233829063655,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.206774318476454,
+       "heldout_nll": 3.2357285171679977
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9993434253670063,
+       "momentum": 0.029761515270868483,
+       "weights": null,
+       "train_nll": 3.137324233959349,
+       "heldout_nll": 3.5074126665399925
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9993434253670063,
+       "momentum": 0.029761515270868483,
+       "weights": null,
+       "train_nll": 3.137324233959349,
+       "heldout_nll": 3.5074126665399925
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9993434253670063,
+       "momentum": 0.029761515270868483,
+       "weights": null,
+       "train_nll": 3.137324233959349,
+       "heldout_nll": 3.5074126665399925
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0008112348210805,
+       "momentum": 0.03287763935309643,
+       "weights": null,
+       "train_nll": 3.21613646122332,
+       "heldout_nll": 3.1990486350318648
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0008112348210805,
+       "momentum": 0.03287763935309643,
+       "weights": null,
+       "train_nll": 3.21613646122332,
+       "heldout_nll": 3.1990486350318648
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0008112348210805,
+       "momentum": 0.03287763935309643,
+       "weights": null,
+       "train_nll": 3.21613646122332,
+       "heldout_nll": 3.1990486350318648
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9994318670400467,
+       "momentum": 0.03602854465207284,
+       "weights": null,
+       "train_nll": 3.195642296299541,
+       "heldout_nll": 3.252961089306518
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9994318670400467,
+       "momentum": 0.03602854465207284,
+       "weights": null,
+       "train_nll": 3.195642296299541,
+       "heldout_nll": 3.252961089306518
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9994318670400467,
+       "momentum": 0.03602854465207284,
+       "weights": null,
+       "train_nll": 3.195642296299541,
+       "heldout_nll": 3.252961089306518
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5bd2a0799afb5b00015be460",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0006446384625898,
+       "momentum": -0.0004371729968594638,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 2.9160515170257018,
+       "heldout_nll": 3.4723005083136225
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0006446384625898,
+       "momentum": -0.0004371729968594638,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 2.9160515170257018,
+       "heldout_nll": 3.4723005083136225
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0011623110673522,
+       "momentum": 0.0030415369597533277,
+       "weights": null,
+       "train_nll": 2.916131285833956,
+       "heldout_nll": 3.4698479279827033
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0002067646518544,
+       "momentum": 0.012878146421781441,
+       "weights": null,
+       "train_nll": 2.9940365550195995,
+       "heldout_nll": 3.086679796184573
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0002067646518544,
+       "momentum": 0.012878146421781441,
+       "weights": null,
+       "train_nll": 2.9940365550195995,
+       "heldout_nll": 3.086679796184573
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0002067646518544,
+       "momentum": 0.012878146421781441,
+       "weights": null,
+       "train_nll": 2.9940365550195995,
+       "heldout_nll": 3.086679796184573
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0018125620413803,
+       "momentum": 0.005389054376663821,
+       "weights": null,
+       "train_nll": 3.105034664936665,
+       "heldout_nll": 2.696878959750753
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0018125620413803,
+       "momentum": 0.005389054376663821,
+       "weights": null,
+       "train_nll": 3.105034664936665,
+       "heldout_nll": 2.696878959750753
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0018125620413803,
+       "momentum": 0.005389054376663821,
+       "weights": null,
+       "train_nll": 3.105034664936665,
+       "heldout_nll": 2.696878959750753
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0207912003128878,
+       "momentum": 0.019828000842805345,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 2.985782642238215,
+       "heldout_nll": 3.1846928281802596
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0207912003128878,
+       "momentum": 0.019828000842805345,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 2.985782642238215,
+       "heldout_nll": 3.1846928281802596
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0207912003128878,
+       "momentum": 0.019828000842805345,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 2.985782642238215,
+       "heldout_nll": 3.1846928281802596
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0031808586601665,
+       "momentum": -0.0028557274005722205,
+       "weights": null,
+       "train_nll": 3.0579383256607358,
+       "heldout_nll": 2.8717739335010055
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0031808586601665,
+       "momentum": -0.0028557274005722205,
+       "weights": null,
+       "train_nll": 3.0579383256607358,
+       "heldout_nll": 2.8717739335010055
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0031808586601665,
+       "momentum": -0.0028557274005722205,
+       "weights": null,
+       "train_nll": 3.0579383256607358,
+       "heldout_nll": 2.8717739335010055
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5c437f6a4fe4f800016e3d52",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0156568762117157,
+       "momentum": 0.05956605676692446,
+       "weights": null,
+       "train_nll": 4.02707464732478,
+       "heldout_nll": 4.023889305126258
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0156568762117157,
+       "momentum": 0.05956605676692446,
+       "weights": null,
+       "train_nll": 4.02707464732478,
+       "heldout_nll": 4.023889305126258
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0156568762117157,
+       "momentum": 0.05956605676692446,
+       "weights": null,
+       "train_nll": 4.02707464732478,
+       "heldout_nll": 4.023889305126258
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0213804391925616,
+       "momentum": 0.06570903512880703,
+       "weights": null,
+       "train_nll": 3.9942236955547363,
+       "heldout_nll": 4.1502529893040885
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0213804391925616,
+       "momentum": 0.06570903512880703,
+       "weights": null,
+       "train_nll": 3.9942236955547363,
+       "heldout_nll": 4.1502529893040885
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0213804391925616,
+       "momentum": 0.06570903512880703,
+       "weights": null,
+       "train_nll": 3.9942236955547363,
+       "heldout_nll": 4.1502529893040885
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 1.0088812642439458,
+       "momentum": 0.06538282121907082,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 4.028883203203032,
+       "heldout_nll": 4.010265608019676
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 1.0088812642439458,
+       "momentum": 0.06538282121907082,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 4.028883203203032,
+       "heldout_nll": 4.010265608019676
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 1.0088812642439458,
+       "momentum": 0.06538282121907082,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 4.028883203203032,
+       "heldout_nll": 4.010265608019676
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0223993698905298,
+       "momentum": 0.07166007036918921,
+       "weights": null,
+       "train_nll": 4.022559697957309,
+       "heldout_nll": 4.040507956023598
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0223993698905298,
+       "momentum": 0.07166007036918921,
+       "weights": null,
+       "train_nll": 4.022559697957309,
+       "heldout_nll": 4.040507956023598
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0223993698905298,
+       "momentum": 0.07166007036918921,
+       "weights": null,
+       "train_nll": 4.022559697957309,
+       "heldout_nll": 4.040507956023598
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0267874017649223,
+       "momentum": 0.08164586231721636,
+       "weights": null,
+       "train_nll": 4.038171002808202,
+       "heldout_nll": 3.983609384639952
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0267874017649223,
+       "momentum": 0.08164586231721636,
+       "weights": null,
+       "train_nll": 4.038171002808202,
+       "heldout_nll": 3.983609384639952
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0267874017649223,
+       "momentum": 0.08164586231721636,
+       "weights": null,
+       "train_nll": 4.038171002808202,
+       "heldout_nll": 3.983609384639952
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5c702ac4bc6ab00001d7a47c",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 0.8,
+       "delay": 0.0,
+       "gain": 1.0091206218211548,
+       "momentum": -0.01243047244644007,
+       "weights": [
+        0.8,
+        0.15999999999999998
+       ],
+       "train_nll": 2.1784879012487717,
+       "heldout_nll": 2.2889993739054537
+      },
+      "monotone": {
+       "k": 0.8,
+       "delay": 0.0,
+       "gain": 1.0091206218211548,
+       "momentum": -0.01243047244644007,
+       "weights": [
+        0.8,
+        0.15999999999999998
+       ],
+       "train_nll": 2.1784879012487717,
+       "heldout_nll": 2.2889993739054537
+      },
+      "ordinary": {
+       "k": 0.8,
+       "delay": 0.0,
+       "gain": 1.0091206218211548,
+       "momentum": -0.01243047244644007,
+       "weights": [
+        0.8,
+        0.15999999999999998
+       ],
+       "train_nll": 2.1784879012487717,
+       "heldout_nll": 2.2889993739054537
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9982142942754723,
+       "momentum": -0.0135540377807019,
+       "weights": null,
+       "train_nll": 2.2293390899569734,
+       "heldout_nll": 2.082584386070277
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9982142942754723,
+       "momentum": -0.0135540377807019,
+       "weights": null,
+       "train_nll": 2.2293390899569734,
+       "heldout_nll": 2.082584386070277
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9982142942754723,
+       "momentum": -0.0135540377807019,
+       "weights": null,
+       "train_nll": 2.2293390899569734,
+       "heldout_nll": 2.082584386070277
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9970513051255092,
+       "momentum": -0.01608239681572979,
+       "weights": null,
+       "train_nll": 2.187710086747109,
+       "heldout_nll": 2.3036870201136948
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9970513051255092,
+       "momentum": -0.01608239681572979,
+       "weights": null,
+       "train_nll": 2.187710086747109,
+       "heldout_nll": 2.3036870201136948
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9970513051255092,
+       "momentum": -0.01608239681572979,
+       "weights": null,
+       "train_nll": 2.187710086747109,
+       "heldout_nll": 2.3036870201136948
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0016984412078664,
+       "momentum": 0.008946222131422156,
+       "weights": null,
+       "train_nll": 2.170763690573704,
+       "heldout_nll": 2.313132129028808
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0016984412078664,
+       "momentum": 0.008946222131422156,
+       "weights": null,
+       "train_nll": 2.170763690573704,
+       "heldout_nll": 2.313132129028808
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0016984412078664,
+       "momentum": 0.008946222131422156,
+       "weights": null,
+       "train_nll": 2.170763690573704,
+       "heldout_nll": 2.313132129028808
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999966126428723,
+       "momentum": -0.0009047779704512942,
+       "weights": null,
+       "train_nll": 2.211985746846426,
+       "heldout_nll": 2.1492451829193233
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999966126428723,
+       "momentum": -0.0009047779704512942,
+       "weights": null,
+       "train_nll": 2.211985746846426,
+       "heldout_nll": 2.1492451829193233
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999966126428723,
+       "momentum": -0.0009047779704512942,
+       "weights": null,
+       "train_nll": 2.211985746846426,
+       "heldout_nll": 2.1492451829193233
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5d0c90dc3382180015624ad9",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9987547988657794,
+       "momentum": -0.01530549174363601,
+       "weights": null,
+       "train_nll": 2.756169560302678,
+       "heldout_nll": 2.9943186360899383
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9987547988657794,
+       "momentum": -0.01530549174363601,
+       "weights": null,
+       "train_nll": 2.756169560302678,
+       "heldout_nll": 2.9943186360899383
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9987547988657794,
+       "momentum": -0.01530549174363601,
+       "weights": null,
+       "train_nll": 2.756169560302678,
+       "heldout_nll": 2.9943186360899383
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9897049832238415,
+       "momentum": -0.016256657840294265,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.7513607196625456,
+       "heldout_nll": 3.001400769821824
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9897049832238415,
+       "momentum": -0.016256657840294265,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.7513607196625456,
+       "heldout_nll": 3.001400769821824
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9897049832238415,
+       "momentum": -0.016256657840294265,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.7513607196625456,
+       "heldout_nll": 3.001400769821824
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9360222457329127,
+       "momentum": -0.004394842755613186,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.80423669826105,
+       "heldout_nll": 2.8019412950833087
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9360222457329127,
+       "momentum": -0.004394842755613186,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.80423669826105,
+       "heldout_nll": 2.8019412950833087
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9360222457329127,
+       "momentum": -0.004394842755613186,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.80423669826105,
+       "heldout_nll": 2.8019412950833087
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9896457640022424,
+       "momentum": -0.013136570932649123,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.816915136956643,
+       "heldout_nll": 2.740599753620467
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9896457640022424,
+       "momentum": -0.013136570932649123,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.816915136956643,
+       "heldout_nll": 2.740599753620467
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9896457640022424,
+       "momentum": -0.013136570932649123,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.816915136956643,
+       "heldout_nll": 2.740599753620467
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9900530846618126,
+       "momentum": -0.008451078066930691,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.8677192306573964,
+       "heldout_nll": 2.5349371330636137
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9900530846618126,
+       "momentum": -0.008451078066930691,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.8677192306573964,
+       "heldout_nll": 2.5349371330636137
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9900530846618126,
+       "momentum": -0.008451078066930691,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.8677192306573964,
+       "heldout_nll": 2.5349371330636137
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5d12ce9596919a0019367dd4",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.998327632391429,
+       "momentum": -0.016306658977221944,
+       "weights": null,
+       "train_nll": 3.276800485170612,
+       "heldout_nll": 3.215915805373019
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.998327632391429,
+       "momentum": -0.016306658977221944,
+       "weights": null,
+       "train_nll": 3.276800485170612,
+       "heldout_nll": 3.215915805373019
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.998327632391429,
+       "momentum": -0.016306658977221944,
+       "weights": null,
+       "train_nll": 3.276800485170612,
+       "heldout_nll": 3.215915805373019
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.00037100315388,
+       "momentum": 0.00250013278761092,
+       "weights": null,
+       "train_nll": 3.2075119324192136,
+       "heldout_nll": 3.45637401252953
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.00037100315388,
+       "momentum": 0.00250013278761092,
+       "weights": null,
+       "train_nll": 3.2075119324192136,
+       "heldout_nll": 3.45637401252953
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.00037100315388,
+       "momentum": 0.00250013278761092,
+       "weights": null,
+       "train_nll": 3.2075119324192136,
+       "heldout_nll": 3.45637401252953
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003671714396478,
+       "momentum": 0.00022762252730828582,
+       "weights": null,
+       "train_nll": 3.2894993666717025,
+       "heldout_nll": 3.1258275054813764
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003671714396478,
+       "momentum": 0.00022762252730828582,
+       "weights": null,
+       "train_nll": 3.2894993666717025,
+       "heldout_nll": 3.1258275054813764
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003671714396478,
+       "momentum": 0.00022762252730828582,
+       "weights": null,
+       "train_nll": 3.2894993666717025,
+       "heldout_nll": 3.1258275054813764
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9980330166988398,
+       "momentum": -0.010752470711686703,
+       "weights": null,
+       "train_nll": 3.2408000371887447,
+       "heldout_nll": 3.316960737069717
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9980330166988398,
+       "momentum": -0.010752470711686703,
+       "weights": null,
+       "train_nll": 3.2408000371887447,
+       "heldout_nll": 3.316960737069717
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9980330166988398,
+       "momentum": -0.010752470711686703,
+       "weights": null,
+       "train_nll": 3.2408000371887447,
+       "heldout_nll": 3.316960737069717
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0001424830517083,
+       "momentum": -0.0003147802167027489,
+       "weights": null,
+       "train_nll": 3.245175107454894,
+       "heldout_nll": 3.320597980128664
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0001424830517083,
+       "momentum": -0.0003147802167027489,
+       "weights": null,
+       "train_nll": 3.245175107454894,
+       "heldout_nll": 3.320597980128664
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0001424830517083,
+       "momentum": -0.0003147802167027489,
+       "weights": null,
+       "train_nll": 3.245175107454894,
+       "heldout_nll": 3.320597980128664
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5d8a29c082fec30001d9c24a",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9515858582787606,
+       "momentum": 0.012060273281085403,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.180070943997241,
+       "heldout_nll": 2.2017331916774734
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9515858582787606,
+       "momentum": 0.012060273281085403,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.180070943997241,
+       "heldout_nll": 2.2017331916774734
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9998170580762926,
+       "momentum": 0.015564709339774793,
+       "weights": null,
+       "train_nll": 2.1824414185262095,
+       "heldout_nll": 2.2080403728485543
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.95212036525823,
+       "momentum": 0.016979806770768213,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.1722710339067497,
+       "heldout_nll": 2.2338791317479676
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.95212036525823,
+       "momentum": 0.016979806770768213,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.1722710339067497,
+       "heldout_nll": 2.2338791317479676
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9987431644662172,
+       "momentum": 0.02013133487903419,
+       "weights": null,
+       "train_nll": 2.175332332241205,
+       "heldout_nll": 2.232333092288132
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001190896016934,
+       "momentum": 0.04044020454726787,
+       "weights": null,
+       "train_nll": 2.1862797109574674,
+       "heldout_nll": 2.1757477551687576
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001190896016934,
+       "momentum": 0.04044020454726787,
+       "weights": null,
+       "train_nll": 2.1862797109574674,
+       "heldout_nll": 2.1757477551687576
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001190896016934,
+       "momentum": 0.04044020454726787,
+       "weights": null,
+       "train_nll": 2.1862797109574674,
+       "heldout_nll": 2.1757477551687576
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9472182771220853,
+       "momentum": 0.015544089149751996,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.187878291486036,
+       "heldout_nll": 2.173580146841783
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9472182771220853,
+       "momentum": 0.015544089149751996,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.187878291486036,
+       "heldout_nll": 2.173580146841783
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9987020733120842,
+       "momentum": 0.019216950395759404,
+       "weights": null,
+       "train_nll": 2.1903336095047714,
+       "heldout_nll": 2.180099915786537
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9521647865260187,
+       "momentum": 0.0017597714637616983,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.174522360960867,
+       "heldout_nll": 2.224128254191127
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9521647865260187,
+       "momentum": 0.0017597714637616983,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.174522360960867,
+       "heldout_nll": 2.224128254191127
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997175168662036,
+       "momentum": 0.005051845165245465,
+       "weights": null,
+       "train_nll": 2.1779228617577004,
+       "heldout_nll": 2.2273024771083927
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5dd3fd76b48da33ea5a00fb4",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9598066315300198,
+       "momentum": -0.012257153430422269,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0964034424228473,
+       "heldout_nll": 3.0758769423340158
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9598066315300198,
+       "momentum": -0.012257153430422269,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0964034424228473,
+       "heldout_nll": 3.0758769423340158
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9598066315300198,
+       "momentum": -0.012257153430422269,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0964034424228473,
+       "heldout_nll": 3.0758769423340158
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9614618337189089,
+       "momentum": 0.003706635047609244,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0933349492545905,
+       "heldout_nll": 3.1076718116710267
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9614618337189089,
+       "momentum": 0.003706635047609244,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0933349492545905,
+       "heldout_nll": 3.1076718116710267
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9614618337189089,
+       "momentum": 0.003706635047609244,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0933349492545905,
+       "heldout_nll": 3.1076718116710267
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9615791358055954,
+       "momentum": -0.011723749486940023,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.107233998288697,
+       "heldout_nll": 3.0276059678235776
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9615791358055954,
+       "momentum": -0.011723749486940023,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.107233998288697,
+       "heldout_nll": 3.0276059678235776
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9615791358055954,
+       "momentum": -0.011723749486940023,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.107233998288697,
+       "heldout_nll": 3.0276059678235776
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9630018221652668,
+       "momentum": -0.0055771772200525925,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.084911024605619,
+       "heldout_nll": 3.1186036359689266
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9630018221652668,
+       "momentum": -0.0055771772200525925,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.084911024605619,
+       "heldout_nll": 3.1186036359689266
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9630018221652668,
+       "momentum": -0.0055771772200525925,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.084911024605619,
+       "heldout_nll": 3.1186036359689266
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9993012977744855,
+       "momentum": -0.008571403955659819,
+       "weights": null,
+       "train_nll": 3.0579239386933548,
+       "heldout_nll": 3.231579119543981
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9993012977744855,
+       "momentum": -0.008571403955659819,
+       "weights": null,
+       "train_nll": 3.0579239386933548,
+       "heldout_nll": 3.231579119543981
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9993012977744855,
+       "momentum": -0.008571403955659819,
+       "weights": null,
+       "train_nll": 3.0579239386933548,
+       "heldout_nll": 3.231579119543981
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5ef877bb6b0ed15b3f6ae106",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0006943151988745,
+       "momentum": 0.004411037270408421,
+       "weights": null,
+       "train_nll": 3.108977249920773,
+       "heldout_nll": 3.520598684865906
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0006943151988745,
+       "momentum": 0.004411037270408421,
+       "weights": null,
+       "train_nll": 3.108977249920773,
+       "heldout_nll": 3.520598684865906
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0006943151988745,
+       "momentum": 0.004411037270408421,
+       "weights": null,
+       "train_nll": 3.108977249920773,
+       "heldout_nll": 3.520598684865906
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0048738665336763,
+       "momentum": 0.012468494126258693,
+       "weights": null,
+       "train_nll": 3.1754053180873085,
+       "heldout_nll": 3.2485915676201573
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0048738665336763,
+       "momentum": 0.012468494126258693,
+       "weights": null,
+       "train_nll": 3.1754053180873085,
+       "heldout_nll": 3.2485915676201573
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0048738665336763,
+       "momentum": 0.012468494126258693,
+       "weights": null,
+       "train_nll": 3.1754053180873085,
+       "heldout_nll": 3.2485915676201573
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0077650225110737,
+       "momentum": 0.021322145338703524,
+       "weights": null,
+       "train_nll": 3.2279941691657457,
+       "heldout_nll": 3.0413183392010383
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0077650225110737,
+       "momentum": 0.021322145338703524,
+       "weights": null,
+       "train_nll": 3.2279941691657457,
+       "heldout_nll": 3.0413183392010383
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0077650225110737,
+       "momentum": 0.021322145338703524,
+       "weights": null,
+       "train_nll": 3.2279941691657457,
+       "heldout_nll": 3.0413183392010383
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0076383977649712,
+       "momentum": 0.020712781538397257,
+       "weights": null,
+       "train_nll": 3.25297850220669,
+       "heldout_nll": 2.928273086145223
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0076383977649712,
+       "momentum": 0.020712781538397257,
+       "weights": null,
+       "train_nll": 3.25297850220669,
+       "heldout_nll": 2.928273086145223
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0076383977649712,
+       "momentum": 0.020712781538397257,
+       "weights": null,
+       "train_nll": 3.25297850220669,
+       "heldout_nll": 2.928273086145223
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.00861746698058,
+       "momentum": 0.02457903198796469,
+       "weights": null,
+       "train_nll": 3.159461713173641,
+       "heldout_nll": 3.3078115794530403
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.00861746698058,
+       "momentum": 0.02457903198796469,
+       "weights": null,
+       "train_nll": 3.159461713173641,
+       "heldout_nll": 3.3078115794530403
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.00861746698058,
+       "momentum": 0.02457903198796469,
+       "weights": null,
+       "train_nll": 3.159461713173641,
+       "heldout_nll": 3.3078115794530403
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5f06eefaf3fc742667b4e79d",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 0.9185356429158155,
+       "momentum": 0.008431999588083317,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 2.636722428694179,
+       "heldout_nll": 2.738063545312732
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 0.9185356429158155,
+       "momentum": 0.008431999588083317,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 2.636722428694179,
+       "heldout_nll": 2.738063545312732
+      },
+      "ordinary": {
+       "k": 0.8,
+       "delay": 0.0,
+       "gain": 0.9257751462997121,
+       "momentum": 0.018151942409081225,
+       "weights": [
+        0.8,
+        0.15999999999999998
+       ],
+       "train_nll": 2.637315626984342,
+       "heldout_nll": 2.73413885025621
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.3,
+       "gain": 0.9877229285099635,
+       "momentum": -0.003456781676601906,
+       "weights": [
+        0.7,
+        0.3
+       ],
+       "train_nll": 2.6189671800939687,
+       "heldout_nll": 2.8627653783260905
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.3,
+       "gain": 0.9877229285099635,
+       "momentum": -0.003456781676601906,
+       "weights": [
+        0.7,
+        0.3
+       ],
+       "train_nll": 2.6189671800939687,
+       "heldout_nll": 2.8627653783260905
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997176974530845,
+       "momentum": 0.026133720930755135,
+       "weights": null,
+       "train_nll": 2.6212545017595734,
+       "heldout_nll": 2.8638778250467665
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9991119263781946,
+       "momentum": 0.028942273523262854,
+       "weights": null,
+       "train_nll": 2.6607481861219147,
+       "heldout_nll": 2.641016125698974
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9991119263781946,
+       "momentum": 0.028942273523262854,
+       "weights": null,
+       "train_nll": 2.6607481861219147,
+       "heldout_nll": 2.641016125698974
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9991119263781946,
+       "momentum": 0.028942273523262854,
+       "weights": null,
+       "train_nll": 2.6607481861219147,
+       "heldout_nll": 2.641016125698974
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9764163526706805,
+       "momentum": 0.0034103209466750917,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.651425885665923,
+       "heldout_nll": 2.638311149673397
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9764163526706805,
+       "momentum": 0.0034103209466750917,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 2.651425885665923,
+       "heldout_nll": 2.638311149673397
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9995449312687397,
+       "momentum": 0.00607817360629433,
+       "weights": null,
+       "train_nll": 2.651453326169011,
+       "heldout_nll": 2.6382848147532836
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 0.9977839051545115,
+       "momentum": 0.006096111127586213,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 2.665683076285849,
+       "heldout_nll": 2.5740118040047606
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 0.9977839051545115,
+       "momentum": 0.006096111127586213,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 2.665683076285849,
+       "heldout_nll": 2.5740118040047606
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9996328447387579,
+       "momentum": 0.013912812583344447,
+       "weights": null,
+       "train_nll": 2.6665228049662275,
+       "heldout_nll": 2.576437949405958
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "5f4538b6ffe9f50c3cbe3ae1",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9866516205311926,
+       "momentum": 0.0004732181991469267,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.2488692511933124,
+       "heldout_nll": 3.4740703171907263
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9866516205311926,
+       "momentum": 0.0004732181991469267,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.2488692511933124,
+       "heldout_nll": 3.4740703171907263
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9866516205311926,
+       "momentum": 0.0004732181991469267,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.2488692511933124,
+       "heldout_nll": 3.4740703171907263
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9848181476119447,
+       "momentum": -0.008981688857160889,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.3168428996104806,
+       "heldout_nll": 3.170650330789423
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9848181476119447,
+       "momentum": -0.008981688857160889,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.3168428996104806,
+       "heldout_nll": 3.170650330789423
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9848181476119447,
+       "momentum": -0.008981688857160889,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.3168428996104806,
+       "heldout_nll": 3.170650330789423
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9973477858310779,
+       "momentum": -0.008424459241956235,
+       "weights": null,
+       "train_nll": 3.272530935030871,
+       "heldout_nll": 3.3486941569686772
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9973477858310779,
+       "momentum": -0.008424459241956235,
+       "weights": null,
+       "train_nll": 3.272530935030871,
+       "heldout_nll": 3.3486941569686772
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9973477858310779,
+       "momentum": -0.008424459241956235,
+       "weights": null,
+       "train_nll": 3.272530935030871,
+       "heldout_nll": 3.3486941569686772
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9970720713545325,
+       "momentum": -0.011845415756621914,
+       "weights": null,
+       "train_nll": 3.3191888862086665,
+       "heldout_nll": 3.1691817168513596
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9970720713545325,
+       "momentum": -0.011845415756621914,
+       "weights": null,
+       "train_nll": 3.3191888862086665,
+       "heldout_nll": 3.1691817168513596
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9970720713545325,
+       "momentum": -0.011845415756621914,
+       "weights": null,
+       "train_nll": 3.3191888862086665,
+       "heldout_nll": 3.1691817168513596
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9977965255276431,
+       "momentum": -0.009575445686060334,
+       "weights": null,
+       "train_nll": 3.2633080487546837,
+       "heldout_nll": 3.3905765676931803
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9977965255276431,
+       "momentum": -0.009575445686060334,
+       "weights": null,
+       "train_nll": 3.2633080487546837,
+       "heldout_nll": 3.3905765676931803
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9977965255276431,
+       "momentum": -0.009575445686060334,
+       "weights": null,
+       "train_nll": 3.2633080487546837,
+       "heldout_nll": 3.3905765676931803
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "60f43127b2b2e32120869426",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999989614972306,
+       "momentum": 0.00311824222932534,
+       "weights": null,
+       "train_nll": 2.8020652374740895,
+       "heldout_nll": 2.707451522548685
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999989614972306,
+       "momentum": 0.00311824222932534,
+       "weights": null,
+       "train_nll": 2.8020652374740895,
+       "heldout_nll": 2.707451522548685
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999989614972306,
+       "momentum": 0.00311824222932534,
+       "weights": null,
+       "train_nll": 2.8020652374740895,
+       "heldout_nll": 2.707451522548685
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999364375784431,
+       "momentum": 0.0038032576002775243,
+       "weights": null,
+       "train_nll": 2.7595121035895898,
+       "heldout_nll": 2.8849906688905578
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999364375784431,
+       "momentum": 0.0038032576002775243,
+       "weights": null,
+       "train_nll": 2.7595121035895898,
+       "heldout_nll": 2.8849906688905578
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999364375784431,
+       "momentum": 0.0038032576002775243,
+       "weights": null,
+       "train_nll": 2.7595121035895898,
+       "heldout_nll": 2.8849906688905578
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999624397561941,
+       "momentum": 0.005488505160997152,
+       "weights": null,
+       "train_nll": 2.788747558547153,
+       "heldout_nll": 2.7599157837808135
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999624397561941,
+       "momentum": 0.005488505160997152,
+       "weights": null,
+       "train_nll": 2.788747558547153,
+       "heldout_nll": 2.7599157837808135
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999624397561941,
+       "momentum": 0.005488505160997152,
+       "weights": null,
+       "train_nll": 2.788747558547153,
+       "heldout_nll": 2.7599157837808135
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9998273680487226,
+       "momentum": 0.0021649062786648185,
+       "weights": null,
+       "train_nll": 2.800027737172144,
+       "heldout_nll": 2.7162886439083533
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9998273680487226,
+       "momentum": 0.0021649062786648185,
+       "weights": null,
+       "train_nll": 2.800027737172144,
+       "heldout_nll": 2.7162886439083533
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9998273680487226,
+       "momentum": 0.0021649062786648185,
+       "weights": null,
+       "train_nll": 2.800027737172144,
+       "heldout_nll": 2.7162886439083533
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000045183803186,
+       "momentum": 0.0028772847357541043,
+       "weights": null,
+       "train_nll": 2.7493653264984017,
+       "heldout_nll": 2.9252184749599786
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000045183803186,
+       "momentum": 0.0028772847357541043,
+       "weights": null,
+       "train_nll": 2.7493653264984017,
+       "heldout_nll": 2.9252184749599786
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000045183803186,
+       "momentum": 0.0028772847357541043,
+       "weights": null,
+       "train_nll": 2.7493653264984017,
+       "heldout_nll": 2.9252184749599786
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "6575c7da000442e5a54f5e24",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0023844973561948,
+       "momentum": 0.049441866614272204,
+       "weights": null,
+       "train_nll": 3.024225333549028,
+       "heldout_nll": 3.1754194296778095
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0023844973561948,
+       "momentum": 0.049441866614272204,
+       "weights": null,
+       "train_nll": 3.024225333549028,
+       "heldout_nll": 3.1754194296778095
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0023844973561948,
+       "momentum": 0.049441866614272204,
+       "weights": null,
+       "train_nll": 3.024225333549028,
+       "heldout_nll": 3.1754194296778095
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0011902807376107,
+       "momentum": 0.04348646581401898,
+       "weights": null,
+       "train_nll": 3.045944194711597,
+       "heldout_nll": 3.090886250742036
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0011902807376107,
+       "momentum": 0.04348646581401898,
+       "weights": null,
+       "train_nll": 3.045944194711597,
+       "heldout_nll": 3.090886250742036
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0011902807376107,
+       "momentum": 0.04348646581401898,
+       "weights": null,
+       "train_nll": 3.045944194711597,
+       "heldout_nll": 3.090886250742036
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001516164673674,
+       "momentum": 0.042413098857717636,
+       "weights": null,
+       "train_nll": 3.080392727863679,
+       "heldout_nll": 2.9502725898607953
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001516164673674,
+       "momentum": 0.042413098857717636,
+       "weights": null,
+       "train_nll": 3.080392727863679,
+       "heldout_nll": 2.9502725898607953
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001516164673674,
+       "momentum": 0.042413098857717636,
+       "weights": null,
+       "train_nll": 3.080392727863679,
+       "heldout_nll": 2.9502725898607953
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0009988194607438,
+       "momentum": 0.029142818212884274,
+       "weights": null,
+       "train_nll": 3.077145879261463,
+       "heldout_nll": 2.9671432247123297
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0009988194607438,
+       "momentum": 0.029142818212884274,
+       "weights": null,
+       "train_nll": 3.077145879261463,
+       "heldout_nll": 2.9671432247123297
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0009988194607438,
+       "momentum": 0.029142818212884274,
+       "weights": null,
+       "train_nll": 3.077145879261463,
+       "heldout_nll": 2.9671432247123297
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 1.0602932996402539,
+       "momentum": 0.006234612541074081,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.0242245735043674,
+       "heldout_nll": 3.2459579488969714
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 1.0602932996402539,
+       "momentum": 0.006234612541074081,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.0242245735043674,
+       "heldout_nll": 3.2459579488969714
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9613416612712933,
+       "momentum": 0.03200053817343382,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.0267107985248005,
+       "heldout_nll": 3.1783519910287565
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "65f9ad9041f0b16004a4e76d",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.97978503622691,
+       "momentum": -0.022741736346264894,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.793096687109383,
+       "heldout_nll": 4.030784492620921
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.97978503622691,
+       "momentum": -0.022741736346264894,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.793096687109383,
+       "heldout_nll": 4.030784492620921
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.97978503622691,
+       "momentum": -0.022741736346264894,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.793096687109383,
+       "heldout_nll": 4.030784492620921
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9786140227793583,
+       "momentum": -0.01694802565161421,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.854520996078221,
+       "heldout_nll": 3.7933296906312304
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9786140227793583,
+       "momentum": -0.01694802565161421,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.854520996078221,
+       "heldout_nll": 3.7933296906312304
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9786140227793583,
+       "momentum": -0.01694802565161421,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.854520996078221,
+       "heldout_nll": 3.7933296906312304
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9799444591347853,
+       "momentum": -0.01908886821161201,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.8419087259465012,
+       "heldout_nll": 3.847662596059412
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9799444591347853,
+       "momentum": -0.01908886821161201,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.8419087259465012,
+       "heldout_nll": 3.847662596059412
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9799444591347853,
+       "momentum": -0.01908886821161201,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.8419087259465012,
+       "heldout_nll": 3.847662596059412
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9833489430220802,
+       "momentum": -0.01052362224386968,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.8284348161421273,
+       "heldout_nll": 3.884457376134115
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9833489430220802,
+       "momentum": -0.01052362224386968,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.8284348161421273,
+       "heldout_nll": 3.884457376134115
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9833489430220802,
+       "momentum": -0.01052362224386968,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.8284348161421273,
+       "heldout_nll": 3.884457376134115
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9746626283739775,
+       "momentum": -0.038015096757355454,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.852947029607078,
+       "heldout_nll": 3.7825566653268736
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9746626283739775,
+       "momentum": -0.038015096757355454,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.852947029607078,
+       "heldout_nll": 3.7825566653268736
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9746626283739775,
+       "momentum": -0.038015096757355454,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.852947029607078,
+       "heldout_nll": 3.7825566653268736
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "6614435124bf16e7a24f9662",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0015332637554832,
+       "momentum": 0.03827586855460804,
+       "weights": null,
+       "train_nll": 3.3173893861641943,
+       "heldout_nll": 3.387878045168089
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0015332637554832,
+       "momentum": 0.03827586855460804,
+       "weights": null,
+       "train_nll": 3.3173893861641943,
+       "heldout_nll": 3.387878045168089
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0015332637554832,
+       "momentum": 0.03827586855460804,
+       "weights": null,
+       "train_nll": 3.3173893861641943,
+       "heldout_nll": 3.387878045168089
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001494570901161,
+       "momentum": 0.03470441723173504,
+       "weights": null,
+       "train_nll": 3.358350303278758,
+       "heldout_nll": 3.221547391570678
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001494570901161,
+       "momentum": 0.03470441723173504,
+       "weights": null,
+       "train_nll": 3.358350303278758,
+       "heldout_nll": 3.221547391570678
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.001494570901161,
+       "momentum": 0.03470441723173504,
+       "weights": null,
+       "train_nll": 3.358350303278758,
+       "heldout_nll": 3.221547391570678
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9995303520545678,
+       "momentum": 0.03997297006130613,
+       "weights": null,
+       "train_nll": 3.308037208922824,
+       "heldout_nll": 3.425324962374537
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9995303520545678,
+       "momentum": 0.03997297006130613,
+       "weights": null,
+       "train_nll": 3.308037208922824,
+       "heldout_nll": 3.425324962374537
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9995303520545678,
+       "momentum": 0.03997297006130613,
+       "weights": null,
+       "train_nll": 3.308037208922824,
+       "heldout_nll": 3.425324962374537
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.002306830806116,
+       "momentum": 0.038684899024922545,
+       "weights": null,
+       "train_nll": 3.3383705054258574,
+       "heldout_nll": 3.3005385096184217
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.002306830806116,
+       "momentum": 0.038684899024922545,
+       "weights": null,
+       "train_nll": 3.3383705054258574,
+       "heldout_nll": 3.3005385096184217
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.002306830806116,
+       "momentum": 0.038684899024922545,
+       "weights": null,
+       "train_nll": 3.3383705054258574,
+       "heldout_nll": 3.3005385096184217
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000893944402547,
+       "momentum": 0.024446294627751938,
+       "weights": null,
+       "train_nll": 3.3142142631932834,
+       "heldout_nll": 3.399401852948262
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000893944402547,
+       "momentum": 0.024446294627751938,
+       "weights": null,
+       "train_nll": 3.3142142631932834,
+       "heldout_nll": 3.399401852948262
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000893944402547,
+       "momentum": 0.024446294627751938,
+       "weights": null,
+       "train_nll": 3.3142142631932834,
+       "heldout_nll": 3.399401852948262
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "665af670c32544bf63236164",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0128777838592107,
+       "momentum": 0.05537597235613565,
+       "weights": null,
+       "train_nll": 3.116266926433882,
+       "heldout_nll": 3.0838322593126923
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0128777838592107,
+       "momentum": 0.05537597235613565,
+       "weights": null,
+       "train_nll": 3.116266926433882,
+       "heldout_nll": 3.0838322593126923
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0128777838592107,
+       "momentum": 0.05537597235613565,
+       "weights": null,
+       "train_nll": 3.116266926433882,
+       "heldout_nll": 3.0838322593126923
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0062893195155083,
+       "momentum": 0.06679476140534966,
+       "weights": null,
+       "train_nll": 3.148075820475435,
+       "heldout_nll": 2.9573287205468692
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0062893195155083,
+       "momentum": 0.06679476140534966,
+       "weights": null,
+       "train_nll": 3.148075820475435,
+       "heldout_nll": 2.9573287205468692
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0062893195155083,
+       "momentum": 0.06679476140534966,
+       "weights": null,
+       "train_nll": 3.148075820475435,
+       "heldout_nll": 2.9573287205468692
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 0.9999046218395905,
+       "momentum": 0.043991250012425286,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 3.1119777476484805,
+       "heldout_nll": 3.1062289921277286
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 0.9999046218395905,
+       "momentum": 0.043991250012425286,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 3.1119777476484805,
+       "heldout_nll": 3.1062289921277286
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9982763458399548,
+       "momentum": 0.04877004784182772,
+       "weights": null,
+       "train_nll": 3.113609227912121,
+       "heldout_nll": 3.1031604956200143
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.017259416951286,
+       "momentum": 0.06090918634850742,
+       "weights": null,
+       "train_nll": 3.0742693362291074,
+       "heldout_nll": 3.2578707023174798
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.017259416951286,
+       "momentum": 0.06090918634850742,
+       "weights": null,
+       "train_nll": 3.0742693362291074,
+       "heldout_nll": 3.2578707023174798
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.017259416951286,
+       "momentum": 0.06090918634850742,
+       "weights": null,
+       "train_nll": 3.0742693362291074,
+       "heldout_nll": 3.2578707023174798
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0226888137773174,
+       "momentum": 0.05828429719508418,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 3.0751685266731146,
+       "heldout_nll": 3.262056612262858
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0226888137773174,
+       "momentum": 0.05828429719508418,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 3.0751685266731146,
+       "heldout_nll": 3.262056612262858
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0246870459895814,
+       "momentum": 0.06411889205584533,
+       "weights": null,
+       "train_nll": 3.0761736620431352,
+       "heldout_nll": 3.2636864417303215
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "6672ee650699d871b742ca6b",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000241035180284,
+       "momentum": 0.001757020214483176,
+       "weights": null,
+       "train_nll": 3.33701983364826,
+       "heldout_nll": 3.3641631947934583
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000241035180284,
+       "momentum": 0.001757020214483176,
+       "weights": null,
+       "train_nll": 3.33701983364826,
+       "heldout_nll": 3.3641631947934583
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000241035180284,
+       "momentum": 0.001757020214483176,
+       "weights": null,
+       "train_nll": 3.33701983364826,
+       "heldout_nll": 3.3641631947934583
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003685791180514,
+       "momentum": 0.0012539775351571704,
+       "weights": null,
+       "train_nll": 3.3384342945049896,
+       "heldout_nll": 3.35639291465025
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003685791180514,
+       "momentum": 0.0012539775351571704,
+       "weights": null,
+       "train_nll": 3.3384342945049896,
+       "heldout_nll": 3.35639291465025
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003685791180514,
+       "momentum": 0.0012539775351571704,
+       "weights": null,
+       "train_nll": 3.3384342945049896,
+       "heldout_nll": 3.35639291465025
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000494106674784,
+       "momentum": 0.005517521697030739,
+       "weights": null,
+       "train_nll": 3.3648955266515803,
+       "heldout_nll": 3.256037529453192
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000494106674784,
+       "momentum": 0.005517521697030739,
+       "weights": null,
+       "train_nll": 3.3648955266515803,
+       "heldout_nll": 3.256037529453192
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000494106674784,
+       "momentum": 0.005517521697030739,
+       "weights": null,
+       "train_nll": 3.3648955266515803,
+       "heldout_nll": 3.256037529453192
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004713248549741,
+       "momentum": 0.010941551766255645,
+       "weights": null,
+       "train_nll": 3.3259212378887772,
+       "heldout_nll": 3.4023359903770407
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004713248549741,
+       "momentum": 0.010941551766255645,
+       "weights": null,
+       "train_nll": 3.3259212378887772,
+       "heldout_nll": 3.4023359903770407
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004713248549741,
+       "momentum": 0.010941551766255645,
+       "weights": null,
+       "train_nll": 3.3259212378887772,
+       "heldout_nll": 3.4023359903770407
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0080364232152512,
+       "momentum": 0.008217472787951857,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.3222240885699446,
+       "heldout_nll": 3.437883974196096
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0080364232152512,
+       "momentum": 0.008217472787951857,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.3222240885699446,
+       "heldout_nll": 3.437883974196096
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0080364232152512,
+       "momentum": 0.008217472787951857,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.3222240885699446,
+       "heldout_nll": 3.437883974196096
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "66b0d065329001a04e5ae671",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0007750963795061,
+       "momentum": 0.009385787342887152,
+       "weights": null,
+       "train_nll": 3.141030954975348,
+       "heldout_nll": 3.6815723925570745
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0007750963795061,
+       "momentum": 0.009385787342887152,
+       "weights": null,
+       "train_nll": 3.141030954975348,
+       "heldout_nll": 3.6815723925570745
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0007750963795061,
+       "momentum": 0.009385787342887152,
+       "weights": null,
+       "train_nll": 3.141030954975348,
+       "heldout_nll": 3.6815723925570745
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0002138424044043,
+       "momentum": 0.003895358409461225,
+       "weights": null,
+       "train_nll": 3.2246224247833606,
+       "heldout_nll": 3.298433743323687
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0002138424044043,
+       "momentum": 0.003895358409461225,
+       "weights": null,
+       "train_nll": 3.2246224247833606,
+       "heldout_nll": 3.298433743323687
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0002138424044043,
+       "momentum": 0.003895358409461225,
+       "weights": null,
+       "train_nll": 3.2246224247833606,
+       "heldout_nll": 3.298433743323687
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0012103294961958,
+       "momentum": 0.008531129466984443,
+       "weights": null,
+       "train_nll": 3.28457699171335,
+       "heldout_nll": 3.0582329800513572
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0012103294961958,
+       "momentum": 0.008531129466984443,
+       "weights": null,
+       "train_nll": 3.28457699171335,
+       "heldout_nll": 3.0582329800513572
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0012103294961958,
+       "momentum": 0.008531129466984443,
+       "weights": null,
+       "train_nll": 3.28457699171335,
+       "heldout_nll": 3.0582329800513572
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0007024630699026,
+       "momentum": 0.00604432911298293,
+       "weights": null,
+       "train_nll": 3.2563817104341206,
+       "heldout_nll": 3.170258441535041
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0007024630699026,
+       "momentum": 0.00604432911298293,
+       "weights": null,
+       "train_nll": 3.2563817104341206,
+       "heldout_nll": 3.170258441535041
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0007024630699026,
+       "momentum": 0.00604432911298293,
+       "weights": null,
+       "train_nll": 3.2563817104341206,
+       "heldout_nll": 3.170258441535041
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0023929856371987,
+       "momentum": 0.014661794787718096,
+       "weights": null,
+       "train_nll": 3.2654054673458464,
+       "heldout_nll": 3.1355446818771537
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0023929856371987,
+       "momentum": 0.014661794787718096,
+       "weights": null,
+       "train_nll": 3.2654054673458464,
+       "heldout_nll": 3.1355446818771537
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0023929856371987,
+       "momentum": 0.014661794787718096,
+       "weights": null,
+       "train_nll": 3.2654054673458464,
+       "heldout_nll": 3.1355446818771537
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "66b78226fb506441beb1f81c",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000744488528568,
+       "momentum": 0.018498170410263772,
+       "weights": null,
+       "train_nll": 2.610203441667016,
+       "heldout_nll": 2.8116250680808115
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000744488528568,
+       "momentum": 0.018498170410263772,
+       "weights": null,
+       "train_nll": 2.610203441667016,
+       "heldout_nll": 2.8116250680808115
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000744488528568,
+       "momentum": 0.018498170410263772,
+       "weights": null,
+       "train_nll": 2.610203441667016,
+       "heldout_nll": 2.8116250680808115
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004143345858865,
+       "momentum": 0.01765202201141717,
+       "weights": null,
+       "train_nll": 2.607497554969585,
+       "heldout_nll": 2.7964615285284204
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004143345858865,
+       "momentum": 0.01765202201141717,
+       "weights": null,
+       "train_nll": 2.607497554969585,
+       "heldout_nll": 2.7964615285284204
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004143345858865,
+       "momentum": 0.01765202201141717,
+       "weights": null,
+       "train_nll": 2.607497554969585,
+       "heldout_nll": 2.7964615285284204
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003487390285917,
+       "momentum": 0.011375081184041977,
+       "weights": null,
+       "train_nll": 2.598857892741264,
+       "heldout_nll": 2.8390457377810874
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003487390285917,
+       "momentum": 0.011375081184041977,
+       "weights": null,
+       "train_nll": 2.598857892741264,
+       "heldout_nll": 2.8390457377810874
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003487390285917,
+       "momentum": 0.011375081184041977,
+       "weights": null,
+       "train_nll": 2.598857892741264,
+       "heldout_nll": 2.8390457377810874
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000550128792398,
+       "momentum": 0.010655285198976912,
+       "weights": null,
+       "train_nll": 2.6705436474129067,
+       "heldout_nll": 2.5526127873169404
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000550128792398,
+       "momentum": 0.010655285198976912,
+       "weights": null,
+       "train_nll": 2.6705436474129067,
+       "heldout_nll": 2.5526127873169404
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0000550128792398,
+       "momentum": 0.010655285198976912,
+       "weights": null,
+       "train_nll": 2.6705436474129067,
+       "heldout_nll": 2.5526127873169404
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003197138028954,
+       "momentum": 0.01820803445863811,
+       "weights": null,
+       "train_nll": 2.7172265213360456,
+       "heldout_nll": 2.3590625716907967
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003197138028954,
+       "momentum": 0.01820803445863811,
+       "weights": null,
+       "train_nll": 2.7172265213360456,
+       "heldout_nll": 2.3590625716907967
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0003197138028954,
+       "momentum": 0.01820803445863811,
+       "weights": null,
+       "train_nll": 2.7172265213360456,
+       "heldout_nll": 2.3590625716907967
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "66ed3470848a6d95128ef46e",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9819678563906659,
+       "momentum": 0.014980454554049283,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 1.9588937884188944,
+       "heldout_nll": 2.1169819996061006
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9819678563906659,
+       "momentum": 0.014980454554049283,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 1.9588937884188944,
+       "heldout_nll": 2.1169819996061006
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9819678563906659,
+       "momentum": 0.014980454554049283,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 1.9588937884188944,
+       "heldout_nll": 2.1169819996061006
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0013188582100516,
+       "momentum": 0.013675728819923327,
+       "weights": null,
+       "train_nll": 1.9872985242352892,
+       "heldout_nll": 2.003180775135438
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0013188582100516,
+       "momentum": 0.013675728819923327,
+       "weights": null,
+       "train_nll": 1.9872985242352892,
+       "heldout_nll": 2.003180775135438
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0013188582100516,
+       "momentum": 0.013675728819923327,
+       "weights": null,
+       "train_nll": 1.9872985242352892,
+       "heldout_nll": 2.003180775135438
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000791593488832,
+       "momentum": 0.007516325174333764,
+       "weights": null,
+       "train_nll": 1.9725637619918124,
+       "heldout_nll": 2.064874683709235
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000791593488832,
+       "momentum": 0.007516325174333764,
+       "weights": null,
+       "train_nll": 1.9725637619918124,
+       "heldout_nll": 2.064874683709235
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000791593488832,
+       "momentum": 0.007516325174333764,
+       "weights": null,
+       "train_nll": 1.9725637619918124,
+       "heldout_nll": 2.064874683709235
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9812502264184958,
+       "momentum": 0.024123940626587605,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 1.9768316213684418,
+       "heldout_nll": 2.057016118060011
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9812502264184958,
+       "momentum": 0.024123940626587605,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 1.9768316213684418,
+       "heldout_nll": 2.057016118060011
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9812502264184958,
+       "momentum": 0.024123940626587605,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 1.9768316213684418,
+       "heldout_nll": 2.057016118060011
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.982712592540514,
+       "momentum": 0.016830159175377467,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.036181798464722,
+       "heldout_nll": 1.8100650958820266
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.982712592540514,
+       "momentum": 0.016830159175377467,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.036181798464722,
+       "heldout_nll": 1.8100650958820266
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.982712592540514,
+       "momentum": 0.016830159175377467,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 2.036181798464722,
+       "heldout_nll": 1.8100650958820266
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "672f246d1d67d71960402ef8",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.007565792431951,
+       "momentum": 0.03142245256875136,
+       "weights": null,
+       "train_nll": 3.3757959235719435,
+       "heldout_nll": 3.4082293746255514
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.007565792431951,
+       "momentum": 0.03142245256875136,
+       "weights": null,
+       "train_nll": 3.3757959235719435,
+       "heldout_nll": 3.4082293746255514
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.007565792431951,
+       "momentum": 0.03142245256875136,
+       "weights": null,
+       "train_nll": 3.3757959235719435,
+       "heldout_nll": 3.4082293746255514
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0082573656226963,
+       "momentum": 0.034580052741680106,
+       "weights": null,
+       "train_nll": 3.406015857310901,
+       "heldout_nll": 3.2710422293305834
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0082573656226963,
+       "momentum": 0.034580052741680106,
+       "weights": null,
+       "train_nll": 3.406015857310901,
+       "heldout_nll": 3.2710422293305834
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0082573656226963,
+       "momentum": 0.034580052741680106,
+       "weights": null,
+       "train_nll": 3.406015857310901,
+       "heldout_nll": 3.2710422293305834
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9991758364694854,
+       "momentum": 0.05625639052374895,
+       "weights": null,
+       "train_nll": 3.3756711851527985,
+       "heldout_nll": 3.3862062628791456
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9991758364694854,
+       "momentum": 0.05625639052374895,
+       "weights": null,
+       "train_nll": 3.3756711851527985,
+       "heldout_nll": 3.3862062628791456
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9991758364694854,
+       "momentum": 0.05625639052374895,
+       "weights": null,
+       "train_nll": 3.3756711851527985,
+       "heldout_nll": 3.3862062628791456
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 1.003435535501315,
+       "momentum": 0.04661114545384078,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.356634546704109,
+       "heldout_nll": 3.4216195953775594
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 1.003435535501315,
+       "momentum": 0.04661114545384078,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.356634546704109,
+       "heldout_nll": 3.4216195953775594
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 1.003435535501315,
+       "momentum": 0.04661114545384078,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 3.356634546704109,
+       "heldout_nll": 3.4216195953775594
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.038485893199798,
+       "momentum": 0.03200743481046283,
+       "weights": null,
+       "train_nll": 3.3430882950595415,
+       "heldout_nll": 3.5317895903014844
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.038485893199798,
+       "momentum": 0.03200743481046283,
+       "weights": null,
+       "train_nll": 3.3430882950595415,
+       "heldout_nll": 3.5317895903014844
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.038485893199798,
+       "momentum": 0.03200743481046283,
+       "weights": null,
+       "train_nll": 3.3430882950595415,
+       "heldout_nll": 3.5317895903014844
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "6773d45db883cc03734799cc",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0067873679056503,
+       "momentum": 0.03739796053820079,
+       "weights": null,
+       "train_nll": 2.659815753302729,
+       "heldout_nll": 2.783432307065399
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0067873679056503,
+       "momentum": 0.03739796053820079,
+       "weights": null,
+       "train_nll": 2.659815753302729,
+       "heldout_nll": 2.783432307065399
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0067873679056503,
+       "momentum": 0.03739796053820079,
+       "weights": null,
+       "train_nll": 2.659815753302729,
+       "heldout_nll": 2.783432307065399
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.006920950209903,
+       "momentum": 0.030305335840754337,
+       "weights": null,
+       "train_nll": 2.705716674326357,
+       "heldout_nll": 2.604083682125268
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.006920950209903,
+       "momentum": 0.030305335840754337,
+       "weights": null,
+       "train_nll": 2.705716674326357,
+       "heldout_nll": 2.604083682125268
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.006920950209903,
+       "momentum": 0.030305335840754337,
+       "weights": null,
+       "train_nll": 2.705716674326357,
+       "heldout_nll": 2.604083682125268
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0038881127876929,
+       "momentum": 0.019846127112920654,
+       "weights": null,
+       "train_nll": 2.690189426476981,
+       "heldout_nll": 2.6534646508325657
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0038881127876929,
+       "momentum": 0.019846127112920654,
+       "weights": null,
+       "train_nll": 2.690189426476981,
+       "heldout_nll": 2.6534646508325657
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0038881127876929,
+       "momentum": 0.019846127112920654,
+       "weights": null,
+       "train_nll": 2.690189426476981,
+       "heldout_nll": 2.6534646508325657
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0054218165179118,
+       "momentum": 0.030144687134401153,
+       "weights": null,
+       "train_nll": 2.662289324816386,
+       "heldout_nll": 2.767268088618434
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0054218165179118,
+       "momentum": 0.030144687134401153,
+       "weights": null,
+       "train_nll": 2.662289324816386,
+       "heldout_nll": 2.767268088618434
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0054218165179118,
+       "momentum": 0.030144687134401153,
+       "weights": null,
+       "train_nll": 2.662289324816386,
+       "heldout_nll": 2.767268088618434
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0076703352356802,
+       "momentum": 0.03468457789341047,
+       "weights": null,
+       "train_nll": 2.6684218552249432,
+       "heldout_nll": 2.7359997509634923
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0076703352356802,
+       "momentum": 0.03468457789341047,
+       "weights": null,
+       "train_nll": 2.6684218552249432,
+       "heldout_nll": 2.7359997509634923
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0076703352356802,
+       "momentum": 0.03468457789341047,
+       "weights": null,
+       "train_nll": 2.6684218552249432,
+       "heldout_nll": 2.7359997509634923
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67856abfd996dd759b990859",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000492594501243,
+       "momentum": 0.0026927936913388015,
+       "weights": null,
+       "train_nll": 4.067079274089562,
+       "heldout_nll": 4.122870999159263
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000492594501243,
+       "momentum": 0.0026927936913388015,
+       "weights": null,
+       "train_nll": 4.067079274089562,
+       "heldout_nll": 4.122870999159263
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000492594501243,
+       "momentum": 0.0026927936913388015,
+       "weights": null,
+       "train_nll": 4.067079274089562,
+       "heldout_nll": 4.122870999159263
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997870100674531,
+       "momentum": -0.006022091985934895,
+       "weights": null,
+       "train_nll": 4.031633559195729,
+       "heldout_nll": 4.271282437125345
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997870100674531,
+       "momentum": -0.006022091985934895,
+       "weights": null,
+       "train_nll": 4.031633559195729,
+       "heldout_nll": 4.271282437125345
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997870100674531,
+       "momentum": -0.006022091985934895,
+       "weights": null,
+       "train_nll": 4.031633559195729,
+       "heldout_nll": 4.271282437125345
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9981287644401303,
+       "momentum": -0.012933998116860917,
+       "weights": null,
+       "train_nll": 4.091885966958474,
+       "heldout_nll": 4.054685211085035
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9981287644401303,
+       "momentum": -0.012933998116860917,
+       "weights": null,
+       "train_nll": 4.091885966958474,
+       "heldout_nll": 4.054685211085035
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9981287644401303,
+       "momentum": -0.012933998116860917,
+       "weights": null,
+       "train_nll": 4.091885966958474,
+       "heldout_nll": 4.054685211085035
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997620617321383,
+       "momentum": -0.014822284437130562,
+       "weights": null,
+       "train_nll": 4.098441419992719,
+       "heldout_nll": 3.9959358311003332
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997620617321383,
+       "momentum": -0.014822284437130562,
+       "weights": null,
+       "train_nll": 4.098441419992719,
+       "heldout_nll": 3.9959358311003332
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997620617321383,
+       "momentum": -0.014822284437130562,
+       "weights": null,
+       "train_nll": 4.098441419992719,
+       "heldout_nll": 3.9959358311003332
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0048913310322638,
+       "momentum": 0.014637658264088556,
+       "weights": null,
+       "train_nll": 4.093308929240416,
+       "heldout_nll": 4.053546812162038
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0048913310322638,
+       "momentum": 0.014637658264088556,
+       "weights": null,
+       "train_nll": 4.093308929240416,
+       "heldout_nll": 4.053546812162038
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0048913310322638,
+       "momentum": 0.014637658264088556,
+       "weights": null,
+       "train_nll": 4.093308929240416,
+       "heldout_nll": 4.053546812162038
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67c87f2536b2f02f785e029e",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9985758139147539,
+       "momentum": -0.003576617320659554,
+       "weights": null,
+       "train_nll": 2.4822686551358664,
+       "heldout_nll": 2.9016280793495586
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9985758139147539,
+       "momentum": -0.003576617320659554,
+       "weights": null,
+       "train_nll": 2.4822686551358664,
+       "heldout_nll": 2.9016280793495586
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9985758139147539,
+       "momentum": -0.003576617320659554,
+       "weights": null,
+       "train_nll": 2.4822686551358664,
+       "heldout_nll": 2.9016280793495586
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9985937734502918,
+       "momentum": 0.005211028013734822,
+       "weights": null,
+       "train_nll": 2.5228870003314467,
+       "heldout_nll": 2.715875538896625
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9985937734502918,
+       "momentum": 0.005211028013734822,
+       "weights": null,
+       "train_nll": 2.5228870003314467,
+       "heldout_nll": 2.715875538896625
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9985937734502918,
+       "momentum": 0.005211028013734822,
+       "weights": null,
+       "train_nll": 2.5228870003314467,
+       "heldout_nll": 2.715875538896625
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9588329044915032,
+       "momentum": -0.0036775824177087916,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 2.58808902544613,
+       "heldout_nll": 2.412512926568564
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9588329044915032,
+       "momentum": -0.0036775824177087916,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 2.58808902544613,
+       "heldout_nll": 2.412512926568564
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9588329044915032,
+       "momentum": -0.0036775824177087916,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 2.58808902544613,
+       "heldout_nll": 2.412512926568564
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0016653952481178,
+       "momentum": 0.0063672454779733715,
+       "weights": null,
+       "train_nll": 2.5861039384064104,
+       "heldout_nll": 2.4344132060672004
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0016653952481178,
+       "momentum": 0.0063672454779733715,
+       "weights": null,
+       "train_nll": 2.5861039384064104,
+       "heldout_nll": 2.4344132060672004
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0016653952481178,
+       "momentum": 0.0063672454779733715,
+       "weights": null,
+       "train_nll": 2.5861039384064104,
+       "heldout_nll": 2.4344132060672004
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004023220481824,
+       "momentum": 0.0020131620809646566,
+       "weights": null,
+       "train_nll": 2.5732574096797336,
+       "heldout_nll": 2.4722601778362123
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004023220481824,
+       "momentum": 0.0020131620809646566,
+       "weights": null,
+       "train_nll": 2.5732574096797336,
+       "heldout_nll": 2.4722601778362123
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0004023220481824,
+       "momentum": 0.0020131620809646566,
+       "weights": null,
+       "train_nll": 2.5732574096797336,
+       "heldout_nll": 2.4722601778362123
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67cdc3c7ea7918dcd6f2ab2d",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0067828168442243,
+       "momentum": 0.022705690097221738,
+       "weights": null,
+       "train_nll": 3.892218035604269,
+       "heldout_nll": 4.1931111256372215
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0067828168442243,
+       "momentum": 0.022705690097221738,
+       "weights": null,
+       "train_nll": 3.892218035604269,
+       "heldout_nll": 4.1931111256372215
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0067828168442243,
+       "momentum": 0.022705690097221738,
+       "weights": null,
+       "train_nll": 3.892218035604269,
+       "heldout_nll": 4.1931111256372215
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0042432083645252,
+       "momentum": 0.01438835951915393,
+       "weights": null,
+       "train_nll": 3.9506774915917533,
+       "heldout_nll": 3.946946385345591
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0042432083645252,
+       "momentum": 0.01438835951915393,
+       "weights": null,
+       "train_nll": 3.9506774915917533,
+       "heldout_nll": 3.946946385345591
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0042432083645252,
+       "momentum": 0.01438835951915393,
+       "weights": null,
+       "train_nll": 3.9506774915917533,
+       "heldout_nll": 3.946946385345591
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 1.0673991763408364,
+       "momentum": 0.004291586000780568,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.951497237270711,
+       "heldout_nll": 3.967501766878387
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 1.0673991763408364,
+       "momentum": 0.004291586000780568,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.951497237270711,
+       "heldout_nll": 3.967501766878387
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0068134022680357,
+       "momentum": 0.018283927149410188,
+       "weights": null,
+       "train_nll": 3.952034192692863,
+       "heldout_nll": 3.969657063617716
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0046241830023226,
+       "momentum": 0.011773621745724664,
+       "weights": null,
+       "train_nll": 3.9904346540324136,
+       "heldout_nll": 3.811528081037818
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0046241830023226,
+       "momentum": 0.011773621745724664,
+       "weights": null,
+       "train_nll": 3.9904346540324136,
+       "heldout_nll": 3.811528081037818
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0046241830023226,
+       "momentum": 0.011773621745724664,
+       "weights": null,
+       "train_nll": 3.9904346540324136,
+       "heldout_nll": 3.811528081037818
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0046680624924291,
+       "momentum": 0.016769254603899036,
+       "weights": null,
+       "train_nll": 3.939686092071128,
+       "heldout_nll": 3.991907329701642
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0046680624924291,
+       "momentum": 0.016769254603899036,
+       "weights": null,
+       "train_nll": 3.939686092071128,
+       "heldout_nll": 3.991907329701642
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0046680624924291,
+       "momentum": 0.016769254603899036,
+       "weights": null,
+       "train_nll": 3.939686092071128,
+       "heldout_nll": 3.991907329701642
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67d01f812bf82a710cd2193f",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9735743666536872,
+       "momentum": 0.04443359219656572,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.910638462626456,
+       "heldout_nll": 4.342825302078444
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9735743666536872,
+       "momentum": 0.04443359219656572,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.910638462626456,
+       "heldout_nll": 4.342825302078444
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9735743666536872,
+       "momentum": 0.04443359219656572,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.910638462626456,
+       "heldout_nll": 4.342825302078444
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9836972836083655,
+       "momentum": 0.04649932899021018,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 4.007849610459212,
+       "heldout_nll": 3.9207435099999786
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9836972836083655,
+       "momentum": 0.04649932899021018,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 4.007849610459212,
+       "heldout_nll": 3.9207435099999786
+      },
+      "ordinary": {
+       "k": 1.0,
+       "delay": 0.0,
+       "gain": 0.9836972836083655,
+       "momentum": 0.04649932899021018,
+       "weights": [
+        1.0,
+        0.0
+       ],
+       "train_nll": 4.007849610459212,
+       "heldout_nll": 3.9207435099999786
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9829226124389352,
+       "momentum": 0.04660928549376613,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 4.015485923657027,
+       "heldout_nll": 3.8798245572353958
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9829226124389352,
+       "momentum": 0.04660928549376613,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 4.015485923657027,
+       "heldout_nll": 3.8798245572353958
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9829226124389352,
+       "momentum": 0.04660928549376613,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 4.015485923657027,
+       "heldout_nll": 3.8798245572353958
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.976074820998829,
+       "momentum": 0.044417259706737065,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.9891185848301705,
+       "heldout_nll": 4.00931286392735
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.976074820998829,
+       "momentum": 0.044417259706737065,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.9891185848301705,
+       "heldout_nll": 4.00931286392735
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.976074820998829,
+       "momentum": 0.044417259706737065,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.9891185848301705,
+       "heldout_nll": 4.00931286392735
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9752490502672378,
+       "momentum": 0.047085901482446735,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 4.001637857895792,
+       "heldout_nll": 3.947802257916342
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9752490502672378,
+       "momentum": 0.047085901482446735,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 4.001637857895792,
+       "heldout_nll": 3.947802257916342
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 0.9752490502672378,
+       "momentum": 0.047085901482446735,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 4.001637857895792,
+       "heldout_nll": 3.947802257916342
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67d18c20050ecfd766de3af3",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0024226816642356,
+       "momentum": 0.00455011022991222,
+       "weights": null,
+       "train_nll": 3.1623822091116405,
+       "heldout_nll": 4.010835106662972
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0024226816642356,
+       "momentum": 0.00455011022991222,
+       "weights": null,
+       "train_nll": 3.1623822091116405,
+       "heldout_nll": 4.010835106662972
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0024226816642356,
+       "momentum": 0.00455011022991222,
+       "weights": null,
+       "train_nll": 3.1623822091116405,
+       "heldout_nll": 4.010835106662972
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0063616488123666,
+       "momentum": 0.012597354964757229,
+       "weights": null,
+       "train_nll": 3.274999421253825,
+       "heldout_nll": 3.5687503147140474
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0063616488123666,
+       "momentum": 0.012597354964757229,
+       "weights": null,
+       "train_nll": 3.274999421253825,
+       "heldout_nll": 3.5687503147140474
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0063616488123666,
+       "momentum": 0.012597354964757229,
+       "weights": null,
+       "train_nll": 3.274999421253825,
+       "heldout_nll": 3.5687503147140474
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.99775915900639,
+       "momentum": 0.008894863129285559,
+       "weights": null,
+       "train_nll": 3.441298874471562,
+       "heldout_nll": 2.884496980057357
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.99775915900639,
+       "momentum": 0.008894863129285559,
+       "weights": null,
+       "train_nll": 3.441298874471562,
+       "heldout_nll": 2.884496980057357
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.99775915900639,
+       "momentum": 0.008894863129285559,
+       "weights": null,
+       "train_nll": 3.441298874471562,
+       "heldout_nll": 2.884496980057357
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0075872990743386,
+       "momentum": 0.016107049402625934,
+       "weights": null,
+       "train_nll": 3.3769888089586955,
+       "heldout_nll": 3.132535860814447
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0075872990743386,
+       "momentum": 0.016107049402625934,
+       "weights": null,
+       "train_nll": 3.3769888089586955,
+       "heldout_nll": 3.132535860814447
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0075872990743386,
+       "momentum": 0.016107049402625934,
+       "weights": null,
+       "train_nll": 3.3769888089586955,
+       "heldout_nll": 3.132535860814447
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0020978505486355,
+       "momentum": 0.006513185754545483,
+       "weights": null,
+       "train_nll": 3.3680669139393036,
+       "heldout_nll": 3.1771516106063933
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0020978505486355,
+       "momentum": 0.006513185754545483,
+       "weights": null,
+       "train_nll": 3.3680669139393036,
+       "heldout_nll": 3.1771516106063933
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0020978505486355,
+       "momentum": 0.006513185754545483,
+       "weights": null,
+       "train_nll": 3.3680669139393036,
+       "heldout_nll": 3.1771516106063933
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67d3f4de57bfcf3e3f5c45d0",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0039450142561586,
+       "momentum": 0.007858947190865261,
+       "weights": null,
+       "train_nll": 3.472306178049783,
+       "heldout_nll": 3.922265155747975
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0039450142561586,
+       "momentum": 0.007858947190865261,
+       "weights": null,
+       "train_nll": 3.472306178049783,
+       "heldout_nll": 3.922265155747975
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0039450142561586,
+       "momentum": 0.007858947190865261,
+       "weights": null,
+       "train_nll": 3.472306178049783,
+       "heldout_nll": 3.922265155747975
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9909117221761314,
+       "momentum": -0.018496656696304146,
+       "weights": null,
+       "train_nll": 3.5450522651977843,
+       "heldout_nll": 3.636642771331686
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9909117221761314,
+       "momentum": -0.018496656696304146,
+       "weights": null,
+       "train_nll": 3.5450522651977843,
+       "heldout_nll": 3.636642771331686
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9909117221761314,
+       "momentum": -0.018496656696304146,
+       "weights": null,
+       "train_nll": 3.5450522651977843,
+       "heldout_nll": 3.636642771331686
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0106281393382026,
+       "momentum": -0.0021786946728551294,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.576023138704752,
+       "heldout_nll": 3.504995423457907
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0106281393382026,
+       "momentum": -0.0021786946728551294,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.576023138704752,
+       "heldout_nll": 3.504995423457907
+      },
+      "ordinary": {
+       "k": 0.95,
+       "delay": 0.0,
+       "gain": 1.0106281393382026,
+       "momentum": -0.0021786946728551294,
+       "weights": [
+        0.95,
+        0.04750000000000004
+       ],
+       "train_nll": 3.576023138704752,
+       "heldout_nll": 3.504995423457907
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.010018472943868,
+       "momentum": 0.019302464406913026,
+       "weights": null,
+       "train_nll": 3.622843638440442,
+       "heldout_nll": 3.309807207928476
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.010018472943868,
+       "momentum": 0.019302464406913026,
+       "weights": null,
+       "train_nll": 3.622843638440442,
+       "heldout_nll": 3.309807207928476
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.010018472943868,
+       "momentum": 0.019302464406913026,
+       "weights": null,
+       "train_nll": 3.622843638440442,
+       "heldout_nll": 3.309807207928476
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0045470421234075,
+       "momentum": 0.008066447342225492,
+       "weights": null,
+       "train_nll": 3.563942828006589,
+       "heldout_nll": 3.551709076093501
+      },
+      "monotone": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0045470421234075,
+       "momentum": 0.008066447342225492,
+       "weights": null,
+       "train_nll": 3.563942828006589,
+       "heldout_nll": 3.551709076093501
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0045470421234075,
+       "momentum": 0.008066447342225492,
+       "weights": null,
+       "train_nll": 3.563942828006589,
+       "heldout_nll": 3.551709076093501
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67d95e6c11829c52f8c6dbf9",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9696145975881263,
+       "momentum": -0.013479841795626127,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.052914956188401,
+       "heldout_nll": 3.0452738047927617
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9696145975881263,
+       "momentum": -0.013479841795626127,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.052914956188401,
+       "heldout_nll": 3.0452738047927617
+      },
+      "ordinary": {
+       "k": 0.8,
+       "delay": 0.0,
+       "gain": 1.0093042361327291,
+       "momentum": 0.0003527712836951429,
+       "weights": [
+        0.8,
+        0.15999999999999998
+       ],
+       "train_nll": 3.0545643255887835,
+       "heldout_nll": 3.0515999580200113
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.971264889635302,
+       "momentum": -0.002225501990710742,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.048818719470178,
+       "heldout_nll": 3.04033399198466
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.971264889635302,
+       "momentum": -0.002225501990710742,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.048818719470178,
+       "heldout_nll": 3.04033399198466
+      },
+      "ordinary": {
+       "k": 0.8,
+       "delay": 0.0,
+       "gain": 1.0096164002837615,
+       "momentum": 0.010240500319132685,
+       "weights": [
+        0.8,
+        0.15999999999999998
+       ],
+       "train_nll": 3.0502663909059384,
+       "heldout_nll": 3.0462634050357407
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9704269124414816,
+       "momentum": -0.0038408514349177504,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.015337279517883,
+       "heldout_nll": 3.1783172270661453
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9704269124414816,
+       "momentum": -0.0038408514349177504,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.015337279517883,
+       "heldout_nll": 3.1783172270661453
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0001915051057992,
+       "momentum": 0.0070658652648702205,
+       "weights": null,
+       "train_nll": 3.0161878458747844,
+       "heldout_nll": 3.1847147650442906
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9700515940619013,
+       "momentum": -0.013444539399631653,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.075959652349927,
+       "heldout_nll": 2.931600642643731
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9700515940619013,
+       "momentum": -0.013444539399631653,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.075959652349927,
+       "heldout_nll": 2.931600642643731
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9999839534420072,
+       "momentum": -0.0006039641637478335,
+       "weights": null,
+       "train_nll": 3.0789057879124804,
+       "heldout_nll": 2.9295129577981878
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9714538645246602,
+       "momentum": -0.01356930661689319,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.0309209441971467,
+       "heldout_nll": 3.116864075115206
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9714538645246602,
+       "momentum": -0.01356930661689319,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 3.0309209441971467,
+       "heldout_nll": 3.116864075115206
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 0.9997617785924015,
+       "momentum": 0.0002746835428681648,
+       "weights": null,
+       "train_nll": 3.0330462712149315,
+       "heldout_nll": 3.1178577815939335
+      }
+     }
+    }
+   ]
+  },
+  {
+   "subject": "67e2a624e55987ea03570bc1",
+   "folds": [
+    {
+     "heldout_blocks": [
+      0,
+      5,
+      10
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0014213914177066,
+       "momentum": 0.036802350086134375,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 4.131127558011992,
+       "heldout_nll": 4.154494086613426
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0014213914177066,
+       "momentum": 0.036802350086134375,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 4.131127558011992,
+       "heldout_nll": 4.154494086613426
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0001003102413757,
+       "momentum": 0.04496663550844944,
+       "weights": null,
+       "train_nll": 4.133315180351837,
+       "heldout_nll": 4.152224016441902
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      1,
+      6,
+      11
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0022867285744679,
+       "momentum": 0.026652747561472543,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 4.147230265477089,
+       "heldout_nll": 4.087469015746997
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0022867285744679,
+       "momentum": 0.026652747561472543,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 4.147230265477089,
+       "heldout_nll": 4.087469015746997
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.000868446552327,
+       "momentum": 0.03577305078613527,
+       "weights": null,
+       "train_nll": 4.14938312620961,
+       "heldout_nll": 4.086246196694006
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      2,
+      7,
+      12
+     ],
+     "models": {
+      "free": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0058648521498468,
+       "momentum": 0.04206664760029998,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 4.166368568604244,
+       "heldout_nll": 4.039441856062598
+      },
+      "monotone": {
+       "k": 0.95,
+       "delay": 0.15,
+       "gain": 1.0058648521498468,
+       "momentum": 0.04206664760029998,
+       "weights": [
+        0.8075,
+        0.182875
+       ],
+       "train_nll": 4.166368568604244,
+       "heldout_nll": 4.039441856062598
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0045845040803003,
+       "momentum": 0.05086306161588217,
+       "weights": null,
+       "train_nll": 4.167505054023347,
+       "heldout_nll": 4.040567724234103
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      3,
+      8,
+      13
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.974536462023548,
+       "momentum": 0.06274186355045977,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 4.116637796357624,
+       "heldout_nll": 4.207322732563363
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.974536462023548,
+       "momentum": 0.06274186355045977,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 4.116637796357624,
+       "heldout_nll": 4.207322732563363
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.008411397615728,
+       "momentum": 0.0683034118970783,
+       "weights": null,
+       "train_nll": 4.117486252353266,
+       "heldout_nll": 4.214305149701544
+      }
+     }
+    },
+    {
+     "heldout_blocks": [
+      4,
+      9,
+      14
+     ],
+     "models": {
+      "free": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9760465123089855,
+       "momentum": 0.06553252770390448,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 4.101065989270434,
+       "heldout_nll": 4.276506989114403
+      },
+      "monotone": {
+       "k": 1.0,
+       "delay": 0.15,
+       "gain": 0.9760465123089855,
+       "momentum": 0.06553252770390448,
+       "weights": [
+        0.85,
+        0.15
+       ],
+       "train_nll": 4.101065989270434,
+       "heldout_nll": 4.276506989114403
+      },
+      "ordinary": {
+       "k": null,
+       "delay": 0.0,
+       "gain": 1.0029484868459633,
+       "momentum": 0.06702258056933408,
+       "weights": null,
+       "train_nll": 4.102707422903855,
+       "heldout_nll": 4.274968062733611
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

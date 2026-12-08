@@ -1,0 +1,8 @@
+{
+  "dense_max_abs_error": 1.2986234310119471e-09,
+  "predictor_replay_max_abs_error": 0,
+  "training_max_gradient_component": 0.00012414140288685704,
+  "wide_choices": 20679,
+  "narrow_choices": 23871,
+  "timing_checks": "pass"
+}

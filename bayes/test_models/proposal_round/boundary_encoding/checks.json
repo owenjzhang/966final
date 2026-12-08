@@ -1,0 +1,15 @@
+{
+ "synthetic_encoded": [
+  23.4,
+  36.6
+ ],
+ "synthetic_after_new_evidence": {
+  "baseline_deg": 13.4,
+  "durable_deg": 11.9,
+  "transient_deg": 13.4
+ },
+ "heldout_fold_mean_max_error": 0.0,
+ "heldout_trial_max_error": 0.0,
+ "independent_train_loglik_error": 0.0,
+ "exact_prefixes_checked": 188
+}

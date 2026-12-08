@@ -1,0 +1,19 @@
+{
+  "max_trial_discrepancy": 1.4566126083082054e-12,
+  "max_train_total_discrepancy": 1.0913936421275139e-11,
+  "max_original_archive_fold_discrepancy": 1.4210854715202004e-14,
+  "original_mean": 3.485383736993601,
+  "synthetic_jump": {
+    "true_jump": 1.8,
+    "fitted_jump": 1.998876884021841,
+    "gain": 0.006003778955807615
+  },
+  "synthetic_continuous": {
+    "true_jump": 0.0,
+    "fitted_jump": 0.10998879130990269,
+    "gain": 1.4837244250998083e-05
+  },
+  "scored_trials": 44550,
+  "prospective_input_check": true,
+  "nested_training_check": true
+}

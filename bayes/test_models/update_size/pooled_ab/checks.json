@@ -1,0 +1,24 @@
+{
+  "independent_core_max_error": 1.1510792319313623e-12,
+  "training_ll_max_replay_error": 2.9103830456733704e-11,
+  "cv_exact_ll_gain_over_best_quarter_octave": [
+    1.799495946150273,
+    3.0021840197587153,
+    1.3802095853025094,
+    3.443239193642512,
+    0.8188387236732524
+  ],
+  "max_survey_ll_above_descriptive_optimum": 0.0,
+  "bootstrap_quantiles": "verified",
+  "summary": {
+    "mean": -1.0853745913170898e-05,
+    "sem": 7.043122969867476e-05,
+    "ci95": [
+      -0.0001549017846247577,
+      0.0001331942927984159
+    ],
+    "p": 0.8785950511486985,
+    "wins": 11,
+    "losses": 19
+  }
+}

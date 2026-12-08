@@ -1,0 +1,8 @@
+{
+ "dense_mean_max_error_deg": 3.126388037344441e-13,
+ "dense_utility_max_error_deg": 0.0,
+ "dense_cases": 34,
+ "arc_conditional_regime_or_location_max_error": 1.942890293094024e-16,
+ "replayed_log_density_count": 1247400,
+ "replay_max_abs_error": 0.0
+}

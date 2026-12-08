@@ -1,0 +1,40 @@
+{
+  "subjects": 30,
+  "n_locations": 44550,
+  "over_gt_under": 17,
+  "strict": 6,
+  "reverse_straddle": 8,
+  "both_gt": 14,
+  "both_lt": 2,
+  "over_lt_under": 12,
+  "quartiles": {
+    "A": [
+      0.9063229686698068,
+      1.3322477074129944,
+      3.329641517589381
+    ],
+    "B": [
+      0.9787679660243627,
+      1.2080742879688144,
+      1.3977177620215193
+    ],
+    "C": [
+      1.0088903720032745,
+      1.2188312711618634,
+      1.383324006607236
+    ],
+    "ratio": [
+      0.5609637738676263,
+      1.2216875305700676,
+      1.8788635559476417
+    ]
+  },
+  "A_equals_B": 1,
+  "ratio_one_outside_support": 5,
+  "A_open_low": 4,
+  "A_open_high": 10,
+  "A_support_includes_one": 26,
+  "B_open_low": 0,
+  "B_open_high": 2,
+  "B_support_includes_one": 21
+}

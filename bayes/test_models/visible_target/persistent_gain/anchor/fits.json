@@ -1,0 +1,4652 @@
+[
+ {
+  "subject": "570157c6917228000d8d4b6a",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.4614740239339047,
+    "pi": 0.2438412456698958,
+    "rho": 0.670765380820049,
+    "delta": -0.29821923387104,
+    "logit_adjustment": 0.1868942827823857,
+    "train_penalized_nll": 3.2475207235454766,
+    "test_loss": 3.0319142028451913,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.5634612471610029,
+    "pi": 0.1453229418679527,
+    "rho": 0.2881374938702373,
+    "delta": 1.8384152777833838,
+    "logit_adjustment": -0.45313698820622006,
+    "train_penalized_nll": 3.265227622970472,
+    "test_loss": 3.0750509532404786,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "570157c6917228000d8d4b6a",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7335426648982633,
+    "pi": 0.2846780499343537,
+    "rho": 0.4889913880843709,
+    "delta": 1.2169571201062481,
+    "logit_adjustment": -0.08702228420538105,
+    "train_penalized_nll": 3.201940662596297,
+    "test_loss": 3.2409775882372296,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7107653185113794,
+    "pi": 0.23715704911183913,
+    "rho": 0.5097058121447102,
+    "delta": 0.7662264759143164,
+    "logit_adjustment": -0.3339780582898517,
+    "train_penalized_nll": 3.2188481596992737,
+    "test_loss": 3.2621575143341284,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "570157c6917228000d8d4b6a",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7252116406913928,
+    "pi": 0.24822504409558194,
+    "rho": 0.38287909449760266,
+    "delta": 1.554861496815743,
+    "logit_adjustment": -0.1192891215880226,
+    "train_penalized_nll": 3.1344134613587977,
+    "test_loss": 3.5040577964514403,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7024904448203545,
+    "pi": 0.20925067792591967,
+    "rho": 0.42551129574267055,
+    "delta": 0.9766981071803285,
+    "logit_adjustment": -0.3406359294658106,
+    "train_penalized_nll": 3.147216671099525,
+    "test_loss": 3.52507935609554,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "570157c6917228000d8d4b6a",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7343930976695212,
+    "pi": 0.28432647857307974,
+    "rho": 0.4389526202636555,
+    "delta": 1.1681093723487062,
+    "logit_adjustment": -0.0034838552134834073,
+    "train_penalized_nll": 3.2142986546552903,
+    "test_loss": 3.1915893553863626,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7253246804361805,
+    "pi": 0.22520034329525057,
+    "rho": 0.5100114319647575,
+    "delta": 0.6609684105331839,
+    "logit_adjustment": -0.3159969860420317,
+    "train_penalized_nll": 3.225783354906677,
+    "test_loss": 3.2091253302703433,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "570157c6917228000d8d4b6a",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7404482011264596,
+    "pi": 0.2728582708047076,
+    "rho": 0.4685178897756246,
+    "delta": 1.3010467722742558,
+    "logit_adjustment": 0.021095968654496342,
+    "train_penalized_nll": 3.193281062975857,
+    "test_loss": 3.2535211167226588,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6940535748522912,
+    "pi": 0.2190439346518521,
+    "rho": 0.4473501111887834,
+    "delta": 0.7591002330335119,
+    "logit_adjustment": -0.26998169723532783,
+    "train_penalized_nll": 3.212411029338559,
+    "test_loss": 3.2620499926291937,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5bd2a0799afb5b00015be460",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.0,
+    "pi": 0.0,
+    "rho": 0.0,
+    "delta": 0.0,
+    "logit_adjustment": 0.0,
+    "train_penalized_nll": 2.916175936576678,
+    "test_loss": 3.4705496296611273,
+    "status": "structural zero"
+   },
+   "previous_estimate": {
+    "gain": 0.0,
+    "pi": 0.0,
+    "rho": 0.0,
+    "delta": 0.0,
+    "logit_adjustment": 0.0,
+    "train_penalized_nll": 2.916175936576678,
+    "test_loss": 3.4705496296611273,
+    "status": "structural zero"
+   }
+  }
+ },
+ {
+  "subject": "5bd2a0799afb5b00015be460",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9670538965569139,
+    "pi": 0.238485358294092,
+    "rho": 0.506915929761551,
+    "delta": -1.6750317932925671,
+    "logit_adjustment": 0.2637346717111361,
+    "train_penalized_nll": 2.9879259744924282,
+    "test_loss": 3.0952459332886844,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9382150914394289,
+    "pi": 0.24611233583461037,
+    "rho": 0.5237761292029167,
+    "delta": -1.6704792642987791,
+    "logit_adjustment": 0.30528086471512644,
+    "train_penalized_nll": 2.987038255459855,
+    "test_loss": 3.0984974607822675,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5bd2a0799afb5b00015be460",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6772827837718652,
+    "pi": 0.23631369593493481,
+    "rho": 0.5813866154076218,
+    "delta": -0.8043409186270565,
+    "logit_adjustment": 0.2215133233647673,
+    "train_penalized_nll": 3.0978456133849006,
+    "test_loss": 2.6923736030592718,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7069008436682738,
+    "pi": 0.12960538750433204,
+    "rho": 0.6421353549871894,
+    "delta": -0.9131896909255325,
+    "logit_adjustment": -0.5099420441090919,
+    "train_penalized_nll": 3.1233820295134165,
+    "test_loss": 2.707118801255917,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5bd2a0799afb5b00015be460",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.971151872852218,
+    "pi": 0.1628007089459175,
+    "rho": 0.38097821929681874,
+    "delta": -1.260751228219645,
+    "logit_adjustment": 0.1763077036578099,
+    "train_penalized_nll": 2.985733092163309,
+    "test_loss": 3.1799268454941934,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9481494643739394,
+    "pi": 0.1683235110069094,
+    "rho": 0.3782596104579494,
+    "delta": -1.267062588068986,
+    "logit_adjustment": 0.2162872977502552,
+    "train_penalized_nll": 2.985013135539162,
+    "test_loss": 3.1809121923477295,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5bd2a0799afb5b00015be460",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6859743722435823,
+    "pi": 0.31131252760616446,
+    "rho": 0.8024533798149986,
+    "delta": -0.6001177895156911,
+    "logit_adjustment": 0.25346920461477024,
+    "train_penalized_nll": 3.0471064549933806,
+    "test_loss": 2.840005196241656,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6954891284136977,
+    "pi": 0.2247371665519274,
+    "rho": 0.8132553738123612,
+    "delta": -0.5468475203382239,
+    "logit_adjustment": -0.19081108379514025,
+    "train_penalized_nll": 3.0662500309190106,
+    "test_loss": 2.883964065570884,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5c437f6a4fe4f800016e3d52",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.068855102890033,
+    "pi": 0.4032879183148376,
+    "rho": 0.2853426596292773,
+    "delta": 0.7963047161651197,
+    "logit_adjustment": -0.06659762455835255,
+    "train_penalized_nll": 4.034713531563007,
+    "test_loss": 4.047224370010033,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0786966689281983,
+    "pi": 0.4053507571928151,
+    "rho": 0.33285771081595394,
+    "delta": 0.8272095780899902,
+    "logit_adjustment": -0.05803261149649811,
+    "train_penalized_nll": 4.033576574833488,
+    "test_loss": 4.044318877561575,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5c437f6a4fe4f800016e3d52",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0860300873224182,
+    "pi": 0.4220429000565839,
+    "rho": 0.0054753415451680365,
+    "delta": 0.013783864314950572,
+    "logit_adjustment": -0.001201918894400349,
+    "train_penalized_nll": 4.005630178547725,
+    "test_loss": 4.170656931109635,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.095318386844496,
+    "pi": 0.4223333993195247,
+    "rho": 0.060230920395291244,
+    "delta": 0.13674952322351727,
+    "logit_adjustment": -1.1081222382721886e-05,
+    "train_penalized_nll": 4.0057446022476695,
+    "test_loss": 4.161164973516434,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5c437f6a4fe4f800016e3d52",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.068164441160732,
+    "pi": 0.38885240803681087,
+    "rho": 0.3016365334759456,
+    "delta": 0.7192853668174122,
+    "logit_adjustment": -0.03930581024734382,
+    "train_penalized_nll": 4.040742737516268,
+    "test_loss": 4.0161989442710615,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.0948411394204924,
+    "pi": 0.384785361718811,
+    "rho": 0.32937913765495724,
+    "delta": 0.7762366296048969,
+    "logit_adjustment": -0.05645271549758028,
+    "train_penalized_nll": 4.038924017918216,
+    "test_loss": 4.0152114691524305,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5c437f6a4fe4f800016e3d52",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1103386214999291,
+    "pi": 0.3823984171131275,
+    "rho": 0.27796595385629674,
+    "delta": 0.48153002064099876,
+    "logit_adjustment": -0.036981306015728785,
+    "train_penalized_nll": 4.0323341815988485,
+    "test_loss": 4.055616136359467,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.1569225605292797,
+    "pi": 0.37767101933063346,
+    "rho": 0.32872437459556936,
+    "delta": 0.5547277447865157,
+    "logit_adjustment": -0.057046149468620876,
+    "train_penalized_nll": 4.028778415759536,
+    "test_loss": 4.0606633812358774,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5c437f6a4fe4f800016e3d52",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0722530510221482,
+    "pi": 0.4488312993390688,
+    "rho": 0.252640793055521,
+    "delta": 0.6877526308897928,
+    "logit_adjustment": -0.03706114282479796,
+    "train_penalized_nll": 4.051715574976781,
+    "test_loss": 3.982541412480755,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.1047782733385263,
+    "pi": 0.44352755180187187,
+    "rho": 0.30353265190021683,
+    "delta": 0.7337711401650603,
+    "logit_adjustment": -0.05852503759676729,
+    "train_penalized_nll": 4.048395375286819,
+    "test_loss": 3.98554940561833,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5c702ac4bc6ab00001d7a47c",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.17837442193878,
+    "pi": 0.13930872437118172,
+    "rho": 0.06757359073101417,
+    "delta": 0.6263173625308186,
+    "logit_adjustment": -0.16267245126515123,
+    "train_penalized_nll": 2.1783554461522123,
+    "test_loss": 2.285229882184689,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.2142705700594807,
+    "pi": 0.14517727495263788,
+    "rho": 0.0943312415779297,
+    "delta": 0.652158725768081,
+    "logit_adjustment": -0.11456761170208482,
+    "train_penalized_nll": 2.1789255888037604,
+    "test_loss": 2.2833777674029934,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5c702ac4bc6ab00001d7a47c",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0770647843381242,
+    "pi": 0.25888990435186005,
+    "rho": 0.07527478750768557,
+    "delta": 1.355446448074197,
+    "logit_adjustment": -0.4422292739991105,
+    "train_penalized_nll": 2.2256145713059725,
+    "test_loss": 2.0869517232353423,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0979618518499163,
+    "pi": 0.26324147272373777,
+    "rho": 0.07202347549406882,
+    "delta": 1.369195629543109,
+    "logit_adjustment": -0.41967141177421946,
+    "train_penalized_nll": 2.2253013250268965,
+    "test_loss": 2.0889777170267294,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5c702ac4bc6ab00001d7a47c",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.019365361976371,
+    "pi": 0.2714861068324044,
+    "rho": 0.12741161775906892,
+    "delta": 0.7955827099272234,
+    "logit_adjustment": -0.25795570706629234,
+    "train_penalized_nll": 2.186826951329641,
+    "test_loss": 2.298229881579116,
+    "status": "ABNORMAL: "
+   },
+   "previous_estimate": {
+    "gain": 1.0167333877494498,
+    "pi": 0.2758148774263004,
+    "rho": 0.12673692412270246,
+    "delta": 0.7909099694174161,
+    "logit_adjustment": -0.23617712401856322,
+    "train_penalized_nll": 2.1869010818469374,
+    "test_loss": 2.2985589053266984,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5c702ac4bc6ab00001d7a47c",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0687479158204212,
+    "pi": 0.26803291795998346,
+    "rho": 0.07552163492657951,
+    "delta": 1.1453121531767112,
+    "logit_adjustment": -0.3586444867084255,
+    "train_penalized_nll": 2.168424741357959,
+    "test_loss": 2.311303514504094,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.065642682007617,
+    "pi": 0.27799350341866297,
+    "rho": 0.0853888622380918,
+    "delta": 1.1481535446237892,
+    "logit_adjustment": -0.30845513729343554,
+    "train_penalized_nll": 2.1690119118952578,
+    "test_loss": 2.3117798487165304,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5c702ac4bc6ab00001d7a47c",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1988851568170913,
+    "pi": 0.1478780963972041,
+    "rho": 0.13132463432684693,
+    "delta": 1.2239757708387118,
+    "logit_adjustment": -0.35028087353373794,
+    "train_penalized_nll": 2.2101397976233157,
+    "test_loss": 2.148618377484444,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.2114998167990079,
+    "pi": 0.15567442390701405,
+    "rho": 0.1569242984407358,
+    "delta": 1.2807655581324888,
+    "logit_adjustment": -0.289710912699073,
+    "train_penalized_nll": 2.212241965497113,
+    "test_loss": 2.146379355318303,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5d0c90dc3382180015624ad9",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9219546913039344,
+    "pi": 0.17575010295081508,
+    "rho": 0.0,
+    "delta": 1.0678699750924225,
+    "logit_adjustment": -0.2979539402415666,
+    "train_penalized_nll": 2.7552556521709826,
+    "test_loss": 2.9937218037058098,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9298605974182685,
+    "pi": 0.1665192225844531,
+    "rho": 0.0,
+    "delta": 1.1222479502398444,
+    "logit_adjustment": -0.36304318538447145,
+    "train_penalized_nll": 2.755870956657941,
+    "test_loss": 2.9983206129969626,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "5d0c90dc3382180015624ad9",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9057134793707169,
+    "pi": 0.13425832241689342,
+    "rho": 0.0,
+    "delta": 0.9520989048836256,
+    "logit_adjustment": -0.281701972271316,
+    "train_penalized_nll": 2.755137502169741,
+    "test_loss": 2.9925674596383987,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9191300755613369,
+    "pi": 0.12363521747501979,
+    "rho": 0.0,
+    "delta": 1.0291625405874223,
+    "logit_adjustment": -0.3763281125906808,
+    "train_penalized_nll": 2.7561335070690927,
+    "test_loss": 2.9937171416577937,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d0c90dc3382180015624ad9",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8441740058028844,
+    "pi": 0.15918255790534452,
+    "rho": 0.03346791087892078,
+    "delta": 1.5634902229087577,
+    "logit_adjustment": -0.4388834265622407,
+    "train_penalized_nll": 2.8010082622807166,
+    "test_loss": 2.813831921040225,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.8820095127842907,
+    "pi": 0.1401029220402625,
+    "rho": 0.03102726646013823,
+    "delta": 1.7081197651334454,
+    "logit_adjustment": -0.5889959644358584,
+    "train_penalized_nll": 2.804684074551996,
+    "test_loss": 2.802346720299515,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d0c90dc3382180015624ad9",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8799971096223763,
+    "pi": 0.17915263255093877,
+    "rho": 0.0,
+    "delta": 0.8240321248439114,
+    "logit_adjustment": -0.23431138413622313,
+    "train_penalized_nll": 2.8182220299995175,
+    "test_loss": 2.73932449140819,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 0.8710802817480793,
+    "pi": 0.17145130338140457,
+    "rho": 0.0,
+    "delta": 0.8462880456525624,
+    "logit_adjustment": -0.28758867182128095,
+    "train_penalized_nll": 2.818849937331539,
+    "test_loss": 2.743230690846374,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "5d0c90dc3382180015624ad9",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9166589313643302,
+    "pi": 0.16849913096769908,
+    "rho": 0.0,
+    "delta": 1.069105313256773,
+    "logit_adjustment": -0.2916647483853791,
+    "train_penalized_nll": 2.8676477435842957,
+    "test_loss": 2.5419599448092725,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 0.9153894593155623,
+    "pi": 0.1623725937638012,
+    "rho": 0.0,
+    "delta": 1.0908920933086594,
+    "logit_adjustment": -0.3360427200362188,
+    "train_penalized_nll": 2.868323675487581,
+    "test_loss": 2.544212121725932,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "5d12ce9596919a0019367dd4",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8078055721075498,
+    "pi": 0.13723376509394195,
+    "rho": 0.33683075166171356,
+    "delta": 2.4446448976375783,
+    "logit_adjustment": -0.30837504490140233,
+    "train_penalized_nll": 3.263925179092737,
+    "test_loss": 3.200004562296943,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9986724230480961,
+    "pi": 0.11661545074596368,
+    "rho": 0.35216711667891754,
+    "delta": 2.6714437369773045,
+    "logit_adjustment": -0.49479588485240217,
+    "train_penalized_nll": 3.263835214754138,
+    "test_loss": 3.1965340348596536,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d12ce9596919a0019367dd4",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7898563414230386,
+    "pi": 0.12211935927286591,
+    "rho": 0.2908122522160851,
+    "delta": 2.1701079863926322,
+    "logit_adjustment": -0.2575955245399731,
+    "train_penalized_nll": 3.200059270767069,
+    "test_loss": 3.4360720312689037,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9989249327682973,
+    "pi": 0.10109451552328504,
+    "rho": 0.2991176107478469,
+    "delta": 2.4379086408387667,
+    "logit_adjustment": -0.4702058241648232,
+    "train_penalized_nll": 3.201311723026883,
+    "test_loss": 3.425362926312233,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d12ce9596919a0019367dd4",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8392777954267094,
+    "pi": 0.15511780589999938,
+    "rho": 0.2941975059830313,
+    "delta": 2.0012940257675402,
+    "logit_adjustment": -0.25924074499393657,
+    "train_penalized_nll": 3.281161353739501,
+    "test_loss": 3.1110225953975896,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0031652115367207,
+    "pi": 0.13269169071649603,
+    "rho": 0.3186819996953043,
+    "delta": 2.2398965950555807,
+    "logit_adjustment": -0.4415946048811051,
+    "train_penalized_nll": 3.280868807960916,
+    "test_loss": 3.107715865479772,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d12ce9596919a0019367dd4",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.817561311889644,
+    "pi": 0.15187420322629314,
+    "rho": 0.40005996256333687,
+    "delta": 2.2025616688893455,
+    "logit_adjustment": -0.2620699546635768,
+    "train_penalized_nll": 3.229680925238283,
+    "test_loss": 3.3188919954136793,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.011072116080612,
+    "pi": 0.13111383583749123,
+    "rho": 0.41073119820729953,
+    "delta": 2.4206051863908686,
+    "logit_adjustment": -0.4332397510610954,
+    "train_penalized_nll": 3.2284978720128352,
+    "test_loss": 3.320524485901967,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d12ce9596919a0019367dd4",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.063809273660056,
+    "pi": 0.10068351879004175,
+    "rho": 0.3616922006807962,
+    "delta": 2.2789715950018663,
+    "logit_adjustment": -0.021252398350676962,
+    "train_penalized_nll": 3.23995249069787,
+    "test_loss": 3.3110709034383947,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.0847104191051264,
+    "pi": 0.1031746416078649,
+    "rho": 0.3306538456189801,
+    "delta": 2.3655969850595993,
+    "logit_adjustment": 0.005962445327227288,
+    "train_penalized_nll": 3.238084918978991,
+    "test_loss": 3.3088400751964566,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d8a29c082fec30001d9c24a",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.5626424279971209,
+    "pi": 0.11939867574085954,
+    "rho": 0.2742984062912506,
+    "delta": 2.3476523898560053,
+    "logit_adjustment": -0.7232901561794722,
+    "train_penalized_nll": 2.1775587397741947,
+    "test_loss": 2.214649769288086,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6142254479327559,
+    "pi": 0.0697671552957396,
+    "rho": 0.21225871926750714,
+    "delta": 2.575332382272492,
+    "logit_adjustment": -1.315424849932794,
+    "train_penalized_nll": 2.1864053683586135,
+    "test_loss": 2.223854037024457,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5d8a29c082fec30001d9c24a",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.5553604570136348,
+    "pi": 0.1481546257875598,
+    "rho": 0.2953629103611719,
+    "delta": 1.7251819235452794,
+    "logit_adjustment": -0.5922799638878468,
+    "train_penalized_nll": 2.173395228801883,
+    "test_loss": 2.220847674995264,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6106507438033217,
+    "pi": 0.09160247669104861,
+    "rho": 0.2331370498925294,
+    "delta": 1.933665796233004,
+    "logit_adjustment": -1.1373552107720544,
+    "train_penalized_nll": 2.183825336761811,
+    "test_loss": 2.2241514715167754,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d8a29c082fec30001d9c24a",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.46955971355628795,
+    "pi": 0.2086396438677174,
+    "rho": 0.23429660369015406,
+    "delta": 1.4458688929989036,
+    "logit_adjustment": -0.4890198243625161,
+    "train_penalized_nll": 2.1866272790670584,
+    "test_loss": 2.165488985233233,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.5235726230993574,
+    "pi": 0.10938232174850693,
+    "rho": 0.2038994150375747,
+    "delta": 1.5833141718107888,
+    "logit_adjustment": -1.252940920193102,
+    "train_penalized_nll": 2.2089320436332494,
+    "test_loss": 2.197003447125763,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5d8a29c082fec30001d9c24a",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.5875975803727783,
+    "pi": 0.15274020741812688,
+    "rho": 0.23776054255812162,
+    "delta": 1.7803982435660022,
+    "logit_adjustment": -0.6065362270617085,
+    "train_penalized_nll": 2.18681631423701,
+    "test_loss": 2.181193585123977,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6291073763764006,
+    "pi": 0.10719377564359293,
+    "rho": 0.21871221158045906,
+    "delta": 1.9938554833813,
+    "logit_adjustment": -1.0129987254073487,
+    "train_penalized_nll": 2.1946426379713997,
+    "test_loss": 2.2128836225384636,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5d8a29c082fec30001d9c24a",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.5751781347328343,
+    "pi": 0.1977721760668645,
+    "rho": 0.2471954293799494,
+    "delta": 1.4998839782691422,
+    "logit_adjustment": -0.4702266253133453,
+    "train_penalized_nll": 2.174679185643891,
+    "test_loss": 2.2270449820580733,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6251130776721273,
+    "pi": 0.13009513978443593,
+    "rho": 0.2437812685042576,
+    "delta": 1.597126026832654,
+    "logit_adjustment": -0.970067552647417,
+    "train_penalized_nll": 2.185458960675082,
+    "test_loss": 2.2367155890936665,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5dd3fd76b48da33ea5a00fb4",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7160616693786873,
+    "pi": 0.21753813488738363,
+    "rho": 0.5787890975813484,
+    "delta": 1.0065394148037405,
+    "logit_adjustment": -0.18089995396217368,
+    "train_penalized_nll": 3.090492847786293,
+    "test_loss": 3.0704482944321994,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7758470321199744,
+    "pi": 0.18128468864927638,
+    "rho": 0.5139402182326488,
+    "delta": 1.2994741439762199,
+    "logit_adjustment": -0.40849669255303855,
+    "train_penalized_nll": 3.0989283451589995,
+    "test_loss": 3.090396004681365,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5dd3fd76b48da33ea5a00fb4",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6633864614145761,
+    "pi": 0.2556231205906035,
+    "rho": 0.51442284208127,
+    "delta": 0.6419848939682743,
+    "logit_adjustment": -0.10692284862789306,
+    "train_penalized_nll": 3.0895765399964312,
+    "test_loss": 3.0762498969804732,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7359211488508371,
+    "pi": 0.1961851326384097,
+    "rho": 0.4957860632180085,
+    "delta": 1.007610177005802,
+    "logit_adjustment": -0.44838976875441183,
+    "train_penalized_nll": 3.0975732175429767,
+    "test_loss": 3.088541703374603,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5dd3fd76b48da33ea5a00fb4",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6668190554330218,
+    "pi": 0.2576245470420328,
+    "rho": 0.5705222931325962,
+    "delta": 0.7048852142458697,
+    "logit_adjustment": -0.13695968588882348,
+    "train_penalized_nll": 3.101289526705601,
+    "test_loss": 3.031063848259723,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7648053087289994,
+    "pi": 0.19504524596787498,
+    "rho": 0.4904948500878121,
+    "delta": 0.9143695657715305,
+    "logit_adjustment": -0.49616235782274337,
+    "train_penalized_nll": 3.1179273434069694,
+    "test_loss": 3.0186395222726046,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5dd3fd76b48da33ea5a00fb4",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6581361090844797,
+    "pi": 0.24163780267452428,
+    "rho": 0.5579952470487053,
+    "delta": 0.3610697286116388,
+    "logit_adjustment": -0.0571822540008688,
+    "train_penalized_nll": 3.0798125446336506,
+    "test_loss": 3.117779318556733,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7097574838036004,
+    "pi": 0.1912690568960239,
+    "rho": 0.4992104918923148,
+    "delta": 0.731697498620582,
+    "logit_adjustment": -0.35524624194436716,
+    "train_penalized_nll": 3.088835252459741,
+    "test_loss": 3.1227737831162834,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5dd3fd76b48da33ea5a00fb4",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6686595622801925,
+    "pi": 0.21874012708307697,
+    "rho": 0.6086027429846631,
+    "delta": 0.30438178365961355,
+    "logit_adjustment": 0.005988028031446982,
+    "train_penalized_nll": 3.0532933852163464,
+    "test_loss": 3.2237893548641536,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7035509110268491,
+    "pi": 0.17956756086831674,
+    "rho": 0.54297865253706,
+    "delta": 0.6058735536426318,
+    "logit_adjustment": -0.24026856981262856,
+    "train_penalized_nll": 3.0592777665911672,
+    "test_loss": 3.2401920810490634,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5ef877bb6b0ed15b3f6ae106",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1982341059840826,
+    "pi": 0.21056673331943104,
+    "rho": 0.18301637444174354,
+    "delta": -0.1497877029808298,
+    "logit_adjustment": 0.05101428318938905,
+    "train_penalized_nll": 3.1080757524990577,
+    "test_loss": 3.5241709155313456,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.2615369653620985,
+    "pi": 0.21321318326048097,
+    "rho": 0.19665025992434793,
+    "delta": -0.21545495497241213,
+    "logit_adjustment": 0.06686215621034027,
+    "train_penalized_nll": 3.1064928122130473,
+    "test_loss": 3.534983832238103,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5ef877bb6b0ed15b3f6ae106",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1738795027266344,
+    "pi": 0.24809742840393603,
+    "rho": 0.0,
+    "delta": -0.3754738263657241,
+    "logit_adjustment": 0.06399002604674942,
+    "train_penalized_nll": 3.1755416895400392,
+    "test_loss": 3.2504332918500323,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 1.178651615906637,
+    "pi": 0.25964595885727426,
+    "rho": 0.028398364608386423,
+    "delta": -0.4746621942428819,
+    "logit_adjustment": 0.12496575767019995,
+    "train_penalized_nll": 3.176349800587092,
+    "test_loss": 3.246983390386934,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5ef877bb6b0ed15b3f6ae106",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1235410809852857,
+    "pi": 0.29819091304712514,
+    "rho": 0.153379454694134,
+    "delta": -0.4316328365097311,
+    "logit_adjustment": 0.09851391773363975,
+    "train_penalized_nll": 3.2280925665932796,
+    "test_loss": 3.038605761647023,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.1433430422611681,
+    "pi": 0.3081167311584703,
+    "rho": 0.19772262672749838,
+    "delta": -0.5174700304313341,
+    "logit_adjustment": 0.145502853374528,
+    "train_penalized_nll": 3.2279711217756395,
+    "test_loss": 3.0395241242177717,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5ef877bb6b0ed15b3f6ae106",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.2248593639180545,
+    "pi": 0.1961944995777106,
+    "rho": 0.18021168766317178,
+    "delta": 0.2974663647658011,
+    "logit_adjustment": -0.04322112489977211,
+    "train_penalized_nll": 3.2530281070635225,
+    "test_loss": 2.92975886942027,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.2198908055890398,
+    "pi": 0.2181052235028159,
+    "rho": 0.2863003340131784,
+    "delta": 0.10835980127629442,
+    "logit_adjustment": 0.09028713652312742,
+    "train_penalized_nll": 3.2539928621112217,
+    "test_loss": 2.9275019913360065,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5ef877bb6b0ed15b3f6ae106",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1388231792312924,
+    "pi": 0.2498633386290005,
+    "rho": 0.35562280774237354,
+    "delta": -0.6185588851834484,
+    "logit_adjustment": 0.17145514134935438,
+    "train_penalized_nll": 3.1583666845095553,
+    "test_loss": 3.314570415428789,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.1386468327258856,
+    "pi": 0.2714516833655091,
+    "rho": 0.43042935466457133,
+    "delta": -0.818577416767974,
+    "logit_adjustment": 0.2835266383567633,
+    "train_penalized_nll": 3.1587454562606254,
+    "test_loss": 3.314472617080465,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5f06eefaf3fc742667b4e79d",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0171506448930407,
+    "pi": 0.29907625270834226,
+    "rho": 0.4122145851056689,
+    "delta": 1.3753993340903348,
+    "logit_adjustment": -0.23881106408011726,
+    "train_penalized_nll": 2.6393231715637024,
+    "test_loss": 2.7095806619006373,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0396847528899027,
+    "pi": 0.2908873817264178,
+    "rho": 0.40505267834575903,
+    "delta": 1.4359729080392563,
+    "logit_adjustment": -0.2781886936997307,
+    "train_penalized_nll": 2.637959360843881,
+    "test_loss": 2.709634448801619,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5f06eefaf3fc742667b4e79d",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0195766232081016,
+    "pi": 0.2569769821794098,
+    "rho": 0.48023317620731604,
+    "delta": 1.567578684338691,
+    "logit_adjustment": -0.2894678350855425,
+    "train_penalized_nll": 2.612997439444789,
+    "test_loss": 2.874293941314797,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.029950866562079,
+    "pi": 0.2553260125678162,
+    "rho": 0.4802731849457591,
+    "delta": 1.5812711829366295,
+    "logit_adjustment": -0.2981326412436655,
+    "train_penalized_nll": 2.612275869055958,
+    "test_loss": 2.870190302527284,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5f06eefaf3fc742667b4e79d",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9829610835742191,
+    "pi": 0.2922295247373895,
+    "rho": 0.44447111472483275,
+    "delta": 1.5107016360890726,
+    "logit_adjustment": -0.31630897735292424,
+    "train_penalized_nll": 2.653891710116744,
+    "test_loss": 2.6411633417075806,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9912890485154261,
+    "pi": 0.287559304835414,
+    "rho": 0.4404854348887141,
+    "delta": 1.5233438887212813,
+    "logit_adjustment": -0.3389962179888871,
+    "train_penalized_nll": 2.654021725588654,
+    "test_loss": 2.6403722613278218,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5f06eefaf3fc742667b4e79d",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9669052956088665,
+    "pi": 0.23340671655341522,
+    "rho": 0.4652154377353667,
+    "delta": 1.7621998298721748,
+    "logit_adjustment": -0.3084972495839039,
+    "train_penalized_nll": 2.638248517175624,
+    "test_loss": 2.6168141843853876,
+    "status": "ABNORMAL: "
+   },
+   "previous_estimate": {
+    "gain": 0.9846991459927221,
+    "pi": 0.22530495583297838,
+    "rho": 0.46234615578834903,
+    "delta": 1.7916914493783023,
+    "logit_adjustment": -0.3543379713309403,
+    "train_penalized_nll": 2.6387969635177653,
+    "test_loss": 2.6188824772108616,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5f06eefaf3fc742667b4e79d",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.000950264972743,
+    "pi": 0.21294443381569028,
+    "rho": 0.418928854097423,
+    "delta": 2.1816353858234363,
+    "logit_adjustment": -0.32945785608771155,
+    "train_penalized_nll": 2.6516076582874395,
+    "test_loss": 2.5609250313637593,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0085995375185783,
+    "pi": 0.21169955578991798,
+    "rho": 0.4209341664635728,
+    "delta": 2.185413716093581,
+    "logit_adjustment": -0.3369014744019893,
+    "train_penalized_nll": 2.651204560656008,
+    "test_loss": 2.561602378129742,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5f4538b6ffe9f50c3cbe3ae1",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1573185213287844,
+    "pi": 0.099576699475813,
+    "rho": 0.00022019276194702104,
+    "delta": 0.21169170378477614,
+    "logit_adjustment": -0.019402797652749472,
+    "train_penalized_nll": 3.2488683672690173,
+    "test_loss": 3.474393255544694,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.1126812614457244,
+    "pi": 0.11228292270360506,
+    "rho": 0.0,
+    "delta": 0.08134373042997568,
+    "logit_adjustment": 0.114902688867287,
+    "train_penalized_nll": 3.250790644827362,
+    "test_loss": 3.471364441192144,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5f4538b6ffe9f50c3cbe3ae1",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1320656994655298,
+    "pi": 0.10408364021518343,
+    "rho": 0.007692292755679902,
+    "delta": -0.08536845448080557,
+    "logit_adjustment": 0.008937246915785485,
+    "train_penalized_nll": 3.3177325783788203,
+    "test_loss": 3.168271282502394,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.1466594047112326,
+    "pi": 0.10165920004886307,
+    "rho": 0.036669029840442666,
+    "delta": -0.003259232110563064,
+    "logit_adjustment": -0.01733396485309917,
+    "train_penalized_nll": 3.31763804301817,
+    "test_loss": 3.1721096095967303,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5f4538b6ffe9f50c3cbe3ae1",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1670597609953748,
+    "pi": 0.09496933066101462,
+    "rho": 0.0,
+    "delta": 0.2569847776274828,
+    "logit_adjustment": -0.03571340594403454,
+    "train_penalized_nll": 3.272668132680431,
+    "test_loss": 3.349343747076167,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 1.1996273266286819,
+    "pi": 0.0913809688218838,
+    "rho": 0.0070382242668755495,
+    "delta": 0.3210657905222666,
+    "logit_adjustment": -0.07818723888865012,
+    "train_penalized_nll": 3.272741080963035,
+    "test_loss": 3.3506888568050908,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "5f4538b6ffe9f50c3cbe3ae1",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1325160554806644,
+    "pi": 0.06798708390710631,
+    "rho": 0.009889782226717317,
+    "delta": 0.03999990229124769,
+    "logit_adjustment": -0.010474860493499582,
+    "train_penalized_nll": 3.3196683078467397,
+    "test_loss": 3.1686193863567853,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.1826424089990897,
+    "pi": 0.06191428522106737,
+    "rho": 0.052676641644433475,
+    "delta": 0.17063725289784526,
+    "logit_adjustment": -0.11053632513918059,
+    "train_penalized_nll": 3.3193251933428245,
+    "test_loss": 3.1687821562233647,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "5f4538b6ffe9f50c3cbe3ae1",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0852657011740114,
+    "pi": 0.12704767535838937,
+    "rho": 0.0,
+    "delta": 0.05892307354308299,
+    "logit_adjustment": -0.007955906159873597,
+    "train_penalized_nll": 3.2636134300421755,
+    "test_loss": 3.390697482059376,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 1.077195246532108,
+    "pi": 0.12994931809570098,
+    "rho": 0.008273330406342375,
+    "delta": 0.06282632686532402,
+    "logit_adjustment": 0.017955673325420717,
+    "train_penalized_nll": 3.2640387496099854,
+    "test_loss": 3.391281037028957,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "60f43127b2b2e32120869426",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6922807423219369,
+    "pi": 0.2501986182704965,
+    "rho": 0.5909824516481345,
+    "delta": 1.373919489924614,
+    "logit_adjustment": -0.24114367323997926,
+    "train_penalized_nll": 2.794310976410572,
+    "test_loss": 2.712202467360159,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6878206384242109,
+    "pi": 0.1509107391081546,
+    "rho": 0.5958596032050631,
+    "delta": 1.2569060531963197,
+    "logit_adjustment": -0.8710661886552282,
+    "train_penalized_nll": 2.83610280314413,
+    "test_loss": 2.728856727263969,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "60f43127b2b2e32120869426",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.689081618445781,
+    "pi": 0.22152677390455966,
+    "rho": 0.6786662884970874,
+    "delta": 1.2811390761097141,
+    "logit_adjustment": -0.2732247268468,
+    "train_penalized_nll": 2.7525086602835893,
+    "test_loss": 2.8836607442043363,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6888087577855024,
+    "pi": 0.1229821376917929,
+    "rho": 0.671596199052628,
+    "delta": 1.2899634987884587,
+    "logit_adjustment": -0.9809218222848273,
+    "train_penalized_nll": 2.7869466383814854,
+    "test_loss": 2.9239716044678654,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "60f43127b2b2e32120869426",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6887069377738657,
+    "pi": 0.24968500730435483,
+    "rho": 0.5032575372474554,
+    "delta": 1.6235110684949936,
+    "logit_adjustment": -0.22397515533732473,
+    "train_penalized_nll": 2.783182086963231,
+    "test_loss": 2.7564608142886757,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6674100731690886,
+    "pi": 0.15453571644337488,
+    "rho": 0.5609359151042268,
+    "delta": 1.1130883658281465,
+    "logit_adjustment": -0.8231428798164392,
+    "train_penalized_nll": 2.8294309548955257,
+    "test_loss": 2.802954918826792,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "60f43127b2b2e32120869426",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.690256726353685,
+    "pi": 0.2498586746572356,
+    "rho": 0.3796742708168265,
+    "delta": 1.2205238445780855,
+    "logit_adjustment": -0.1724142969227374,
+    "train_penalized_nll": 2.7976332573022322,
+    "test_loss": 2.71055831091474,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6808143408859737,
+    "pi": 0.12937241209508127,
+    "rho": 0.49198081784263,
+    "delta": 0.9171295322118252,
+    "logit_adjustment": -0.9795672873094234,
+    "train_penalized_nll": 2.831140409204034,
+    "test_loss": 2.7511289846676967,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "60f43127b2b2e32120869426",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6738685021593922,
+    "pi": 0.26608642359124285,
+    "rho": 0.4332540777054007,
+    "delta": 1.3474674034954692,
+    "logit_adjustment": -0.19087023456159233,
+    "train_penalized_nll": 2.7467000161761734,
+    "test_loss": 2.908384362823896,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6722929092750856,
+    "pi": 0.15526931202306368,
+    "rho": 0.496196967951729,
+    "delta": 0.8136423330999053,
+    "logit_adjustment": -0.8701568708871442,
+    "train_penalized_nll": 2.7900389173009597,
+    "test_loss": 2.9541559057348072,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6575c7da000442e5a54f5e24",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7302042806042254,
+    "pi": 0.2123352729020034,
+    "rho": 0.39666238538398163,
+    "delta": 1.572863769648264,
+    "logit_adjustment": -0.114411265177302,
+    "train_penalized_nll": 3.0306447320516097,
+    "test_loss": 3.1568040050083623,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.693924635173894,
+    "pi": 0.209541728522221,
+    "rho": 0.3563507013759327,
+    "delta": 1.0299638046528892,
+    "logit_adjustment": -0.13119520722670996,
+    "train_penalized_nll": 3.0311472723415123,
+    "test_loss": 3.1807238110566125,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6575c7da000442e5a54f5e24",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.798924930139908,
+    "pi": 0.16794541902719842,
+    "rho": 0.19645968331118435,
+    "delta": 1.8809746530619103,
+    "logit_adjustment": -0.10387755083201405,
+    "train_penalized_nll": 3.049913056736938,
+    "test_loss": 3.0839562265807756,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7318624373999131,
+    "pi": 0.18460007439028173,
+    "rho": 0.3875328202491903,
+    "delta": 1.362210187897714,
+    "logit_adjustment": 0.010894475991084888,
+    "train_penalized_nll": 3.049583921967234,
+    "test_loss": 3.0749782087909585,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6575c7da000442e5a54f5e24",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7604919249550135,
+    "pi": 0.18301593524720866,
+    "rho": 0.3427316359827112,
+    "delta": 1.8276517828517436,
+    "logit_adjustment": -0.12817359163498002,
+    "train_penalized_nll": 3.08205377173502,
+    "test_loss": 2.955941713412725,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7329899838165699,
+    "pi": 0.17245982395181766,
+    "rho": 0.3963493893972453,
+    "delta": 1.4337302669309273,
+    "logit_adjustment": -0.20042058092620782,
+    "train_penalized_nll": 3.082786268581023,
+    "test_loss": 2.952413720615399,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6575c7da000442e5a54f5e24",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7575663408753026,
+    "pi": 0.23914052953434195,
+    "rho": 0.3693940743349801,
+    "delta": 1.7918655882827579,
+    "logit_adjustment": -0.14477751179680232,
+    "train_penalized_nll": 3.0726640886318344,
+    "test_loss": 2.982912152876403,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7522123127071527,
+    "pi": 0.22128568507637286,
+    "rho": 0.41441316059149047,
+    "delta": 1.5347749817362775,
+    "logit_adjustment": -0.24556989026253775,
+    "train_penalized_nll": 3.079718699140083,
+    "test_loss": 2.9773707919906642,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6575c7da000442e5a54f5e24",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7997707376421427,
+    "pi": 0.22016891419481938,
+    "rho": 0.39618873497274365,
+    "delta": 1.827475770499972,
+    "logit_adjustment": -0.13520983274318274,
+    "train_penalized_nll": 3.021632719910038,
+    "test_loss": 3.1990988978888137,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.8056419139132354,
+    "pi": 0.19765669979482864,
+    "rho": 0.39777019017795723,
+    "delta": 1.7341834806461254,
+    "logit_adjustment": -0.2715324216775094,
+    "train_penalized_nll": 3.028234207541784,
+    "test_loss": 3.204391993573623,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "65f9ad9041f0b16004a4e76d",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9195883665731975,
+    "pi": 0.3091628305698568,
+    "rho": 0.2722371134719208,
+    "delta": 1.2797444008894883,
+    "logit_adjustment": 0.012929763355434363,
+    "train_penalized_nll": 3.7939910449845904,
+    "test_loss": 4.026661309862539,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9338720857134658,
+    "pi": 0.2984250169189175,
+    "rho": 0.2470195360126288,
+    "delta": 1.292562558295913,
+    "logit_adjustment": -0.03784326513372081,
+    "train_penalized_nll": 3.7948277186835546,
+    "test_loss": 4.025851023798509,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "65f9ad9041f0b16004a4e76d",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0521924916107064,
+    "pi": 0.19634377631406452,
+    "rho": 0.2333486547063388,
+    "delta": 0.345503259129044,
+    "logit_adjustment": 0.03744840915285925,
+    "train_penalized_nll": 3.8547630085981623,
+    "test_loss": 3.7979013917477658,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0287117143291598,
+    "pi": 0.20548035587872696,
+    "rho": 0.2900515002273412,
+    "delta": 0.38334768853048085,
+    "logit_adjustment": 0.09436564751666625,
+    "train_penalized_nll": 3.8548876813032207,
+    "test_loss": 3.7960257187490303,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "65f9ad9041f0b16004a4e76d",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0372621632572774,
+    "pi": 0.2026717114577778,
+    "rho": 0.4162878732058657,
+    "delta": 0.6760402427238754,
+    "logit_adjustment": 0.04816684761773038,
+    "train_penalized_nll": 3.841208573436777,
+    "test_loss": 3.8563886976068886,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.0508423115073093,
+    "pi": 0.20200852375991352,
+    "rho": 0.42427437711379157,
+    "delta": 0.7082551750116504,
+    "logit_adjustment": 0.04405783922415215,
+    "train_penalized_nll": 3.840721327180885,
+    "test_loss": 3.8573368347121213,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "65f9ad9041f0b16004a4e76d",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9788124295413368,
+    "pi": 0.351004963671106,
+    "rho": 0.19588803704741192,
+    "delta": 1.3459180327532692,
+    "logit_adjustment": -4.695878103637499e-05,
+    "train_penalized_nll": 3.8288973838071345,
+    "test_loss": 3.8829770105923247,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9884738867686954,
+    "pi": 0.34607442732426075,
+    "rho": 0.1869614341861418,
+    "delta": 1.3571214925435162,
+    "logit_adjustment": -0.021761937102798116,
+    "train_penalized_nll": 3.829104597535848,
+    "test_loss": 3.883585870016611,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "65f9ad9041f0b16004a4e76d",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9694458189783318,
+    "pi": 0.2967180687726942,
+    "rho": 0.41093915725330143,
+    "delta": 1.1309513079780438,
+    "logit_adjustment": 0.046954686969643014,
+    "train_penalized_nll": 3.8549113268233763,
+    "test_loss": 3.7701203942072827,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9764395450287541,
+    "pi": 0.2923264867058964,
+    "rho": 0.4024594066451853,
+    "delta": 1.1279387141755575,
+    "logit_adjustment": 0.025818548852868533,
+    "train_penalized_nll": 3.855015249149373,
+    "test_loss": 3.7704055752781493,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6614435124bf16e7a24f9662",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8050391167941253,
+    "pi": 0.21226732656492325,
+    "rho": 0.595116519480948,
+    "delta": 1.7650021014369779,
+    "logit_adjustment": -0.047943751035816266,
+    "train_penalized_nll": 3.3180078931820605,
+    "test_loss": 3.3881946176080606,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7260138708959374,
+    "pi": 0.2083900773048653,
+    "rho": 0.48269135372717836,
+    "delta": 1.6874217679278831,
+    "logit_adjustment": -0.07128847391012488,
+    "train_penalized_nll": 3.3156414421619793,
+    "test_loss": 3.3872264102274796,
+    "status": "ABNORMAL: "
+   }
+  }
+ },
+ {
+  "subject": "6614435124bf16e7a24f9662",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7819247200421803,
+    "pi": 0.22361327906780068,
+    "rho": 0.3682876400383704,
+    "delta": 1.8270879416380004,
+    "logit_adjustment": -0.14999098689316961,
+    "train_penalized_nll": 3.3576304277391027,
+    "test_loss": 3.224026296854275,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6918732318358931,
+    "pi": 0.21916574739667072,
+    "rho": 0.3056328452104223,
+    "delta": 1.6311642807317173,
+    "logit_adjustment": -0.17579298799877643,
+    "train_penalized_nll": 3.354453542490734,
+    "test_loss": 3.232237930989681,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6614435124bf16e7a24f9662",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7431595804582916,
+    "pi": 0.24903698537785704,
+    "rho": 0.5288785512792825,
+    "delta": 1.637730251383135,
+    "logit_adjustment": -0.07790107718310192,
+    "train_penalized_nll": 3.308982678705911,
+    "test_loss": 3.418356526767687,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6950367241363272,
+    "pi": 0.22467468591738246,
+    "rho": 0.3941320622977321,
+    "delta": 1.45624798068335,
+    "logit_adjustment": -0.21277528167689128,
+    "train_penalized_nll": 3.3096201996569,
+    "test_loss": 3.4075250701973365,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6614435124bf16e7a24f9662",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7807424354393419,
+    "pi": 0.22583420530484566,
+    "rho": 0.48070388598149394,
+    "delta": 1.7908144871817897,
+    "logit_adjustment": -0.01687419152274605,
+    "train_penalized_nll": 3.3395159025909162,
+    "test_loss": 3.3036136870229553,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6568819234468334,
+    "pi": 0.20478313204792756,
+    "rho": 0.2156415283098847,
+    "delta": 1.4909474445784994,
+    "logit_adjustment": -0.1415526016505598,
+    "train_penalized_nll": 3.3354015997920685,
+    "test_loss": 3.3079287165804967,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6614435124bf16e7a24f9662",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7848899483335299,
+    "pi": 0.23014343967528747,
+    "rho": 0.32740262323951186,
+    "delta": 1.6592751777690429,
+    "logit_adjustment": -0.158593682236004,
+    "train_penalized_nll": 3.313082098318423,
+    "test_loss": 3.4004539723095957,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.74804577781925,
+    "pi": 0.21735114637134795,
+    "rho": 0.3126171870243038,
+    "delta": 1.5573540020807828,
+    "logit_adjustment": -0.23226213620153033,
+    "train_penalized_nll": 3.313781153628884,
+    "test_loss": 3.3856175876721104,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "665af670c32544bf63236164",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9907506885598198,
+    "pi": 0.25795985272224586,
+    "rho": 0.07063981351263526,
+    "delta": -0.24680643714287923,
+    "logit_adjustment": 0.04547467366405761,
+    "train_penalized_nll": 3.120603314372063,
+    "test_loss": 3.1042960206038726,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0751759073355087,
+    "pi": 0.2351969751457513,
+    "rho": 0.0693054979321013,
+    "delta": -0.08459116611437209,
+    "logit_adjustment": -0.07712090265275666,
+    "train_penalized_nll": 3.119548842386519,
+    "test_loss": 3.102777693987745,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "665af670c32544bf63236164",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0518025033282787,
+    "pi": 0.19759143369214605,
+    "rho": 0.09996951949096299,
+    "delta": 0.2500482251074481,
+    "logit_adjustment": -0.07981554522203135,
+    "train_penalized_nll": 3.156307624126095,
+    "test_loss": 2.9619297402852798,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.1193003112392537,
+    "pi": 0.19097339572812305,
+    "rho": 0.0904671547626779,
+    "delta": 0.2762570909177931,
+    "logit_adjustment": -0.12209673832140443,
+    "train_penalized_nll": 3.153870681787333,
+    "test_loss": 2.9658178761592997,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "665af670c32544bf63236164",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.057323276687388,
+    "pi": 0.2781429355439558,
+    "rho": 0.05020283964173464,
+    "delta": -0.31196230599902536,
+    "logit_adjustment": 0.053813518790765076,
+    "train_penalized_nll": 3.11905812012464,
+    "test_loss": 3.1108778265360217,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0710325498858226,
+    "pi": 0.27992017512088807,
+    "rho": 0.044859408494935714,
+    "delta": -0.32091823877484016,
+    "logit_adjustment": 0.0626479281441054,
+    "train_penalized_nll": 3.118556377522506,
+    "test_loss": 3.1050012672330194,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "665af670c32544bf63236164",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9680902038451041,
+    "pi": 0.21645947697340467,
+    "rho": 0.06069181984659195,
+    "delta": 0.5193277904525178,
+    "logit_adjustment": -0.09913732404505024,
+    "train_penalized_nll": 3.0816500736734036,
+    "test_loss": 3.2661047052853975,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0458425960574596,
+    "pi": 0.2028703579051914,
+    "rho": 0.04037774305846509,
+    "delta": 0.5647153325475206,
+    "logit_adjustment": -0.18116808380204308,
+    "train_penalized_nll": 3.0813412887620366,
+    "test_loss": 3.2668814343221233,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "665af670c32544bf63236164",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9136531930616818,
+    "pi": 0.34437548236955273,
+    "rho": 0.0,
+    "delta": -0.3080173836929224,
+    "logit_adjustment": 0.06084576590343948,
+    "train_penalized_nll": 3.085073200877081,
+    "test_loss": 3.2554807459306154,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9569218925566848,
+    "pi": 0.3175558005185405,
+    "rho": 0.0,
+    "delta": -0.16670938363040283,
+    "logit_adjustment": -0.060325783462488784,
+    "train_penalized_nll": 3.087718214949943,
+    "test_loss": 3.2504930891129016,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "6672ee650699d871b742ca6b",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7137709054672047,
+    "pi": 0.2845406743019263,
+    "rho": 0.20786963801990696,
+    "delta": 1.48312450358445,
+    "logit_adjustment": -0.14821282178082765,
+    "train_penalized_nll": 3.3328681239389937,
+    "test_loss": 3.361635885477201,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7474829688180118,
+    "pi": 0.26436006058610695,
+    "rho": 0.2540468365470861,
+    "delta": 1.668583642744883,
+    "logit_adjustment": -0.249593029289038,
+    "train_penalized_nll": 3.3319845766868883,
+    "test_loss": 3.370704293629213,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6672ee650699d871b742ca6b",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7287803076013177,
+    "pi": 0.30216671383361793,
+    "rho": 0.17852213540588138,
+    "delta": 1.3758352305046595,
+    "logit_adjustment": -0.16871844300556263,
+    "train_penalized_nll": 3.334907507781482,
+    "test_loss": 3.3582226030102036,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7448363405205417,
+    "pi": 0.2775553143286351,
+    "rho": 0.2330158303616371,
+    "delta": 1.5708223700937245,
+    "logit_adjustment": -0.2883377246222591,
+    "train_penalized_nll": 3.335257364210046,
+    "test_loss": 3.3646304672836047,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6672ee650699d871b742ca6b",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7342275719270356,
+    "pi": 0.3332364537900795,
+    "rho": 0.14278743852414502,
+    "delta": 1.278422484432918,
+    "logit_adjustment": -0.14559827991726523,
+    "train_penalized_nll": 3.3624042779816143,
+    "test_loss": 3.2531201176126214,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7534984763497128,
+    "pi": 0.3044712877401937,
+    "rho": 0.19136639983190376,
+    "delta": 1.506143800469707,
+    "logit_adjustment": -0.2781106135739817,
+    "train_penalized_nll": 3.362138854548222,
+    "test_loss": 3.2556977298899143,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "6672ee650699d871b742ca6b",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7323273855890537,
+    "pi": 0.3055241079640713,
+    "rho": 0.1084871599495126,
+    "delta": 1.3526765793806244,
+    "logit_adjustment": -0.13808767041657605,
+    "train_penalized_nll": 3.3242350520404806,
+    "test_loss": 3.3913441798237898,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.7534338755614,
+    "pi": 0.279647870851523,
+    "rho": 0.15592726810101798,
+    "delta": 1.5599978394130447,
+    "logit_adjustment": -0.26316786325053093,
+    "train_penalized_nll": 3.328374062876927,
+    "test_loss": 3.3771700624858556,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6672ee650699d871b742ca6b",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6714774775387121,
+    "pi": 0.2847219037194662,
+    "rho": 0.10947303123405148,
+    "delta": 1.6118573958487634,
+    "logit_adjustment": -0.17493906291501182,
+    "train_penalized_nll": 3.3193638693972614,
+    "test_loss": 3.4354396041194146,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7079860045085566,
+    "pi": 0.25589098176385106,
+    "rho": 0.16543398865017117,
+    "delta": 1.8515953292685623,
+    "logit_adjustment": -0.32121663015217317,
+    "train_penalized_nll": 3.3182662945346264,
+    "test_loss": 3.4300956644950813,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66b0d065329001a04e5ae671",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6108310983733795,
+    "pi": 0.2737604561541207,
+    "rho": 0.4017295520621218,
+    "delta": 1.855843398746369,
+    "logit_adjustment": -0.2776238851089716,
+    "train_penalized_nll": 3.1334250076086616,
+    "test_loss": 3.624385781060771,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6471381536277617,
+    "pi": 0.2019629856984861,
+    "rho": 0.44530968954548167,
+    "delta": 1.93459636647418,
+    "logit_adjustment": -0.6760679896190207,
+    "train_penalized_nll": 3.173060873427337,
+    "test_loss": 3.6206654437303687,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66b0d065329001a04e5ae671",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.623675668546174,
+    "pi": 0.2540060081926706,
+    "rho": 0.5935820286811604,
+    "delta": 2.3145810687531876,
+    "logit_adjustment": -0.35622998580797655,
+    "train_penalized_nll": 3.1978629718639486,
+    "test_loss": 3.298234877283904,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.65997696017675,
+    "pi": 0.21435465400514472,
+    "rho": 0.5902895970272103,
+    "delta": 2.432740599354402,
+    "logit_adjustment": -0.5777439324241999,
+    "train_penalized_nll": 3.2231096444057297,
+    "test_loss": 3.3211349906626904,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66b0d065329001a04e5ae671",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6138962864147913,
+    "pi": 0.2836900327027908,
+    "rho": 0.6420191836675596,
+    "delta": 2.0535921162388573,
+    "logit_adjustment": -0.34123558699079953,
+    "train_penalized_nll": 3.2595560785673947,
+    "test_loss": 3.056084552879461,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6424030764924464,
+    "pi": 0.24307937400202836,
+    "rho": 0.6405940866677637,
+    "delta": 2.133518131265363,
+    "logit_adjustment": -0.550875169039849,
+    "train_penalized_nll": 3.280482094794122,
+    "test_loss": 3.094743110535677,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66b0d065329001a04e5ae671",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6098154359079134,
+    "pi": 0.2393137785321423,
+    "rho": 0.6566794569970267,
+    "delta": 2.1406471810342,
+    "logit_adjustment": -0.4067152259406708,
+    "train_penalized_nll": 3.233500566148959,
+    "test_loss": 3.1699512338400644,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6428804635722498,
+    "pi": 0.1998958281506587,
+    "rho": 0.6479552005317166,
+    "delta": 2.2729954104669052,
+    "logit_adjustment": -0.6372154112059775,
+    "train_penalized_nll": 3.254320005757972,
+    "test_loss": 3.191167747582472,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66b0d065329001a04e5ae671",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6197436332227876,
+    "pi": 0.2739536095743927,
+    "rho": 0.5718338305916486,
+    "delta": 2.1423435676141103,
+    "logit_adjustment": -0.3715202829001723,
+    "train_penalized_nll": 3.2475949045248744,
+    "test_loss": 3.109971223027977,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6399531006628101,
+    "pi": 0.22931429243227128,
+    "rho": 0.591769364925641,
+    "delta": 2.1308495415152224,
+    "logit_adjustment": -0.6090522846271972,
+    "train_penalized_nll": 3.269654057118668,
+    "test_loss": 3.1315909196949847,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66b78226fb506441beb1f81c",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7218698104879927,
+    "pi": 0.18136733019707044,
+    "rho": 0.5968719696959927,
+    "delta": 1.6387874627865917,
+    "logit_adjustment": -0.2485023799017075,
+    "train_penalized_nll": 2.602480850677587,
+    "test_loss": 2.8002972250629052,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7290132726717684,
+    "pi": 0.1379777461441025,
+    "rho": 0.545918037992474,
+    "delta": 1.5250777830476967,
+    "logit_adjustment": -0.5735800051388429,
+    "train_penalized_nll": 2.613152969460805,
+    "test_loss": 2.8210224721053985,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66b78226fb506441beb1f81c",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.697367708375026,
+    "pi": 0.15128338388661047,
+    "rho": 0.7210759217607716,
+    "delta": 1.6595657560766106,
+    "logit_adjustment": -0.3292450240673578,
+    "train_penalized_nll": 2.599482616003725,
+    "test_loss": 2.7932963732083054,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7312584806872506,
+    "pi": 0.11474361032669278,
+    "rho": 0.7296040949228438,
+    "delta": 1.6151868941963594,
+    "logit_adjustment": -0.6478516163728325,
+    "train_penalized_nll": 2.605469337846908,
+    "test_loss": 2.8102983569327167,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66b78226fb506441beb1f81c",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.6722099200058648,
+    "pi": 0.18734351767116003,
+    "rho": 0.71237087698332,
+    "delta": 1.910867508725474,
+    "logit_adjustment": -0.3589678716877012,
+    "train_penalized_nll": 2.584424738865573,
+    "test_loss": 2.8511802460938327,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7058563222040914,
+    "pi": 0.11795804784456336,
+    "rho": 0.7552199551183785,
+    "delta": 1.9215388120327574,
+    "logit_adjustment": -0.9035138921002687,
+    "train_penalized_nll": 2.5982135575975454,
+    "test_loss": 2.8571456910682573,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66b78226fb506441beb1f81c",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7388101330177397,
+    "pi": 0.0863184702736954,
+    "rho": 0.20981618038129835,
+    "delta": 1.3097042144720763,
+    "logit_adjustment": -0.31579607132218845,
+    "train_penalized_nll": 2.6707220953602846,
+    "test_loss": 2.5371158531727858,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7423022486296398,
+    "pi": 0.07048797590112339,
+    "rho": 0.19992478839054442,
+    "delta": 1.3619242417712647,
+    "logit_adjustment": -0.5355751980454806,
+    "train_penalized_nll": 2.6718787198856977,
+    "test_loss": 2.541355852264566,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66b78226fb506441beb1f81c",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.695987276465008,
+    "pi": 0.16849170356315596,
+    "rho": 0.6367262845573359,
+    "delta": 1.752125400456346,
+    "logit_adjustment": -0.3084950299123823,
+    "train_penalized_nll": 2.7096554109610187,
+    "test_loss": 2.3602088625963416,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7219958939658465,
+    "pi": 0.12379132479053664,
+    "rho": 0.664770554584252,
+    "delta": 1.7328874472187732,
+    "logit_adjustment": -0.6691472580925247,
+    "train_penalized_nll": 2.7169952075242993,
+    "test_loss": 2.358885257685489,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66ed3470848a6d95128ef46e",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.837440882496969,
+    "pi": 0.08255023436134191,
+    "rho": 0.5774741967287588,
+    "delta": 1.5612568176046622,
+    "logit_adjustment": -0.12965336146154682,
+    "train_penalized_nll": 1.9577358357339265,
+    "test_loss": 2.128802944662164,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8648340043726851,
+    "pi": 0.05843052068272885,
+    "rho": 0.5740490348347755,
+    "delta": 1.9476516054194233,
+    "logit_adjustment": -0.5011723177966301,
+    "train_penalized_nll": 1.9630683071691506,
+    "test_loss": 2.14001674112711,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66ed3470848a6d95128ef46e",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8462341249759106,
+    "pi": 0.08507128724562918,
+    "rho": 0.19871312103037667,
+    "delta": 0.04590160296755867,
+    "logit_adjustment": -0.006691964234141715,
+    "train_penalized_nll": 1.988185155394169,
+    "test_loss": 2.0006148329813898,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8562202533475896,
+    "pi": 0.05476436375053699,
+    "rho": 0.584214874477511,
+    "delta": 1.8099698165909117,
+    "logit_adjustment": -0.4797299510731802,
+    "train_penalized_nll": 1.990644579298514,
+    "test_loss": 2.014592688062043,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "66ed3470848a6d95128ef46e",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8367990174448,
+    "pi": 0.08961553296584183,
+    "rho": 0.35731237223152923,
+    "delta": -0.028232850879889897,
+    "logit_adjustment": 0.01540771841570951,
+    "train_penalized_nll": 1.972211372408333,
+    "test_loss": 2.0657313274496985,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8689973465340518,
+    "pi": 0.06903742240728172,
+    "rho": 0.3686066725890342,
+    "delta": -0.2141820611230928,
+    "logit_adjustment": -0.2678243132387333,
+    "train_penalized_nll": 1.9786893295247299,
+    "test_loss": 2.068588206398889,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66ed3470848a6d95128ef46e",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7477219101683242,
+    "pi": 0.14561405013480205,
+    "rho": 0.010103939416357571,
+    "delta": 0.005786703992996728,
+    "logit_adjustment": 0.004707038125404991,
+    "train_penalized_nll": 1.9794420641750428,
+    "test_loss": 2.055147697886646,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7943625821329191,
+    "pi": 0.09946821351880958,
+    "rho": 0.10313488220295537,
+    "delta": 0.26363273607944676,
+    "logit_adjustment": -0.4290168992274949,
+    "train_penalized_nll": 1.987395140105878,
+    "test_loss": 2.052547957228003,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "66ed3470848a6d95128ef46e",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8334587899082282,
+    "pi": 0.11211374191688785,
+    "rho": 0.26638861972681255,
+    "delta": -0.004695672544830069,
+    "logit_adjustment": 0.02529319592282556,
+    "train_penalized_nll": 2.0369941268490304,
+    "test_loss": 1.8080462860860893,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.859038259378684,
+    "pi": 0.08902461399557283,
+    "rho": 0.16690975274354317,
+    "delta": -0.035971203490525135,
+    "logit_adjustment": -0.23098005082771916,
+    "train_penalized_nll": 2.042570847468228,
+    "test_loss": 1.808772034486007,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "672f246d1d67d71960402ef8",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0024634052347319,
+    "pi": 0.12306701947552716,
+    "rho": 0.7826750272631378,
+    "delta": 1.4689972263224798,
+    "logit_adjustment": -0.026484537549001336,
+    "train_penalized_nll": 3.375671571597093,
+    "test_loss": 3.4132521593462615,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.99367082949661,
+    "pi": 0.1252702277855094,
+    "rho": 0.7862347308314585,
+    "delta": 1.424691716909146,
+    "logit_adjustment": -0.0062248285720814854,
+    "train_penalized_nll": 3.3756955603857133,
+    "test_loss": 3.413359958554784,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "672f246d1d67d71960402ef8",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0020230433605875,
+    "pi": 0.15763415836544087,
+    "rho": 0.031948581022427744,
+    "delta": -0.24595623466630517,
+    "logit_adjustment": 0.03409622741919003,
+    "train_penalized_nll": 3.408672252184535,
+    "test_loss": 3.273200372244378,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9999587207721526,
+    "pi": 0.15795244879717085,
+    "rho": 0.04686613645102624,
+    "delta": -0.2280074997735123,
+    "logit_adjustment": 0.03649128770368694,
+    "train_penalized_nll": 3.4086737743617537,
+    "test_loss": 3.273283137380932,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "672f246d1d67d71960402ef8",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9407980833192006,
+    "pi": 0.03174255974711573,
+    "rho": 0.0,
+    "delta": 0.07172082109693616,
+    "logit_adjustment": -0.010056363529539383,
+    "train_penalized_nll": 3.379491417841612,
+    "test_loss": 3.3808403398793847,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9389489010866233,
+    "pi": 0.024502307954053358,
+    "rho": 0.11831078677112081,
+    "delta": 0.5006714407068148,
+    "logit_adjustment": -0.2763971989617949,
+    "train_penalized_nll": 3.380535776950721,
+    "test_loss": 3.3792262325971603,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "672f246d1d67d71960402ef8",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1714250249334073,
+    "pi": 0.21980893982895852,
+    "rho": 0.2950961669581636,
+    "delta": 0.8034951843729258,
+    "logit_adjustment": -0.21681087024135054,
+    "train_penalized_nll": 3.358289140801705,
+    "test_loss": 3.4233126128369595,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.1612985228766768,
+    "pi": 0.23726089381761392,
+    "rho": 0.342130783802464,
+    "delta": 0.6563658417845291,
+    "logit_adjustment": -0.11778643304745251,
+    "train_penalized_nll": 3.360412613035398,
+    "test_loss": 3.4272110706387506,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "672f246d1d67d71960402ef8",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.726181097639913,
+    "pi": 0.0423147281526463,
+    "rho": 0.0,
+    "delta": -0.6149847750509222,
+    "logit_adjustment": 0.11213064283024511,
+    "train_penalized_nll": 3.3445654322867666,
+    "test_loss": 3.539756501735878,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6804260922146534,
+    "pi": 0.02966087747556625,
+    "rho": 0.0,
+    "delta": 0.8361259323883979,
+    "logit_adjustment": -0.25630206865831107,
+    "train_penalized_nll": 3.3456341672615206,
+    "test_loss": 3.5325295275104245,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "6773d45db883cc03734799cc",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9417574830943034,
+    "pi": 0.16032270366654025,
+    "rho": 0.0,
+    "delta": 1.7953924369070842,
+    "logit_adjustment": -0.31496477914151794,
+    "train_penalized_nll": 2.6599504958490447,
+    "test_loss": 2.779984452533056,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9342421657817587,
+    "pi": 0.15963162549137944,
+    "rho": 0.0,
+    "delta": 1.7464858180895573,
+    "logit_adjustment": -0.32010733078461806,
+    "train_penalized_nll": 2.659966496367061,
+    "test_loss": 2.7771306560504794,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6773d45db883cc03734799cc",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.2592895147362715,
+    "pi": 0.03823427798507812,
+    "rho": 0.0,
+    "delta": 1.8174869331293244,
+    "logit_adjustment": -0.1292736305828182,
+    "train_penalized_nll": 2.706748416509303,
+    "test_loss": 2.6015273099139606,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.2209877098919595,
+    "pi": 0.0400163391999613,
+    "rho": 0.0,
+    "delta": 2.040226146326918,
+    "logit_adjustment": -0.0818635980997154,
+    "train_penalized_nll": 2.7106544247667523,
+    "test_loss": 2.5935170076260037,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "6773d45db883cc03734799cc",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.199997204090781,
+    "pi": 0.05608047863292403,
+    "rho": 0.0,
+    "delta": 2.283686477514219,
+    "logit_adjustment": -0.21506162482887925,
+    "train_penalized_nll": 2.6885018125402182,
+    "test_loss": 2.6574129537366957,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.2121929760996955,
+    "pi": 0.05615942905472601,
+    "rho": 0.0,
+    "delta": 2.4927887727333577,
+    "logit_adjustment": -0.2135711645311204,
+    "train_penalized_nll": 2.6902499894128695,
+    "test_loss": 2.6613344267814014,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "6773d45db883cc03734799cc",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.151747398310661,
+    "pi": 0.07015205920820503,
+    "rho": 0.0,
+    "delta": 2.449981199685008,
+    "logit_adjustment": -0.28294387036026936,
+    "train_penalized_nll": 2.6597404458520484,
+    "test_loss": 2.7705439726714185,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 1.1507428812231213,
+    "pi": 0.07328020095098009,
+    "rho": 0.0,
+    "delta": 2.5113935039683386,
+    "logit_adjustment": -0.23594875346077493,
+    "train_penalized_nll": 2.6618465910067277,
+    "test_loss": 2.77282633491159,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "6773d45db883cc03734799cc",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.2397519762436282,
+    "pi": 0.04506268039973065,
+    "rho": 0.0,
+    "delta": 1.9540058698663572,
+    "logit_adjustment": -0.29884988017703146,
+    "train_penalized_nll": 2.670034075053021,
+    "test_loss": 2.737504792581525,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.226376449712495,
+    "pi": 0.04845611552107009,
+    "rho": 0.0,
+    "delta": 1.910293555211148,
+    "logit_adjustment": -0.22268584745801567,
+    "train_penalized_nll": 2.6731031350265453,
+    "test_loss": 2.7362885742521086,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "67856abfd996dd759b990859",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.4713077988175602,
+    "pi": 0.540239455216657,
+    "rho": 0.5094718437353882,
+    "delta": 1.272608419802933,
+    "logit_adjustment": -0.1912286409158648,
+    "train_penalized_nll": 4.061295620172777,
+    "test_loss": 4.115802335564572,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.5852292533857775,
+    "pi": 0.3631417585226625,
+    "rho": 0.23092361430538527,
+    "delta": 1.7623908633979204,
+    "logit_adjustment": -0.9142891312196341,
+    "train_penalized_nll": 4.131124926498476,
+    "test_loss": 4.215704142817748,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67856abfd996dd759b990859",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.42565327300536765,
+    "pi": 0.44448531908374345,
+    "rho": 0.6768798094154806,
+    "delta": 1.3405264277151943,
+    "logit_adjustment": -0.09863050144419398,
+    "train_penalized_nll": 4.026588194757648,
+    "test_loss": 4.2621844210081905,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.5407675887629878,
+    "pi": 0.2213346282992992,
+    "rho": 0.0,
+    "delta": 1.697052492848161,
+    "logit_adjustment": -1.1335581715790428,
+    "train_penalized_nll": 4.078861088786645,
+    "test_loss": 4.337775808319104,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67856abfd996dd759b990859",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.4185532682412391,
+    "pi": 0.5229192737850776,
+    "rho": 0.6232833285044602,
+    "delta": 1.4160741754522894,
+    "logit_adjustment": -0.056993225289902485,
+    "train_penalized_nll": 4.0877360289326985,
+    "test_loss": 4.036178713879381,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.514528402650648,
+    "pi": 0.1892532536059385,
+    "rho": 0.0,
+    "delta": 1.5695456889183572,
+    "logit_adjustment": -1.603604259119352,
+    "train_penalized_nll": 4.1561352486140795,
+    "test_loss": 4.077405671228261,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "67856abfd996dd759b990859",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.503234259898012,
+    "pi": 0.5547274207724135,
+    "rho": 0.5031934700978314,
+    "delta": 1.2145172262789368,
+    "logit_adjustment": -0.15871034366484515,
+    "train_penalized_nll": 4.0932158169075095,
+    "test_loss": 3.99469569730926,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6238352869061771,
+    "pi": 0.34157918799753706,
+    "rho": 0.2813132809724939,
+    "delta": 1.6039474698628773,
+    "logit_adjustment": -1.034765294628369,
+    "train_penalized_nll": 4.166561803183984,
+    "test_loss": 4.037182956949145,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67856abfd996dd759b990859",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.36743684633004736,
+    "pi": 0.2584109204983337,
+    "rho": 0.8270567433862883,
+    "delta": 1.673253304641435,
+    "logit_adjustment": 0.13626412344354544,
+    "train_penalized_nll": 4.090909653835224,
+    "test_loss": 4.050337986124278,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.47067198579666636,
+    "pi": 0.05322985854843454,
+    "rho": 0.0,
+    "delta": -0.6467762628952721,
+    "logit_adjustment": -1.687928472058651,
+    "train_penalized_nll": 4.105749369310235,
+    "test_loss": 4.076039049819139,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67c87f2536b2f02f785e029e",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.158778111817276,
+    "pi": 0.2799603742236058,
+    "rho": 0.7332413431118326,
+    "delta": -0.33002107011954573,
+    "logit_adjustment": 0.05849848745796601,
+    "train_penalized_nll": 2.479968127926618,
+    "test_loss": 2.912636468691936,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.1748511257535863,
+    "pi": 0.289498492921571,
+    "rho": 0.7686329386713824,
+    "delta": -0.3371589892707675,
+    "logit_adjustment": 0.10533568374492505,
+    "train_penalized_nll": 2.4795668020918535,
+    "test_loss": 2.9246369717126566,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67c87f2536b2f02f785e029e",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.4638945252756945,
+    "pi": 0.0226345058564374,
+    "rho": 0.057217105008328835,
+    "delta": 0.6135462994356354,
+    "logit_adjustment": 0.09176372682859667,
+    "train_penalized_nll": 2.5223525960899953,
+    "test_loss": 2.7224415339816797,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.7649480750338942,
+    "pi": 0.009564431921830636,
+    "rho": 0.0,
+    "delta": 0.07636417407058314,
+    "logit_adjustment": -0.7829447467169559,
+    "train_penalized_nll": 2.5209749836670468,
+    "test_loss": 2.722784162163498,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67c87f2536b2f02f785e029e",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.19406227815388,
+    "pi": 0.31352619276445665,
+    "rho": 0.0,
+    "delta": -0.39369337340633054,
+    "logit_adjustment": 0.10118529586179,
+    "train_penalized_nll": 2.58788330214362,
+    "test_loss": 2.4104929055579696,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 1.2194095325421446,
+    "pi": 0.32657551099772814,
+    "rho": 0.05310993403370228,
+    "delta": -0.4365892187043116,
+    "logit_adjustment": 0.1611557840265795,
+    "train_penalized_nll": 2.589127267618071,
+    "test_loss": 2.4105684568427077,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67c87f2536b2f02f785e029e",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1362555094250726,
+    "pi": 0.33295991096207006,
+    "rho": 0.0,
+    "delta": 0.2778802433555735,
+    "logit_adjustment": -0.07046028002200247,
+    "train_penalized_nll": 2.5860612110204224,
+    "test_loss": 2.434280811423604,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 1.1541468033121125,
+    "pi": 0.33431776272629277,
+    "rho": 0.0,
+    "delta": 0.3446491172123656,
+    "logit_adjustment": -0.0643527370060679,
+    "train_penalized_nll": 2.588516682111735,
+    "test_loss": 2.4304654721331276,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67c87f2536b2f02f785e029e",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1138285058923136,
+    "pi": 0.34364853790211564,
+    "rho": 0.0,
+    "delta": 0.00274887156510393,
+    "logit_adjustment": -0.00071212402007786,
+    "train_penalized_nll": 2.5732653945671125,
+    "test_loss": 2.4723242734275153,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 1.1236540389808365,
+    "pi": 0.34930150536331817,
+    "rho": 0.0,
+    "delta": 0.013646572505448033,
+    "logit_adjustment": 0.02425391231565808,
+    "train_penalized_nll": 2.574374065400446,
+    "test_loss": 2.4729711474210405,
+    "status": "seed"
+   }
+  }
+ },
+ {
+  "subject": "67cdc3c7ea7918dcd6f2ab2d",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.48625383358382024,
+    "pi": 0.41842550209525053,
+    "rho": 0.4878360938389903,
+    "delta": 1.5619030130221663,
+    "logit_adjustment": 0.03240913475697286,
+    "train_penalized_nll": 3.8852471652436096,
+    "test_loss": 4.174152061769378,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6128072129163765,
+    "pi": 0.2617684878550542,
+    "rho": 0.38830371953359605,
+    "delta": 0.9928515837837782,
+    "logit_adjustment": -0.6751476490324657,
+    "train_penalized_nll": 3.922396219528486,
+    "test_loss": 4.174480201853838,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67cdc3c7ea7918dcd6f2ab2d",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.45835078509314314,
+    "pi": 0.3499146779380666,
+    "rho": 0.638731134473084,
+    "delta": 1.0847067313765417,
+    "logit_adjustment": 0.08308366266135477,
+    "train_penalized_nll": 3.9422414496483955,
+    "test_loss": 3.9557279504574474,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.6019418399827957,
+    "pi": 0.20058448197283357,
+    "rho": 0.5181515677408033,
+    "delta": 0.6825827202581195,
+    "logit_adjustment": -0.6801474095058226,
+    "train_penalized_nll": 3.9628799334373643,
+    "test_loss": 3.9997007428519797,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67cdc3c7ea7918dcd6f2ab2d",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.5429685804329698,
+    "pi": 0.35387670990408504,
+    "rho": 0.6233701830602829,
+    "delta": 0.47175350037797276,
+    "logit_adjustment": 0.10404014958380975,
+    "train_penalized_nll": 3.943471691708502,
+    "test_loss": 3.9585753774726538,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.6378765874670688,
+    "pi": 0.23369801363623588,
+    "rho": 0.4517458637686053,
+    "delta": 0.27692174676203407,
+    "logit_adjustment": -0.48146467691016354,
+    "train_penalized_nll": 3.9607379267981395,
+    "test_loss": 3.981030669827277,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67cdc3c7ea7918dcd6f2ab2d",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.3284446559483498,
+    "pi": 0.07293154863956072,
+    "rho": 0.3580937673923292,
+    "delta": 0.1136734210105791,
+    "logit_adjustment": 0.12194719020150473,
+    "train_penalized_nll": 3.985670569017296,
+    "test_loss": 3.8130844683214447,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.198382971147922,
+    "pi": 0.07950925838320035,
+    "rho": 0.43470342200257994,
+    "delta": 0.1195839708820253,
+    "logit_adjustment": 0.2154198133818511,
+    "train_penalized_nll": 3.986301240726849,
+    "test_loss": 3.8064155772823427,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67cdc3c7ea7918dcd6f2ab2d",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.4340872465179729,
+    "pi": 0.3737849308008394,
+    "rho": 0.5362592486573141,
+    "delta": 1.51787522670178,
+    "logit_adjustment": 0.027272069545964697,
+    "train_penalized_nll": 3.9350759262471677,
+    "test_loss": 3.983592914425215,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.5728616695545271,
+    "pi": 0.18277891767199977,
+    "rho": 0.39605585635521584,
+    "delta": 0.7519654226967825,
+    "logit_adjustment": -0.9543469765221573,
+    "train_penalized_nll": 3.967487229430286,
+    "test_loss": 4.00070859075417,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d01f812bf82a710cd2193f",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8205023537559333,
+    "pi": 0.3970451889855756,
+    "rho": 0.47314817855515673,
+    "delta": 0.10776275277888574,
+    "logit_adjustment": 0.0044498019597738,
+    "train_penalized_nll": 3.9196438639319346,
+    "test_loss": 4.355186591150381,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8292696293844687,
+    "pi": 0.3773000160510184,
+    "rho": 0.454673002620801,
+    "delta": 0.09679680850061104,
+    "logit_adjustment": -0.07878221135527701,
+    "train_penalized_nll": 3.923408286314796,
+    "test_loss": 4.35477312467067,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d01f812bf82a710cd2193f",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7944115015369594,
+    "pi": 0.32686613009256676,
+    "rho": 0.582449104002534,
+    "delta": 0.031458411241820895,
+    "logit_adjustment": 0.06598778912700907,
+    "train_penalized_nll": 4.001444552053219,
+    "test_loss": 3.940055380886074,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.797977753851154,
+    "pi": 0.32428560802472217,
+    "rho": 0.5701983670919049,
+    "delta": 0.017785369014135306,
+    "logit_adjustment": 0.05423545923393634,
+    "train_penalized_nll": 4.004908821413876,
+    "test_loss": 3.9430159268803435,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d01f812bf82a710cd2193f",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9512820059136897,
+    "pi": 0.543963359287398,
+    "rho": 0.46455174744890837,
+    "delta": 0.06827595630149513,
+    "logit_adjustment": 0.009185634306929875,
+    "train_penalized_nll": 4.02424520063243,
+    "test_loss": 3.8752668755488386,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.946063904889629,
+    "pi": 0.540624652114728,
+    "rho": 0.39042968088858865,
+    "delta": 0.07109679775812713,
+    "logit_adjustment": -0.0042654903726464955,
+    "train_penalized_nll": 4.024803560206734,
+    "test_loss": 3.8773453411011807,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d01f812bf82a710cd2193f",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8401198828982552,
+    "pi": 0.4660231640245637,
+    "rho": 0.4216065405460191,
+    "delta": 0.3673945774699428,
+    "logit_adjustment": 0.003510905222556553,
+    "train_penalized_nll": 3.99345990174579,
+    "test_loss": 4.0252846643424105,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8574540158142774,
+    "pi": 0.45187011551780226,
+    "rho": 0.3694710484952525,
+    "delta": 0.483918425661488,
+    "logit_adjustment": -0.053489467032720076,
+    "train_penalized_nll": 4.0001370496775825,
+    "test_loss": 4.026281728710707,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d01f812bf82a710cd2193f",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.7887419351271473,
+    "pi": 0.3642658603342762,
+    "rho": 0.4947088203053677,
+    "delta": -0.025972221522148384,
+    "logit_adjustment": 0.029752972762202096,
+    "train_penalized_nll": 4.00952692640378,
+    "test_loss": 3.952861365475407,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.7961888898367447,
+    "pi": 0.3477783434170648,
+    "rho": 0.036889106563504546,
+    "delta": 0.05008485772743556,
+    "logit_adjustment": -0.042169692855126235,
+    "train_penalized_nll": 4.0144027666773905,
+    "test_loss": 3.9639397189523216,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d18c20050ecfd766de3af3",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.1102049928125268,
+    "pi": 0.291417601456784,
+    "rho": 0.4374930547634309,
+    "delta": 1.1091100756934118,
+    "logit_adjustment": -0.25149029590688055,
+    "train_penalized_nll": 3.160485890292728,
+    "test_loss": 4.007276732487453,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.218251189037496,
+    "pi": 0.28434069036046755,
+    "rho": 0.4401502166099544,
+    "delta": 1.158724586527044,
+    "logit_adjustment": -0.28601233461226194,
+    "train_penalized_nll": 3.1587592382918883,
+    "test_loss": 4.0091467721843195,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d18c20050ecfd766de3af3",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0636045595710215,
+    "pi": 0.3575081400845325,
+    "rho": 0.4016131733023778,
+    "delta": 1.33434719522572,
+    "logit_adjustment": -0.3097553114969087,
+    "train_penalized_nll": 3.272546736331718,
+    "test_loss": 3.5634639353431887,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0949451688539882,
+    "pi": 0.3572023823400248,
+    "rho": 0.424808092429251,
+    "delta": 1.3836674810883833,
+    "logit_adjustment": -0.31108670474186,
+    "train_penalized_nll": 3.2722492814485014,
+    "test_loss": 3.561237551385031,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d18c20050ecfd766de3af3",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.018172146899868,
+    "pi": 0.26565910934949205,
+    "rho": 0.5488873808955002,
+    "delta": 1.4522676223340791,
+    "logit_adjustment": -0.40362533612972296,
+    "train_penalized_nll": 3.437041576681735,
+    "test_loss": 2.8949315276200642,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.021298975805543,
+    "pi": 0.2663781387308882,
+    "rho": 0.5521507802539802,
+    "delta": 1.4571212920604515,
+    "logit_adjustment": -0.3999427767583586,
+    "train_penalized_nll": 3.4370750874202605,
+    "test_loss": 2.895383295524726,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d18c20050ecfd766de3af3",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0952673951095844,
+    "pi": 0.387548716960311,
+    "rho": 0.1991329432984871,
+    "delta": 0.9073571439232965,
+    "logit_adjustment": -0.18850338250287219,
+    "train_penalized_nll": 3.37600091094417,
+    "test_loss": 3.127535623096477,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.143163996479007,
+    "pi": 0.38154848665645724,
+    "rho": 0.27288533102896895,
+    "delta": 1.0411734355257662,
+    "logit_adjustment": -0.21385640060981145,
+    "train_penalized_nll": 3.3761087488109633,
+    "test_loss": 3.122700444591287,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d18c20050ecfd766de3af3",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0254260780618663,
+    "pi": 0.45142609696527325,
+    "rho": 0.30001245450471126,
+    "delta": 1.23007138353085,
+    "logit_adjustment": -0.3040698127524998,
+    "train_penalized_nll": 3.3654363929271707,
+    "test_loss": 3.175385437368428,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0224695395577534,
+    "pi": 0.4555160873808079,
+    "rho": 0.29178071402363953,
+    "delta": 1.2167027591488286,
+    "logit_adjustment": -0.28756684415513445,
+    "train_penalized_nll": 3.365863963959335,
+    "test_loss": 3.1751377571123176,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d3f4de57bfcf3e3f5c45d0",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0100162471870593,
+    "pi": 0.240399420818791,
+    "rho": 0.5400653715324139,
+    "delta": 1.4858281590237803,
+    "logit_adjustment": -0.2559407078813884,
+    "train_penalized_nll": 3.4596895785109893,
+    "test_loss": 3.8880269398142824,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.05518439911811,
+    "pi": 0.23638723461311223,
+    "rho": 0.5413413351495644,
+    "delta": 1.4977579900052045,
+    "logit_adjustment": -0.2780392839907788,
+    "train_penalized_nll": 3.458221199187417,
+    "test_loss": 3.8884715135154218,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d3f4de57bfcf3e3f5c45d0",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9920379198432868,
+    "pi": 0.2506005434924714,
+    "rho": 0.7083584118709619,
+    "delta": 1.2272719308448965,
+    "logit_adjustment": -0.14267659831774526,
+    "train_penalized_nll": 3.5304700403760214,
+    "test_loss": 3.6051567251518857,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.039146450266727,
+    "pi": 0.24431119342511676,
+    "rho": 0.7047945233652562,
+    "delta": 1.2486259103502173,
+    "logit_adjustment": -0.17645151276790605,
+    "train_penalized_nll": 3.529592864048288,
+    "test_loss": 3.600001591035156,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d3f4de57bfcf3e3f5c45d0",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.957777931424862,
+    "pi": 0.25906096592609273,
+    "rho": 0.7034039575750937,
+    "delta": 1.3590019112465324,
+    "logit_adjustment": -0.2444549830814062,
+    "train_penalized_nll": 3.5599991892838316,
+    "test_loss": 3.4929837525450886,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9712448961977651,
+    "pi": 0.2568382303155474,
+    "rho": 0.7008399148269314,
+    "delta": 1.3829163337042418,
+    "logit_adjustment": -0.2560673734008565,
+    "train_penalized_nll": 3.5600078055310544,
+    "test_loss": 3.4920173821888563,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d3f4de57bfcf3e3f5c45d0",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0247678860632765,
+    "pi": 0.27837030331149415,
+    "rho": 0.721656110606104,
+    "delta": 1.5119684057160794,
+    "logit_adjustment": -0.2434435825075505,
+    "train_penalized_nll": 3.6038265740587785,
+    "test_loss": 3.30581583867264,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.0691689418198462,
+    "pi": 0.27429615366316756,
+    "rho": 0.7139618697586887,
+    "delta": 1.5304232508701365,
+    "logit_adjustment": -0.26381734526168815,
+    "train_penalized_nll": 3.6027205771254835,
+    "test_loss": 3.3051815129760134,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d3f4de57bfcf3e3f5c45d0",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 1.0414436431971124,
+    "pi": 0.29138091277631517,
+    "rho": 0.7072195021749905,
+    "delta": 1.2122867453770985,
+    "logit_adjustment": -0.19865881168486538,
+    "train_penalized_nll": 3.547414611688269,
+    "test_loss": 3.529348143772694,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 1.07770420648485,
+    "pi": 0.2900826448837305,
+    "rho": 0.7069415834741566,
+    "delta": 1.1869421537256104,
+    "logit_adjustment": -0.204954770184056,
+    "train_penalized_nll": 3.546500574720127,
+    "test_loss": 3.528871119998035,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d95e6c11829c52f8c6dbf9",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8903208667269695,
+    "pi": 0.320593000637217,
+    "rho": 0.22672936440373462,
+    "delta": 0.5321522655489692,
+    "logit_adjustment": -0.16824859200424072,
+    "train_penalized_nll": 3.053650521792947,
+    "test_loss": 3.045067985320949,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8672288450730931,
+    "pi": 0.30710690974348664,
+    "rho": 0.25325341706355675,
+    "delta": 0.6177533311675135,
+    "logit_adjustment": -0.2308804311259466,
+    "train_penalized_nll": 3.053235329691598,
+    "test_loss": 3.048530486194316,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d95e6c11829c52f8c6dbf9",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.8981548170109931,
+    "pi": 0.23640420154080463,
+    "rho": 0.3127570404707993,
+    "delta": 0.8247623727157043,
+    "logit_adjustment": -0.2534609011425953,
+    "train_penalized_nll": 3.0484407273399166,
+    "test_loss": 3.0442599082782107,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.8790498051293842,
+    "pi": 0.22252433439262367,
+    "rho": 0.33007465217878007,
+    "delta": 0.9298137211072798,
+    "logit_adjustment": -0.33198125160175646,
+    "train_penalized_nll": 3.0478552818966853,
+    "test_loss": 3.0453641729773397,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d95e6c11829c52f8c6dbf9",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9095047453796988,
+    "pi": 0.23441217637034048,
+    "rho": 0.2727332585509499,
+    "delta": 0.8498614612409261,
+    "logit_adjustment": -0.25214518982228323,
+    "train_penalized_nll": 3.0147656839661763,
+    "test_loss": 3.1833848252675088,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.9094409071210096,
+    "pi": 0.21865488079606205,
+    "rho": 0.2998588425077485,
+    "delta": 0.970430143374305,
+    "logit_adjustment": -0.34210460368160894,
+    "train_penalized_nll": 3.0148401237504308,
+    "test_loss": 3.18118690697201,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67d95e6c11829c52f8c6dbf9",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.9388250223626267,
+    "pi": 0.263240012730553,
+    "rho": 0.24564347228119768,
+    "delta": 0.48955953298943494,
+    "logit_adjustment": -0.15828563545236288,
+    "train_penalized_nll": 3.0781304338932602,
+    "test_loss": 2.926064097256154,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9483977481007257,
+    "pi": 0.24859424966387142,
+    "rho": 0.26754199471013584,
+    "delta": 0.6068355806390167,
+    "logit_adjustment": -0.23521340803797733,
+    "train_penalized_nll": 3.078287256648768,
+    "test_loss": 2.925691021529202,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67d95e6c11829c52f8c6dbf9",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.927744215578937,
+    "pi": 0.27610290583131525,
+    "rho": 0.2830454488208318,
+    "delta": 0.5344804808157907,
+    "logit_adjustment": -0.1700125318670274,
+    "train_penalized_nll": 3.0307576502123585,
+    "test_loss": 3.1212654024550583,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.9246781384673304,
+    "pi": 0.26347210694047096,
+    "rho": 0.28543292393796504,
+    "delta": 0.6347832090805309,
+    "logit_adjustment": -0.2341365294222035,
+    "train_penalized_nll": 3.0304917100793136,
+    "test_loss": 3.1221199976321894,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ },
+ {
+  "subject": "67e2a624e55987ea03570bc1",
+  "fold": 0,
+  "test_blocks": [
+   0,
+   5,
+   10
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.3535629797041524,
+    "pi": 0.24739328859206006,
+    "rho": 0.4844974014775888,
+    "delta": 0.02481042286143444,
+    "logit_adjustment": -0.108311093838738,
+    "train_penalized_nll": 4.134378943072721,
+    "test_loss": 4.163653166626384,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.33226334555344694,
+    "pi": 0.17388912902156067,
+    "rho": 0.9665984783847812,
+    "delta": 0.1909682687114018,
+    "logit_adjustment": -0.5540587142074783,
+    "train_penalized_nll": 4.153235543669914,
+    "test_loss": 4.1685629594108145,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67e2a624e55987ea03570bc1",
+  "fold": 1,
+  "test_blocks": [
+   1,
+   6,
+   11
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.38331444557473887,
+    "pi": 0.2696200073834462,
+    "rho": 0.458186253946919,
+    "delta": 0.09972265049877686,
+    "logit_adjustment": -0.09649816775742148,
+    "train_penalized_nll": 4.150092385026979,
+    "test_loss": 4.096462994119685,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "previous_estimate": {
+    "gain": 0.37003881442511327,
+    "pi": 0.1636553415749243,
+    "rho": 0.9632570714647274,
+    "delta": 0.5310797820339538,
+    "logit_adjustment": -0.7312249771799256,
+    "train_penalized_nll": 4.166133513985658,
+    "test_loss": 4.106175580893815,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67e2a624e55987ea03570bc1",
+  "fold": 2,
+  "test_blocks": [
+   2,
+   7,
+   12
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.4369962003677596,
+    "pi": 0.23658464196153972,
+    "rho": 0.0,
+    "delta": -0.000705540195679054,
+    "logit_adjustment": -1.9845398843597537e-05,
+    "train_penalized_nll": 4.17079947950016,
+    "test_loss": 4.04805827109077,
+    "status": "seed"
+   },
+   "previous_estimate": {
+    "gain": 0.3644002422852607,
+    "pi": 0.1522029056396836,
+    "rho": 0.9700880169381615,
+    "delta": 1.019886913240286,
+    "logit_adjustment": -0.5459504208445496,
+    "train_penalized_nll": 4.166910069216832,
+    "test_loss": 4.066566380217738,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67e2a624e55987ea03570bc1",
+  "fold": 3,
+  "test_blocks": [
+   3,
+   8,
+   13
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.3526480874551675,
+    "pi": 0.17440974725832775,
+    "rho": 0.7144625293543455,
+    "delta": 0.031208621298272916,
+    "logit_adjustment": -0.14270655477300045,
+    "train_penalized_nll": 4.122767842245135,
+    "test_loss": 4.208932037265268,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.34098801453716265,
+    "pi": 0.09091271303871735,
+    "rho": 0.9161170497923466,
+    "delta": 0.5087658836681653,
+    "logit_adjustment": -0.8905566325547353,
+    "train_penalized_nll": 4.135034456407106,
+    "test_loss": 4.217239949107888,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   }
+  }
+ },
+ {
+  "subject": "67e2a624e55987ea03570bc1",
+  "fold": 4,
+  "test_blocks": [
+   4,
+   9,
+   14
+  ],
+  "models": {
+   "paddle": {
+    "gain": 0.3037606575077664,
+    "pi": 0.17094090003264362,
+    "rho": 0.26998453621518875,
+    "delta": 0.18049553788521752,
+    "logit_adjustment": -0.06783795925808508,
+    "train_penalized_nll": 4.108998051144196,
+    "test_loss": 4.264856371367981,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+   },
+   "previous_estimate": {
+    "gain": 0.27200868268398115,
+    "pi": 0.09511886355670002,
+    "rho": 0.0,
+    "delta": 0.015640149086620897,
+    "logit_adjustment": -0.7415406881974428,
+    "train_penalized_nll": 4.1246592597143605,
+    "test_loss": 4.304975612517296,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  }
+ }
+]

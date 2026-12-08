@@ -1,0 +1,15 @@
+{
+ "numerical_integral": 0.9999999999997704,
+ "prefix_invariant": true,
+ "block_reset_verified": true,
+ "simulated_jump_recovery": {
+  "0.0": {
+   "fitted_jump": 0.3286220285949283,
+   "gain": -6.3327407243441235e-06
+  },
+  "6.0": {
+   "fitted_jump": 5.791430518029551,
+   "gain": 0.014895839252157041
+  }
+ }
+}

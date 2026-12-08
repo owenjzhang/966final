@@ -1,0 +1,13 @@
+{
+  "heldout_responses": 44550,
+  "max_abs_original_core_log_density_error": 1.7905676941154525e-12,
+  "matched_recorded_hits": true,
+  "models": [
+    "null",
+    "underreach",
+    "fixed",
+    "jump",
+    "rounded",
+    "repair"
+  ]
+}

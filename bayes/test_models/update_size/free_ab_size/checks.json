@@ -1,0 +1,6 @@
+{
+ "max_trial_replay_error": 1.1723955140041653e-12,
+ "smallest_exact_nested_train_gain": 0.29960299604863394,
+ "heldout_trials": 44550,
+ "weak_class_default": []
+}

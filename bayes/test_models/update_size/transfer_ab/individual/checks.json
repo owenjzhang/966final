@@ -1,0 +1,6 @@
+{
+  "independent_dense_grid_log_density_checks": 44550,
+  "max_abs_error": 8.135714324453147e-13,
+  "training_nested_loss_violation": 0.0,
+  "all_training_label_counts_checked": true
+}

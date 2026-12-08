@@ -1,0 +1,62 @@
+{
+  "training_nll_replay": 2.3874235921539366e-12,
+  "heldout_nll_replay": 1.1581846592889633e-12,
+  "high_descriptive_parameters": [
+    {
+      "subject": "5f06eefaf3fc742667b4e79d",
+      "parameter": "A",
+      "estimate": 2762.015953343303,
+      "log_likelihood_above_16": 0.025091854472346853,
+      "log_likelihood_above_256": 0.004691497702040692,
+      "difference_from_upper_bound": 0.0023215485705812
+    },
+    {
+      "subject": "5f4538b6ffe9f50c3cbe3ae1",
+      "parameter": "A",
+      "estimate": 3250.997354430875,
+      "log_likelihood_above_16": 0.2038509423296304,
+      "log_likelihood_above_256": 0.12161510253027785,
+      "difference_from_upper_bound": 0.00010976027761699925
+    },
+    {
+      "subject": "6614435124bf16e7a24f9662",
+      "parameter": "A",
+      "estimate": 891.4437768152316,
+      "log_likelihood_above_16": 1.3740592159777876,
+      "log_likelihood_above_256": 0.08190654800186081,
+      "difference_from_upper_bound": 0.05466443153185452
+    },
+    {
+      "subject": "6672ee650699d871b742ca6b",
+      "parameter": "A",
+      "estimate": 161.26989438654402,
+      "log_likelihood_above_16": 0.16937110884295237,
+      "log_likelihood_above_256": 0.05765960498609246,
+      "difference_from_upper_bound": 0.09609766747384185
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "parameter": "A",
+      "estimate": 1351.1761006314441,
+      "log_likelihood_above_16": 0.05927239610937818,
+      "log_likelihood_above_256": 0.016460242369873868,
+      "difference_from_upper_bound": 0.00036642303132339293
+    },
+    {
+      "subject": "672f246d1d67d71960402ef8",
+      "parameter": "B",
+      "estimate": 4002.4472307066717,
+      "log_likelihood_above_16": 0.08461855501741411,
+      "log_likelihood_above_256": 0.04219483056505169,
+      "difference_from_upper_bound": 0.0
+    },
+    {
+      "subject": "67d01f812bf82a710cd2193f",
+      "parameter": "A",
+      "estimate": 19.24840057731389,
+      "log_likelihood_above_16": 0.0332390384885457,
+      "log_likelihood_above_256": 0.06375568357998418,
+      "difference_from_upper_bound": 0.10794758284851014
+    }
+  ]
+}

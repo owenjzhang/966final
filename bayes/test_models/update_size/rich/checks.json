@@ -1,0 +1,22 @@
+{
+ "max_independent_scipy_log_density_error": 1.5765166949677223e-13,
+ "sign_reflection_and_timing": true,
+ "nested_training_folds": 150,
+ "stored_single_pulse": [
+  0.0,
+  0.0,
+  5.199999999999989,
+  2.0,
+  0.9000000000000057,
+  0.30000000000001137
+ ],
+ "immediate_single_pulse": [
+  0.0,
+  0.0,
+  5.199999999999989,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "holdout_count": 44550
+}

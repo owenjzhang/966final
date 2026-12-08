@@ -1,0 +1,6 @@
+{
+ "targets_replayed": 178200,
+ "max_target_replay_error_deg": 0.0,
+ "independent_A2_log_densities": 14400,
+ "max_reference_density_error": 1.4654943925052066e-13
+}

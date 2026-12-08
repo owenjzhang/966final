@@ -1,0 +1,35 @@
+{
+  "mechanism": {
+    "independent_filter_trials": 432,
+    "max_aim_difference_degrees": 5.684341886080802e-14,
+    "max_posterior_reset_difference": 4.363176486776865e-14,
+    "same_beams_narrow_primary_aims": [
+      50.6,
+      55.5,
+      59.5
+    ],
+    "same_beams_wide_primary_aims": [
+      29.3,
+      44.5,
+      54.0
+    ],
+    "same_beams_narrow_transient_aims": [
+      50.6,
+      44.5,
+      54.0
+    ],
+    "same_beams_wide_transient_aims": [
+      29.3,
+      44.5,
+      54.0
+    ],
+    "future_input_perturbation_checked": true
+  },
+  "scores": {
+    "rescored_heldout_densities": 222750,
+    "max_trial_logp_error": 9.308109838457312e-13,
+    "max_fold_mean_error": 5.950795411990839e-14,
+    "max_training_loglik_error": 6.912159733474255e-11,
+    "zero_hazard_identical_to_core_heldout_aims": 45000
+  }
+}

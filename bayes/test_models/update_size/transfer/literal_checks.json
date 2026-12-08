@@ -1,0 +1,29 @@
+{
+  "n_replayed": 133650,
+  "max_abs_density_error": 8.206768598029157e-13,
+  "max_target_difference_dense_grid_deg": 2.842170943040401e-14,
+  "max_density_normalization_error": 2.220446049250313e-16,
+  "all_44550_geometry_codes_verified": true,
+  "worked_sequences": [
+    {
+      "previous_paddle": 350.0,
+      "current_paddle": 70.0,
+      "current_beam": 30.0,
+      "next_beam": 110.0,
+      "category": 2,
+      "beta": 2,
+      "ordinary_next_target": 102.2,
+      "weighted_next_target": 108.80000000000001
+    },
+    {
+      "previous_paddle": 10.0,
+      "current_paddle": 40.0,
+      "current_beam": 90.0,
+      "next_beam": 110.0,
+      "category": 3,
+      "beta": 0.5,
+      "ordinary_next_target": 93.4,
+      "weighted_next_target": 83.4
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# Can these choices identify a deviation from Bayesian belief updating?
+
+The most consequential result concerns the participant’s previous belief. A learner that takes its previous paddle position as the center of its prior, updates on the new beam, and aims directly at its updated target predicted the next location about as well as a learner that retains its ordinary Bayesian belief and moves only partway toward its target. The models split the participants evenly. A larger search for evidence of lasting changes in belief produced two nominally positive comparisons. Both disappeared under their respective movement controls.
+
+## Can the participant believe their previous estimate was the paddle?
+
+| Assumption about the prior and the next movement | Held-out location loss |
+|---|---:|
+| Retain the ordinary prior; aim at the updated target | 3.44061 |
+| Retain the ordinary prior; move a fitted fraction toward the target | 3.37459 |
+| Center the prior on the previous paddle; aim at the updated target | 3.37368 |
+| Fit how far the prior shifts toward the paddle; aim at the updated target | 3.37285 |
+
+The literal paddle-centered learner gained 0.00092 nats per response over ordinary updating with partial movement (participant-paired 95% CI −0.00512 to 0.00695, 15 of 30 participants improved). Both gained about 0.067 over the matched ordinary full-movement benchmark. These models use the authors’ stay rule and share two fitted widths of movement error. The authors’ original one-width model scored 3.48538. [Study design, peer challenge and results](../../../comms/own_action.md)
+
+Allowing both recentering and partial movement initially gained 0.00579 over partial movement alone. Almost the entire advantage arose from the 450 first responses in a block. Each learner begins with a uniform prior, so there is no earlier belief to recenter on those trials. Recentring affected the fitted movement fraction used there. When both models used the same full adjustment on the first beam and re-estimated movement and belief parameters on training blocks, the gain fell to −0.00027 (−0.00119 to 0.00064). An independently fitted rival that used the shifted target for the immediate report and retained ordinary evidence for the following trial came within 0.00033 (−0.00047 to 0.00112) of the recursive version. [Block-start fits](own_action/block_start_results.json) · [One-response comparison](own_action/transient_results.json)
+
+A constructive example helps explain the ambiguity. A Gaussian observer could attribute some of its own last movement to displacement of the source and perceive the next beam as pulled toward the current paddle. Its recursively updated estimate can coincide exactly with an accurate observer’s partially executed movement on a line. Applied to the actual circular trajectories, their predicted movement centers were within 0.1° on 44,296 of 44,550 held-out responses. Width provided little independent leverage: the two perceived centers implied different payoff-maximizing width choices on only 3.33% of trials. This example establishes that there are different possible explanations for the same reports. It does not imply that participants used this particular distorted observer. [Derivation, width predictions and independent verification](../../../comms/recovery.md)
+
+## Did the reward alter later use of the evidence?
+
+Allowing a different evidence weight on a miss improved prediction of the immediate report by 0.00163 nats per location over the unmodified observer (0.00060 to 0.00265). The critical test let both models use this new weight for the immediate report. One saved the altered posterior for later beams, while the other carried forward the ordinary update. Saving it changed held-out log score by **−0.00034** (−0.00090 to 0.00021). [Matched location models](../../../comms/reward_memory.md)
+
+A separately specified test examined observations just inside and outside the actual paddle edge. It allowed an immediate effect on the response and ordinary persistence in motor policy. The new term represented the influence of altered evidence on the Bayesian posterior after later observations. Using the appropriate observer dynamics for each experiment, this term changed the score of a three-way choice (counterclockwise, stay or clockwise) by −0.000063 nats per decision in the random-walk group and −0.000042 in the change-point group. Their 95% intervals were [−0.000144, 0.000018] and [−0.000110, 0.000025]. Each group supplied 30 different participants and 44,550 decisions. A simulation recovered only part of a known coefficient, limiting sensitivity to weak effects. Movement distance was outside this three-way outcome. [Two-cohort test, controls and recovery experiment](../../../comms/replication.md)
+
+## The nine primary comparisons
+
+Positive gain indicates that the proposed mechanism predicted the prespecified outcome better than its matched rival. The early uncertainty test uses 1,800 locations after beams 3–6; the other comparisons use 44,550 responses. Width is a binary choice and angular location is a density per degree. The numbers compare the two models in each row. They do not rank performance across different outcomes.
+
+| Proposed mechanism | Outcome | Gain, nats per response | Participant-paired 95% CI | Holm-adjusted p |
+|---|---|---:|---:|---:|
+| [Previous action enters the next prior](../../../comms/own_action.md) | Location | +0.005791 | +0.001338 to +0.010244 | .113 |
+| [Choice-supportive evidence persists](../../../comms/confirmation.md) | Location | +0.002578 | +0.000536 to +0.004621 | .121 |
+| [Categorical catch/miss leaves a directional trace](../../../comms/feedback_geometry.md) | Location | −0.000156 | −0.000304 to −0.000007 | .282 |
+| [A miss changes inferred volatility on later trials](../../../comms/confidence.md) | Width | +0.000210 | −0.000109 to +0.000529 | 1 |
+| [Miss-dependent evidence weight persists](../../../comms/reward_memory.md) | Location | −0.000345 | −0.000900 to +0.000210 | 1 |
+| [Location-trained evidence weights predict later width](../../../comms/transfer.md) | Width | −0.000008 | −0.000022 to +0.000005 | 1 |
+| [The preceding beam can repel the next adjustment](../../../comms/serial_contrast.md) | Location | −0.000019 | −0.000070 to +0.000032 | 1 |
+| [Overconfidence about the first beam persists](../../../comms/calibration.md) | Early location | −0.000030 | −0.000149 to +0.000089 | 1 |
+| [A beam gains weight on its second opportunity](../../../comms/lag_shape.md) | Location | 0 | 0 to 0 | 1 |
+
+The confirmation result was the other apparent lead. With the authors’ movement model, a learner that continued to weight choice-supportive evidence gained 0.00258 over a learner that used the weighting only on the current response. Giving both models the same dependence on recent paddle positions changed that contrast to −0.00012 (−0.00079 to 0.00055). In the delay test, no training fold selected an increasing effect, so both versions made identical held-out predictions. Exact ties describe those predictions and cannot establish equivalence of all delayed-learning mechanisms. [Falsification of the confirmation result](../../../comms/confirmation.md) · [Delay test](../../../comms/lag_shape.md)
+
+## Checks using unpredictable stimulus noise
+
+The signed noise in each beam provides a way to trace what happens after an unpredictable observation without conditioning on subsequent choices. In both cohorts it still pulled the paddle in its direction two decisions later. The signed effects were +0.06148 in random walk (95% CI 0.05327 to 0.06969) and +0.05458 in change point (0.04760 to 0.06156), in dimensionless sine-projection units. Every participant’s estimate was positive. People and stimulus trajectories were both accounted for in the intervals. The proposed negative rebound was absent. The authors’ random-walk Bayesian observer with its fitted action policy reproduced the first two responses within paired uncertainty. In the change-point cohort, people showed more lag-two attraction than the three tested Bayesian aim benchmarks, but those comparisons omit a fitted change-point action policy. Both stimulus banks shared some generated noise draws; their p-values were kept separate. [Impulse responses and sensitivity results](../../../comms/exogenous_lags.md)
+
+The final beam before a break is revealed after the last paddle choice in that block. Its noise showed no reliable attraction on the very first report of the next block. An apparent negative effect in the change-point group could be reproduced by substituting the interface’s fixed 0° starting position for every participant. The within-block positive control detected attraction in both cohorts. [Block-boundary check](../../../comms/block_boundary.md)
+
+## Scope and reproduction
+
+Two subsequent comparisons addressed the possibility that an investigator simply chose the wrong temporal learning rule. The same-beams comparison matched different people who saw the exact same observations, with the same paddle width and side of impact, but narrowly caught versus narrowly missed the beam. In 1,266 eligible pairs in random walk and 1,153 in change point, the estimated displacement toward the old beam on the second report after a miss relative to a catch was −2.12° (95% interval −7.51 to +3.05) and +1.70° (−3.18 to +7.14), respectively, on a local circular projection. These estimates require smooth continuation across the edge and the ensuing reports may include motor effects. The comparisons eliminate the need to choose a particular law for averaging earlier beams. Private beliefs can still differ across people, and seeing a catch can help localize a beam perceived imprecisely. [Same-beam analysis](../../../comms/same_beams.md) · [Design and UI audit](../../../comms/invariance_audit.md)
+
+A second test used the rotation symmetry shared by many otherwise different temporal models of a circular source. Giving remembered beam angles a lasting bias toward horizontal and vertical improved over an identical one-report distortion by only 0.000051 nats per location (−0.000325 to 0.000427). The criterion for validation in the other cohort was not met. The screen and input device themselves have fixed orientations. [Orientation test](../../../comms/orientation_symmetry.md)
+
+Participants knew about gradual movement in the random-walk study, jumps in the change-point study, and occasional switches in beam spread. They were not given the precise magnitudes or rates. An observer with different plausible numerical assumptions can still use Bayesian updating. [Authors’ task instructions, pp. 15–17](../../../infer-pred-paper-v1.pdf)
+
+The standard location and width comparisons used five folds within each participant, with three whole blocks held out per fold. The nine-test screen uses two-sided paired tests across participants and Holm correction. None qualified for additional winner-selected validation at .05. This correction covers these nine comparisons and does not account for the earlier exploratory rounds on the same random-walk participants. The separately specified cross-cohort test and the model-identification checks are reported independently. Shared stimulus sequences also mean that participant-level intervals condition on the tested stimulus bank. All model code and results are under `bayes/test_models`; the investigators used the existing `bayes/core` and recorded their exchanges in the project’s `comms` directory. Eight Claude CLI Opus 5.5 High consultations addressed generic design and identification questions. All project data and model scores stayed local. [Peer discussions](../../../comms/README.md) · [Consultation notes](../../../comms/opus.md)
+
+Run `python3 -B compare.py` in this directory to reconstruct all nine primary contrasts, their intervals, win counts and multiplicity adjustments from the held-out arrays. Each thread links to its implementation and checks. [Full-precision comparisons](comparisons.csv)

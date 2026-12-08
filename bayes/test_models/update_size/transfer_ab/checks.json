@@ -1,0 +1,12 @@
+{
+  "independent_full_grid_density_count": 4455,
+  "max_dense_logp_error": 8.029132914089132e-13,
+  "archive_replay_count": 133650,
+  "max_archive_replay_error": 1.8340884366807586e-13,
+  "all_category_codes_verified": true,
+  "participant_gain_errors": {
+    "free_over_equal": 0.0,
+    "free_over_unity": 0.0,
+    "equal_over_unity": 0.0
+  }
+}

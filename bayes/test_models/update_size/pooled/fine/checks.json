@@ -1,0 +1,9 @@
+{
+  "max_trial_error_neutral_paper": 9.023892744153272e-13,
+  "max_trial_error_neutral_rich": 2.842170943040401e-14,
+  "heldout_replay_max_error": 0,
+  "training_profile_max_replay": 0,
+  "all_donor_optima": "verified",
+  "density_normalization_max_error": 2.858706604769168e-10,
+  "wrap_and_block_timing": "verified"
+}

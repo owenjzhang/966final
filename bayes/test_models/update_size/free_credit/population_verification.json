@@ -1,0 +1,6 @@
+{
+ "replayed_scores": 356400,
+ "independent_response_max_abs_error": 1.1581846592889633e-12,
+ "independent_power_max_error": 2.220446049250313e-16,
+ "direct_posterior_probability_error": 1.1102230246251565e-16
+}

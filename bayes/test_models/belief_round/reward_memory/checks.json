@@ -1,0 +1,14 @@
+{
+ "all_heldout_replay_max_error": 0.0,
+ "independent_prefixes": 608,
+ "synthetic_first_miss": {
+  "durable": 23.200000000000003,
+  "immediate": 23.200000000000003
+ },
+ "synthetic_next_hit": {
+  "durable": 22.0,
+  "immediate": 20.1,
+  "neutral": 20.1
+ },
+ "baseline_max_error_vs_archived_scores": 1.1546319456101628e-14
+}

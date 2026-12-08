@@ -1,0 +1,14 @@
+{
+ "synthetic_signed_sequence": [
+  1.0,
+  1.0,
+  4.0,
+  2.0,
+  0.3535533905932738,
+  0.5946035575013605,
+  0.7711054127039705
+ ],
+ "verified_likelihoods": 222750,
+ "max_exponent_error": 1.5543122344752192e-15,
+ "max_logdensity_error": 2.3803181647963356e-13
+}

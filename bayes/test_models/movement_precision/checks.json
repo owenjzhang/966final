@@ -1,0 +1,41 @@
+{
+ "real_data": {
+  "independent_trial_log_density_max_error": 4.831690603168681e-12,
+  "independent_fold_nll_max_error": 1.9984014443252818e-14,
+  "baseline_core_max_trial_difference": 1.1084466677857563e-12,
+  "baseline_archive_max_fold_difference": 1.199040866595169e-14,
+  "rotated_max_trial_difference": 2.5437429940211587e-12
+ },
+ "numerics": {
+  "max_normalization_error": 8.89577300711153e-12,
+  "max_relative_gradient_error": 6.999097302176943e-09
+ },
+ "synthetic_signal": {
+  "true_k": 0.3,
+  "fitted": {
+   "sigma_resp": 7.113370691671986,
+   "p_stay_lapse": 0.09443774105704425,
+   "s0_deg": 5.072111146221715,
+   "k": 0.29795720845851087,
+   "wide_share": 0.11667384199255924,
+   "wide_sd_ratio": 3.42758496632914
+  },
+  "gain_over_constant_mix": 0.11010658633436378,
+  "n_train": 8000,
+  "n_test": 8000
+ },
+ "synthetic_constant": {
+  "true_k": 0.0,
+  "fitted": {
+   "sigma_resp": 7.214196694962988,
+   "p_stay_lapse": 0.1037160860725863,
+   "s0_deg": 5.0586802729403075,
+   "k": 0.0,
+   "wide_share": 0.12359938102634872,
+   "wide_sd_ratio": 3.441323870581544
+  },
+  "gain_over_constant_mix": 9.558773854223546e-09,
+  "n_train": 8000,
+  "n_test": 8000
+ }
+}

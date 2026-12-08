@@ -1,0 +1,9 @@
+{
+ "replayed_log_densities": 311850,
+ "max_replay_error": 0.0,
+ "independent_positive_matrix_real_cues": 2970,
+ "max_cue_difference": 6.8833827526759706e-15,
+ "independent_mixture_integrals": 150,
+ "max_normalization_error": 2.042810365310288e-14,
+ "maximum_neutral_archive_fold_discrepancy": 1.509903313490213e-14
+}

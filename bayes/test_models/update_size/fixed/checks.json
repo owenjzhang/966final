@@ -1,0 +1,12 @@
+{
+ "heldout_replay_max_error": 0.0,
+ "exact_archived_response_error": 1.1510792319313623e-12,
+ "motor_density_integral_max_error": 2.609024107869118e-14,
+ "exact_core_prefixes": 1800,
+ "synthetic": {
+  "wrap_overshot_deg": 1,
+  "wrap_undershot_deg": -1,
+  "neutral_target_deg": 46.5,
+  "literal_over_target_deg": 57.0
+ }
+}

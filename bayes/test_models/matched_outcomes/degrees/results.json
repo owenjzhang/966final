@@ -1,0 +1,1026 @@
+{
+  "random-walk-env": {
+    "counts": {
+      "5": {
+        "pairs": 664,
+        "exact_strata": 432,
+        "sequence_trials": 432,
+        "sequences": 86,
+        "persons": 30,
+        "persons_in_each_role": {
+          "m": 30,
+          "c": 30
+        },
+        "all_persons": 30,
+        "all_sequences": 100,
+        "unique_actions": 1070,
+        "narrow_pairs": 562,
+        "wide_pairs": 102,
+        "max_pairs_per_stratum": 8,
+        "closest_miss": 0.003426681547807675,
+        "closest_catch": 0.014917898178168798,
+        "weighted_mean_start_gap": 4.824737827943148,
+        "half_turns": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "large_moves_over_150": {
+          "first": 0,
+          "second": 0,
+          "step": 1
+        },
+        "overshoots": {
+          "first": 76,
+          "second": 218
+        },
+        "nonadditive_records": 1,
+        "nonadditive_pairs": 1
+      },
+      "3": {
+        "pairs": 274,
+        "exact_strata": 206,
+        "sequence_trials": 206,
+        "sequences": 71,
+        "persons": 30,
+        "persons_in_each_role": {
+          "m": 30,
+          "c": 30
+        },
+        "all_persons": 30,
+        "all_sequences": 100,
+        "unique_actions": 474,
+        "narrow_pairs": 224,
+        "wide_pairs": 50,
+        "max_pairs_per_stratum": 8,
+        "closest_miss": 0.03299502780998864,
+        "closest_catch": 0.014917898178168798,
+        "weighted_mean_start_gap": 3.0040915839507036,
+        "half_turns": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "large_moves_over_150": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "overshoots": {
+          "first": 33,
+          "second": 90
+        },
+        "nonadditive_records": 0,
+        "nonadditive_pairs": 0
+      },
+      "8": {
+        "pairs": 1571,
+        "exact_strata": 887,
+        "sequence_trials": 885,
+        "sequences": 97,
+        "persons": 30,
+        "persons_in_each_role": {
+          "m": 30,
+          "c": 30
+        },
+        "all_persons": 30,
+        "all_sequences": 100,
+        "unique_actions": 2358,
+        "narrow_pairs": 1329,
+        "wide_pairs": 242,
+        "max_pairs_per_stratum": 12,
+        "closest_miss": 0.003426681547807675,
+        "closest_catch": 0.014917898178168798,
+        "weighted_mean_start_gap": 7.7110998392637615,
+        "half_turns": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "large_moves_over_150": {
+          "first": 0,
+          "second": 1,
+          "step": 3
+        },
+        "overshoots": {
+          "first": 179,
+          "second": 508
+        },
+        "nonadditive_records": 1,
+        "nonadditive_pairs": 1
+      }
+    },
+    "fits": {
+      "5 adjusted stratum": {
+        "first": {
+          "estimate": -2.173237140869564,
+          "ci": [
+            -12.44964496960875,
+            9.1302576330875
+          ],
+          "margin_coefficients": [
+            1.2283440655079807,
+            0.6601770040438899
+          ]
+        },
+        "second": {
+          "estimate": -5.263001165366154,
+          "ci": [
+            -14.628484490690823,
+            4.1660772460098245
+          ],
+          "margin_coefficients": [
+            2.412822749548163,
+            1.6220863771874883
+          ]
+        },
+        "step": {
+          "estimate": -4.783259206294969,
+          "ci": [
+            -18.289181863010697,
+            5.938401073620894
+          ],
+          "margin_coefficients": [
+            2.1248882539628666,
+            1.0870049750753072
+          ]
+        },
+        "change": {
+          "estimate": -3.08976402449659,
+          "ci": [
+            -14.325961915332192,
+            8.097500539415943
+          ],
+          "margin_coefficients": [
+            1.1844786840401837,
+            0.9619093731435971
+          ]
+        }
+      },
+      "5 raw stratum": {
+        "first": {
+          "estimate": 2.352214647480515,
+          "ci": [
+            -2.3661433724306837,
+            7.029265765756132
+          ],
+          "margin_coefficients": []
+        },
+        "second": {
+          "estimate": 4.428438349012327,
+          "ci": [
+            -0.11232774633680052,
+            8.493306935274132
+          ],
+          "margin_coefficients": []
+        },
+        "step": {
+          "estimate": 2.909557034865146,
+          "ci": [
+            -1.0660820489442515,
+            7.853557424827096
+          ],
+          "margin_coefficients": []
+        },
+        "change": {
+          "estimate": 2.076223701531814,
+          "ci": [
+            -2.650584670264617,
+            5.935487723000363
+          ],
+          "margin_coefficients": []
+        }
+      },
+      "5 adjusted pair": {
+        "first": {
+          "estimate": -3.793712610141292,
+          "ci": [
+            -12.660020175756891,
+            6.018607424302965
+          ],
+          "margin_coefficients": [
+            1.5046203399900342,
+            0.7749610255990108
+          ]
+        },
+        "second": {
+          "estimate": -6.386672466549478,
+          "ci": [
+            -18.775514505267356,
+            3.3187003826727133
+          ],
+          "margin_coefficients": [
+            2.5547917566467455,
+            1.6897331919511085
+          ]
+        },
+        "step": {
+          "estimate": -3.658013115259309,
+          "ci": [
+            -16.951153792211596,
+            6.634314460698202
+          ],
+          "margin_coefficients": [
+            1.663369007808072,
+            0.9939181935332012
+          ]
+        },
+        "change": {
+          "estimate": -2.5929598564081835,
+          "ci": [
+            -14.60891872849109,
+            7.817825862641583
+          ],
+          "margin_coefficients": [
+            1.0501714166567104,
+            0.9147721663520963
+          ]
+        }
+      },
+      "5 adjusted trial": {
+        "first": {
+          "estimate": -2.173237140869564,
+          "ci": [
+            -12.44964496960875,
+            9.1302576330875
+          ],
+          "margin_coefficients": [
+            1.2283440655079807,
+            0.6601770040438899
+          ]
+        },
+        "second": {
+          "estimate": -5.263001165366154,
+          "ci": [
+            -14.628484490690823,
+            4.1660772460098245
+          ],
+          "margin_coefficients": [
+            2.412822749548163,
+            1.6220863771874883
+          ]
+        },
+        "step": {
+          "estimate": -4.783259206294969,
+          "ci": [
+            -18.289181863010697,
+            5.938401073620894
+          ],
+          "margin_coefficients": [
+            2.1248882539628666,
+            1.0870049750753072
+          ]
+        },
+        "change": {
+          "estimate": -3.08976402449659,
+          "ci": [
+            -14.325961915332192,
+            8.097500539415943
+          ],
+          "margin_coefficients": [
+            1.1844786840401837,
+            0.9619093731435971
+          ]
+        }
+      },
+      "5 common slope stratum": {
+        "first": {
+          "estimate": -2.1934203402272674,
+          "ci": [
+            -12.6763951526985,
+            9.143312393673238
+          ],
+          "margin_coefficients": [
+            0.9421517085096517
+          ]
+        },
+        "second": {
+          "estimate": -5.29109077302769,
+          "ci": [
+            -14.891818952608075,
+            4.0566352482281705
+          ],
+          "margin_coefficients": [
+            2.0145196420307023
+          ]
+        },
+        "step": {
+          "estimate": -4.820128300877522,
+          "ci": [
+            -18.519882984846365,
+            5.951497170973746
+          ],
+          "margin_coefficients": [
+            1.602094375154461
+          ]
+        },
+        "change": {
+          "estimate": -3.097670432800426,
+          "ci": [
+            -14.362711525347908,
+            8.148260810242702
+          ],
+          "margin_coefficients": [
+            1.0723679335210516
+          ]
+        }
+      },
+      "5 person effects stratum": {
+        "first": {
+          "estimate": -1.9910117928490143,
+          "ci": [
+            -11.332528058602295,
+            7.464736801858283
+          ],
+          "margin_coefficients": [
+            1.1519522474063502,
+            0.6493081246358415
+          ]
+        },
+        "second": {
+          "estimate": -4.960499245166589,
+          "ci": [
+            -15.238029024454619,
+            3.7196126064318213
+          ],
+          "margin_coefficients": [
+            2.2700799273794456,
+            1.8028971049315323
+          ]
+        },
+        "step": {
+          "estimate": -5.175466284299808,
+          "ci": [
+            -18.119131891865727,
+            5.044567476256773
+          ],
+          "margin_coefficients": [
+            2.070850216930599,
+            1.4184536058613937
+          ]
+        },
+        "change": {
+          "estimate": -2.969487452317575,
+          "ci": [
+            -13.945072388374996,
+            6.563168269332256
+          ],
+          "margin_coefficients": [
+            1.1181276799731001,
+            1.1535889802956885
+          ]
+        }
+      },
+      "3 adjusted stratum": {
+        "first": {
+          "estimate": -2.708554207524751,
+          "ci": [
+            -15.55128703007598,
+            11.934291963096143
+          ],
+          "margin_coefficients": [
+            2.9763990795753044,
+            -0.20690944541347162
+          ]
+        },
+        "second": {
+          "estimate": -3.714997297080537,
+          "ci": [
+            -20.163017136629588,
+            12.095695827197959
+          ],
+          "margin_coefficients": [
+            2.8699671309831563,
+            0.5203887038299814
+          ]
+        },
+        "step": {
+          "estimate": -1.0064430895557952,
+          "ci": [
+            -16.32541045586638,
+            14.999860062037536
+          ],
+          "margin_coefficients": [
+            -0.10643194859214684,
+            0.7272981492434573
+          ]
+        },
+        "change": {
+          "estimate": -1.0064430895557888,
+          "ci": [
+            -16.32541045586638,
+            14.999860062037545
+          ],
+          "margin_coefficients": [
+            -0.10643194859214865,
+            0.7272981492434554
+          ]
+        }
+      },
+      "8 adjusted stratum": {
+        "first": {
+          "estimate": -1.6113311941594373,
+          "ci": [
+            -10.189564867392761,
+            6.805981210167716
+          ],
+          "margin_coefficients": [
+            1.1344794146628174,
+            0.28541374363957167
+          ]
+        },
+        "second": {
+          "estimate": -1.6285854459778628,
+          "ci": [
+            -8.22078632089682,
+            4.769032707079523
+          ],
+          "margin_coefficients": [
+            1.276858686952305,
+            0.7968470538306615
+          ]
+        },
+        "step": {
+          "estimate": 0.5701294507474521,
+          "ci": [
+            -7.475546868388075,
+            8.983324274653926
+          ],
+          "margin_coefficients": [
+            0.21371114301213495,
+            0.40486790444042225
+          ]
+        },
+        "change": {
+          "estimate": -0.01725425181842272,
+          "ci": [
+            -8.31635034292025,
+            8.127723959422248
+          ],
+          "margin_coefficients": [
+            0.14237927228948735,
+            0.5114333101910896
+          ]
+        }
+      }
+    },
+    "validation": {
+      "noisy_simulations": 1000,
+      "planted_coefficients": [
+        4.5,
+        1.25,
+        -0.7
+      ],
+      "mean_recovered_coefficients": [
+        4.447280498436812,
+        1.2426609253289969,
+        -0.6846632618466142
+      ],
+      "monte_carlo_se": [
+        0.08126753868086665,
+        0.021906323670018102,
+        0.021430032415081644
+      ],
+      "mean_recovered_zero_jump": -0.052719501563187665,
+      "synthetic_jump_0_and_4_5_max_coefficient_error": 1.874929655400658e-15,
+      "signed_circular_geometry": true,
+      "physical_start_equals_margin_gap": true
+    },
+    "overshoot_sensitivity": {
+      "closer1": {
+        "estimate": -1.3098613016010718,
+        "ci": [
+          -8.900722659143183,
+          6.718617105557561
+        ],
+        "margin_coefficients": [
+          0.8888137181767366,
+          0.6556767741928297
+        ]
+      },
+      "closer2": {
+        "estimate": -3.1511708821295814,
+        "ci": [
+          -11.2433657917811,
+          5.57407444377333
+        ],
+        "margin_coefficients": [
+          1.2784925586947924,
+          2.0564172282747637
+        ]
+      }
+    }
+  },
+  "change-point-env": {
+    "counts": {
+      "5": {
+        "pairs": 623,
+        "exact_strata": 322,
+        "sequence_trials": 322,
+        "sequences": 79,
+        "persons": 30,
+        "persons_in_each_role": {
+          "m": 30,
+          "c": 30
+        },
+        "all_persons": 30,
+        "all_sequences": 100,
+        "unique_actions": 899,
+        "narrow_pairs": 556,
+        "wide_pairs": 67,
+        "max_pairs_per_stratum": 10,
+        "closest_miss": 0.011037001397198765,
+        "closest_catch": 0.000301778971333988,
+        "weighted_mean_start_gap": 4.839883266930966,
+        "half_turns": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "large_moves_over_150": {
+          "first": 0,
+          "second": 6,
+          "step": 5
+        },
+        "overshoots": {
+          "first": 13,
+          "second": 57
+        },
+        "nonadditive_records": 2,
+        "nonadditive_pairs": 3
+      },
+      "3": {
+        "pairs": 237,
+        "exact_strata": 156,
+        "sequence_trials": 156,
+        "sequences": 64,
+        "persons": 30,
+        "persons_in_each_role": {
+          "m": 30,
+          "c": 29
+        },
+        "all_persons": 30,
+        "all_sequences": 100,
+        "unique_actions": 381,
+        "narrow_pairs": 209,
+        "wide_pairs": 28,
+        "max_pairs_per_stratum": 6,
+        "closest_miss": 0.011037001397198765,
+        "closest_catch": 0.000301778971333988,
+        "weighted_mean_start_gap": 2.9309311405433367,
+        "half_turns": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "large_moves_over_150": {
+          "first": 0,
+          "second": 2,
+          "step": 0
+        },
+        "overshoots": {
+          "first": 7,
+          "second": 19
+        },
+        "nonadditive_records": 0,
+        "nonadditive_pairs": 0
+      },
+      "8": {
+        "pairs": 1368,
+        "exact_strata": 597,
+        "sequence_trials": 591,
+        "sequences": 86,
+        "persons": 30,
+        "persons_in_each_role": {
+          "m": 30,
+          "c": 30
+        },
+        "all_persons": 30,
+        "all_sequences": 100,
+        "unique_actions": 1800,
+        "narrow_pairs": 1195,
+        "wide_pairs": 173,
+        "max_pairs_per_stratum": 16,
+        "closest_miss": 0.011037001397198765,
+        "closest_catch": 0.000301778971333988,
+        "weighted_mean_start_gap": 7.521417087421081,
+        "half_turns": {
+          "first": 0,
+          "second": 0,
+          "step": 0
+        },
+        "large_moves_over_150": {
+          "first": 0,
+          "second": 11,
+          "step": 9
+        },
+        "overshoots": {
+          "first": 27,
+          "second": 132
+        },
+        "nonadditive_records": 3,
+        "nonadditive_pairs": 4
+      }
+    },
+    "fits": {
+      "5 adjusted stratum": {
+        "first": {
+          "estimate": 1.2986102611017978,
+          "ci": [
+            -7.1644036979294405,
+            8.950380953158852
+          ],
+          "margin_coefficients": [
+            1.2054599907565136,
+            0.441029594058647
+          ]
+        },
+        "second": {
+          "estimate": 5.00441200549882,
+          "ci": [
+            -5.4264904919570816,
+            17.985348037849562
+          ],
+          "margin_coefficients": [
+            1.2498347499098035,
+            -1.6251975708383681
+          ]
+        },
+        "step": {
+          "estimate": 0.9983867842594267,
+          "ci": [
+            -10.334723675490164,
+            13.546397661877188
+          ],
+          "margin_coefficients": [
+            0.5150476066511074,
+            -1.4266763774718363
+          ]
+        },
+        "change": {
+          "estimate": 3.7058017443970224,
+          "ci": [
+            -7.614848035107025,
+            21.34945150164934
+          ],
+          "margin_coefficients": [
+            0.04437475915328994,
+            -2.066227164897014
+          ]
+        }
+      },
+      "5 raw stratum": {
+        "first": {
+          "estimate": 5.1891453081167915,
+          "ci": [
+            2.1062024036602036,
+            8.352268092013105
+          ],
+          "margin_coefficients": []
+        },
+        "second": {
+          "estimate": 3.742995917298826,
+          "ci": [
+            -4.6435981351963695,
+            8.941747817168078
+          ],
+          "margin_coefficients": []
+        },
+        "step": {
+          "estimate": -1.4461493908179652,
+          "ci": [
+            -12.542644365753143,
+            5.3145048556741274
+          ],
+          "margin_coefficients": []
+        },
+        "change": {
+          "estimate": -1.446149390817965,
+          "ci": [
+            -10.5604540774607,
+            4.703292465252147
+          ],
+          "margin_coefficients": []
+        }
+      },
+      "5 adjusted pair": {
+        "first": {
+          "estimate": 1.3856533600151617,
+          "ci": [
+            -7.544869104662083,
+            8.190758225707643
+          ],
+          "margin_coefficients": [
+            1.469221545935572,
+            0.33982999303793093
+          ]
+        },
+        "second": {
+          "estimate": 5.580547167431464,
+          "ci": [
+            -4.194271240750784,
+            19.274671792575653
+          ],
+          "margin_coefficients": [
+            0.9512418281994055,
+            -1.082246197484274
+          ]
+        },
+        "step": {
+          "estimate": 0.6099496691202011,
+          "ci": [
+            -10.746643159454894,
+            11.24012306969835
+          ],
+          "margin_coefficients": [
+            0.4881713171742305,
+            -0.7083618656006271
+          ]
+        },
+        "change": {
+          "estimate": 4.194893807416299,
+          "ci": [
+            -7.125802260490485,
+            24.16672963269583
+          ],
+          "margin_coefficients": [
+            -0.5179797177361664,
+            -1.4220761905222044
+          ]
+        }
+      },
+      "5 adjusted trial": {
+        "first": {
+          "estimate": 1.2986102611017978,
+          "ci": [
+            -7.1644036979294405,
+            8.950380953158852
+          ],
+          "margin_coefficients": [
+            1.2054599907565136,
+            0.441029594058647
+          ]
+        },
+        "second": {
+          "estimate": 5.00441200549882,
+          "ci": [
+            -5.4264904919570816,
+            17.985348037849562
+          ],
+          "margin_coefficients": [
+            1.2498347499098035,
+            -1.6251975708383681
+          ]
+        },
+        "step": {
+          "estimate": 0.9983867842594267,
+          "ci": [
+            -10.334723675490164,
+            13.546397661877188
+          ],
+          "margin_coefficients": [
+            0.5150476066511074,
+            -1.4266763774718363
+          ]
+        },
+        "change": {
+          "estimate": 3.7058017443970224,
+          "ci": [
+            -7.614848035107025,
+            21.34945150164934
+          ],
+          "margin_coefficients": [
+            0.04437475915328994,
+            -2.066227164897014
+          ]
+        }
+      },
+      "5 common slope stratum": {
+        "first": {
+          "estimate": 1.2148432879487123,
+          "ci": [
+            -7.433026176436362,
+            8.894259250040669
+          ],
+          "margin_coefficients": [
+            0.8211565860116784
+          ]
+        },
+        "second": {
+          "estimate": 4.68936336762846,
+          "ci": [
+            -6.240204150805491,
+            17.945661888458563
+          ],
+          "margin_coefficients": [
+            -0.19553518094037375
+          ]
+        },
+        "step": {
+          "estimate": 0.785610916696677,
+          "ci": [
+            -10.756387068869847,
+            13.466894737640235
+          ],
+          "margin_coefficients": [
+            -0.46111862299725076
+          ]
+        },
+        "change": {
+          "estimate": 3.474520079679749,
+          "ci": [
+            -8.222595271750109,
+            21.23879881237967
+          ],
+          "margin_coefficients": [
+            -1.016691766952052
+          ]
+        }
+      },
+      "5 person effects stratum": {
+        "first": {
+          "estimate": 1.3569900597007483,
+          "ci": [
+            -10.311341657384585,
+            9.106393482725146
+          ],
+          "margin_coefficients": [
+            1.0245105662964387,
+            0.5059974197385314
+          ]
+        },
+        "second": {
+          "estimate": 7.1093620614507635,
+          "ci": [
+            -6.905829916818584,
+            29.82666947876715
+          ],
+          "margin_coefficients": [
+            0.8370843145707767,
+            -2.073340556181968
+          ]
+        },
+        "step": {
+          "estimate": 0.9299005161884346,
+          "ci": [
+            -15.124301952082018,
+            19.572394430173578
+          ],
+          "margin_coefficients": [
+            0.14894222994483597,
+            -1.0778484171418414
+          ]
+        },
+        "change": {
+          "estimate": 5.752372001750012,
+          "ci": [
+            -8.97059449813833,
+            35.602573570265754
+          ],
+          "margin_coefficients": [
+            -0.18742625172565444,
+            -2.5793379759205037
+          ]
+        }
+      },
+      "3 adjusted stratum": {
+        "first": {
+          "estimate": 2.87319385305797,
+          "ci": [
+            -9.198192933109958,
+            14.22025564604308
+          ],
+          "margin_coefficients": [
+            -0.21122355622234287,
+            1.0495765124971457
+          ]
+        },
+        "second": {
+          "estimate": 2.6161661120109496,
+          "ci": [
+            -10.460036503258852,
+            15.287980234304797
+          ],
+          "margin_coefficients": [
+            0.3967847494997571,
+            1.1082874804746472
+          ]
+        },
+        "step": {
+          "estimate": -0.2570277410470227,
+          "ci": [
+            -13.863686679898644,
+            14.445672316430125
+          ],
+          "margin_coefficients": [
+            0.6080083057220992,
+            0.0587109679775033
+          ]
+        },
+        "change": {
+          "estimate": -0.25702774104702103,
+          "ci": [
+            -13.863686679898642,
+            14.445672316430143
+          ],
+          "margin_coefficients": [
+            0.6080083057220992,
+            0.0587109679775024
+          ]
+        }
+      },
+      "8 adjusted stratum": {
+        "first": {
+          "estimate": 0.5472960998609953,
+          "ci": [
+            -6.525714037052119,
+            6.534940143063877
+          ],
+          "margin_coefficients": [
+            1.3898362329541742,
+            0.5500453170358263
+          ]
+        },
+        "second": {
+          "estimate": 0.8916052889009499,
+          "ci": [
+            -10.346324352036174,
+            9.585471468267674
+          ],
+          "margin_coefficients": [
+            1.0839996351413637,
+            0.4446955280481074
+          ]
+        },
+        "step": {
+          "estimate": -0.7461567133914692,
+          "ci": [
+            -15.62254111020148,
+            10.255226206943592
+          ],
+          "margin_coefficients": [
+            -0.026181293049026947,
+            -0.22428429913758738
+          ]
+        },
+        "change": {
+          "estimate": 0.3443091890399522,
+          "ci": [
+            -10.881445870976238,
+            10.520425001259277
+          ],
+          "margin_coefficients": [
+            -0.30583659781281036,
+            -0.10534978898771953
+          ]
+        }
+      }
+    },
+    "validation": {
+      "noisy_simulations": 1000,
+      "planted_coefficients": [
+        4.5,
+        1.25,
+        -0.7
+      ],
+      "mean_recovered_coefficients": [
+        4.553795761980614,
+        1.2494354381891946,
+        -0.7309660856988085
+      ],
+      "monte_carlo_se": [
+        0.08822901238835099,
+        0.02428042722688964,
+        0.022993850258770564
+      ],
+      "mean_recovered_zero_jump": 0.053795761980613636,
+      "synthetic_jump_0_and_4_5_max_coefficient_error": 8.881784197001252e-16,
+      "signed_circular_geometry": true,
+      "physical_start_equals_margin_gap": true
+    },
+    "overshoot_sensitivity": {
+      "closer1": {
+        "estimate": 2.381371203242859,
+        "ci": [
+          -4.980791304973315,
+          9.239994257382046
+        ],
+        "margin_coefficients": [
+          0.7518909726475722,
+          0.28181645487673007
+        ]
+      },
+      "closer2": {
+        "estimate": 4.729817667239027,
+        "ci": [
+          -4.977098187933212,
+          15.962321071323668
+        ],
+        "margin_coefficients": [
+          0.11946095070324318,
+          -0.46195543177819665
+        ]
+      }
+    }
+  }
+}

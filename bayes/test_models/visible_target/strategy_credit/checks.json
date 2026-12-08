@@ -1,0 +1,23 @@
+{
+ "synthetic": {
+  "posterior_credit_copy_and_analog": [
+   1.0,
+   -1.0
+  ],
+  "change_in_next_copy_probability_after_win_copy_and_analog": [
+   0.2449186624037092,
+   -0.2449186624037092
+  ],
+  "integrated_response_density": 0.9999999999994873,
+  "max_derivative_error": 2.19160689596265e-10,
+  "max_wrapped_catch_quadrature_error": 1.7763568394002505e-15
+ },
+ "heldout_scores_checked": 178200,
+ "max_train_sum_error": 1.6370904631912708e-11,
+ "max_heldout_score_error": 7.105427357601002e-15,
+ "max_fold_loss_error": 5.329070518200751e-15,
+ "max_weight_sum_error": 2.220446049250313e-16,
+ "max_predictive_expectation_reference_error": 1.1102230246251565e-15,
+ "max_prior_strategy_credit_error": 2.2343238370581275e-15,
+ "max_fixed_gate_parent_heldout_error": 4.04121180963557e-14
+}

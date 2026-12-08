@@ -1,0 +1,21 @@
+{
+  "scores_reconstructed": 222750,
+  "max_abs_per_response_log_density": 1.9682033780554775e-12,
+  "max_abs_move_probability": 4.163336342344337e-17,
+  "max_abs_fold_loss": 1.4654943925052066e-14,
+  "signed_sequence_deg": [
+    20.0,
+    30.0,
+    5.0,
+    2.0,
+    11.0
+  ],
+  "unsigned_sequence_deg": [
+    20.0,
+    30.0,
+    35.0,
+    2.0,
+    11.0
+  ],
+  "rotation_reflection_and_future_perturbations": "passed"
+}

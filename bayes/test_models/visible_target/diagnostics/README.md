@@ -1,0 +1,11 @@
+# What happens after a paddle lands near the beam?
+
+If a near-beam landing means the participant replaced their old estimate with the beam location, the next paddle movement could reveal that reset. We found 949 eligible next responses across 30 participants. A model that restarted its belief at the preceding beam gained 0.00229 nats per response over a model that retained the earlier evidence (paired 95% CI −0.00071 to 0.00529). The two models’ predicted movement centers were only 0.19° apart on average. They differed by more than 1° on 33 of the 949 responses. These trials provide little leverage for determining whether the participant retained their earlier belief. [Design and eligibility rule](DESIGN.md)
+
+Adding a latest-beam target to A2 improved held-out prediction under both levels of source noise. The participant-average gain was 0.01013 nats per response for the 10° source (22,736 responses, 95% CI 0.00481 to 0.01544) and 0.00668 for the 30° source (21,814 responses, 0.00073 to 0.01263). The source noise governed the scatter of generated beams. The experiment displayed a beam in both conditions.
+
+Run `python3 -B check_history.py` after the parent fit. Independent reconstruction recovered all 44,550 parent-model log densities within 4.1 × 10⁻¹⁴ nats. Intervals treat participants as the independent unit and give each eligible participant equal weight. [Results](results.json)
+
+## Does the improvement depend on using arrow keys?
+
+The project identifies likely keyboard users by their exact 1.5° movement increments. The experiment recorded movement and did not record the device. In a post-hoc check, adding a second adjustable movement toward the Bayesian target improved on A2 for 14/15 likely keyboard users (mean gain 0.01697, 95% CI 0.00711 to 0.02684) and 12/15 other participants (0.01127, 0.00394 to 0.01861). Against the closer rival with an extra landing width centered on the ordinary movement, the gains were 0.00666 and 0.00685, respectively. Either group alone can therefore contribute to the overall improvement. To reproduce these checks from the parent directory, run `python3 -B diagnostics/compare.py followup_heldout.npz scaled_ideal heldout.npz a2` and repeat with `analog` as the last argument.

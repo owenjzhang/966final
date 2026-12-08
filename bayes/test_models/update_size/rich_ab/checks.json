@@ -1,0 +1,9 @@
+{
+ "heldout_responses_per_arm": 44550,
+ "max_independent_density_error": 1.794120407794253e-13,
+ "max_scipy_all_arms": 1.794120407794253e-13,
+ "checked_triggered_prefixes": 1488,
+ "max_core_prefix_target_degrees": 0.0,
+ "max_training_replay": 0.0,
+ "max_archive_replay": 3.108624468950438e-14
+}

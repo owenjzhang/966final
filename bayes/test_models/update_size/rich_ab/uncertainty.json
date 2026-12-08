@@ -1,0 +1,27 @@
+{
+ "bootstrap_samples": 3000,
+ "grid_candidates": 697,
+ "A_percentiles": [
+  0.7071067811865476,
+  1.755640946981108,
+  8.0
+ ],
+ "B_percentiles": [
+  0.8408964152537145,
+  1.1361564037487895,
+  1.681792830507429
+ ],
+ "difference_percentiles": [
+  -0.8408964152537145,
+  0.45778917459205926,
+  7.082995956795329
+ ],
+ "share_A_above_B": 0.67,
+ "share_B_below_one": 0.23133333333333334,
+ "edge_fraction": 0.08033333333333334,
+ "peak_on_audit_grid": [
+  1.755640946981108,
+  1.1361564037487895
+ ],
+ "advantage_over_reported_pooled_fit": 0.0
+}
